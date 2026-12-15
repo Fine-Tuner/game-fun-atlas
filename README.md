@@ -15,9 +15,16 @@ Every game developer now asks their agent "what should my game have?" — and ev
 ### 1. MCP server (Claude Code, Claude Desktop, Cursor, …)
 
 ```bash
-git clone <this repo> && cd game-fun-atlas && npm install
-claude mcp add game-fun-atlas -- node "$(pwd)/mcp/server.mjs"
+claude mcp add game-fun-atlas -- npx -y game-fun-atlas
 ```
+
+Other clients (`mcpServers` JSON config):
+
+```json
+{ "mcpServers": { "game-fun-atlas": { "command": "npx", "args": ["-y", "game-fun-atlas"] } } }
+```
+
+Also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.Fine-Tuner/game-fun-atlas`.
 
 Tools:
 
@@ -50,6 +57,15 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: copy `templates/game.yaml
 ## Status
 
 v0.1 seed: 3 games, 14 patterns. All entries are `draft`.
+
+## Releasing (maintainers)
+
+```bash
+npm version patch   # bumps package.json + server.json, commits, tags
+git push --follow-tags
+```
+
+The `publish` workflow publishes to npm (needs the `NPM_TOKEN` secret) and then to the MCP Registry via GitHub OIDC.
 
 ## License
 

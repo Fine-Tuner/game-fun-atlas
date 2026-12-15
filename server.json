@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Fine-Tuner/game-fun-atlas",
+  "title": "Game Fun Atlas",
+  "description": "Evidence-tagged data on why successful games are fun: fun factors, core loops, design patterns.",
+  "repository": {
+    "url": "https://github.com/Fine-Tuner/game-fun-atlas",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "game-fun-atlas",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

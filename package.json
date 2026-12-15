@@ -1,9 +1,31 @@
 {
   "name": "game-fun-atlas",
   "version": "0.1.0",
-  "description": "Open, structured, evidence-backed data on WHY successful games are fun — built for AI agents.",
+  "description": "Evidence-tagged data on WHY successful games are fun, as an MCP server and Claude skill for game-dev agents.",
+  "mcpName": "io.github.Fine-Tuner/game-fun-atlas",
   "type": "module",
   "license": "MIT",
+  "author": "Fine-Tuner",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fine-Tuner/game-fun-atlas.git"
+  },
+  "homepage": "https://github.com/Fine-Tuner/game-fun-atlas#readme",
+  "bugs": {
+    "url": "https://github.com/Fine-Tuner/game-fun-atlas/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "game-design",
+    "game-dev",
+    "gamedev",
+    "fun",
+    "game-mechanics",
+    "claude",
+    "ai-agents"
+  ],
   "bin": {
     "game-fun-atlas-mcp": "mcp/server.mjs"
   },
@@ -12,14 +34,17 @@
     "lib",
     "data",
     "schema",
-    "dist"
+    "dist",
+    "skills",
+    "llms.txt"
   ],
   "scripts": {
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build-index.mjs",
     "check": "npm run validate && npm run build",
     "mcp": "node mcp/server.mjs",
-    "test": "node scripts/smoke-test.mjs"
+    "test": "node scripts/smoke-test.mjs",
+    "version": "node scripts/sync-server-json.mjs && git add server.json"
   },
   "engines": {
     "node": ">=18"

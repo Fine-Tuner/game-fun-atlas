@@ -13,9 +13,10 @@
 ### 1. MCP 서버
 
 ```bash
-git clone <this repo> && cd game-fun-atlas && npm install
-claude mcp add game-fun-atlas -- node "$(pwd)/mcp/server.mjs"
+claude mcp add game-fun-atlas -- npx -y game-fun-atlas
 ```
+
+다른 클라이언트는 `mcpServers` 설정에 `{"command": "npx", "args": ["-y", "game-fun-atlas"]}`를 넣으면 됩니다. [공식 MCP Registry](https://registry.modelcontextprotocol.io)에는 `io.github.Fine-Tuner/game-fun-atlas`로 등록됩니다.
 
 도구: `search_games`, `get_game`, `list_patterns`, `get_pattern`, `suggest_patterns`. `suggest_patterns`는 한국어 컨셉도 패턴 키워드로 매칭합니다.
 
