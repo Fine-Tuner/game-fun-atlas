@@ -1,0 +1,12 @@
+id: relationship-meter-events
+name: Relationship meter events
+ko: 호감도 이벤트
+kinds: [narrative, fantasy]
+description: Each character has a relationship meter; thresholds unlock personal scenes.
+how_to_apply:
+  - Write short, character-specific scenes per threshold.
+  - Let gifts/actions reflect knowing the character (likes/dislikes).
+pitfalls:
+  - Generic scenes make the meter feel like a grind.
+keywords: [friendship, romance, affinity, npc, dating, 호감도, 연애, 우정]
+related: [low-stakes-cozy]

@@ -1,0 +1,14 @@
+id: power-fantasy-escalation
+name: Power fantasy escalation
+ko: 파워 판타지 상승 곡선
+kinds: [fantasy, sensation]
+description: Start the session weak and end it overwhelmingly strong, with player power outgrowing the threat in the final stretch.
+how_to_apply:
+  - Make the first minutes feel fragile so later power is noticeable.
+  - Let player power scale super-linearly in the last third while enemy count (not difficulty) keeps rising.
+  - Make the power visible on screen (area coverage, effects), not only in numbers.
+pitfalls:
+  - Escalating difficulty at the same rate as power cancels out the fantasy.
+  - Visual noise can hide threats and make deaths feel unfair.
+keywords: [power, overpowered, snowball, horde, 성장, 쾌감, 무쌍]
+related: [juicy-reward-feedback, pick-one-of-few]

@@ -1,0 +1,12 @@
+id: daily-cycle-pacing
+name: Daily cycle pacing
+ko: 하루 단위 진행
+kinds: [submission]
+description: Time is chunked into in-game days with limited energy/hours, each ending with a summary.
+how_to_apply:
+  - Limit how much can be done per day so planning matters.
+  - End each day with a payoff (earnings, growth) and tease tomorrow.
+pitfalls:
+  - Too-short days create stress that contradicts a cozy tone.
+keywords: [day night, calendar, energy, season, farming, 하루, 계절, 에너지, 농사]
+related: [one-more-run, low-stakes-cozy]

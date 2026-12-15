@@ -1,0 +1,444 @@
+- id: collection-checklist
+  name: Collection checklist
+  ko: 수집 체크리스트
+  kinds:
+    - discovery
+    - submission
+  description: A visible grid or list of things to find/complete, with blanks
+    showing what is left.
+  how_to_apply:
+    - Show empty slots so players know how much is left.
+    - Group items into small sets that give rewards when completed.
+    - Let completion order be free so self-directed players can choose goals.
+  pitfalls:
+    - Checklists made only of grind feel like chores.
+    - A final reward that is weaker than the effort deflates completion.
+  keywords:
+    - collection
+    - bundle
+    - museum
+    - compendium
+    - completion
+    - 도감
+    - 수집
+    - 업적
+  related:
+    - hidden-combo-discovery
+    - meta-unlocks
+  examples:
+    - game: stardew-valley
+      title: Stardew Valley
+      kind: discovery
+      mechanic: Community Center bundles, museum collection and shipping log.
+    - game: vampire-survivors
+      title: Vampire Survivors
+      kind: discovery
+      mechanic: Hidden weapon evolutions (max-level weapon + specific passive + chest)
+        and secret unlocks.
+- id: daily-cycle-pacing
+  name: Daily cycle pacing
+  ko: 하루 단위 진행
+  kinds:
+    - submission
+  description: Time is chunked into in-game days with limited energy/hours, each
+    ending with a summary.
+  how_to_apply:
+    - Limit how much can be done per day so planning matters.
+    - End each day with a payoff (earnings, growth) and tease tomorrow.
+  pitfalls:
+    - Too-short days create stress that contradicts a cozy tone.
+  keywords:
+    - day night
+    - calendar
+    - energy
+    - season
+    - farming
+    - 하루
+    - 계절
+    - 에너지
+    - 농사
+  related:
+    - one-more-run
+    - low-stakes-cozy
+  examples:
+    - game: stardew-valley
+      title: Stardew Valley
+      kind: submission
+      mechanic: Short in-game days that end with sleep and a sales summary.
+- id: hidden-combo-discovery
+  name: Hidden combo discovery
+  ko: 숨은 조합 발견
+  kinds:
+    - discovery
+    - expression
+  description: Specific combinations of items/cards produce special results that
+    are not fully explained up front.
+  how_to_apply:
+    - Hint that combos exist (silhouettes, blanks in a collection) without
+      listing recipes.
+    - Make the payoff of a discovered combo dramatic and visible.
+    - Record discovered combos so the player can re-aim for them.
+  pitfalls:
+    - Recipes so obscure that only wikis reveal them frustrate players who don't
+      use wikis.
+    - One dominant combo makes every run the same.
+  keywords:
+    - synergy
+    - evolution
+    - recipe
+    - secret
+    - combo
+    - 시너지
+    - 조합
+    - 진화
+    - 비밀
+  related:
+    - pick-one-of-few
+    - collection-checklist
+  examples:
+    - game: slay-the-spire
+      title: Slay the Spire
+      kind: expression
+      mechanic: Card rewards are pick-1-of-3 with an explicit skip option; relics
+        modify rules.
+    - game: vampire-survivors
+      title: Vampire Survivors
+      kind: discovery
+      mechanic: Hidden weapon evolutions (max-level weapon + specific passive + chest)
+        and secret unlocks.
+- id: incremental-difficulty-ladder
+  name: Incremental difficulty ladder
+  ko: 단계형 난이도 사다리
+  kinds:
+    - challenge
+  description: After a win, unlock the next difficulty level that adds exactly one
+    new modifier.
+  how_to_apply:
+    - Add one rule change per step so players can feel and learn each one.
+    - Show the current ladder level as a badge of mastery.
+  pitfalls:
+    - Steps that only inflate numbers feel cheap.
+  keywords:
+    - ascension
+    - heat
+    - difficulty levels
+    - new game plus
+    - 승천
+    - 난이도 단계
+  related:
+    - meta-unlocks
+  examples:
+    - game: slay-the-spire
+      title: Slay the Spire
+      kind: challenge
+      mechanic: Ascension levels add one modifier at a time after a win.
+- id: juicy-reward-feedback
+  name: Juicy reward feedback
+  ko: 손맛 있는 보상 연출
+  kinds:
+    - sensation
+  description: Exaggerated audio-visual feedback on pickups and rewards (sounds,
+    particles, counters, slot-style reveals).
+  how_to_apply:
+    - Give every pickup a sound and a small motion.
+    - Build anticipation before big rewards (spin, reveal, delay).
+    - Scale feedback intensity with reward rarity.
+  pitfalls:
+    - Overly casino-like reveals can raise ethical concerns, especially when
+      tied to real money.
+    - Constant max-intensity feedback stops being noticed.
+  keywords:
+    - juice
+    - game feel
+    - feedback
+    - particles
+    - sound
+    - 손맛
+    - 타격감
+    - 연출
+  related:
+    - power-fantasy-escalation
+  examples:
+    - game: vampire-survivors
+      title: Vampire Survivors
+      kind: sensation
+      mechanic: Gem vacuum, coin sounds, damage numbers and treasure-chest slot
+        animation.
+- id: low-input-high-output
+  name: Low input, high output
+  ko: 적은 조작, 큰 결과
+  kinds:
+    - submission
+    - sensation
+  description: Automate most actions (attacking, aiming) so a minimal input
+    (moving, one button) drives a lot of on-screen action.
+  how_to_apply:
+    - Pick the one input that still carries skill (e.g., positioning) and
+      automate the rest.
+    - Move depth into between-action decisions.
+  pitfalls:
+    - If the remaining input carries no skill, the game becomes a spectator
+      experience.
+  keywords:
+    - auto attack
+    - one button
+    - simple controls
+    - idle
+    - 자동 공격
+    - 원버튼
+    - 간단한 조작
+  related:
+    - power-fantasy-escalation
+  examples:
+    - game: vampire-survivors
+      title: Vampire Survivors
+      kind: submission
+      mechanic: Only movement is controlled; aiming and firing are automatic.
+- id: low-stakes-cozy
+  name: Low-stakes cozy
+  ko: 부담 없는 힐링
+  kinds:
+    - submission
+    - fantasy
+  description: Failure is mild or absent; the game rewards care and routine rather
+    than punishing mistakes.
+  how_to_apply:
+    - Make setbacks recoverable within a day or two.
+    - Frame routine tasks within a comforting fantasy (home, community, nature).
+  pitfalls:
+    - Without any goals or friction, players drift away from boredom.
+  keywords:
+    - cozy
+    - relaxing
+    - wholesome
+    - healing
+    - 힐링
+    - 코지
+    - 편안한
+  related:
+    - daily-cycle-pacing
+    - collection-checklist
+  examples:
+    - game: stardew-valley
+      title: Stardew Valley
+      kind: fantasy
+      mechanic: Leaving a corporate job to restore a grandfather's farm in a small town.
+- id: meta-unlocks
+  name: Meta unlocks between runs
+  ko: 런 사이 영구 해금
+  kinds:
+    - discovery
+    - challenge
+  description: Even failed runs grant progress that unlocks new content or
+    permanent upgrades.
+  how_to_apply:
+    - Grant some progress on every run, scaled by how far the player got.
+    - Prefer unlocking variety (new options) over raw stat boosts.
+  pitfalls:
+    - Heavy stat boosts make early skill irrelevant and late game trivial.
+  keywords:
+    - unlock
+    - meta progression
+    - permanent upgrade
+    - roguelite
+    - 해금
+    - 메타 성장
+    - 영구 강화
+  related:
+    - one-more-run
+    - incremental-difficulty-ladder
+  examples:
+    - game: slay-the-spire
+      title: Slay the Spire
+      kind: discovery
+      mechanic: Unlocking new cards, relics and characters across runs.
+- id: one-more-run
+  name: One more run
+  ko: 한 판만 더
+  kinds:
+    - submission
+    - challenge
+  description: Short, self-contained sessions that end with a hook (near miss, new
+    unlock, next goal) inviting another one.
+  how_to_apply:
+    - Keep sessions short and restart instant.
+    - End every session by showing what's next (new unlock, close to a goal).
+  pitfalls:
+    - Long load/restart times break the loop.
+  keywords:
+    - replayability
+    - session
+    - retention
+    - restart
+    - 리플레이
+    - 재도전
+    - 리텐션
+  related:
+    - meta-unlocks
+    - daily-cycle-pacing
+  examples:
+    - game: slay-the-spire
+      title: Slay the Spire
+      kind: discovery
+      mechanic: Unlocking new cards, relics and characters across runs.
+    - game: stardew-valley
+      title: Stardew Valley
+      kind: submission
+      mechanic: Short in-game days that end with sleep and a sales summary.
+- id: pick-one-of-few
+  name: Pick one of a few
+  ko: 3지선다 선택
+  kinds:
+    - expression
+    - challenge
+  description: Offer a small random set (usually 3) of upgrades and let the player
+    take one — or skip.
+  how_to_apply:
+    - Show 2–4 options; more options slow decisions and dilute identity.
+    - Mix options that synergize with the current build and ones that pivot it.
+    - Consider an explicit skip or reroll so restraint is a strategy.
+  pitfalls:
+    - Options that are strictly better/worse make the choice fake.
+    - Too much randomness without rerolls makes builds feel out of the player's
+      control.
+  keywords:
+    - draft
+    - upgrade choice
+    - level up
+    - card reward
+    - build
+    - 선택지
+    - 빌드
+    - 레벨업
+  related:
+    - hidden-combo-discovery
+    - meta-unlocks
+  examples:
+    - game: slay-the-spire
+      title: Slay the Spire
+      kind: expression
+      mechanic: Card rewards are pick-1-of-3 with an explicit skip option; relics
+        modify rules.
+    - game: vampire-survivors
+      title: Vampire Survivors
+      kind: expression
+      mechanic: Level-up choice of 1 among 3–4 random weapons/passives.
+- id: power-fantasy-escalation
+  name: Power fantasy escalation
+  ko: 파워 판타지 상승 곡선
+  kinds:
+    - fantasy
+    - sensation
+  description: Start the session weak and end it overwhelmingly strong, with
+    player power outgrowing the threat in the final stretch.
+  how_to_apply:
+    - Make the first minutes feel fragile so later power is noticeable.
+    - Let player power scale super-linearly in the last third while enemy count
+      (not difficulty) keeps rising.
+    - Make the power visible on screen (area coverage, effects), not only in
+      numbers.
+  pitfalls:
+    - Escalating difficulty at the same rate as power cancels out the fantasy.
+    - Visual noise can hide threats and make deaths feel unfair.
+  keywords:
+    - power
+    - overpowered
+    - snowball
+    - horde
+    - 성장
+    - 쾌감
+    - 무쌍
+  related:
+    - juicy-reward-feedback
+    - pick-one-of-few
+  examples:
+    - game: vampire-survivors
+      title: Vampire Survivors
+      kind: fantasy
+      mechanic: Enemy counts and your firepower both escalate until you are a walking
+        screen-clearing storm.
+- id: relationship-meter-events
+  name: Relationship meter events
+  ko: 호감도 이벤트
+  kinds:
+    - narrative
+    - fantasy
+  description: Each character has a relationship meter; thresholds unlock personal scenes.
+  how_to_apply:
+    - Write short, character-specific scenes per threshold.
+    - Let gifts/actions reflect knowing the character (likes/dislikes).
+  pitfalls:
+    - Generic scenes make the meter feel like a grind.
+  keywords:
+    - friendship
+    - romance
+    - affinity
+    - npc
+    - dating
+    - 호감도
+    - 연애
+    - 우정
+  related:
+    - low-stakes-cozy
+  examples:
+    - game: stardew-valley
+      title: Stardew Valley
+      kind: narrative
+      mechanic: Gift-based friendship hearts unlock personal story events for each
+        villager.
+- id: route-choice-map
+  name: Route choice map
+  ko: 경로 선택 지도
+  kinds:
+    - challenge
+    - expression
+  description: A branching map where node types are visible so players plan risk
+    vs. reward routes.
+  how_to_apply:
+    - Show node types (fight, elite, shop, rest, event) ahead of time.
+    - Make high-risk nodes give unique rewards that change a run.
+  pitfalls:
+    - If one route is always optimal, the map is a formality.
+  keywords:
+    - map
+    - branching path
+    - node
+    - route
+    - 갈림길
+    - 지도
+    - 루트
+  related:
+    - telegraphed-intent
+  examples:
+    - game: slay-the-spire
+      title: Slay the Spire
+      kind: challenge
+      mechanic: Branching map with visible node types.
+- id: telegraphed-intent
+  name: Telegraphed intent
+  ko: 적 의도 공개
+  kinds:
+    - challenge
+  description: Show what enemies (or the system) will do next so players can plan
+    instead of guess.
+  how_to_apply:
+    - Display the next action and its magnitude in a compact icon.
+    - Use the information to create dilemmas (block now vs. attack now).
+  pitfalls:
+    - Full information can make puzzles solvable and dry; keep some randomness
+      in draws or rewards.
+  keywords:
+    - intent
+    - telegraph
+    - enemy action
+    - readable
+    - 의도 표시
+    - 예고
+    - 텔레그래프
+  related:
+    - route-choice-map
+  examples:
+    - game: slay-the-spire
+      title: Slay the Spire
+      kind: challenge
+      mechanic: Enemy "intent" icons reveal each enemy's next action and damage.

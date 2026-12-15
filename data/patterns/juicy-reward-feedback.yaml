@@ -1,0 +1,14 @@
+id: juicy-reward-feedback
+name: Juicy reward feedback
+ko: 손맛 있는 보상 연출
+kinds: [sensation]
+description: Exaggerated audio-visual feedback on pickups and rewards (sounds, particles, counters, slot-style reveals).
+how_to_apply:
+  - Give every pickup a sound and a small motion.
+  - Build anticipation before big rewards (spin, reveal, delay).
+  - Scale feedback intensity with reward rarity.
+pitfalls:
+  - Overly casino-like reveals can raise ethical concerns, especially when tied to real money.
+  - Constant max-intensity feedback stops being noticed.
+keywords: [juice, game feel, feedback, particles, sound, 손맛, 타격감, 연출]
+related: [power-fantasy-escalation]

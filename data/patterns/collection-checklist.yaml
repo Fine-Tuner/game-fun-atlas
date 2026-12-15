@@ -1,0 +1,14 @@
+id: collection-checklist
+name: Collection checklist
+ko: 수집 체크리스트
+kinds: [discovery, submission]
+description: A visible grid or list of things to find/complete, with blanks showing what is left.
+how_to_apply:
+  - Show empty slots so players know how much is left.
+  - Group items into small sets that give rewards when completed.
+  - Let completion order be free so self-directed players can choose goals.
+pitfalls:
+  - Checklists made only of grind feel like chores.
+  - A final reward that is weaker than the effort deflates completion.
+keywords: [collection, bundle, museum, compendium, completion, 도감, 수집, 업적]
+related: [hidden-combo-discovery, meta-unlocks]

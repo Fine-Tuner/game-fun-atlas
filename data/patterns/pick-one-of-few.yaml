@@ -1,0 +1,14 @@
+id: pick-one-of-few
+name: Pick one of a few
+ko: 3지선다 선택
+kinds: [expression, challenge]
+description: Offer a small random set (usually 3) of upgrades and let the player take one — or skip.
+how_to_apply:
+  - Show 2–4 options; more options slow decisions and dilute identity.
+  - Mix options that synergize with the current build and ones that pivot it.
+  - Consider an explicit skip or reroll so restraint is a strategy.
+pitfalls:
+  - Options that are strictly better/worse make the choice fake.
+  - Too much randomness without rerolls makes builds feel out of the player's control.
+keywords: [draft, upgrade choice, level up, card reward, build, 선택지, 빌드, 레벨업]
+related: [hidden-combo-discovery, meta-unlocks]

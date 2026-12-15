@@ -1,0 +1,12 @@
+id: meta-unlocks
+name: Meta unlocks between runs
+ko: 런 사이 영구 해금
+kinds: [discovery, challenge]
+description: Even failed runs grant progress that unlocks new content or permanent upgrades.
+how_to_apply:
+  - Grant some progress on every run, scaled by how far the player got.
+  - Prefer unlocking variety (new options) over raw stat boosts.
+pitfalls:
+  - Heavy stat boosts make early skill irrelevant and late game trivial.
+keywords: [unlock, meta progression, permanent upgrade, roguelite, 해금, 메타 성장, 영구 강화]
+related: [one-more-run, incremental-difficulty-ladder]

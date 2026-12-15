@@ -1,0 +1,33 @@
+# Copy to data/games/<id>.yaml. Delete comments. Run `npm run check`.
+id: my-game                 # kebab-case, must match file name
+title: My Game
+year: 2024                  # first public release, incl. Early Access
+developer: Studio
+genres: [roguelite]         # lowercase, hyphenated
+platforms: [pc]
+links:
+  steam: https://store.steampowered.com/app/000000/
+summary: One sentence on what makes it tick (max 200 chars).
+
+core_loop:                  # 2–8 ordered steps
+  - ...
+  - ...
+
+fun_factors:                # one per distinct source of fun
+  - kind: challenge         # sensation | fantasy | narrative | challenge | fellowship | discovery | expression | submission
+    mechanic: What the player concretely does/sees.
+    why_it_works: Why this creates fun for players (a hypothesis unless evidence says otherwise).
+    patterns: []            # ids from data/patterns; add a new pattern file if needed
+    confidence: low         # high = dev-stated/public data, medium = multiple analyses, low = your hypothesis
+    evidence:
+      - type: talk          # talk | postmortem | interview | store_page | review_analysis | article | observation
+        title: Source title
+        url: https://...
+        needs_verification: true
+
+hooks: []                   # see data/taxonomy.yaml
+success_signals: []
+lessons:
+  - A transferable, genre-agnostic takeaway.
+status: draft
+contributors: [your-github-handle]

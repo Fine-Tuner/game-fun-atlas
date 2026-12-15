@@ -1,0 +1,33 @@
+{
+  "name": "game-fun-atlas",
+  "version": "0.1.0",
+  "description": "Open, structured, evidence-backed data on WHY successful games are fun — built for AI agents.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "game-fun-atlas-mcp": "mcp/server.mjs"
+  },
+  "files": [
+    "mcp",
+    "lib",
+    "data",
+    "schema",
+    "dist"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build-index.mjs",
+    "check": "npm run validate && npm run build",
+    "mcp": "node mcp/server.mjs",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "ajv": "^8.20.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}

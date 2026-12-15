@@ -1,0 +1,12 @@
+id: incremental-difficulty-ladder
+name: Incremental difficulty ladder
+ko: 단계형 난이도 사다리
+kinds: [challenge]
+description: After a win, unlock the next difficulty level that adds exactly one new modifier.
+how_to_apply:
+  - Add one rule change per step so players can feel and learn each one.
+  - Show the current ladder level as a badge of mastery.
+pitfalls:
+  - Steps that only inflate numbers feel cheap.
+keywords: [ascension, heat, difficulty levels, new game plus, 승천, 난이도 단계]
+related: [meta-unlocks]

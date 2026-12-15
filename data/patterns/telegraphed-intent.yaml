@@ -1,0 +1,12 @@
+id: telegraphed-intent
+name: Telegraphed intent
+ko: 적 의도 공개
+kinds: [challenge]
+description: Show what enemies (or the system) will do next so players can plan instead of guess.
+how_to_apply:
+  - Display the next action and its magnitude in a compact icon.
+  - Use the information to create dilemmas (block now vs. attack now).
+pitfalls:
+  - Full information can make puzzles solvable and dry; keep some randomness in draws or rewards.
+keywords: [intent, telegraph, enemy action, readable, 의도 표시, 예고, 텔레그래프]
+related: [route-choice-map]

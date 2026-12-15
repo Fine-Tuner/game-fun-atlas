@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/game-fun-atlas/schema/pattern.schema.json",
+  "title": "Design pattern entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "kinds", "description", "how_to_apply", "pitfalls"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "name": { "type": "string" },
+    "ko": { "type": "string", "description": "Korean name." },
+    "kinds": {
+      "type": "array", "minItems": 1,
+      "items": { "enum": ["sensation", "fantasy", "narrative", "challenge", "fellowship", "discovery", "expression", "submission"] }
+    },
+    "description": { "type": "string" },
+    "how_to_apply": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "pitfalls": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "keywords": { "type": "array", "items": { "type": "string" }, "description": "Search terms in any language." },
+    "related": { "type": "array", "items": { "type": "string" } }
+  }
+}

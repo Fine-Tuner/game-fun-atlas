@@ -1,0 +1,12 @@
+id: low-input-high-output
+name: Low input, high output
+ko: 적은 조작, 큰 결과
+kinds: [submission, sensation]
+description: Automate most actions (attacking, aiming) so a minimal input (moving, one button) drives a lot of on-screen action.
+how_to_apply:
+  - Pick the one input that still carries skill (e.g., positioning) and automate the rest.
+  - Move depth into between-action decisions.
+pitfalls:
+  - If the remaining input carries no skill, the game becomes a spectator experience.
+keywords: [auto attack, one button, simple controls, idle, 자동 공격, 원버튼, 간단한 조작]
+related: [power-fantasy-escalation]

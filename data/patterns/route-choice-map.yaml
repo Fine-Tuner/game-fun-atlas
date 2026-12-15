@@ -1,0 +1,12 @@
+id: route-choice-map
+name: Route choice map
+ko: 경로 선택 지도
+kinds: [challenge, expression]
+description: A branching map where node types are visible so players plan risk vs. reward routes.
+how_to_apply:
+  - Show node types (fight, elite, shop, rest, event) ahead of time.
+  - Make high-risk nodes give unique rewards that change a run.
+pitfalls:
+  - If one route is always optimal, the map is a formality.
+keywords: [map, branching path, node, route, 갈림길, 지도, 루트]
+related: [telegraphed-intent]

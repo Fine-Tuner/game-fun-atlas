@@ -1,0 +1,81 @@
+id: stardew-valley
+title: Stardew Valley
+year: 2016
+developer: ConcernedApe
+genres: [farming-sim, life-sim, cozy]
+platforms: [pc, console, mobile]
+links:
+  steam: https://store.steampowered.com/app/413150/
+summary: A modern Harvest Moon-style farm life where a daily clock, seasons and a giant checklist of gentle goals make "just one more day" irresistible.
+
+core_loop:
+  - Wake up, check weather and calendar
+  - Spend limited energy and in-game hours on farming, fishing, mining or socializing
+  - Sell produce and reinvest in seeds, tools and buildings
+  - Fill Community Center bundles and other collections
+  - Sleep to end the day; seasons change what is possible
+
+fun_factors:
+  - kind: submission
+    mechanic: Short in-game days that end with sleep and a sales summary.
+    why_it_works: Each day is a small, complete unit with a payoff screen, so stopping always feels like "after one more day".
+    patterns: [daily-cycle-pacing, one-more-run]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Day ends with shipping summary screen
+  - kind: discovery
+    mechanic: Community Center bundles, museum collection and shipping log.
+    why_it_works: Long checklists give self-directed players clear medium-term goals without forcing an order.
+    patterns: [collection-checklist]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Bundles are the main mid-game goal structure
+  - kind: fantasy
+    mechanic: Leaving a corporate job to restore a grandfather's farm in a small town.
+    why_it_works: The escape-to-the-countryside fantasy resonates with adult players and frames routine chores as meaningful.
+    patterns: [low-stakes-cozy]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Opening cutscene sets up the premise
+  - kind: narrative
+    mechanic: Gift-based friendship hearts unlock personal story events for each villager.
+    why_it_works: Small, character-specific scenes reward repeated attention and turn NPCs into people players care about.
+    patterns: [relationship-meter-events]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Heart events trigger at friendship thresholds
+  - kind: fellowship
+    mechanic: Shared-farm co-op added in a later free update.
+    why_it_works: Cozy routines become social routines; couples and friends play together for long periods.
+    patterns: []
+    confidence: low
+    evidence:
+      - type: article
+        title: Multiplayer added in update 1.3 (2018)
+        needs_verification: true
+
+hooks: [genre_revival, word_of_mouth, free_updates, co_op]
+
+success_signals:
+  - signal: Developed largely by one person (Eric Barone) over several years
+    evidence:
+      type: interview
+      title: Numerous developer interviews
+      needs_verification: true
+  - signal: Sold tens of millions of copies across platforms
+    evidence:
+      type: article
+      title: Publicly announced sales milestones
+      needs_verification: true
+
+lessons:
+  - Chunk play into short, complete cycles with a summary screen; natural stopping points paradoxically increase play.
+  - Give open-ended games a visible checklist of optional goals.
+  - Large free updates years after launch can keep a game growing.
+
+status: draft
+contributors: [game-fun-atlas-seed]

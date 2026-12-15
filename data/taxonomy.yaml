@@ -1,0 +1,52 @@
+# Fun taxonomy used by every entry.
+# Based on LeBlanc's "8 Kinds of Fun" (MDA framework, Hunicke/LeBlanc/Zubek 2004).
+# Keep this list small and stable: agents filter by these ids.
+fun_kinds:
+  sensation:
+    name: Sensation
+    ko: 감각
+    description: Game as sense-pleasure — juice, audio-visual feedback, screen shake, satisfying hits.
+  fantasy:
+    name: Fantasy
+    ko: 판타지
+    description: Game as make-believe — being someone/somewhere else, power fantasy, idyllic life.
+  narrative:
+    name: Narrative
+    ko: 서사
+    description: Game as drama — story, characters, emergent stories players retell.
+  challenge:
+    name: Challenge
+    ko: 도전
+    description: Game as obstacle course — mastery, optimization, overcoming difficulty.
+  fellowship:
+    name: Fellowship
+    ko: 교류
+    description: Game as social framework — co-op, competition, community, sharing.
+  discovery:
+    name: Discovery
+    ko: 발견
+    description: Game as uncharted territory — secrets, hidden combos, exploration, unlocks.
+  expression:
+    name: Expression
+    ko: 표현
+    description: Game as self-discovery — builds, customization, creating your own way to play.
+  submission:
+    name: Submission
+    ko: 몰입·휴식
+    description: Game as pastime — relaxing loops, low-stakes routine, "turn your brain off".
+
+# Market/distribution hooks: why a game SPREAD, separate from why it is fun.
+hooks:
+  low_price: Priced low enough to be an impulse buy.
+  short_session: A meaningful session fits in under ~30 minutes.
+  streamer_friendly: Readable and entertaining to watch; viewers understand stakes quickly.
+  early_access_iteration: Improved publicly with community feedback during Early Access.
+  word_of_mouth: Growth driven mainly by players recommending it, not marketing spend.
+  genre_revival: Modernized a beloved but under-served genre.
+  free_updates: Large free content updates that brought lapsed players back.
+  co_op: Playing together is a first-class mode.
+
+confidence_levels:
+  high: Stated by the developers or backed by public data.
+  medium: Consistent with multiple independent analyses or player-review patterns.
+  low: Plausible hypothesis by a contributor; needs evidence.

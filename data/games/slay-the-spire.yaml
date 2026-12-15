@@ -1,0 +1,80 @@
+id: slay-the-spire
+title: Slay the Spire
+year: 2017
+developer: Mega Crit
+genres: [roguelite, deckbuilder, turn-based]
+platforms: [pc, console, mobile]
+links:
+  steam: https://store.steampowered.com/app/646570/
+summary: Fused roguelike runs with deckbuilding and made every fight a fully-informed puzzle by showing what each enemy will do next.
+
+core_loop:
+  - Choose a path on a branching map (fight, elite, event, shop, rest)
+  - Play turn-based card combat against enemies whose next move is shown
+  - After a win, pick 1 of 3 card rewards or skip
+  - Gain relics that bend the rules of your deck
+  - Beat the act boss; die or win, then unlock cards/characters and higher difficulty
+
+fun_factors:
+  - kind: challenge
+    mechanic: Enemy "intent" icons reveal each enemy's next action and damage.
+    why_it_works: Turns combat from guessing into planning; losses feel like your mistake, which makes players want to retry instead of quitting.
+    patterns: [telegraphed-intent]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Intent system is the central combat UI element
+  - kind: expression
+    mechanic: Card rewards are pick-1-of-3 with an explicit skip option; relics modify rules.
+    why_it_works: Skipping is a real choice, so deck building is about saying no; each run's deck becomes a personal strategy.
+    patterns: [pick-one-of-few, hidden-combo-discovery]
+    confidence: high
+    evidence:
+      - type: observation
+        title: Core reward rule
+  - kind: challenge
+    mechanic: Branching map with visible node types.
+    why_it_works: Risk/reward routing (elites for relics vs. rest sites for safety) adds strategy between fights and makes each run's arc a player decision.
+    patterns: [route-choice-map]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Map is shown fully at the start of each act
+  - kind: challenge
+    mechanic: Ascension levels add one modifier at a time after a win.
+    why_it_works: Gives experts a long, granular difficulty ladder without fragmenting content.
+    patterns: [incremental-difficulty-ladder]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Ascension unlocks after a first victory
+  - kind: discovery
+    mechanic: Unlocking new cards, relics and characters across runs.
+    why_it_works: Losing runs still pay out progress, which keeps "one more run" alive.
+    patterns: [meta-unlocks, one-more-run]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Unlock bar after each run
+
+hooks: [early_access_iteration, word_of_mouth, streamer_friendly, genre_revival]
+
+success_signals:
+  - signal: Widely credited with popularizing the roguelike deckbuilder genre
+    evidence:
+      type: article
+      title: Industry coverage of the roguelike deckbuilder wave after 2019
+      needs_verification: true
+  - signal: Developers presented their metrics-driven balancing approach (player run data from Early Access) at GDC 2019
+    evidence:
+      type: talk
+      title: "Slay the Spire: Metrics Driven Design and Balance (GDC 2019)"
+      needs_verification: true
+
+lessons:
+  - Showing the enemy's next move removes randomness frustration while keeping difficulty — information is a design tool.
+  - Make skipping a reward a valid choice; restraint creates identity.
+  - Collect run data during Early Access and balance from numbers, not only forum opinions.
+
+status: draft
+contributors: [game-fun-atlas-seed]
