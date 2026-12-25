@@ -1,0 +1,42 @@
+id: noise-attracts-threat
+name: The game hears your voice
+ko: 목소리를 듣는 게임
+kinds:
+- challenge
+- sensation
+- fantasy
+tier: signature
+description: 'Monsters react to the players'' real voices: loudness draws them, and speech recognition lets spoken words (a ghost''s name, a question) trigger responses, so panic and talking are part of play.'
+why_transferable: Coupling real behaviour to game danger makes any horror or stealth game more embodied.
+how_to_apply:
+- Feed mic volume and in-game sounds (doors, drops) into enemy perception.
+- Visualise loudness (mouth flapping, sound rings) so players learn the rule.
+- Make the creature's reaction to sound immediate and visible.
+- Support a small set of keywords and phrases with offline recognition.
+pitfalls:
+- Players with noisy environments get punished unfairly; offer push-to-talk or sensitivity settings.
+- Silence-optimal play can kill the social chatter that makes the game fun.
+keywords:
+- the game hears your voice
+- noise attracts threat
+- voice as input
+- voice drives avatar
+- phasmophobia
+- repo
+- 목소리를 듣는 게임
+- 소리가 위협을 부른다
+- 목소리로 조작
+related:
+- proximity-voice-as-mechanic
+- sanity-as-resource
+- mystery-consumable-gamble
+- evidence-elimination
+fits_categories:
+- coop-social
+cost: medium
+scores:
+  producer: 2
+  psychology: 4
+  transfer: 4
+  market: 4
+debate_note: The rebuttal kept voice-as-input separate (meaning, not loudness) while market merged it and producer dropped it; merged because both use the microphone to make the player's real voice matter, with keyword recognition as a step.

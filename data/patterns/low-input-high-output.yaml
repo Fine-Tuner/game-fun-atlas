@@ -1,12 +1,44 @@
 id: low-input-high-output
 name: Low input, high output
 ko: 적은 조작, 큰 결과
-kinds: [submission, sensation]
-description: Automate most actions (attacking, aiming) so a minimal input (moving, one button) drives a lot of on-screen action.
+kinds:
+- submission
+- sensation
+tier: core
+description: 'Automate most actions (attacking, aiming) so a minimal input (moving, one button) drives a lot of on-screen action. For example, in Ball x Pit: each ball bounces off walls and enemies many times per throw, so one shot produces a cascade of hits.'
+why_transferable: Letting one small input trigger a cascade of action suits mobile, idle and casual audiences in any theme.
 how_to_apply:
-  - Pick the one input that still carries skill (e.g., positioning) and automate the rest.
-  - Move depth into between-action decisions.
+- Pick the one input that still carries skill (e.g., positioning) and automate the rest.
+- Move depth into between-action decisions.
+- Escalate on-screen output (projectiles.
+- Keep one real skill input; spectating feels good briefly but erodes agency.
+- Numbers) as power grows so minimal input feels mighty.
 pitfalls:
-  - If the remaining input carries no skill, the game becomes a spectator experience.
-keywords: [auto attack, one button, simple controls, idle, 자동 공격, 원버튼, 간단한 조작]
-related: [power-fantasy-escalation]
+- If the remaining input carries no skill, the game becomes a spectator experience.
+- Screen clutter can make the remaining input unreadable.
+keywords:
+- low input, high output
+- low input high output
+- ricochet cascade
+- cookie clicker
+- vampire survivors
+- grow a garden
+- 적은 조작, 큰 결과
+related:
+- show-the-odds
+- movement-as-currency
+- offline-progress-return-gift
+- variant-and-mutation-collection
+fits_categories:
+- roguelite
+- cozy-sim
+- mobile-rpg-idle
+- mobile-casual-competitive
+- idle-incremental
+- roblox
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 3
+  market: 5

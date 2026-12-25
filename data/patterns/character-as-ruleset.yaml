@@ -1,0 +1,48 @@
+id: character-as-ruleset
+name: Character as ruleset
+ko: 캐릭터마다 다른 규칙
+kinds:
+- expression
+- fantasy
+tier: core
+description: Each playable character imposes one hard rule twist that redefines which items are good, so the same item pool replays differently. At scale this becomes a roster where every new hero is a content and marketing beat, but the fun is the broken assumption, not the roster size.
+why_transferable: Multiplies replay value from the same content pool cheaply.
+how_to_apply:
+- Give each character a strong constraint and bonus (e.g. 12 weapon slots but less damage each).
+- Track wins per character and difficulty as goals.
+- Make each character's rule invert which items are good so the item pool feels new.
+- Give each character one readable gimmick plus distinct silhouette and voice.
+- Ship 3 characters at MVP, each breaking one assumption the item pool relies on.
+- Write each character as one sentence that inverts an existing item's value; if no item flips, the character is just stats.
+pitfalls:
+- Some characters become unplayable if rules are too harsh.
+- New players may not understand why familiar items suddenly perform badly.
+- 'Ethics: Monetise skins and access, not raw power; regulators and players punish pay-to-win heroes and opaque hero gacha.'
+keywords:
+- character as ruleset
+- character roster as product
+- new resource new puzzle
+- character as collectible toy
+- character as product
+- ball x pit
+- brawl stars
+- brotato
+- 캐릭터마다 다른 규칙
+- 캐릭터 로스터가 곧 상품
+related:
+- one-more-run
+- low-input-high-output
+- instant-restart
+- one-verb-interface
+fits_categories:
+- roguelite
+- action-platformer
+- mobile-rpg-idle
+- mobile-casual-competitive
+cost: low
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: Market scored character-roster-as-product 5 as a revenue backbone and producer 1; merged here because the fun part is the rule-breaking main, and roster monetisation is handled as a pitfall.

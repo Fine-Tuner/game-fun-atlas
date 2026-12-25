@@ -1,12 +1,55 @@
 id: one-more-run
-name: One more run
-ko: 한 판만 더
-kinds: [submission, challenge]
-description: Short, self-contained sessions that end with a hook (near miss, new unlock, next goal) inviting another one.
+name: One more run (game-over hook)
+ko: 한 판 더 (게임 오버 훅)
+kinds:
+- submission
+- challenge
+tier: core
+description: 'Keep sessions short and make the game-over screen itself the hook: show how close the player got (an honest progress line toward the goal or boss), what just unlocked or is about to, and a restart that puts them back in play within two seconds. The pull to try again comes from a visible, nearly-reached next step, not from a vague promise.'
+why_transferable: Short sessions that end on a hook fit any genre with repeatable runs or matches, especially mobile.
 how_to_apply:
-  - Keep sessions short and restart instant.
-  - End every session by showing what's next (new unlock, close to a goal).
+- 'Keep a full run or match short (under 30 minutes, ideally under 10) and make restart instant: one button, under two seconds, no menus.'
+- 'Put one concrete pull on the game-over screen: the next unlock, a progress line showing how far toward the boss or goal the player got, or a new personal best.'
+- Rotate what the hook shows (unlock, near-best, new challenge) so it is not always just a bigger number.
+- Resume cleanly after interruptions so a phone session can end at any moment without loss.
+- Put the next unlock or near-miss stat on the game-over screen with a restart button that takes under 2 seconds.
+- End sessions on a player-specific near goal (a build idea, a nearly unlocked item), not a generic bigger number.
 pitfalls:
-  - Long load/restart times break the loop.
-keywords: [replayability, session, retention, restart, 리플레이, 재도전, 리텐션]
-related: [meta-unlocks, daily-cycle-pacing]
+- Long load/restart times break the loop.
+- A hook that is always the same (just a bigger number) stops pulling after a few sessions.
+- 'Ethics: Near-miss tuning to sell boosters is a dark pattern under EU consumer guidance.'
+keywords:
+- one more run (game-over hook)
+- one more run
+- near-miss tuning and progress display
+- chill turn based pacing
+- near miss tuning
+- death progress meter
+- hades
+- balatro
+- hades ii
+- 한 판 더 (게임 오버 훅)
+- 한 판만 더
+- 아깝게 진 것을 보여 주기
+related:
+- pick-one-of-few
+- meta-unlocks
+- juicy-core-verb
+- power-fantasy-escalation
+fits_categories:
+- roguelite
+- survival-sandbox
+- cozy-sim
+- strategy-tactics
+- mobile-rpg-idle
+- mobile-casual-competitive
+- idle-incremental
+- roblox
+- action-platformer
+cost: low
+scores:
+  producer: 5
+  psychology: 3
+  transfer: 2
+  market: 5
+debate_note: The rebuttal wanted it dropped as an outcome rather than a mechanic; it stays because 23 games reference it, but it is rewritten as the concrete game-over-screen hook and absorbs the honest half of near-miss display, while engineered near-miss tuning is listed as a pitfall.

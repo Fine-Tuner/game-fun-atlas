@@ -1,0 +1,44 @@
+id: evidence-elimination
+name: Evidence elimination matrix
+ko: 증거로 후보 지우기
+kinds:
+- challenge
+- discovery
+tier: signature
+description: A journal lists possible culprits or answers; each piece of evidence crosses some off, and answers are confirmed only in batches so guessing does not work.
+why_transferable: A clean deduction grid gives exploration a purpose in any genre.
+how_to_apply:
+- Define N culprits each showing a fixed subset of K evidence types.
+- Provide a UI that auto-filters candidates as evidence is ticked.
+- On harder difficulties, reduce evidence count and add behavioural tells.
+- Let players enter tentative answers freely.
+- Use it for any identification task (suspects, ingredients, constellations).
+pitfalls:
+- Once memorised it becomes a checklist; add behavioural exceptions and forced evidence.
+- Ambiguous evidence leads to guessing rather than deduction.
+keywords:
+- evidence elimination matrix
+- batch verification of answers
+- evidence elimination journal
+- difficulty removes information
+- batch verification
+- anti brute force feedback
+- phasmophobia
+- return of the obra dinn
+- 증거로 후보 지우기
+- 묶어서만 정답 확인
+related:
+- frozen-moment-investigation
+- sanity-as-resource
+- noise-attracts-threat
+- mystery-consumable-gamble
+fits_categories:
+- coop-social
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Merged batch verification of answers here because they deliver the same mechanic and feeling.

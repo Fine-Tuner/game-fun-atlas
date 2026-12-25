@@ -1,0 +1,34 @@
+id: beliefs-as-equipment
+name: Beliefs as equipment
+ko: 생각을 장착하기
+kinds:
+- expression
+tier: signature
+description: 'Ideas or opinions the player encounters can be slotted and "researched" over time, granting perks and drawbacks that express who the character is. For example, in Disco Elysium: the Thought Cabinet; ideas unlocked in conversation can be internalised in limited slots over in-game time, granting bonuses and sometimes penalties.'
+why_transferable: Gives identity mechanical weight and delayed payoff in any game with builds.
+how_to_apply:
+- Unlock thoughts from conversations.
+- Limit slots and require time to internalise.
+- Pair each with flavour text and a stat trade-off.
+pitfalls:
+- Complex system; ZA/UM reportedly found it nearly unmanageable.
+- Players may not understand what a thought does until it finishes researching.
+keywords:
+- beliefs as equipment
+- research timer perks
+- disco elysium
+- 생각을 장착하기
+related:
+- failure-is-content
+- skills-as-inner-voices
+- small-dense-world
+- knowledge-as-progression
+fits_categories:
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 2
+  psychology: 3
+  transfer: 5
+  market: 2
+debate_note: Producer and market (2, 2) saw it as Disco Elysium writing load; kept separate from systems-that-talk because it is a slot-budget of ideas with a delayed reveal that also works in non-narrative builds.

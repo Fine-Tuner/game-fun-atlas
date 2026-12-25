@@ -1,0 +1,35 @@
+id: out-of-turn-ultimate
+name: Out-of-turn ultimate
+ko: 상대 턴에도 쓰는 필살기
+kinds:
+- challenge
+- sensation
+tier: signature
+description: 'A charged special can be triggered at any moment, even during enemy turns, adding real-time timing to turn-based combat. For example, in Honkai: Star Rail: ultimates usable at any time outside the turn order (once energy is full), including during enemy turns.'
+why_transferable: Any turn-based system gains pace and agency with one interrupt.
+how_to_apply:
+- Charge via actions; show a glowing portrait when ready.
+- Resolve immediately with a cut-in.
+- Let timing the ultimate interrupt an enemy action for a bonus.
+pitfalls:
+- Can trivialise strategy if too strong.
+- Real-time timing in turn-based play can stress some players.
+keywords:
+- out-of-turn ultimate
+- out of turn ultimate
+- honkai star rail
+- 상대 턴에도 쓰는 필살기
+related:
+- counter-property-enemies
+- interface-as-progression
+- telegraphed-intent
+- relationship-meter-events
+fits_categories:
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 4
+  market: 1
+debate_note: Market (1) called it a Star Rail detail; kept because one rule adds timing and a panic button to any turn-based combat.

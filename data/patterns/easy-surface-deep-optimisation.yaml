@@ -1,0 +1,48 @@
+id: easy-surface-deep-optimisation
+name: Easy surface, deep optimisation
+ko: 쉬운 겉, 깊은 최적화
+kinds:
+- expression
+- challenge
+- sensation
+tier: core
+description: Anyone can succeed with a naive approach, but there is no single correct solution and dedicated players can optimise forever; auto-aim on tap with manual drag-aim for experts is the input version.
+why_transferable: A low floor and high ceiling widens the audience of any systemic game.
+how_to_apply:
+- Make a basic approach always workable.
+- Give multiple viable strategies with different trade-offs (compact vs scalable).
+- Expose numbers (rates.
+- Offer tap-to-fire at nearest target and drag-to-aim on the same button.
+- Default to nearest-target auto-aim; add drag aim as an optional mastery layer.
+- Make the manual-aim payoff visible (hit markers, range) so beginners notice there is a skill to grow into.
+pitfalls:
+- A discovered dominant strategy collapses variety.
+- Hidden numbers frustrate optimisers.
+keywords:
+- easy surface, deep optimisation
+- auto-aim with a manual ceiling
+- many valid solutions
+- zero skill entry deep optimisation
+- auto aim with manual ceiling
+- smart assist targeting
+- royal match
+- grow a garden
+- factorio
+- 쉬운 겉, 깊은 최적화
+- 자동 조준 + 수동 실력 상한
+related:
+- streak-at-risk
+- self-revealing-bottlenecks
+- one-more-run
+- growth-generates-threat
+fits_categories:
+- survival-sandbox
+- roblox
+- mobile-casual-competitive
+cost: medium
+scores:
+  producer: 4
+  psychology: 5
+  transfer: 2
+  market: 5
+debate_note: Transfer scored it 2 against psychology's 5; kept as core because it is a broadly reusable foundation; merged auto-aim with a manual ceiling here because they deliver the same mechanic and feeling.

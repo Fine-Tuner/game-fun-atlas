@@ -1,0 +1,105 @@
+id: fish-it
+title: Fish It!
+ko_title: 피쉬 잇!
+category: roblox
+year: 2024
+developer: Fish Atelier
+genres: [ fishing, collecting, idle, simulator ]
+platforms: [ roblox, pc, mobile, console ]
+summary: A stripped-down, luck-based fishing sim (cast, click to reel, sell, upgrade) with an unlockable auto-fish mode, over a million fish variants shown with '1 in X' odds, and battle-pass events; the surprise sim hit of late 2025 and 2026.
+unique_hook: Auto-fish turns the game into an idle collection machine that runs while you are away, and Roblox's engagement-weighted discovery rewarded those long sessions.
+audience: Younger and more casual Roblox players than Fisch's audience; players who like collecting and AFK progress.
+first_minutes: You cast with a click, reel with a few taps and a fish pops out with a rarity label and '1 in X' odds. You sell, buy a better rod, and see a much rarer fish someone else just caught announced or displayed. Soon you unlock auto-fishing and can leave the game running.
+
+core_loop:
+  - Cast and click to reel (luck decides the catch)
+  - See rarity and '1 in X' odds; log the fish
+  - Sell for coins, upgrade rods (six tiers, Common to Mythic) and enchant them
+  - Unlock new islands (eight, from Fisherman Island to Esoteric Depths) and dive for secrets
+  - Turn on auto-fish and let catches accumulate
+  - Join event passes and expansions (e.g. Lava Basin with charm crafting)
+
+fun_factors:
+  - kind: discovery
+    mechanic: Over one million fish variations from species, mutations and rarity modifiers, each shown with '1 in X' odds.
+    why_it_works: Showing odds turns every rare catch into a bragging number and lets players feel the size of a jackpot; variable reward on every cast.
+    patterns: [ collection-checklist, show-the-odds, variant-and-mutation-collection ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Fish It! reels in 270K players, inside Roblox's most addictive casual game of 2026 (RoWatcher)
+        url: https://rowatcher.com/news/fish-it-reels-in-270k-players-inside-roblox-s-most-addictive-casual-game-of-2026
+        needs_verification: false
+  - kind: submission
+    mechanic: Unlockable auto-fish casts and reels automatically; average session about 77 minutes.
+    why_it_works: AFK progress lets players collect while doing other things, and long sessions feed Roblox's recommendation algorithm, creating a discovery feedback loop.
+    patterns: [ low-input-high-output, earned-automation ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Fish It! reels in 270K players (RoWatcher)
+        url: https://rowatcher.com/news/fish-it-reels-in-270k-players-inside-roblox-s-most-addictive-casual-game-of-2026
+        needs_verification: false
+      - type: article
+        title: Optimizing discovery so great games reach millions of players (Roblox Newsroom, June 2026)
+        url: https://about.roblox.com/newsroom/2026/06/optimizing-discovery-great-games-reach-millions-players-roblox
+        needs_verification: false
+        note: Roblox moved from 7-day to 28-day retention signals because short-term engagement was overvalued.
+  - kind: challenge
+    mechanic: Rod tiers, enchanting for stat buffs, charm crafting and island unlocks.
+    why_it_works: A simple upgrade ladder gives clear next goals with almost no skill requirement, widening the audience compared with Fisch's skill minigame.
+    patterns: [ meta-unlocks, movement-as-currency ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Fish It! reels in 270K players (RoWatcher)
+        url: https://rowatcher.com/news/fish-it-reels-in-270k-players-inside-roblox-s-most-addictive-casual-game-of-2026
+        needs_verification: false
+  - kind: fellowship
+    mechanic: Players fish side by side on shared islands and chat while auto-fishing.
+    why_it_works: Low-attention play leaves room to socialise, which suits Roblox's hangout culture.
+    confidence: low
+    evidence:
+      - type: article
+        title: The Simulation Takeover (RoWatcher)
+        url: https://rowatcher.com/news/the-simulation-takeover-why-casual-sims-rule-roblox-in-2026
+        needs_verification: false
+    patterns: [ activity-as-social-excuse ]
+
+hooks: [ word_of_mouth, free_updates, short_session ]
+
+success_signals:
+  - signal: Average CCU grew from about 50k (Aug 2025) to over 1m (Dec 2025), all-time peak about 2.7m; 4.2 billion visits.
+    evidence:
+      type: article
+      title: Fish It! reels in 270K players (RoWatcher)
+      url: https://rowatcher.com/news/fish-it-reels-in-270k-players-inside-roblox-s-most-addictive-casual-game-of-2026
+      needs_verification: false
+  - signal: Eighth by total playtime on Roblox in 2026 (Roblox Replay 2026).
+    evidence:
+      type: data
+      title: Roblox 2026 Replay stats (Beebom)
+      url: https://beebom.com/roblox-2026-replay-stats-revealed/
+      needs_verification: false
+  - signal: Growth partly attributed to backlash against Fisch's monetization under DoBig.
+    evidence:
+      type: article
+      title: The Simulation Takeover (RoWatcher)
+      url: https://rowatcher.com/news/the-simulation-takeover-why-casual-sims-rule-roblox-in-2026
+      needs_verification: false
+
+monetization: Free to play. Game passes such as Advanced Luck (545 Robux for permanent +150% luck), VIP, Diving Kit, boats and double XP; Robux mystery crates for rod skins; a Classic Event Pass with a free tier and a paid skip. Selling luck fits the odds-driven fun but edges toward pay-to-win.
+
+criticisms:
+  - Called a copycat of Fisch from launch.
+  - Flat CCU curves led a creator to question bot or AFK inflation.
+  - Luck passes and paid crates push odds-for-money.
+  - CCU has fallen substantially since the spring 2026 peak.
+
+lessons:
+  - Lowering skill and adding auto modes can widen reach beyond a more skilful original.
+  - Show odds; a '1 in 50,000' label turns luck into status.
+  - When a competitor angers players with monetization, a fair, simpler alternative can capture them quickly.
+
+status: draft
+contributors: [ atlas-research-agent ]

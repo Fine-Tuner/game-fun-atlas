@@ -1,0 +1,48 @@
+id: pooled-co-op-goal
+name: Pooled co-op goal
+ko: 함께 채우는 공동 목표
+kinds:
+- fellowship
+tier: situational
+description: A time-limited goal where every member's output is pooled, so any contribution helps and nobody competes. Requests and donations between group members, or large team factions, are variants.
+why_transferable: Adds social obligation to solitary loops without PvP stress.
+how_to_apply:
+- Set a deadline and tiered reward thresholds.
+- Show each member's share and total progress.
+- Offer public and private groups.
+- Let players post a request on a cooldown.
+- Offer 3 factions with distinct colour and mascot.
+pitfalls:
+- Free riders frustrate active players.
+- Coordination overhead for casual players.
+- Free-riders and inactive partners cause frustration; allow replacements.
+keywords:
+- pooled co-op goal
+- group help and donation
+- pick a team identity
+- pooled co op goal
+- timed contract events
+- reciprocal donation
+- tap to help timers
+- egg inc
+- brawl stars
+- maplestory idle
+- 함께 채우는 공동 목표
+- 길드 도움과 기부
+- 팀 고르기 소속감
+related:
+- rotating-setting-same-rules
+- compressed-match-arc
+- shared-resource-clock
+- offline-progress-return-gift
+fits_categories:
+- mobile-casual-competitive
+- idle-incremental
+- mobile-rpg-idle
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: Merged group help and donation, pick a team identity here because they deliver the same mechanic and feeling.

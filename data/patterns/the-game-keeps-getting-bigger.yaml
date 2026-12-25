@@ -1,0 +1,51 @@
+id: the-game-keeps-getting-bigger
+name: The game keeps getting bigger
+ko: 엔딩 뒤에도 커지는 게임
+kinds:
+- discovery
+- fellowship
+tier: signature
+description: 'After the apparent ending (or a milestone), reveal more: new chapters, a transformed world with new enemies, a hidden second layer in the same map, or remixed modes built from existing assets, repeatedly resetting the player''s sense of scale.'
+why_transferable: Repeated curiosity gaps extend lifetime in any content-driven game.
+how_to_apply:
+- Hide a post-credits layer behind the first win.
+- Gate further layers behind wins with each character or on harder modes.
+- Tease locked content visibly.
+- Design the base game to be complete and satisfying.
+- Pick a dramatic milestone (big boss) as the trigger.
+pitfalls:
+- Repetitive gating can feel like padding.
+- Players who stop at the first ending never see the best content.
+keywords:
+- the game keeps getting bigger
+- nested secret layers
+- world-state flip at midgame
+- remix modes from the same assets
+- credits are not the end
+- secret subfloors
+- world state flip midgame
+- remix modes from same assets
+- hades
+- plants vs zombies
+- 엔딩 뒤에도 커지는 게임
+- 겹겹이 숨은 비밀
+- 중반에 뒤집히는 세계
+- 같은 에셋으로 만든 변형 모드
+related:
+- incremental-difficulty-ladder
+- hidden-combo-discovery
+- slot-budget-loadout
+- small-dense-world
+fits_categories:
+- roguelite
+- action-platformer
+- roblox
+- survival-sandbox
+- strategy-tactics
+cost: medium
+scores:
+  producer: 2
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: The rebuttal argued nested secret layers deserved its own entry and producer called them infeasible; merged with world flips and remix modes because all deliver the "it is bigger than I thought" feeling, with one hidden layer as the cheap version.

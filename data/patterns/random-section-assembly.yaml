@@ -1,0 +1,48 @@
+id: random-section-assembly
+name: Random section assembly
+ko: 손으로 만든 조각 무작위 조립
+kinds:
+- discovery
+- sensation
+- challenge
+tier: core
+description: Build each level from a pool of hand-made chunks chosen at random, and place hand-crafted set pieces (chases, escapes, boss rooms) at fixed beats.
+why_transferable: Replayability without procedural generation tech.
+how_to_apply:
+- Define a chunk size and connector.
+- Build 30+ chunks.
+- Randomize per round.
+- Build the sequence only from abilities taught in the area.
+- Choose 2-3 fixed beats per run (e.g. room 50 and 100).
+- Build 20 chunks with matching entry/exit; let the run draw 8.
+pitfalls:
+- Difficulty spikes from bad combinations - tag chunk difficulty.
+- Community chunks may vary in quality; review before adding.
+keywords:
+- random section assembly
+- escape sequence climax
+- scripted peaks in procedural runs
+- handmade chunks random stitching
+- scripted peaks in procedural run
+- dead cells
+- doors
+- tower of hell
+- 손으로 만든 조각 무작위 조립
+- 탈출 시퀀스 절정
+- 절차 생성 속 연출된 고점
+related:
+- shared-clock-race
+- losable-physical-progress
+- instantly-readable-clip
+- themed-power-sources
+fits_categories:
+- roguelite
+- roblox
+- action-platformer
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 3
+debate_note: Merged escape sequence climax, scripted peaks in procedural runs here because they deliver the same mechanic and feeling.

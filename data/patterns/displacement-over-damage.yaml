@@ -1,0 +1,40 @@
+id: displacement-over-damage
+name: Displacement over damage
+ko: 피해보다 밀어내기
+kinds:
+- challenge
+- discovery
+- expression
+tier: signature
+description: Give players push, pull and swap tools that redirect enemies into each other or hazards; ranked positions where skills only work from certain spots make displacement matter more.
+why_transferable: Using the enemy's power against itself feels clever in any genre with positioning.
+how_to_apply:
+- Keep weapon damage low and enemy HP small so position matters more.
+- Add hazards (water, chasms, fire) and friendly-fire for enemy attacks.
+- Preview resulting positions and damage on hover.
+- Use 4 positions per side.
+pitfalls:
+- Chain interactions become hard to read without previews.
+- Players who expect damage-based combat may find it unintuitive.
+keywords:
+- displacement over damage
+- positional skill requirements
+- redirect enemy attacks
+- into the breach
+- darkest dungeon
+- 피해보다 밀어내기
+- 위치에 따라 쓰는 스킬
+related:
+- expendable-roster
+- death-advances-story
+- single-undo-per-encounter
+- protect-the-bystanders
+fits_categories:
+- strategy-tactics
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 2
+debate_note: Merged positional skill requirements here because they deliver the same mechanic and feeling.

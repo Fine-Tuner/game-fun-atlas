@@ -1,0 +1,44 @@
+id: diegetic-minimal-ui
+name: Diegetic and minimal UI
+ko: 세계 안에 녹인 최소 UI
+kinds:
+- sensation
+- challenge
+tier: situational
+description: Show critical state on the character or world (hair colour for dash, no boss health bar) instead of HUD numbers, so players watch the game rather than meters.
+why_transferable: Keeps eyes on the action in any fast game.
+how_to_apply:
+- Pick one critical binary or small-count resource.
+- Map it to a highly visible part of the character.
+- Show interface elements only when needed (contextual prompts) and keep the rest in the world.
+- Communicate damage through boss visuals (cracks, phase transitions).
+pitfalls:
+- Colorblind players need a second cue (shape, particles).
+- Important information can be missed if it is only diegetic.
+keywords:
+- diegetic and minimal ui
+- hide boss hp to keep eyes on tells
+- character as resource ui
+- diegetic environmental hud
+- hide hp to focus on tells
+- cuphead
+- lethal company
+- phasmophobia
+- 세계 안에 녹인 최소 UI
+- 보스 체력 숨기기
+related:
+- proximity-voice-as-mechanic
+- dead-chat-commentary
+- opt-in-challenge-layers
+- friend-squad-roles
+fits_categories:
+- coop-social
+- action-platformer
+- strategy-tactics
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 3
+debate_note: Merged hide boss hp to keep eyes on tells here because they deliver the same mechanic and feeling.

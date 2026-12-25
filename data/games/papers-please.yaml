@@ -1,0 +1,116 @@
+id: papers-please
+title: Papers, Please
+ko_title: 페이퍼스, 플리즈
+category: narrative-puzzle
+year: 2013
+developer: Lucas Pope (3909 LLC)
+genres: [ simulation, puzzle, narrative, dystopian ]
+platforms: [ pc, mobile, console ]
+links:
+  steam: https://store.steampowered.com/app/239030/
+  wikipedia: https://en.wikipedia.org/wiki/Papers,_Please
+summary: A border-checkpoint inspector cross-checks documents against rules that grow every day, paid per traveler processed, while his family's rent, food and heat depend on speed and moral compromises.
+unique_hook: Bureaucracy as gameplay. The tedious act of comparing documents is the fun, and the piece-rate wage turns every moral choice (let the desperate couple through?) into a concrete cost to your own family.
+audience: Players who enjoy attention-to-detail puzzles and morally loaded choices; people open to bleak, satirical stories told through systems.
+first_minutes: Day 1 has one rule (only Arstotzkans) and a tiny desk. You learn to drag a passport, stamp, and hand it back. Each new day adds a rule via bulletin, a new document or a tool, and by the end of day 1 the end-of-day budget screen shows rent and heat you can barely pay.
+
+core_loop:
+  - Read the morning bulletin for today's new rules or documents
+  - Call the next traveler and drag their papers onto the desk
+  - Cross-check fields (name, photo, dates, issuing city, seals) against the rulebook and other documents
+  - Interrogate discrepancies, fingerprint or scan, then stamp approve or deny
+  - Receive citations for mistakes; earn per traveler processed
+  - End of day; pay rent, food, heat and medicine for family members
+  - Make story choices (EZIC, bribes, people pleading) that lead to one of 20 endings
+
+fun_factors:
+  - kind: challenge
+    mechanic: Physical desk interface; drag documents, place side by side, enter inspect mode to click two matching fields and highlight a discrepancy, then interrogate.
+    why_it_works: Spotting a mismatch is a tiny detective win repeated dozens of times a day. Pope found that simply moving papers around was fun, and the tactile manipulation makes paperwork feel like a craft.
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Road to the IGF: Lucas Pope's Papers, Please (Game Developer)"
+        url: https://gamedeveloper.com/design/road-to-the-igf-lucas-pope-s-i-papers-please-i-
+        needs_verification: true
+        note: Search summaries attribute to Pope a design-first origin and that moving the papers around was fun for him; page not opened.
+      - type: wiki
+        title: Papers, Please (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Papers,_Please
+        needs_verification: false
+        note: Interrogation, fingerprint comparison and body scans as inspection tools.
+    patterns: [ tactile-desk-ui ]
+  - kind: challenge
+    mechanic: New rules arrive through a daily bulletin (new documents, banned countries, required permits), scripted encounters mixed with random travelers.
+    why_it_works: Each day adds one layer to a now-automatic skill, keeping the player at the edge of competence. Mastery and throughput pressure grow together, so the routine never fully settles.
+    patterns: [ incremental-difficulty-ladder, daily-rule-bulletin ]
+    confidence: high
+    evidence:
+      - type: interview
+        title: Designing the bleak genius of Papers, Please (Game Developer)
+        url: https://www.gamedeveloper.com/design/designing-the-bleak-genius-of-i-papers-please-i-
+        needs_verification: false
+        note: Pope on bulletin-delivered rules and avoiding rule changes on mornings when a character speaks to you because the bulletin got ignored.
+  - kind: narrative
+    mechanic: Piece-rate wage; income depends on how many travelers you process, and family upkeep (rent, food, heat, medicine) is paid from it on an end-of-day screen.
+    why_it_works: Turns morality into a resource trade. Showing mercy costs time and citations, which costs heat for your son. The player feels complicity in their own body, which is far stronger than a dialogue-wheel morality meter.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Designing the bleak genius of Papers, Please (Game Developer)
+        url: https://www.gamedeveloper.com/design/designing-the-bleak-genius-of-i-papers-please-i-
+        needs_verification: false
+        note: Income tied to travelers processed creates conflict between supporting family and admitting only valid papers.
+    patterns: [ irreversible-moral-tradeoffs ]
+  - kind: narrative
+    mechanic: Scripted pleas embedded in the queue (a couple with mismatched papers, a bribe while your child is sick, EZIC agents asking favours); the family is kept vague, dialogue minimal; 20 endings.
+    why_it_works: Ambiguity lets players project their own family and values, so choices feel personal. Stories arrive inside the work loop, interrupting routine at the exact moment you are trying to be efficient, which maximises the moral sting.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Designing the bleak genius of Papers, Please (Game Developer)
+        url: https://www.gamedeveloper.com/design/designing-the-bleak-genius-of-i-papers-please-i-
+        needs_verification: false
+    patterns: [ irreversible-moral-tradeoffs ]
+  - kind: fantasy
+    mechanic: Stark Soviet-bloc pixel aesthetic, the "Glory to Arstotzka" framing and deadpan humour amid bleakness.
+    why_it_works: A strong, coherent role (the small cog in a regime) gives every boring action thematic weight. Pope intended moments to be funny and touching, which keeps the bleakness bearable.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Designing the bleak genius of Papers, Please (Game Developer)
+        url: https://www.gamedeveloper.com/design/designing-the-bleak-genius-of-i-papers-please-i-
+        needs_verification: false
+    patterns: [ three-word-rules ]
+
+hooks: [ word_of_mouth, streamer_friendly, low_price ]
+
+success_signals:
+  - signal: About 500,000 copies by March 2014, 1.8 million by August 2016, 5 million by its tenth anniversary
+    evidence:
+      type: wiki
+      title: Papers, Please (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Papers,_Please
+      needs_verification: false
+  - signal: IGF 2014 Seumas McNally Grand Prize, Excellence in Narrative and Design; GDCA Innovation Award; BAFTA; 2021 Peabody Award
+    evidence:
+      type: wiki
+      title: Papers, Please (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Papers,_Please
+      needs_verification: false
+
+monetization: Low-priced premium purchase; no microtransactions.
+
+criticisms:
+  - Late-game rule stacking becomes busywork for some players, especially with small-screen ports.
+  - Tight interdependence of scripted days made content hard to change; even Pope found adding one encounter could disrupt the schedule.
+  - Repeat playthroughs to see 20 endings require replaying long stretches of routine.
+
+lessons:
+  - A mundane task becomes compelling if each day adds exactly one new rule to a habit the player has already mastered.
+  - Tie morality to a resource the player needs; let systems, not dialogue, make choices hurt.
+  - Put story beats inside the core loop where they interrupt the player's flow.
+  - Leave characters vague enough for players to project onto.
+
+status: draft
+contributors: [ atlas-research-agent ]

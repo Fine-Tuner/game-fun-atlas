@@ -1,0 +1,51 @@
+id: sawtooth-difficulty-pacing
+name: Sawtooth difficulty and scheduled luck
+ko: 톱니형 난이도와 행운 배치
+kinds:
+- challenge
+- submission
+tier: core
+description: 'Difficulty rises in waves rather than a straight line: a hard level is usually followed by an easy one, hard levels are labelled in advance, and generators can read the player''s recent play to create waves of tension and relief.'
+why_transferable: Tension needs release; sawtooth pacing sustains long campaigns in any level-based game.
+how_to_apply:
+- Plan difficulty per level as a wave, not a line.
+- Place bonus or relaxed levels after spikes (e.g. every ~10 levels).
+- Use live data to keep the waves where intended.
+- Define target pacing curves (tight, relief) and bias generation toward them.
+- Mark spikes visually before the attempt.
+pitfalls:
+- Predictable patterns can be gamed (save boosters for known hard levels), which is mostly fine.
+- Easy levels that are too easy feel like filler.
+- 'Ethics: Avoid tuning hard spikes purely to sell boosters; that reads as predatory.'
+- 'Ethics: Never correlate rescue with spending; disclose if asked.'
+- 'Ethics: Bias toward help, never toward engineered loss, and never tie it to monetised moments.'
+keywords:
+- sawtooth difficulty and scheduled luck
+- invisible dynamic difficulty
+- labelled difficulty spike
+- hard then easy rhythm
+- scheduled luck beats
+- adaptive piece generator
+- invisible mercy drops
+- royal match
+- candy crush saga
+- cult of the lamb
+- 톱니형 난이도와 행운 배치
+- 보이지 않는 난이도 조절
+- 어려운 판 미리 표시
+related:
+- streak-at-risk
+- move-or-shoot-tension
+- one-more-run
+- juicy-core-verb
+fits_categories:
+- mobile-rpg-idle
+- mobile-casual-competitive
+- cozy-sim
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 2
+  market: 4
+debate_note: All four reviewers merged labelled spikes here; invisible dynamic difficulty joined too, with the market warning about rescue tied to spending.

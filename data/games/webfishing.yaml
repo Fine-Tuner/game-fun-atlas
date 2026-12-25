@@ -1,0 +1,122 @@
+id: webfishing
+title: Webfishing
+category: cozy-sim
+year: 2024
+developer: lamedeveloper
+genres: [ social, fishing, cozy, multiplayer ]
+platforms: [ pc ]
+links:
+  steam: https://store.steampowered.com/app/3146520/
+summary: A $5 online fishing hangout where cute animal avatars fish, chat in speech bubbles, draw on the ground with chalk and play guitar together. The fishing is a light excuse for being in a chatroom with strangers.
+unique_hook: A multiplayer chatroom wearing the clothes of a fishing game. Social toys (chalk, real guitar, punching, overhead chat bubbles) matter as much as the fishing, which gives idle hands something to do while people talk.
+audience: Young PC players and friend groups on Discord, streamers and viewers, people seeking low-pressure social spaces like old web chatrooms.
+first_minutes: You pick a cat or dog avatar and land in a public lobby full of other players' chat bubbles, chalk drawings and someone strumming guitar. Casting a line gives a first catch in under a minute, and the journal shows nearly 100 blanks. The social scene is visible before any goal is explained.
+
+core_loop:
+  - Join or host a lobby; wander the small camp map with other players
+  - Cast and reel; a simple minigame lands fish of varying size and rarity
+  - Sell fish for money; buy bait, lures, rods and cosmetics; buy scratch-off tickets
+  - Fill the journal of nearly 100 creatures and complete quests
+  - Hang out with chat, chalk drawing, guitar, emotes, and showing off outfits and rare catches
+
+fun_factors:
+  - kind: fellowship
+    mechanic: Public and private lobbies where chat appears as bubbles over avatars; the map is small, so everyone is nearby.
+    why_it_works: Proximity and visible chat make strangers feel present, recreating the social pleasure of early web chatrooms. Fishing gives a shared, low-attention activity, so conversation flows without forced interaction.
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Webfishing Steam page (multiplayer chatroom-focused fishing game)
+        url: https://store.steampowered.com/app/3146520/
+        needs_verification: false
+      - type: article
+        title: "Game8: Webfishing takes the world by storm"
+        url: https://indie.game8.co/news/webfishing-takes-the-world-by-storm
+        needs_verification: false
+        note: Community and meeting other anglers as the key draw.
+    patterns: [ activity-as-social-excuse ]
+  - kind: expression
+    mechanic: Sandbox toys including chalk to draw on the ground, a playable guitar, punching friends, plus many cosmetics and props.
+    why_it_works: Open-ended toys let players create shared moments (chalk art, jam sessions, silly fights) that become screenshots and clips, so the community makes its own content.
+    confidence: high
+    evidence:
+      - type: store_page
+        title: Webfishing Steam page (guitar, punch, chalk, cosmetics)
+        url: https://store.steampowered.com/app/3146520/
+        needs_verification: false
+    patterns: [ activity-as-social-excuse ]
+  - kind: discovery
+    mechanic: Nearly 100 creatures from snails to sharks, with rare finds, a journal to complete, and hidden spots on the map.
+    why_it_works: Variable rewards from each cast and a visible journal give solo motivation, and a rare catch is instantly shareable in a social space, which amplifies the thrill.
+    patterns: [ collection-checklist, show-the-odds ]
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Webfishing Steam page (nearly 100 creatures, journal, rare fish)
+        url: https://store.steampowered.com/app/3146520/
+        needs_verification: false
+  - kind: submission
+    mechanic: A very simple, forgiving fishing minigame with no penalty and no time pressure.
+    why_it_works: Low cognitive load lets players fish while chatting or watching something else, which suits relaxation after long days.
+    patterns: [ low-input-high-output ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Game8: players describe it as relaxing and a comfort after long days"
+        url: https://indie.game8.co/news/webfishing-takes-the-world-by-storm
+        needs_verification: false
+  - kind: sensation
+    mechanic: Scratch-off lottery tickets bought with fish money, plus cute low-poly animal avatars.
+    why_it_works: A tiny gambling-style payout adds a burst of variable-reward excitement and makes a funny story to share, while the cute look keeps the tone light.
+    confidence: low
+    evidence:
+      - type: article
+        title: "PC Gamer: I blew all my fish earnings on scratch-off lotto tickets"
+        url: https://www.pcgamer.com/games/i-played-a-popular-new-social-fishing-game-on-steam-and-ended-up-blowing-all-my-fish-earnings-on-scratch-off-lotto-tickets/
+        needs_verification: true
+    patterns: []
+
+hooks: [ low_price, word_of_mouth, streamer_friendly, co_op ]
+
+success_signals:
+  - signal: All-time peak of 24,085 concurrent players on 7 November 2024 from a solo developer who expected about 100 players
+    evidence:
+      type: data
+      title: SteamDB Webfishing charts
+      url: https://steamdb.info/app/3146520/charts
+      needs_verification: true
+  - signal: Overwhelmingly Positive, 97% of about 50,000 English Steam reviews
+    evidence:
+      type: store_page
+      title: Webfishing Steam page
+      url: https://store.steampowered.com/app/3146520/
+      needs_verification: false
+  - signal: Listed among Steam's biggest 2024-25 "zero to hero" overperformers relative to launch wishlists; median playtime estimated at 8.5 hours
+    evidence:
+      type: article
+      title: "GameDiscoverCo: What were Steam's most unexpected hits"
+      url: https://newsletter.gamediscover.co/p/what-were-steams-most-unexpected
+      needs_verification: false
+  - signal: Third-party estimate of about 5 million copies sold (Boxleiter method)
+    evidence:
+      type: data
+      title: Game revenue estimate page for Webfishing
+      url: https://gamerevenuedata.pages.dev/games/webfishing/
+      needs_verification: true
+
+monetization: Impulse-price premium ($4.99); cosmetics are earned in game, with no microtransactions.
+
+criticisms:
+  - Thin content; the fishing loop runs out quickly for solo players.
+  - Public lobbies can be toxic or spammy, and moderation depends on the host.
+  - Netcode and performance issues at launch; the official Discord had to be shut down after rapid growth.
+  - Player counts fell more than 99% from the peak, typical of a viral social fad.
+
+lessons:
+  - A simple, low-attention activity is a great excuse for social hanging out.
+  - Give players open toys (drawing, music) so they create the moments that spread.
+  - Rare drops are worth more in a space where others can see them.
+  - Plan moderation and netcode before a social game goes viral.
+
+status: draft
+contributors: [ atlas-research-agent ]

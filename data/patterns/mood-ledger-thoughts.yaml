@@ -1,0 +1,48 @@
+id: mood-ledger-thoughts
+name: Units with fragile minds
+ko: 마음이 흔들리는 유닛
+kinds:
+- narrative
+- challenge
+tier: signature
+description: Characters' inner states are visible as small named thoughts with values, and a separate stress meter can push them past a breaking point into a negative (or rarely heroic) state, so units feel like people.
+why_transferable: Legible inner life makes simulated characters feel like people in any sim.
+how_to_apply:
+- Log events as short thoughts with plus/minus values and durations.
+- Trigger behaviour changes at mood thresholds.
+- Let traits modify which thoughts appear.
+- Show stress numerically with clear sources (crits, darkness, deaths).
+- Keep virtue rare and dramatic; it is the memorable moment.
+pitfalls:
+- Long lists become micromanagement; surface only key ones.
+- Generated stories need enough distinct thoughts or colonists blur together.
+keywords:
+- units with fragile minds
+- mood ledger of thoughts
+- willingness versus ability stat
+- mood ledger thoughts
+- apophenia sparse cues
+- willingness vs ability stat
+- breaking point roll
+- against the storm
+- cult of the lamb
+- darkest dungeon
+- 마음이 흔들리는 유닛
+- 생각 목록으로 보이는 기분
+- 의지와 능력은 따로
+related:
+- irreversible-moral-tradeoffs
+- expendable-roster
+- death-advances-story
+- displacement-over-damage
+fits_categories:
+- survival-sandbox
+- cozy-sim
+- strategy-tactics
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Stress-and-breaking-point scored 3453 but expresses the same "units as fragile people" feeling; merged as the threshold variant.

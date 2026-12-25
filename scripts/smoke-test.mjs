@@ -16,7 +16,8 @@ const calls = [
   ["get_game", { id: "vampire-survivors", detail: "lessons" }],
   ["get_game", { id: "nope" }],
   ["list_patterns", { fun_kind: "challenge" }],
-  ["get_pattern", { id: "telegraphed-intent" }],
+  ["get_pattern", { id: "pick-one-of-few" }],
+  ["list_categories", {}],
   ["suggest_patterns", { concept: "힐링 낚시 로그라이트, 빌드 조합", fun_kinds: ["discovery"], limit: 3 }],
 ];
 let failed = 0;

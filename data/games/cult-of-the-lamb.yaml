@@ -1,0 +1,131 @@
+id: cult-of-the-lamb
+title: Cult of the Lamb
+ko_title: 컬트 오브 더 램
+category: cozy-sim
+year: 2022
+developer: Massive Monster
+genres: [ roguelite, action, colony-sim, base-building ]
+platforms: [ pc, switch, playstation, xbox ]
+links:
+  steam: https://store.steampowered.com/app/1313140/
+summary: A cute lamb runs short roguelite crusades for resources and recruits, then goes home to run a cult with sermons, rituals, farming and follower needs. Cute art lets the game invite you to do terrible things to followers you care about.
+unique_hook: A colony sim where the followers you invest in are also your most valuable sacrifice. The game deliberately makes cruelty tempting and rewarded, wrapped in an adorable art style that keeps the dark content light.
+audience: Action-roguelite players who want a meta-layer with personality; cozy/sim players drawn by the cute-dark aesthetic; streamers and viewers who enjoy naming followers after chat.
+first_minutes: The lamb is executed in the opening, revived by a chained god, and immediately sent into a short combat tutorial. Within about 10 minutes you have founded a cult, indoctrinated your first follower (picking their look and name), and given your first sermon, so the dark-cute premise and both halves of the loop are shown right away.
+
+core_loop:
+  - Crusade through a short procedural dungeon (about 10-15 min) with a random weapon, curse and tarot cards
+  - Collect resources, rescue captured followers and fight the region bishop's minibosses
+  - Return to base; indoctrinate recruits, customising their look and name
+  - Each day give a sermon, run rituals, cook and farm to manage hunger, faith, sickness, filth and sleep
+  - Spend devotion on buildings and unlock doctrines that change cult rules
+  - Handle dissenters, deaths, weddings and old age, then crusade again with new upgrades
+
+fun_factors:
+  - kind: expression
+    mechanic: Doctrine tablets offer a binary choice per unlock (for example inspire followers for faith versus intimidate them to work harder); rituals include sacrifice, feasts, fasting and weddings; dissenting followers can be reeducated, imprisoned or killed.
+    why_it_works: Every choice defines what kind of leader you are, so cults look different between players and between runs. The designers said much of the design pushes the player toward evil, so cruelty is a real, rewarded option rather than flavor.
+    patterns: [ pick-one-of-few, irreversible-moral-tradeoffs ]
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Game Rant: Cult of the Lamb interview on genres, art style and replayability"
+        url: https://gamerant.com/cult-of-the-lamb-interview-massive-monster-genres-art-style-replayability/
+        needs_verification: false
+        note: Doctrine choices between two options, dissent, kind or cruel responses.
+  - kind: fantasy
+    mechanic: Sacrificing a follower gives an instant level-up, and higher-level followers give more when consumed; using a follower to revive yourself was added later.
+    why_it_works: Players care about followers they have named and levelled, so making those exact followers the best sacrifice creates a delicious moral tension. The developers state the rule directly - anything you care about, they make tempting to destroy.
+    confidence: high
+    evidence:
+      - type: article
+        title: "Unity: Creepy, cute, compelling - the recipe for smash hit Cult of the Lamb"
+        url: https://unity.com/blog/games/recipe-behind-smash-hit-cult-of-the-lamb
+        needs_verification: false
+        note: Sacrifice changed from gold to instant level-up; higher-level followers yield more.
+    patterns: [ irreversible-moral-tradeoffs ]
+  - kind: challenge
+    mechanic: Two halves fed by each other. Dungeons supply resources and followers, and the base supplies weapon and ability unlocks plus faith; base needs keep ticking on a day-night clock while you are away.
+    why_it_works: Each half relieves fatigue from the other. A failed run still feeds the base, and a stable base makes runs stronger, so there is always a reason for one more trip. Leaving the cult for too long adds gentle risk.
+    patterns: [ meta-unlocks, one-more-run, gather-then-convert ]
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Game World Observer: Cult of the Lamb interview"
+        url: https://gameworldobserver.com/2022/08/12/cult-of-the-lamb-interview-massive-monster
+        needs_verification: false
+        note: Followers unlock weapons and abilities from dungeon loot; genre mix as the hook.
+      - type: interview
+        title: "Game Rant: balance between roguelike and colony sim sides"
+        url: https://gamerant.com/cult-of-the-lamb-interview-massive-monster-genres-art-style-replayability/
+        needs_verification: false
+  - kind: sensation
+    mechanic: Cute rounded animals in a 2.5D storybook style paired with occult imagery, sparing gore, and scary but grounded monsters.
+    why_it_works: Contrast makes dark content funny instead of upsetting and gives a very readable, shareable identity. The art director chose the cute look first and then added horror, using violence sparingly so it keeps impact.
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Game Rant: art style reasoning"
+        url: https://gamerant.com/cult-of-the-lamb-interview-massive-monster-genres-art-style-replayability/
+        needs_verification: false
+    patterns: [ soft-presentation-of-dark-themes ]
+  - kind: narrative
+    mechanic: Each follower has a name, look, traits (for example Faithful, Lazy, Cannibal) and ages, gets sick and dies; followers marry, dissent, and make demands; you can name them after friends or chat.
+    why_it_works: Systemic characters produce emergent stories players retell, in the RimWorld style the director cited, and naming followers after real people adds social humor for streamers.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: "Game World Observer: director wanted RimWorld-like emergent stories in an action game"
+        url: https://gameworldobserver.com/2022/08/12/cult-of-the-lamb-interview-massive-monster
+        needs_verification: false
+    patterns: [ mood-ledger-thoughts ]
+  - kind: challenge
+    mechanic: Run randomness is intentionally not tightly balanced; hidden help gives struggling players more hearts at low health.
+    why_it_works: Lucky and unlucky runs create stories, while silent mercy keeps casual players from quitting, which matters for a hybrid that attracts non-roguelite fans.
+    confidence: high
+    evidence:
+      - type: article
+        title: "Unity: Cult of the Lamb balancing and hidden adjustments"
+        url: https://unity.com/blog/games/recipe-behind-smash-hit-cult-of-the-lamb
+        needs_verification: false
+    patterns: [ sawtooth-difficulty-pacing ]
+
+hooks: [ streamer_friendly, word_of_mouth, free_updates ]
+
+success_signals:
+  - signal: Over 1 million copies sold in its first week (August 2022)
+    evidence:
+      type: article
+      title: "Unity: Cult of the Lamb case study"
+      url: https://unity.com/blog/games/recipe-behind-smash-hit-cult-of-the-lamb
+      needs_verification: false
+  - signal: Reported 4.5 million copies sold later in its lifetime
+    evidence:
+      type: article
+      title: "KitGuru: Cult of the Lamb surpasses 4.5 million copies sold"
+      url: https://kitguru.net/tech-news/mustafa-mahmoud/cult-of-the-lamb-surpasses-4-5-million-copies-sold
+      needs_verification: true
+  - signal: Ranked first in all three categories during Steam Next Fest, with a large wishlist surge
+    evidence:
+      type: interview
+      title: "Game World Observer: Cult of the Lamb interview"
+      url: https://gameworldobserver.com/2022/08/12/cult-of-the-lamb-interview-massive-monster
+      needs_verification: false
+
+monetization: Premium (about $25) published by Devolver Digital, with large free updates and small paid cosmetic packs and DLC.
+
+criticisms:
+  - Combat is short and shallow compared to dedicated roguelites; runs become repetitive.
+  - Base management becomes a chore (cleaning poop, sickness, constant needs) and many players want more automation.
+  - The game is short for many players, and the late game lacks depth until later updates.
+  - Launch bugs and save issues.
+
+lessons:
+  - Hybrid genres work when each half supplies the other half's resources.
+  - Make players invest in something, then make destroying it tempting and rewarded; moral tension is engagement.
+  - Cute art can carry dark themes and makes the contrast itself the marketing hook.
+  - Pick three pillars and cut anything that does not serve them.
+  - Hidden mercy systems widen the audience without visible easy modes.
+
+status: draft
+contributors: [ atlas-research-agent ]

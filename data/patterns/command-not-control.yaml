@@ -1,0 +1,37 @@
+id: command-not-control
+name: Command, not control
+ko: 조종 말고 지휘
+kinds:
+- fantasy
+tier: situational
+description: 'Put the player in a leader role who allocates resources and gives orders to semi-autonomous units, with pause available, instead of directly piloting. For example, in FTL: Faster Than Light: cutaway ship view with rooms (shields, engines, weapons, oxygen, medbay, piloting).'
+why_transferable: Delivers captain/ruler fantasies to non-twitch players and scales from small to big games.
+how_to_apply:
+- Represent the vehicle/base as rooms or systems with a shared power budget.
+- Let crew/units execute orders automatically.
+- Allow pause at any time to issue commands.
+pitfalls:
+- Players feel helpless if units ignore orders without explanation.
+- Pause-heavy play may feel slow to action-oriented players.
+keywords:
+- command, not control
+- command not control
+- indirect control autonomy
+- ftl faster than light
+- kingdom two crowns
+- rimworld
+- 조종 말고 지휘
+related:
+- ai-storyteller-director
+- power-budget-allocation
+- build-gated-event-options
+- death-advances-story
+fits_categories:
+- survival-sandbox
+- strategy-tactics
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 3

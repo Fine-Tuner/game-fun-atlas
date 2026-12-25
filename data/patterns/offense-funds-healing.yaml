@@ -1,0 +1,49 @@
+id: offense-funds-healing
+name: Resources that pull two ways
+ko: 두 방향으로 당기는 자원
+kinds:
+- challenge
+- sensation
+- expression
+tier: situational
+description: The resource used to survive is earned by aggression or competes with another use (heal or cast, burn as a weapon or as movement fuel), so every spend is a decision and passivity is punished.
+why_transferable: Coupling defense to offense removes turtling and makes every encounter a rhythm of earning and cashing in.
+how_to_apply:
+- Fill a meter on successful hits.
+- Spend the meter on a heal that takes time and leaves the player vulnerable.
+- Optionally share the meter with offensive spells to create a spend dilemma.
+- Require a full gauge, heal e.g. 3 HP at once.
+- Pair each offensive item with a single-use mobility effect consumed on use.
+pitfalls:
+- If heals are too slow, cautious players are locked out; tune the channel time to boss gaps.
+- Defensive players are punished even when cautious play is appropriate.
+keywords:
+- resources that pull two ways
+- offense funds healing
+- burst heal on full meter
+- dual-use resource (shoot or discard)
+- parry into meter
+- risky heal window
+- dual use resource
+- sacrifice for mobility
+- hades ii
+- cuphead
+- 두 방향으로 당기는 자원
+- 공격해야 회복 자원이 찬다
+- 가득 차야 한 번에 회복
+- 쏠지 이동에 쓸지
+related:
+- slot-budget-loadout
+- opt-in-challenge-layers
+- extract-or-lose-it
+- single-number-to-beat
+fits_categories:
+- roguelite
+- action-platformer
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Merged burst heal on full meter, dual-use resource (shoot or discard) here because they deliver the same mechanic and feeling.

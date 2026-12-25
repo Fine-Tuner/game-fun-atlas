@@ -1,0 +1,38 @@
+id: tiny-hidden-role-round
+name: Tiny hidden-role round
+ko: 짧은 숨은 역할 라운드
+kinds:
+- fellowship
+- fantasy
+- challenge
+tier: signature
+description: A 2-4 minute round with three roles (killer, detective, innocent) that kids understand without tutorial. Each round randomly assigns one rare high-power role (murderer, killer); waiting for it drives replay.
+why_transferable: Minimal rules, maximal social drama; fits any multiplayer party game.
+how_to_apply:
+- Show role card at round start.
+- Give innocents a busywork objective (coins).
+- Give the detective one risky shot.
+pitfalls:
+- Teaming and metagaming in public lobbies.
+- Long droughts frustrate - add pity timers.
+keywords:
+- tiny hidden-role round
+- tiny hidden role round
+- rare power role lottery
+- murder mystery 2
+- forsaken
+- 짧은 숨은 역할 라운드
+related:
+- asymmetric-1-vs-many
+- one-rule-per-monster
+- rescue-is-a-mechanic
+- collection-checklist
+fits_categories:
+- roblox
+cost: low
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 5
+debate_note: Producer and transfer folded it into licensed-betrayal; kept separate because a 2-4 minute three-role round that kids learn without a tutorial is a different product from long-form deduction.

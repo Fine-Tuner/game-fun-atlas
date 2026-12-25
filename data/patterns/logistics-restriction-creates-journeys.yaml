@@ -1,0 +1,34 @@
+id: logistics-restriction-creates-journeys
+name: Logistics restriction creates journeys
+ko: 운반 제약이 여정을 만든다
+kinds:
+- narrative
+- challenge
+tier: signature
+description: 'Block one convenience (e.g. no teleporting metal ore) so that moving key resources requires planned, risky journeys that become stories. For example, in Valheim: procedurally generated seeds with biomes of clearly tiered danger.'
+why_transferable: A single constraint on travel turns logistics into adventure in any open-world game.
+how_to_apply:
+- Allow fast travel generally but forbid the most valuable cargo.
+- Provide vehicles (boats, carts) with capacity and risk.
+- Put dangers on the routes to create memorable incidents.
+pitfalls:
+- Becomes tedious if journeys are long and uneventful; keep routes interesting.
+- Players may resent the rule as artificial if the fiction does not justify it.
+keywords:
+- logistics restriction creates journeys
+- valheim
+- 운반 제약이 여정을 만든다
+related:
+- player-summoned-boss
+- needs-as-buffs
+- material-tier-ladder
+- clumsy-body-comedy
+fits_categories:
+- survival-sandbox
+cost: low
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 4
+  market: 1
+debate_note: Market (1) wanted it dropped; kept because subtracting one convenience (no metal through portals) is the cheapest way to create planned journeys.

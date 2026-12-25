@@ -1,0 +1,38 @@
+id: no-timer-placement-puzzle
+name: No-timer placement puzzle
+ko: 시간 제한 없는 배치 퍼즐
+kinds:
+- challenge
+- submission
+tier: situational
+description: 'Take a known real-time puzzle and remove the clock so the only skill is spatial planning with a small lookahead. For example, in Block Blast!: three shapes per turn, placed in any order, with no rotation and no timer.'
+why_transferable: Removing the main stressor of a familiar format opens it to a much broader audience.
+how_to_apply:
+- Give a small set of pieces (e.g. 3) to place in any order.
+- End the run only when nothing fits.
+- Keep the board small enough that every placement matters.
+pitfalls:
+- Without escalation, long runs can drag; use adaptive piece generation.
+- Without a clock.
+- Sessions can run long and lose tension.
+keywords:
+- no-timer placement puzzle
+- no timer placement puzzle
+- three piece lookahead
+- block blast
+- dorfromantik
+- 시간 제한 없는 배치 퍼즐
+related:
+- timer-as-reward-currency
+- sawtooth-difficulty-pacing
+- opt-in-challenge-layers
+- juicy-core-verb
+fits_categories:
+- cozy-sim
+- mobile-casual-competitive
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 3
+  market: 4

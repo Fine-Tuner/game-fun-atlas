@@ -1,0 +1,56 @@
+id: rotating-setting-same-rules
+name: Rotating content over a fixed core
+ko: 규칙은 그대로, 내용은 순환
+kinds:
+- discovery
+- submission
+- fellowship
+tier: situational
+description: Refresh themes, maps, modes and seasons on a visible schedule while the core rules stay untouched, and let one core action advance every live event at once.
+why_transferable: Cheap freshness for any game whose core is already right.
+how_to_apply:
+- Reskin environments on a fixed cadence (every few weeks).
+- Add themed characters and collectibles per setting.
+- Never change controls or core rules.
+- Make event currencies drop from the normal core action.
+- Build modes that favour different roles.
+pitfalls:
+- Novelty fades if only colours change; add one themed collectible.
+- Seasonal reskins cost art every cycle.
+- 'Ethics: Avoid overlapping FOMO timers that pressure spending.'
+keywords:
+- rotating content over a fixed core
+- rotating setting, same rules
+- core loop feeds every event
+- rotating mode schedule
+- each update expands the world
+- seasonal soft reset
+- rotating setting same rules
+- themed season drops
+- reward flow chaining
+- experimental playlist
+- 규칙은 그대로, 내용은 순환
+- 규칙은 그대로, 테마만 교체
+- 하나의 행동이 모든 이벤트를 채운다
+- 모드 순환 시간표
+- 업데이트마다 넓어지는 세계
+- 시즌 소프트 리셋
+related:
+- compressed-match-arc
+- pooled-co-op-goal
+- easy-surface-deep-optimisation
+- streak-at-risk
+fits_categories:
+- coop-social
+- cozy-sim
+- mobile-casual-competitive
+- roblox
+- survival-sandbox
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 2
+  psychology: 3
+  transfer: 2
+  market: 4
+debate_note: Merged core loop feeds every event, rotating mode schedule, each update expands the world, seasonal soft reset here because they deliver the same mechanic and feeling.

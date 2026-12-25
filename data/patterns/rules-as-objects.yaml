@@ -1,0 +1,38 @@
+id: rules-as-objects
+name: Rules as manipulable objects
+ko: 규칙을 물건처럼 다루기
+kinds:
+- discovery
+- challenge
+tier: signature
+description: 'The rules of the game exist as objects inside the level that the player can move, break or recombine, with immediate effect. For example, in Baba Is You: words are blocks; three in a row (noun, operator, property) form a rule that takes effect immediately, and pushing a word out of line removes the rule.'
+why_transferable: Letting players edit the rules produces a strong transgressive "I can do that?" thrill and can be scoped to a few rule objects in other genres.
+how_to_apply:
+- Represent rules in a tiny grammar (noun IS property).
+- Rebuild the rule set every time a rule object moves and show the result instantly.
+- Resolve conflicts with clear precedence (NOT overrides).
+- Limit to 3-5 rule objects in a non-puzzle genre so it stays readable.
+- Design levels backward from surprising rule interactions.
+pitfalls:
+- Combinatorial explosion of edge cases (stacked words) is costly.
+- Ambiguous word semantics make puzzles feel arbitrary.
+keywords:
+- rules as manipulable objects
+- rules as objects
+- instant rule feedback
+- baba is you
+- 규칙을 물건처럼 다루기
+related:
+- parallel-puzzle-gating
+- one-verb-deep-system
+- one-insight-per-puzzle
+- free-revision
+fits_categories:
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 3
+  psychology: 5
+  transfer: 5
+  market: 2
+debate_note: Market (2) wanted it dropped as Baba Is You unique; kept as a signature because scoped rule cards or blocks fit platformers, card games and tactics.

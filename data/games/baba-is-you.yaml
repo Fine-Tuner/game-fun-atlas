@@ -1,0 +1,110 @@
+id: baba-is-you
+title: Baba Is You
+ko_title: 바바 이즈 유
+category: narrative-puzzle
+year: 2019
+developer: Hempuli (Arvi Teikari)
+genres: [ puzzle, sokoban, logic ]
+platforms: [ pc, switch, mobile ]
+links:
+  steam: https://store.steampowered.com/app/736260/
+  wikipedia: https://en.wikipedia.org/wiki/Baba_Is_You
+summary: A Sokoban where the rules themselves are pushable word blocks; line up BABA IS YOU or WALL IS STOP and the rule takes effect instantly, so solving means rewriting what the level is.
+unique_hook: The rules of each level are physical objects inside the level. Breaking a sentence breaks the law it describes, so every puzzle asks "which rule can I change?" instead of "which move can I make?".
+audience: Puzzle enthusiasts and programmers who enjoy lateral thinking, rule-lawyering and exploiting systems; streamers whose chat loves shouting solutions.
+first_minutes: The first level shows BABA IS YOU, FLAG IS WIN, WALL IS STOP, ROCK IS PUSH as tiles on the board. Within two or three levels you push WALL out of WALL IS STOP and walk through walls, then make ROCK IS WIN. The moment you realise the text is not decoration but law is the whole pitch.
+
+core_loop:
+  - Read the level's rule sentences laid out as word tiles
+  - Push words to break, extend or form new sentences (noun IS property, noun IS noun)
+  - Watch the rules update instantly and test the consequences
+  - Undo freely or restart to try a different interpretation
+  - Find the trick, reach an object that is both YOU and WIN
+  - Unlock new areas on the world map where new words are introduced and recombined
+
+fun_factors:
+  - kind: discovery
+    mechanic: Words are blocks; three in a row (noun, operator, property) form a rule that takes effect immediately, and pushing a word out of line removes the rule. The rule table is rebuilt only when words move.
+    why_it_works: Makes abstract rules tangible and directly manipulable, so the player feels like they are hacking the game itself. The instant cause-and-effect loop invites play, and the "I'm allowed to do that?" moment is pure transgressive delight.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Designing Baba Is You's delightfully innovative rule-writing system (Game Developer)
+        url: https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system
+        needs_verification: false
+    patterns: [ rules-as-objects ]
+  - kind: challenge
+    mechanic: Levels are built backward from a surprising interaction between words, with the intended solution enforced; levels are cut if the trick cannot be enforced or needs too many supporting rules.
+    why_it_works: Each level has one core insight, so the solve is a crisp aha rather than fiddly execution. Players feel smart because the solution is short once seen; difficulty lives entirely in perception.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Designing Baba Is You's delightfully innovative rule-writing system (Game Developer)
+        url: https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system
+        needs_verification: false
+    patterns: [ one-insight-per-puzzle ]
+  - kind: discovery
+    mechanic: Tester-found unintended solutions became "variant" levels that disable the previous trick, often with almost identical layouts.
+    why_it_works: The player's cheese becomes the next puzzle's premise, acknowledging cleverness while forcing deeper understanding. Near-identical twins make the player re-examine assumptions they thought were settled.
+    patterns: [ hidden-combo-discovery, one-insight-per-puzzle ]
+    confidence: high
+    evidence:
+      - type: interview
+        title: Designing Baba Is You's delightfully innovative rule-writing system (Game Developer)
+        url: https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system
+        needs_verification: false
+  - kind: challenge
+    mechanic: World map organised by the word each area introduces; harder levels marked "Extra" so players can skip ahead and return later; unlimited undo.
+    why_it_works: Being stuck is the main risk in pure puzzle games. Parallel options and soft-gated extras let players swap problems instead of quitting, and undo removes execution punishment so all frustration is about thinking.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Designing Baba Is You's delightfully innovative rule-writing system (Game Developer)
+        url: https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system
+        needs_verification: false
+        note: Teikari admits incremental numbering worked against "come back later", so he promoted some levels to Extra.
+    patterns: [ parallel-puzzle-gating, free-revision ]
+  - kind: discovery
+    mechanic: Meta words introduced late (TEXT, LEVEL) let players apply rules to words themselves or to the level as an object, plus hidden meta-structure in the world map.
+    why_it_works: Just as the system feels fully understood, the game reveals a new layer of the same grammar, renewing wonder without new mechanics and rewarding the deep investment of experts.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Baba Is You (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Baba_Is_You
+        needs_verification: false
+        note: Late-game levels introduce the LEVEL noun.
+    patterns: [ rules-as-objects ]
+
+hooks: [ streamer_friendly, word_of_mouth, free_updates ]
+
+success_signals:
+  - signal: 2017 Nordic Game Jam winner; IGF 2018 Best Student Game and Excellence in Design; D.I.C.E. Outstanding Achievement in Game Design; GDCA Best Design
+    evidence:
+      type: wiki
+      title: Baba Is You (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Baba_Is_You
+      needs_verification: false
+  - signal: 481 levels total after the free November 2021 "New Adventures" update and community level editor
+    evidence:
+      type: wiki
+      title: Baba Is You (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Baba_Is_You
+      needs_verification: false
+
+monetization: Premium one-time purchase; large free content update plus level editor and community levels.
+
+criticisms:
+  - Very high late-game difficulty; Game Informer called later stages exhausting.
+  - Some word meanings and interactions are vague, making certain puzzles feel obscure (GameSpot).
+  - Incremental level numbering implied a linear order and pushed players into walls; partially fixed with Extra levels.
+
+lessons:
+  - Turn a system's rules into objects the player can touch, and the system itself becomes the puzzle.
+  - Design each puzzle backward from one surprising interaction and cut anything that needs too much scaffolding.
+  - Recycle players' unintended solutions as the premise for follow-up challenges.
+  - Give stuck players somewhere else to go; soft-gate the hardest content.
+  - Prototype at a game jam to test whether a core twist has legs before committing.
+
+status: draft
+contributors: [ atlas-research-agent ]

@@ -1,0 +1,50 @@
+id: prestige-reset
+name: Prestige reset as a gift
+ko: 선물 같은 환생 리셋
+kinds:
+- discovery
+- challenge
+- expression
+tier: situational
+description: Voluntarily reset progress for a permanent multiplier so the next run blazes through early content. Deeper versions nest reset layers and currencies, or let prestige upgrades favour idle or active play.
+why_transferable: Reframes stagnation into a choice and replays the most satisfying part of any growth curve.
+how_to_apply:
+- Grant prestige currency scaling sublinearly with lifetime earnings.
+- Show the projected bonus before confirming.
+- Make the first minutes after reset visibly faster.
+- Add a small soft reset every 15-60 minutes with a new name.
+- In-run cash resets each run (seconds).
+- Let the first prestige land at 20-40 minutes so testers actually see it before launch.
+pitfalls:
+- Forcing resets too early feels like loss.
+- Without new content per layer it becomes rote.
+keywords:
+- prestige reset as a gift
+- nested prestige layers
+- three currencies at three time scales
+- idle vs active build choice
+- prestige reset
+- fast replay of early game
+- nested prestige
+- nested currency loops
+- real time research timers
+- idle vs active build
+- 선물 같은 환생 리셋
+- 겹겹의 환생 층
+- 시간 단위가 다른 세 화폐
+- 방치형과 클릭형 빌드 선택
+related:
+- random-golden-window
+- geometric-cost-curve
+- meta-unlocks
+- escalating-scale-reveal
+fits_categories:
+- idle-incremental
+- roblox
+cost: low
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 2
+  market: 3
+debate_note: Merged nested prestige layers, three currencies at three time scales, idle vs active build choice here because they deliver the same mechanic and feeling.

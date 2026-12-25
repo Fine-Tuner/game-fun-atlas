@@ -1,0 +1,36 @@
+id: material-tier-ladder
+name: Material tier ladder
+ko: 재료 등급 사다리
+kinds:
+- challenge
+- discovery
+tier: situational
+description: Each material tier (wood, stone, iron, diamond) unlocks tools that reach the next tier, forming a clear, self-explaining progression spine. Bosses drop the key material or tool needed for the next zone, turning an open sandbox into a readable sequence of milestones.
+why_transferable: A gate-and-key ladder gives direction in open worlds without quests.
+how_to_apply:
+- Make each tier's tools required to gather the next tier's material.
+- Place higher tiers in more dangerous or deeper locations.
+- Give each upgrade an immediately felt benefit (speed, access).
+pitfalls:
+- Too many tiers become a grind; keep each step short early.
+- Hard bosses can become walls that stall casual players.
+keywords:
+- material tier ladder
+- boss gated material tiers
+- terraria
+- minecraft
+- satisfactory
+- 재료 등급 사다리
+related:
+- player-summoned-boss
+- needs-as-buffs
+- depth-as-progression
+- logistics-restriction-creates-journeys
+fits_categories:
+- survival-sandbox
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 2
+  market: 4

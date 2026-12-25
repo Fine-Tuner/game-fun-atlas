@@ -1,0 +1,46 @@
+id: themed-power-sources
+name: Themed power sources with cross-synergies
+ko: 테마가 있는 힘의 출처
+kinds:
+- expression
+- discovery
+tier: situational
+description: Upgrades come from a few characterful sources (gods, factions, elements), each with a clear identity, and pairs of sources combine (duo boons, elemental reactions when one character follows another's status).
+why_transferable: Personifying upgrade pools makes builds memorable and gives a natural target to chase in any build-based game.
+how_to_apply:
+- Group upgrades into 3-8 sources with one visual and mechanical theme each.
+- Let each source modify the same few slots (attack.
+- Dash.
+- Define a small set of elements and pairwise reactions.
+- Start with 3 elements and 3 reactions; readability beats breadth.
+- Special).
+pitfalls:
+- Too many sources dilute identity.
+- Duo requirements that are too strict are rarely seen.
+- 'Ethics: In gacha, synergy can push pull pressure; ensure free units cover core reactions.'
+keywords:
+- themed power sources with cross-synergies
+- cross-character reactions
+- characterful power sources
+- duo synergy goals
+- cross character reactions
+- hades
+- dead cells
+- genshin impact
+- 테마가 있는 힘의 출처
+- 캐릭터 간 원소 반응
+related:
+- route-choice-map
+- visible-assist-options
+- random-section-assembly
+- pick-one-of-few
+fits_categories:
+- roguelite
+- mobile-rpg-idle
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Merged cross-character reactions here because they deliver the same mechanic and feeling.

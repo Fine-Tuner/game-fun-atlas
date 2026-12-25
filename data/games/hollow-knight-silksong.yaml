@@ -1,0 +1,125 @@
+id: hollow-knight-silksong
+title: "Hollow Knight: Silksong"
+ko_title: "할로우 나이트: 실크송"
+year: 2025
+developer: Team Cherry
+category: action-platformer
+genres: [ metroidvania, action-platformer, soulslike, exploration ]
+platforms: [ pc, switch, switch-2, playstation, xbox ]
+links:
+  steam: https://store.steampowered.com/app/1030300/
+  wikipedia: https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong
+summary: Hollow Knight's sequel swaps the slow Knight for the fast, acrobatic Hornet and raises every enemy to match, adding a burst heal, swappable Crests that change your moveset, consumable Tools and a quest board economy.
+unique_hook: The protagonist was made deliberately stronger and faster, and instead of nerfing her the designers raised the whole world to her level - even basic enemies get complex, intelligent movesets - so the game is about a skilled hunter meeting worthy prey.
+audience: Hollow Knight fans and core action players who want high-execution 2D combat, a huge interconnected world and dense secrets; less suited to players who disliked the first game's run-backs.
+first_minutes: Hornet is dragged as a captive into Pharloom, and the first area immediately shows off speed - dash, wall-cling and a needle that bounces off enemies diagonally - against small bugs that already dodge and counter. Early rosary collection, a bench-and-shop rhythm and a first boss establish that the game will not ease you in.
+
+core_loop:
+  - Move fast through rooms with dash, sprint and a diagonal down-strike pogo, attacking to build Silk
+  - Spend a full Silk spool on a Bind heal (restores 3 masks at once) or on Silk Skills
+  - Use red Tools with limited charges (throwing pins, traps) refilled with Shell Shards at benches
+  - Take Wishes from NPCs and quest boards to earn rosaries, items and story progress
+  - Find Crests and movement abilities (Clawline, Drifter's Cloak, Cling Grip, Silk Soar) that reopen old areas
+  - Die, leave a silk cocoon holding your rosaries, and retrieve it
+  - Climb the citadel over 40+ hours toward multiple endings and Act 3
+
+fun_factors:
+  - kind: challenge
+    mechanic: Hornet is fast, so even basic enemies have multi-move patterns, feints and aggressive pursuit; many attacks deal 2 masks of damage, which raises the cost of every mistake.
+    why_it_works: Team Cherry chose to match the world to a skilled hero rather than weaken her, so fights feel like duels between equals. Because everything hits hard and moves fast, a clean no-hit room or boss produces a strong mastery high; the flip side is that players with lower execution feel walled.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Team Cherry explains Silksong is more lethal because Hornet is inherently faster - PC Gamer
+        url: https://www.pcgamer.com/games/action/team-cherry-explains-silksong-is-more-lethal-because-players-are-too-hornet-is-inherently-faster-and-more-skillful-than-the-knight-the-base-level-enemy-had-to-be-more-complicated-more-intelligent/
+        needs_verification: false
+        note: Headline and quoted lines - base-level enemies had to be more complicated and intelligent because Hornet is more skillful.
+      - type: article
+        title: Hollow Knight Silksong difficulty and damage criticism - Kotaku
+        url: https://kotaku.com/hollow-knight-silksong-difficulty-hard-damage-criticism-2000624031
+        needs_verification: true
+    patterns: [ power-fantasy-escalation ]
+  - kind: sensation
+    mechanic: The Bind heal spends a full Silk spool to restore 3 masks in one burst, instead of Hollow Knight's one-mask-per-Focus.
+    why_it_works: A big lumpy heal creates a sharp tension and release moment; you must survive until the spool is full, then find a single safe window, and success feels like a dramatic comeback rather than incremental topping-up.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: "Hollow Knight: Silksong - Wikipedia (gameplay)"
+        url: https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong
+        needs_verification: false
+        note: Silk heal restores three masks.
+    patterns: [ offense-funds-healing ]
+  - kind: expression
+    mechanic: Crests change attack speed, range and the down-strike angle, set how many blue, yellow and red Tool slots you have, and add a unique mechanic each. Red Tools are active with limited charges; blue/yellow are passive.
+    why_it_works: Swapping a Crest is swapping a fighting style, so a hard boss can be reapproached with a different kit; the developers explicitly point to exploration and loadouts as ways to mitigate difficulty, which gives stuck players agency instead of a difficulty slider.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: "Hollow Knight: Silksong - Wikipedia (gameplay)"
+        url: https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong
+        needs_verification: false
+      - type: article
+        title: Silksong players have ways to mitigate difficulty, says Team Cherry - GamingBolt
+        url: https://gamingbolt.com/?p=628120
+        needs_verification: true
+    patterns: [ slot-budget-loadout ]
+  - kind: discovery
+    mechanic: A vast interconnected world inherited from Hollow Knight's earned-map approach, plus a quest board of Wishes that sends you back through areas, and a hidden third act that recontextualises the world.
+    why_it_works: Quests give explicit reasons to revisit areas with new abilities, layering a to-do list onto pure curiosity; the hidden act rewards players who thought they had finished, a strong word-of-mouth moment.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: "Hollow Knight: Silksong - Wikipedia (gameplay and reception)"
+        url: https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong
+        needs_verification: false
+        note: Wishes are tracked side quests; reception notes side quests were mixed.
+    patterns: [ small-dense-world, the-game-keeps-getting-bigger ]
+  - kind: fantasy
+    mechanic: Hornet speaks, has a personality and a goal (climb to the citadel), unlike the silent Knight; movement abilities like the Clawline grapple and Silk Soar make her feel like a hunter rather than a vessel.
+    why_it_works: Inhabiting a capable, known character makes the speed fantasy coherent - the game feels like being an expert - and gives fans of the first game a payoff for years of anticipation.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Reviews praised Hornet's characterization
+        needs_verification: true
+    patterns: [ power-fantasy-escalation ]
+
+hooks: [ word_of_mouth, low_price, streamer_friendly, free_updates ]
+
+success_signals:
+  - signal: Peaked above 500,000 concurrent Steam players on launch day (about 535-587k reported), roughly 7-8x the first game's peak
+    evidence:
+      type: data
+      title: Silksong breaks 535,000 concurrent players on Steam - GamesRadar
+      url: https://www.gamesradar.com/games/action/hollow-knight-silksong-breaks-535-000-concurrent-players-on-steam-making-it-one-of-the-biggest-launches-of-all-time-and-nearly-8x-bigger-than-the-first-game
+      needs_verification: true
+  - signal: Team Cherry reported over seven million copies sold by December 2025; over five million players in the first days
+    evidence:
+      type: wiki
+      title: "Hollow Knight: Silksong - Wikipedia"
+      url: https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong
+      needs_verification: false
+  - signal: Won The Game Awards Best Action/Adventure Game, Steam Awards Game of the Year and Golden Joystick PC Game of the Year; Metacritic 90-94
+    evidence:
+      type: wiki
+      title: "Hollow Knight: Silksong - Wikipedia"
+      url: https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong
+      needs_verification: false
+
+monetization: Premium at a low price for its size (about US$20) with free expansions announced (Sea of Sorrow); critics singled out the low price point.
+
+criticisms:
+  - Difficulty was the most contested element - long boss run-backs, frequent 2-mask damage and scarce rosaries; modders released damage-halving mods.
+  - Side quests (Wishes) were called uninspired or monotonous by some critics; tedium rather than combat was the complaint.
+  - The resource economy (rosaries, shell shards) felt stingy; early patches had to nerf some early bosses.
+  - Simplified Chinese translation drew negative Steam reviews at launch.
+
+lessons:
+  - If the hero is powerful, raise the opposition rather than nerfing the hero - but budget the cost of failure (damage, run-back length) separately from enemy complexity.
+  - A burst heal that needs a full meter creates bigger tension peaks than incremental healing.
+  - Offer difficulty mitigation through loadouts and exploration rather than a menu slider if you want to keep a single tuned experience - and accept that some players will still bounce.
+  - Run-back distance is a hidden difficulty knob that players resent far more than boss difficulty itself.
+
+status: draft
+contributors: [ atlas-research-agent ]

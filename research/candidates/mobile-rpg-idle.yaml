@@ -1,0 +1,459 @@
+# Candidate patterns from category: mobile-rpg-idle
+# Sources: Deconstructor of Fun, Naavik, PocketGamer.biz, GameRefinery, AppMagic, Sensor Tower,
+# NDC post-mortem (Blue Archive), Korean press (아이뉴스24, 머니투데이, 디지털데일리, ZDNet Korea).
+
+- slug: nostalgia-ip-idle-conversion
+  name: Nostalgia IP to idle conversion
+  kinds: [fantasy, submission]
+  description: Rebuild a long-running game the audience grew up with as an idle game that replays its original route, sounds and bosses, so lapsed fans relive memories without the time cost.
+  how_to_apply:
+    - Keep the original map order, music and iconic bosses as progression milestones
+    - Replace manual grinding with auto-combat and offline progress
+    - Use place and boss names as the progress bar instead of abstract stage numbers
+  pitfalls:
+    - Content is consumed far faster than in the original; plan updates
+    - Works only if the IP has real emotional equity with now-busy adults
+  fits_genres: [idle-rpg, remasters, licensed-games]
+  source_games: [maplestory-idle]
+  why_transferable: Any medium with a nostalgic back catalogue can use familiar landmarks as onboarding and progress markers.
+  implementation_cost: medium
+
+- slug: gacha-as-core-verb
+  name: Gacha roll as the core verb
+  kinds: [sensation, submission]
+  description: Make opening a loot roll (not combat) the main action; each tap yields an item to equip or sell, and selling feeds character level.
+  how_to_apply:
+    - Drop roll tokens from bosses
+    - Show a clear better/worse arrow against equipped gear
+    - Make discards convert into EXP or currency so no roll is wasted
+    - Add an auto-roll filter for long sessions
+  pitfalls:
+    - Manual tapping fatigue ("idle game you cannot leave idle")
+    - Thin gameplay perceived as a slot machine; regulatory risk if paid
+  fits_genres: [idle-rpg, looter, clicker]
+  source_games: [legend-of-mushroom]
+  why_transferable: Variable reward with a trivial decision attached is engaging in any loot-based game.
+  implementation_cost: low
+
+- slug: every-roll-pays-something
+  name: Every roll pays something
+  kinds: [submission]
+  description: Bad random outcomes still convert into progress (EXP, dust, pack points), removing the sting of a dud.
+  how_to_apply:
+    - Attach a guaranteed secondary reward to every random draw
+    - Show the secondary reward as prominently as the item
+  pitfalls:
+    - Conversion rates too low feel insulting (e.g., 300 packs for one card)
+  fits_genres: [gacha, roguelite, card-games, looters]
+  source_games: [legend-of-mushroom, pokemon-tcg-pocket]
+  why_transferable: Loss aversion is universal; consolation progress keeps players rolling.
+  implementation_cost: low
+
+- slug: upgrade-the-gacha-odds
+  name: Upgrade the odds themselves
+  kinds: [challenge]
+  description: A meta-upgrade that raises the rarity odds of future rolls (lamp level, summon level), so investing feels like buying luck.
+  how_to_apply:
+    - Tie a level to the roll machine and show the odds table per level
+    - Fund it with discards plus a timer
+  pitfalls:
+    - Timers at high levels become paywalls
+  fits_genres: [idle-rpg, gacha, looters]
+  source_games: [legend-of-mushroom, maplestory-idle]
+  why_transferable: Improving the generator rather than the output gives a long-term goal that touches every future reward.
+  implementation_cost: low
+
+- slug: staggered-system-unlocks
+  name: Staggered system unlocks across days
+  kinds: [discovery]
+  description: Open a new progression system every day or two in the first weeks, each with cheap early upgrades and a launch event.
+  how_to_apply:
+    - Plan 8-12 power tracks and schedule them across days 1-14
+    - Give each a tutorial, event and starter offer
+    - Unlock one as the previous plateaus
+  pitfalls:
+    - UI overload and pop-up clutter
+    - Too many currencies confuse players
+  fits_genres: [idle-rpg, mobile-rpg, live-service]
+  source_games: [legend-of-mushroom, honkai-star-rail]
+  why_transferable: Resetting the steep part of the power curve repeatedly sustains early excitement in any progression game.
+  implementation_cost: medium
+
+- slug: parallel-growth-tracks
+  name: Parallel growth tracks with a guided fix
+  kinds: [challenge]
+  description: Many small upgrade tracks plus a guide that points to the cheapest upgrade to beat the current wall.
+  how_to_apply:
+    - Show power contribution per track
+    - When a stage fails, highlight the best next upgrade
+  pitfalls:
+    - Becomes a chore checklist if every track is needed
+  fits_genres: [idle-rpg, tycoon, incremental]
+  source_games: [maplestory-idle, legend-of-mushroom]
+  why_transferable: Turns walls into solvable micro-puzzles in any progression system.
+  implementation_cost: low
+
+- slug: tiny-first-purchase-big-spike
+  name: Tiny first purchase, huge visible spike
+  kinds: [sensation]
+  description: A very cheap early offer (around US$1-2) grants top-tier gear so the first payment yields an immediately visible jump in power.
+  how_to_apply:
+    - Trigger at a progress milestone or right after a stage wall
+    - Frame it as a reward for progress
+  pitfalls:
+    - Exploitative if repeated endlessly; erodes trust in later offers
+  fits_genres: [f2p-rpg, hybrid-casual]
+  source_games: [maplestory-idle, survivor-io, legend-of-mushroom]
+  why_transferable: Any F2P game converts better when the first purchase is an obvious bargain with felt impact.
+  implementation_cost: low
+
+- slug: visible-status-cosmetics
+  name: Visible status in shared spaces
+  kinds: [fellowship, expression]
+  description: Show players' gear, cosmetics and rankings in towns, guild halls and inspect panels so private progress becomes public status.
+  how_to_apply:
+    - Add a shared hub or inspect panel
+    - Award limited cosmetics to top rankers
+  pitfalls:
+    - Without catch-up, late joiners churn
+  fits_genres: [idle-rpg, mmo-lite, any-social]
+  source_games: [maplestory-idle, legend-of-mushroom, afk-journey]
+  why_transferable: An audience makes numbers meaningful in any progression game.
+  implementation_cost: medium
+
+- slug: move-or-shoot-tension
+  name: Move-or-shoot tension
+  kinds: [challenge]
+  description: Moving dodges but stops attacks; standing still auto-attacks. One input creates a constant risk-reward choice.
+  how_to_apply:
+    - Auto-target nearest enemy when idle
+    - Design enemies with gaps where it is safe to stop
+  pitfalls:
+    - Stat-heavy meta can make dodging irrelevant
+  fits_genres: [action, roguelite, hybrid-casual]
+  source_games: [archero]
+  why_transferable: A single binary control with built-in trade-off works for any one-thumb action game.
+  implementation_cost: low
+
+- slug: flawless-bonus-offer
+  name: Flawless bonus offer
+  kinds: [challenge]
+  description: Clearing a boss without being hit offers a powerful bonus (devil deal); getting hit gives a consolation spin instead.
+  how_to_apply:
+    - Track no-damage clears per encounter
+    - Offer a strong but costly reward for perfection and a lucky spin otherwise
+  pitfalls:
+    - Too punishing if the gap is huge
+  fits_genres: [roguelite, action]
+  source_games: [archero]
+  why_transferable: Converting skill into build power rewards mastery while softening failure.
+  implementation_cost: low
+
+- slug: revive-at-peak-investment
+  name: Revive at peak investment
+  kinds: [challenge]
+  description: Offer a single revive at death when the player holds a strong build they don't want to lose.
+  how_to_apply:
+    - Show the current build on the death screen
+    - Allow one revive per run (ad or currency)
+  pitfalls:
+    - Repeated paid revives feel pay-to-win
+  fits_genres: [roguelite, arcade]
+  source_games: [archero, survivor-io]
+  why_transferable: Loss aversion peaks at the point of greatest investment in any run-based game.
+  implementation_cost: low
+
+- slug: arena-lock-boss-beat
+  name: Arena-lock boss beats
+  kinds: [challenge]
+  description: In an open horde run, a warning appears, a ring closes and a boss must be killed to continue, structuring the run into acts.
+  how_to_apply:
+    - Schedule bosses on a fixed cadence (e.g., every 5 minutes)
+    - Clear trash before the boss and telegraph its arrival
+  pitfalls:
+    - Repetitive if every boss behaves the same
+  fits_genres: [bullet-heaven, roguelite, survival]
+  source_games: [survivor-io]
+  why_transferable: Peaks and acts make any long timer-based session readable and anticipatory.
+  implementation_cost: low
+
+- slug: idle-core-explorable-shell
+  name: Idle core in an explorable shell
+  kinds: [discovery]
+  description: Keep the idle campaign running in the background but make the main screen an explorable story world with puzzles and secrets.
+  how_to_apply:
+    - Move AFK stage to a pop-up
+    - Fill a hand-made map with chests, puzzles, encounters and narrated story
+  pitfalls:
+    - Expensive content that is finite; pacing gap between seasons
+  fits_genres: [idle-rpg, hero-collector]
+  source_games: [afk-journey]
+  why_transferable: Gives sessions active content while retaining passive progress; differentiates on quality.
+  implementation_cost: high
+
+- slug: shared-roster-level
+  name: Shared roster level
+  kinds: [expression]
+  description: A team-wide level based on your top units lets any new unit join at full level, removing the cost of experimenting.
+  how_to_apply:
+    - Set the shared level from the lowest of the best N units
+    - Allow instant team swapping
+  pitfalls:
+    - Reduces the sense of individual investment
+  fits_genres: [hero-collector, gacha, tactics]
+  source_games: [afk-journey]
+  why_transferable: Any collection game benefits when new units are immediately usable.
+  implementation_cost: medium
+
+- slug: seasonal-soft-reset
+  name: Seasonal soft reset
+  kinds: [challenge]
+  description: Every few months, reset progression to a baseline while keeping collected units, adding a new region and banners.
+  how_to_apply:
+    - Define what persists (collection) and what resets (levels, resources)
+    - Launch each season with new content and fresh rankings
+  pitfalls:
+    - Players feel losses if too much resets
+  fits_genres: [idle-rpg, arpg, competitive]
+  source_games: [afk-journey]
+  why_transferable: Fights power creep and creates clean return points in any long-running game.
+  implementation_cost: medium
+
+- slug: fresh-server-cohorts
+  name: Fresh-server cohorts
+  kinds: [fellowship]
+  description: Place new players on new servers with peers at the same stage for fair local rankings.
+  how_to_apply:
+    - Open servers on a schedule
+    - Rank within server; merge later
+  pitfalls:
+    - Dead servers when populations drop
+  fits_genres: [idle-rpg, mmo, 4x]
+  source_games: [afk-journey]
+  why_transferable: Rankings matter only among comparable players.
+  implementation_cost: medium
+
+- slug: cross-character-reactions
+  name: Cross-character reactions
+  kinds: [expression, discovery]
+  description: Characters apply elements or statuses that combine into reactions when another character follows up, rewarding team synergy over raw rarity.
+  how_to_apply:
+    - Define a small set of elements and pairwise reactions
+    - Make swapping instant so combos happen in seconds
+    - Let elements interact with the world too
+  pitfalls:
+    - Balance complexity; some reactions dominate
+  fits_genres: [action-rpg, tactics, card-games]
+  source_games: [genshin-impact]
+  why_transferable: Combinatorial systems make every new unit expand possibilities.
+  implementation_cost: medium
+
+- slug: always-a-landmark-in-view
+  name: Always a landmark in view
+  kinds: [discovery]
+  description: Place points of interest so a new one is visible from wherever the player stands.
+  how_to_apply:
+    - Use tall landmarks and glinting collectibles
+    - Make anything visible reachable by climbing or gliding
+  pitfalls:
+    - Checklist fatigue if rewards are trivial
+  fits_genres: [open-world, exploration]
+  source_games: [genshin-impact]
+  why_transferable: Curiosity drives movement in any open space.
+  implementation_cost: high
+
+- slug: out-of-turn-ultimate
+  name: Out-of-turn ultimate
+  kinds: [challenge, sensation]
+  description: A charged special can be triggered at any moment, even during enemy turns, adding real-time timing to turn-based combat.
+  how_to_apply:
+    - Charge via actions; show a glowing portrait when ready
+    - Resolve immediately with a cut-in
+  pitfalls:
+    - Can trivialise strategy if too strong
+  fits_genres: [turn-based-rpg, tactics, card-games]
+  source_games: [honkai-star-rail]
+  why_transferable: Any turn-based system gains pace and agency with one interrupt.
+  implementation_cost: low
+
+- slug: shared-action-economy
+  name: Shared action economy
+  kinds: [challenge]
+  description: A team-wide resource pool (skill points) where some actions generate and others spend, forcing trade-offs each turn.
+  how_to_apply:
+    - Cap pool small (e.g., 5)
+    - Make basic actions generate, strong actions spend
+  pitfalls:
+    - Units that ignore the pool break the tension
+  fits_genres: [turn-based-rpg, tactics, deckbuilders]
+  source_games: [honkai-star-rail]
+  why_transferable: Shared scarcity creates decisions without adding complexity.
+  implementation_cost: low
+
+- slug: in-game-messenger-intimacy
+  name: In-game messenger intimacy
+  kinds: [narrative]
+  description: Characters text the player through a fake phone app with short reply choices, unlocking personal episodes.
+  how_to_apply:
+    - Write short chats per character, gated by bond level
+    - Notify like a real phone message
+  pitfalls:
+    - Cost scales with roster size; must be produced for every new character
+  fits_genres: [gacha, dating-sim, narrative]
+  source_games: [blue-archive, honkai-star-rail]
+  why_transferable: The familiar chat format makes characters feel present in daily life cheaply.
+  implementation_cost: medium
+
+- slug: hangout-room-daily
+  name: Hangout room daily
+  kinds: [submission]
+  description: A cozy room where characters wander and you collect income, pat and gift them; daily resource collection disguised as visiting friends.
+  how_to_apply:
+    - Accumulate resources over time in the room
+    - Add small interactions that raise bond
+  pitfalls:
+    - Becomes a chore if mandatory and unvarying
+  fits_genres: [gacha, cozy-sim, idle]
+  source_games: [blue-archive]
+  why_transferable: Framing daily chores as social visits improves feel in any daily-login game.
+  implementation_cost: medium
+
+- slug: readable-affinity-colors
+  name: Readable affinity colors
+  kinds: [challenge]
+  description: Damage and armor types are signalled by color and appearance so casuals choose correctly at a glance while experts optimise.
+  how_to_apply:
+    - Use few types with strong color coding
+    - Show enemy types before battle
+  pitfalls:
+    - Color-blind accessibility
+  fits_genres: [tactics, gacha, rpg]
+  source_games: [blue-archive, honkai-star-rail]
+  why_transferable: Easy-to-learn, hard-to-master depth in any matchup system.
+  implementation_cost: low
+
+- slug: push-your-luck-training
+  name: Push-your-luck training
+  kinds: [challenge]
+  description: Each turn choose a training with a visible failure percentage that rises as energy drops; rest costs a turn.
+  how_to_apply:
+    - Show exact failure % per action
+    - Limit turns so rest has a real cost
+  pitfalls:
+    - Heavy RNG late in a long run feels unfair
+  fits_genres: [training-sim, roguelite, sports]
+  source_games: [umamusume-pretty-derby]
+  why_transferable: Transparent risk turns routine choices into tense decisions.
+  implementation_cost: low
+
+- slug: collection-as-build-deck
+  name: Collection as build deck
+  kinds: [expression]
+  description: Collected cards act as support modifiers that appear during a run and boost gains when bonded, so collecting shapes runs rather than fighting directly.
+  how_to_apply:
+    - Let collected units appear as tiles or helpers in the run
+    - Allow borrowing one from a friend
+  pitfalls:
+    - Meta decks make collection pressure expensive
+  fits_genres: [roguelite, gacha, deckbuilders]
+  source_games: [umamusume-pretty-derby]
+  why_transferable: Connects meta collection to the core loop in any run-based game.
+  implementation_cost: medium
+
+- slug: inherited-legacy-bonuses
+  name: Inherited legacy bonuses
+  kinds: [challenge]
+  description: Finished runs become parents that pass random traits into future runs, so every run contributes to the next.
+  how_to_apply:
+    - Roll inheritable traits at run end
+    - Let players pick two parents (one can be borrowed)
+  pitfalls:
+    - Excessive grind to roll ideal traits
+  fits_genres: [roguelite, breeding, sim]
+  source_games: [umamusume-pretty-derby]
+  why_transferable: Even failed runs feel useful.
+  implementation_cost: medium
+
+- slug: watch-the-verdict-payoff
+  name: Watch the verdict
+  kinds: [sensation]
+  description: After a long build-up of decisions, the outcome plays out as a watched, commentated event with a celebratory finish.
+  how_to_apply:
+    - Simulate the result visibly with commentary
+    - Add a victory celebration scene
+  pitfalls:
+    - Skipping must be possible on repeats
+  fits_genres: [sim, sports, auto-battler]
+  source_games: [umamusume-pretty-derby, afk-journey]
+  why_transferable: Release after tension; turning numbers into a show.
+  implementation_cost: medium
+
+- slug: ritualized-reveal
+  name: Ritualized reveal
+  kinds: [sensation]
+  description: Stretch reward opening into a tactile ceremony (swipe to tear, one-by-one reveal, rarity glow, special animation for top rarity).
+  how_to_apply:
+    - Add a physical gesture to open
+    - Reveal sequentially with escalating effects
+  pitfalls:
+    - Must be skippable on bulk opens
+  fits_genres: [gacha, card-games, loot]
+  source_games: [pokemon-tcg-pocket]
+  why_transferable: Anticipation makes any reward feel bigger.
+  implementation_cost: low
+
+- slug: pick-from-others-luck
+  name: Pick from others' luck
+  kinds: [fellowship]
+  description: See the exact items other players just pulled, then pick one blindly after a shuffle; the opener gets a thank-you reward.
+  how_to_apply:
+    - Show recent pulls from friends and random players
+    - Shuffle face-down and let the player pick one using a stamina currency
+  pitfalls:
+    - FOMO pressure; monetised re-picks feel predatory
+  fits_genres: [gacha, card-games, loot]
+  source_games: [pokemon-tcg-pocket]
+  why_transferable: Adds social pull and hope to solo random rewards.
+  implementation_cost: medium
+
+- slug: radical-rules-shrink
+  name: Radical rules shrink
+  kinds: [challenge]
+  description: Cut an established complex rule set (deck size, resources, win condition) to fit a few-minute mobile match.
+  how_to_apply:
+    - Remove the main source of bad-luck losses
+    - Halve counts (60 to 20 cards, 6 to 3 points)
+  pitfalls:
+    - Loses depth for competitive players
+  fits_genres: [card-games, board-game-adaptations]
+  source_games: [pokemon-tcg-pocket]
+  why_transferable: Mobile sessions demand compression of any established ruleset.
+  implementation_cost: low
+
+- slug: timer-gated-free-pull
+  name: Timer-gated free pull
+  kinds: [submission]
+  description: A free reward roll refills on a fixed timer (e.g., every 12 hours) independent of skill or playtime.
+  how_to_apply:
+    - Make the free pull meaningful but limited
+    - Sell timer skips and a second timer
+  pitfalls:
+    - Becomes a 30-second check-in with no real play
+  fits_genres: [gacha, collection, idle]
+  source_games: [pokemon-tcg-pocket, legend-of-mushroom]
+  why_transferable: Creates daily habit for non-gamers.
+  implementation_cost: low
+
+- slug: odds-must-match-display
+  name: Odds must match the display
+  kinds: [challenge]
+  description: Any random upgrade or gacha must deliver exactly the published odds and ranges; silent fixes destroy trust.
+  how_to_apply:
+    - Automate tests of outcome distributions against published tables
+    - Announce any fix publicly
+  pitfalls:
+    - "MapleStory Idle RPG ended up refunding all payments after an undisclosed odds bug"
+  fits_genres: [gacha, any-random-rewards]
+  source_games: [maplestory-idle]
+  why_transferable: Trust is the base of any randomized monetisation.
+  implementation_cost: low

@@ -1,0 +1,109 @@
+id: peak
+title: PEAK
+ko_title: 피크
+year: 2025
+developer: Aggro Crab and Landfall
+category: coop-social
+genres: [ co-op, climbing, survival, comedy ]
+platforms: [ pc, playstation, xbox, switch ]
+links:
+  wikipedia: https://en.wikipedia.org/wiki/Peak_(video_game)
+summary: Up to four lost scouts climb a mountain together with a stamina bar that shrinks from hunger, injury, cold, poison and weight, pulling and boosting each other up a map that changes every 24 hours.
+unique_hook: Stamina is a single bar that every bad thing permanently shortens, and the only reliable fix is other people - grabbing a hand, giving a boost, sharing food - so the climbing system itself forces cooperation and comic failure.
+audience: Friend groups of 2-4 who want a low-stress, goofy co-op hangout rather than competition or horror; streamers.
+first_minutes: You wake up at a plane crash on a beach, look up at an enormous mountain, and start climbing. Within minutes someone runs out of stamina and slides off a cliff, someone else reaches down to grab their hand, and the group realises they must ration food and wait for each other.
+
+core_loop:
+  - Climb walls and ledges while managing a stamina bar
+  - Forage items and open luggage for food, ropes, pitons and medicine
+  - Status effects (hunger, injury, cold, poison, weight) shrink maximum stamina until treated
+  - Help teammates - pull up, boost, revive unconscious friends before they die
+  - Reach the campfire/altar at the end of each biome to rest and revive
+  - Complete six biomes to the peak; unlock harder difficulty and Accolade cosmetics; map rotates daily
+
+fun_factors:
+  - kind: challenge
+    mechanic: One stamina bar governs climbing and sprinting; afflictions (hunger, injury, weight, poison, cold/heat) eat into the bar's maximum and persist until cured with the right item; empty stamina makes you fall or pass out.
+    why_it_works: Every mistake compounds visibly on one readable bar, so tension rises gradually and each bad decision is felt. The "just reach the next ledge" compulsion against a shrinking bar creates constant small cliffhangers.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Peak (video game) - Wikipedia (gameplay)
+        url: https://en.wikipedia.org/wiki/Peak_(video_game)
+        needs_verification: false
+    patterns: [ interlocking-survival-meters ]
+  - kind: fellowship
+    mechanic: Players can grab a falling friend's hand, boost each other, share consumables and revive unconscious teammates with items or at end-of-level altars; a monster (the Scoutmaster) appears if a player strays about 200 m above the group.
+    why_it_works: The system punishes running ahead and rewards waiting, so altruism is mechanically necessary. Saving a friend at the last second is a peak emotional moment, and dragging a friend's body up the mountain is both heroic and absurd.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Peak (video game) - Wikipedia (revives, Scoutmaster)
+        url: https://en.wikipedia.org/wiki/Peak_(video_game)
+        needs_verification: false
+    patterns: [ rescue-is-a-mechanic ]
+  - kind: fellowship
+    mechanic: Designed explicitly as "friendslop" - a low-key co-op hangout that assumes friends will supply comedy; development was driven by asking whether a situation would be funny.
+    why_it_works: The game provides situations rather than content - the group's banter is the content. Low stakes and quick restarts keep it a social hangout instead of a test of skill.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Climbing sim PEAK was meant to be friendslop game from the start (80.lv)
+        url: https://80.lv/articles/climbing-sim-peak-was-meant-to-be-friendslop-game-from-the-start
+        needs_verification: false
+      - type: interview
+        title: Peak Landcrab friendslop interview with Nick Kaman (Inverse)
+        url: https://www.inverse.com/gaming/peak-steam-landcrab-friendslop-update-interview-nick-kaman-pc
+        needs_verification: false
+    patterns: [ clumsy-body-comedy ]
+  - kind: discovery
+    mechanic: The mountain layout and biome variants rotate every 24 hours at 17:00 UTC for all players; later biomes alternate between pairs (Tropics/Roots, Alpine/Mesa, Caldera/Kiln).
+    why_it_works: A shared daily map is a reason to come back and a talking point across the community ("today's mountain is brutal"), while keeping hand-made quality instead of pure randomness.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Peak (video game) - Wikipedia (daily rotation)
+        url: https://en.wikipedia.org/wiki/Peak_(video_game)
+        needs_verification: false
+    patterns: [ shared-daily-seed, daily-cycle-pacing ]
+  - kind: sensation
+    mechanic: Floppy, physics-based bodies and limbs, proximity voice, and comedic items (e.g. the talking Bing Bong toy, mystery foods with random effects).
+    why_it_works: Clumsy bodies make failure funny instead of frustrating, and mystery consumables invite dares ("you eat it first"), creating shared laughter and gamble moments.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Physics bodies and joke items
+    patterns: [ clumsy-body-comedy, mystery-consumable-gamble ]
+
+hooks: [ low_price, streamer_friendly, word_of_mouth, co_op, free_updates, short_session ]
+
+success_signals:
+  - signal: 1 million copies in a week, 5 million in a month, over 10 million by August 2025
+    evidence:
+      type: wiki
+      title: Peak (video game) - Wikipedia (sales)
+      url: https://en.wikipedia.org/wiki/Peak_(video_game)
+      needs_verification: false
+  - signal: Golden Joystick Best Multiplayer Game and Streamer's Choice, Steam Award Better With Friends 2025, Metacritic 82
+    evidence:
+      type: wiki
+      title: Peak (video game) - Wikipedia (awards)
+      url: https://en.wikipedia.org/wiki/Peak_(video_game)
+      needs_verification: false
+
+monetization: Premium at about US$8 with free biome updates; merch and collaborations (plushies, Fortnite bundle) extend the brand.
+
+criticisms:
+  - Limited content at launch for groups who finish the climb quickly; replay depends on daily maps and updates.
+  - Physics climbing can feel imprecise and punishing when playing solo.
+  - Built as a one-month jam game, so polish and depth are lighter than full-scale games.
+
+lessons:
+  - Make the core traversal system need other players; cooperation should be mechanical, not just encouraged.
+  - One readable resource that every threat drains creates a clear tension curve.
+  - Punish running ahead (a leash or monster) to keep groups together and talking.
+  - Prototype by asking "would it be funny if this happened?" for social games.
+  - A daily shared seed gives a small game a community rhythm.
+
+status: draft
+contributors: [ atlas-research-agent ]

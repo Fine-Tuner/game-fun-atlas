@@ -1,0 +1,47 @@
+id: extract-or-lose-it
+name: Extract or lose it
+ko: 들고 돌아와야 내 것
+kinds:
+- challenge
+tier: signature
+description: Players must physically bring loot back to safety; staying longer earns more but risks losing it all. The single-player form drops your currency where you died and lets you reclaim it once if you get back without dying again.
+why_transferable: Push-your-luck with a physical cash-out works in any loot game and creates group debates.
+how_to_apply:
+- Make loot valuable only when extracted.
+- Add a hard leave time (ship departs at midnight) and a group-wipe penalty.
+- Make the trip back dangerous (heavy items, noise).
+- Drop soft currency, never permanent progress.
+- Make the bank-vs-continue choice happen at least twice per run.
+- Make the trip home the scariest part (weight, noise) and keep losses partial for casual audiences.
+pitfalls:
+- Without real loss on failure, players never feel the tension.
+- Too-large losses cause rage quits.
+keywords:
+- extract or lose it
+- corpse-run recovery
+- greed vs extraction
+- bank at checkpoint or lose
+- corpse run recovery
+- sting not erase
+- lethal company
+- steal an egg
+- dead cells
+- 들고 돌아와야 내 것
+- 죽은 자리에서 되찾기
+related:
+- rising-quota-pressure
+- proximity-voice-as-mechanic
+- clumsy-body-comedy
+- offense-funds-healing
+fits_categories:
+- roguelite
+- coop-social
+- roblox
+- action-platformer
+cost: low
+scores:
+  producer: 5
+  psychology: 5
+  transfer: 4
+  market: 4
+debate_note: Merged corpse-run recovery here because they deliver the same mechanic and feeling.

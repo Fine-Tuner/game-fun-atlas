@@ -1,0 +1,35 @@
+id: clockwork-world-schedule
+name: Clockwork world schedule
+ko: 시계처럼 도는 세계
+kinds:
+- discovery
+tier: signature
+description: 'The world runs on a fixed, repeating timetable of events regardless of the player, so learning when and where things happen becomes the puzzle. For example, in Outer Wilds: the world runs on its own physics clock every loop (Ash Twin sand flows, Brittle Hollow crumbles into a black hole, Giant''s Deep islands get flung by cyclones) whether the player is there or not.'
+why_transferable: Predictability creates mastery and makes repetition feel like investigation rather than grind.
+how_to_apply:
+- Define a short loop (e.g. 20 minutes) with deterministic events at fixed times.
+- Make several events visible from far away so players can notice and plan to be there.
+- Let some locations only be reachable at certain moments.
+- Make key events visible from afar so players can plan to be there.
+pitfalls:
+- Waiting for an event is boring; give a skip or a fast-travel-to-time option.
+- Heavy authoring and testing cost for physics-based events.
+keywords:
+- clockwork world schedule
+- ambivalent world
+- outer wilds
+- 시계처럼 도는 세계
+related:
+- environmental-lore-fragments
+- anomaly-as-hook
+- knowledge-as-progression
+- clumsy-body-comedy
+fits_categories:
+- narrative-puzzle
+cost: high
+scores:
+  producer: 1
+  psychology: 4
+  transfer: 5
+  market: 2
+debate_note: Producer (1) and market (2) priced the Outer Wilds scale; kept as a signature hook because a 5-minute loop with four scheduled NPCs is jam-sized and nothing else covers deterministic world timing.

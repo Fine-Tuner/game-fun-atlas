@@ -1,0 +1,117 @@
+id: terraria
+title: Terraria
+ko_title: 테라리아
+category: survival-sandbox
+year: 2011
+developer: Re-Logic
+genres: [ sandbox, action-adventure, crafting, side-scroller ]
+platforms: [ pc, console, mobile ]
+links:
+  steam: https://store.steampowered.com/app/105600/
+summary: A 2D side-view sandbox that hangs a long, boss-gated action-RPG progression (80+ bosses and events, thousands of items) on dig-and-build crafting, so every new ore leads to a new fight and new loot.
+unique_hook: Sandbox building fused with a dense, deliberately ordered boss ladder - killing the Wall of Flesh literally transforms the world into Hardmode, re-seeding new ores and enemies into the map you already know.
+audience: PC and console players who like both building and loot-driven action; very strong with friend groups and returning players after each big update.
+first_minutes: You start with a copper shortsword, pickaxe and axe next to a friendly Guide NPC who tells you crafting recipes for anything you show him. Within minutes you chop trees, build a wooden box with a door and torch, and the first night brings zombies and flying eyeballs to your door. Digging down reveals copper and iron immediately, and the first life crystal or chest find signals that the world is stuffed with loot.
+
+core_loop:
+  - Dig, explore biomes and caves, and fight enemies to gather ores, drops and chest loot
+  - Craft better weapons, armour and accessories at crafting stations (each station unlocks new recipe sets)
+  - Build housing to attract NPCs who sell items and services
+  - Summon or encounter the next boss/event using crafted items; win to unlock materials and world changes
+  - Defeat the Wall of Flesh to flip the world into Hardmode with new ores, enemies and biomes spread
+  - Push to Moon Lord, then replay with new classes, seeds, difficulties or mods
+
+fun_factors:
+  - kind: challenge
+    mechanic: A sequential boss ladder (Eye of Cthulhu, Eater of Worlds/Brain, Skeletron, Wall of Flesh, mechanical bosses, Plantera, Golem, Moon Lord) where each boss drops materials needed for the gear to beat the next; many bosses are summoned with crafted items, so the player chooses when to fight.
+    why_it_works: Bosses act as clear milestones in an otherwise open sandbox, giving a readable progress bar. Summon items let the player prepare (build an arena, craft potions) and pick the moment, so failure feels like under-preparation, and victory validates the whole build/prep cycle.
+    patterns: [ incremental-difficulty-ladder, material-tier-ladder, player-summoned-boss ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Guide - Game progression (Terraria Wiki)
+        url: https://terraria.wiki.gg/wiki/Game_progression
+        needs_verification: true
+      - type: article
+        title: Terraria's creator reveals his favorite boss (PCGamesN)
+        url: https://www.pcgamesn.com/terraria/favorite-boss-redigit
+        needs_verification: true
+        note: Redigit likes Wall of Flesh because it demands preparation before the fight.
+  - kind: discovery
+    mechanic: Defeating the Wall of Flesh converts the existing world to Hardmode - new ores spawn when altars are smashed, Hallow and Corruption/Crimson stripes spread, new enemies replace old ones.
+    why_it_works: The familiar map becomes unfamiliar overnight, renewing exploration value without new real estate. It reframes the "end" as the midpoint, a big reveal that doubles the perceived size of the game.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Hardmode (Terraria Wiki)
+        needs_verification: true
+    patterns: [ the-game-keeps-getting-bigger ]
+  - kind: discovery
+    mechanic: Thousands of items with random drop chances, rare accessories from chests and enemies, and deep accessory combination chains crafted at the Tinkerer's Workshop.
+    why_it_works: Variable-ratio rewards from killing and chest-opening keep each excursion exciting; combining accessories gives "aha" moments of hidden synergy and a long collection tail.
+    patterns: [ hidden-combo-discovery, collection-checklist ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Item breadth and Tinkerer's Workshop combinations
+  - kind: expression
+    mechanic: Four combat classes (melee, ranged, magic, summoner) defined purely by gear choices, plus free 2D building with walls, furniture, paint and housing rules for NPCs.
+    why_it_works: Class identity emerges from loot choices rather than menus, so each playthrough feels different; building has functional purpose (NPC housing, boss arenas) that ties expression to progression.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Class system defined by equipment
+    patterns: [ slot-budget-loadout, needs-as-buffs ]
+  - kind: fellowship
+    mechanic: Drop-in co-op on shared worlds with characters portable between worlds.
+    why_it_works: Friends can split roles (builder, fighter, explorer) and boss fights become shared spectacles; character portability means progress follows you.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Multiplayer and character/world separation
+    patterns: []
+  - kind: fellowship
+    mechanic: Years of large free content updates (1.2, 1.3, 1.4 Journey's End) and official modding support (tModLoader on Steam).
+    why_it_works: Each update is an event that brings old friend groups back for a fresh run; generosity builds strong goodwill and word of mouth.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Terraria Turns 10 - Re-Logic reflects (Variety, via Yahoo)
+        url: https://www.yahoo.com/entertainment/terraria-turns-10-indie-developer-160045069.html
+        needs_verification: false
+        note: Re-Logic avoided DLC and microtransactions and kept adding free content; credits community and modding.
+    patterns: [ rotating-setting-same-rules ]
+
+hooks: [ free_updates, word_of_mouth, co_op, low_price ]
+
+success_signals:
+  - signal: Over 35 million copies sold as of 2021 (reported in 10th anniversary coverage)
+    evidence:
+      type: article
+      title: Terraria Turns 10 (Variety, via Yahoo)
+      url: https://www.yahoo.com/entertainment/terraria-turns-10-indie-developer-160045069.html
+      needs_verification: false
+  - signal: Over a million Steam reviews at Overwhelmingly Positive
+    evidence:
+      type: store_page
+      title: Terraria Steam page
+      url: https://store.steampowered.com/app/105600/
+      needs_verification: true
+
+monetization: Premium, low price (about 10 USD on PC), no DLC or microtransactions; all major content added free.
+
+criticisms:
+  - Progression is opaque without the wiki; the Guide NPC helps with recipes but not with what to do next.
+  - Pre-Hardmode early game can feel slow and grindy before the loot cadence picks up.
+  - Hardmode's spreading Corruption/Hallow can damage carefully built areas, frustrating builders.
+  - 2D pixel presentation and dense UI put off some newcomers in screenshots.
+
+lessons:
+  - Put a clear milestone ladder (bosses) inside an open sandbox to give direction without removing freedom.
+  - Let players choose when to trigger the big challenge and prepare for it; preparation is half the fun.
+  - Transform the existing world at the midpoint instead of always adding new maps.
+  - Define classes through what players find and equip, not through a menu choice.
+  - Free updates as return events build long-tail sales and goodwill.
+
+status: draft
+contributors: [ atlas-research-agent ]

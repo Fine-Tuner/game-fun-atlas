@@ -1,0 +1,493 @@
+- slug: uniform-editable-world
+  name: Uniform editable world
+  kinds: [expression, discovery]
+  description: Build the whole world, terrain included, from one consistent unit the player can remove and place, so every part of the map is both resource and building material.
+  how_to_apply:
+    - Choose one atomic unit (block, tile, voxel) and make terrain, structures and resources all out of it.
+    - Give exactly two core verbs (remove, place) that work on every unit.
+    - Let removed units go into inventory unchanged, so harvesting and building are symmetric.
+  pitfalls:
+    - Performance and save size grow fast with editable worlds.
+    - Without goals or threats, freedom can feel empty to goal-driven players.
+  fits_genres: [sandbox, survival, puzzle, platformer, strategy]
+  source_games: [minecraft, terraria]
+  why_transferable: A single universal interaction rule creates huge emergent range with minimal teaching, which works in any genre that benefits from player-made spaces.
+  implementation_cost: medium
+
+- slug: night-as-deadline
+  name: Night as a recurring deadline
+  kinds: [challenge, submission]
+  description: A visible, predictable cycle (night, storm, season) brings danger on a schedule, giving an open sandbox urgency and rhythm without imposing goals.
+  how_to_apply:
+    - Show the timer diegetically (sun position, sky tint, dusk sound).
+    - Make the threat preventable by player preparation (light, walls, stockpiles).
+    - Keep safe periods long enough for free play between threats.
+  pitfalls:
+    - If the threat is too strong it punishes exploration; too weak and it becomes ignorable.
+  fits_genres: [survival, base-building, tower-defense, farming-sim]
+  source_games: [minecraft, dont-starve-together, terraria]
+  why_transferable: Predictable recurring pressure creates planning and tension/release in any open structure.
+  implementation_cost: low
+
+- slug: threat-targets-what-you-made
+  name: Threat targets what you made
+  kinds: [challenge]
+  description: Enemies or events damage the player's own creations (builds, bases, colonies), so loss aversion around self-made things motivates defence and more building.
+  how_to_apply:
+    - Give at least one enemy type that destroys player structures (e.g. an exploding creeper).
+    - Make repairs possible so loss stings but is recoverable.
+    - Offer protective tools (walls, lights, turrets) that are themselves building.
+  pitfalls:
+    - Destroying hours of work can drive builders away; offer peaceful or protected settings.
+  fits_genres: [survival, base-building, colony-sim, tower-defense]
+  source_games: [minecraft, factorio, rimworld]
+  why_transferable: People value what they made (IKEA effect); threatening it is a cheap, powerful source of stakes.
+  implementation_cost: low
+
+- slug: material-tier-ladder
+  name: Material tier ladder
+  kinds: [challenge, discovery]
+  description: Each material tier (wood, stone, iron, diamond) unlocks tools that reach the next tier, forming a clear, self-explaining progression spine.
+  how_to_apply:
+    - Make each tier's tools required to gather the next tier's material.
+    - Place higher tiers in more dangerous or deeper locations.
+    - Give each upgrade an immediately felt benefit (speed, access).
+  pitfalls:
+    - Too many tiers become a grind; keep each step short early.
+  fits_genres: [survival, rpg, crafting, mining]
+  source_games: [minecraft, terraria, valheim, subnautica]
+  why_transferable: A gate-and-key ladder gives direction in open worlds without quests.
+  implementation_cost: low
+
+- slug: boss-gated-material-tiers
+  name: Boss-gated material tiers
+  kinds: [challenge]
+  description: Bosses drop the key material or tool needed for the next zone, turning an open sandbox into a readable sequence of milestones.
+  how_to_apply:
+    - Tie each boss drop to unlocking the next biome's resources (e.g. a pickaxe that mines the next ore).
+    - Hint at the next boss's location or summon item in the world.
+    - Leave optional bosses for experts.
+  pitfalls:
+    - Hard bosses can become walls that stall casual players.
+  fits_genres: [survival, metroidvania, action-rpg, sandbox]
+  source_games: [terraria, valheim]
+  why_transferable: Milestones give structure and shared talking points in any non-linear game.
+  implementation_cost: medium
+
+- slug: player-summoned-boss
+  name: Player-summoned boss
+  kinds: [challenge, fellowship]
+  description: Big fights start only when the player uses a crafted or found summon item at a place of their choosing, so preparation is part of the challenge.
+  how_to_apply:
+    - Require gathering an offering or crafting a summon item.
+    - Let players build arenas, buffs and traps before triggering.
+    - Mark victory with a trophy or world change.
+  pitfalls:
+    - Players may over-prepare and trivialise fights; scale challenge or limit cheese.
+  fits_genres: [survival, action-rpg, co-op, sandbox]
+  source_games: [terraria, valheim]
+  why_transferable: Control over when to commit lowers frustration and makes groups coordinate around an event.
+  implementation_cost: low
+
+- slug: world-state-flip-midgame
+  name: World-state flip at midgame
+  kinds: [discovery]
+  description: Beating a key milestone transforms the existing world - new ores, enemies and biomes appear in the map the player already knows.
+  how_to_apply:
+    - Pick a dramatic milestone (big boss) as the trigger.
+    - Re-seed familiar areas with new content instead of building a new map.
+    - Announce the change clearly with a message and visuals.
+  pitfalls:
+    - Spreading corruption can damage player builds unexpectedly.
+  fits_genres: [sandbox, metroidvania, survival, rpg]
+  source_games: [terraria]
+  why_transferable: Reuses existing content while renewing curiosity, cheap for small teams.
+  implementation_cost: medium
+
+- slug: buff-not-debuff-survival-needs
+  name: Needs as buffs, not debuffs
+  kinds: [challenge, submission]
+  description: Survival needs (food, rest, warmth) grant bonuses when satisfied instead of damaging the player when neglected.
+  how_to_apply:
+    - Make eating raise max health/stamina for a timed duration rather than preventing starvation.
+    - Reward a comfortable home with a rest buff whose length scales with comfort.
+    - Keep punishments for genuine danger, not for forgetting chores.
+  pitfalls:
+    - Too generous and the systems become irrelevant; timers still need to matter for challenge.
+  fits_genres: [survival, rpg, co-op, adventure]
+  source_games: [valheim]
+  why_transferable: Positive reinforcement turns upkeep into preparation and lowers churn in any game with maintenance systems.
+  implementation_cost: low
+
+- slug: comfort-scaled-rest-buff
+  name: Comfort-scaled rest buff
+  kinds: [expression]
+  description: Decorating and furnishing a base increases a numeric comfort value that extends a gameplay buff, giving decor a mechanical purpose.
+  how_to_apply:
+    - Assign comfort values to furniture categories (only the best of each counts).
+    - Show the comfort number and resulting buff duration clearly.
+    - Require shelter conditions (roof, fire) to qualify.
+  pitfalls:
+    - Players may build ugly comfort-maximising layouts if the optimum is narrow.
+  fits_genres: [survival, cozy-sim, base-building]
+  source_games: [valheim]
+  why_transferable: Ties expression to progression so builders and fighters both care about the home.
+  implementation_cost: low
+
+- slug: logistics-restriction-creates-journeys
+  name: Logistics restriction creates journeys
+  kinds: [narrative, challenge]
+  description: Block one convenience (e.g. no teleporting metal ore) so that moving key resources requires planned, risky journeys that become stories.
+  how_to_apply:
+    - Allow fast travel generally but forbid the most valuable cargo.
+    - Provide vehicles (boats, carts) with capacity and risk.
+    - Put dangers on the routes to create memorable incidents.
+  pitfalls:
+    - Becomes tedious if journeys are long and uneventful; keep routes interesting.
+  fits_genres: [survival, co-op, trading, adventure]
+  source_games: [valheim]
+  why_transferable: A single constraint on travel turns logistics into adventure in any open-world game.
+  implementation_cost: low
+
+- slug: collectibles-as-workforce
+  name: Collectibles as workforce
+  kinds: [fantasy, submission]
+  description: Collected creatures or characters have work skills and staff your base, so every catch has practical value beyond the checklist.
+  how_to_apply:
+    - Give each collectible 1-3 job aptitudes with levels.
+    - Let them operate stations autonomously when assigned.
+    - Add needs (food, rest, mood) to create light management.
+  pitfalls:
+    - Worker AI pathing bugs break the fantasy quickly.
+    - Ethical/dark framing can alienate some players.
+  fits_genres: [creature-collector, survival, idle, colony-sim, farming-sim]
+  source_games: [palworld]
+  why_transferable: Doubling the value of collection items deepens any collection loop and adds an idle layer.
+  implementation_cost: medium
+
+- slug: designed-for-conversation
+  name: Designed for conversation
+  kinds: [fellowship]
+  description: Evaluate features by whether they are fun to watch and talk about, deliberately keeping quirky or provocative details that invite memes and discussion.
+  how_to_apply:
+    - Ask of each feature whether a viewer would comment on it in a clip.
+    - Keep one or two surprising, screenshot-ready juxtapositions.
+    - Prioritise co-op and streamability.
+  pitfalls:
+    - Shock alone does not retain players; provocation can bring legal and PR risk.
+  fits_genres: [any]
+  source_games: [palworld, schedule-i]
+  why_transferable: Virality depends on talkability, which can be designed in any genre.
+  implementation_cost: low
+
+- slug: genre-mashup-of-proven-loops
+  name: Genre mash-up of proven loops
+  kinds: [challenge]
+  description: Combine two or three familiar, proven loops, simplified to their best parts, so players arrive pre-trained and the novelty is the combination.
+  how_to_apply:
+    - Pick loops your audience already knows (collecting, survival, automation).
+    - Strip each to its most rewarding verbs.
+    - Find one hook that connects them (e.g. creatures work the factory).
+  pitfalls:
+    - Each loop may stay shallow compared with genre leaders.
+  fits_genres: [any]
+  source_games: [palworld, satisfactory, schedule-i]
+  why_transferable: Lowers onboarding cost while producing an elevator pitch.
+  implementation_cost: medium
+
+- slug: interlocking-survival-meters
+  name: Interlocking survival meters
+  kinds: [challenge]
+  description: Several needs drain at different rates and affect each other, so most actions are trade-offs (food that hurts sanity, warmth that costs fuel).
+  how_to_apply:
+    - Use 3 meters max and keep them always visible.
+    - Give many items mixed effects (plus one meter, minus another).
+    - Provide a crafting route (cooking) that restores several at once as mastery reward.
+  pitfalls:
+    - Too many meters becomes busywork; keep drain slow enough for exploration.
+  fits_genres: [survival, roguelike, management]
+  source_games: [dont-starve-together]
+  why_transferable: Interaction between resources multiplies decisions without adding systems.
+  implementation_cost: low
+
+- slug: sanity-as-resource
+  name: Sanity as a resource with its own monsters
+  kinds: [challenge, sensation]
+  description: A mental-state meter that, when low, visibly distorts the world and spawns creatures that can hurt you.
+  how_to_apply:
+    - Drain sanity via darkness, monsters, bad food; restore via rest, flowers, cooking.
+    - Escalate visual/audio distortion at thresholds before real danger appears.
+    - Make some rewards only reachable at low sanity for risk/reward.
+  pitfalls:
+    - Visual effects can annoy or cause discomfort; add accessibility options.
+  fits_genres: [survival, horror, roguelike]
+  source_games: [dont-starve-together]
+  why_transferable: Turns an abstract stat into felt atmosphere and a new risk axis.
+  implementation_cost: medium
+
+- slug: knowledge-as-progression
+  name: Knowledge as progression
+  kinds: [discovery, challenge]
+  description: Remove tutorials and permanent stat carry-over so that what the player learns about rules is the main thing they keep between attempts.
+  how_to_apply:
+    - Make every death clearly attributable to a learnable rule.
+    - Keep systems consistent and discoverable through experimentation.
+    - Let community knowledge (wikis, friends) fill gaps.
+  pitfalls:
+    - Steep start drives many players away; consider an optional gentle mode.
+  fits_genres: [roguelike, survival, puzzle, immersive-sim]
+  source_games: [dont-starve-together, minecraft]
+  why_transferable: Intrinsic mastery motivation works without content treadmills.
+  implementation_cost: low
+
+- slug: asymmetric-role-characters
+  name: Asymmetric role characters with drawbacks
+  kinds: [fellowship, expression]
+  description: Each character has a strong perk and a real drawback, creating natural roles and interdependence in co-op.
+  how_to_apply:
+    - Give each character one rule-bending perk tied to a survival system.
+    - Pair it with a drawback that a teammate can cover.
+    - Avoid pure stat differences; change how they play.
+  pitfalls:
+    - Balance issues can make one character mandatory.
+  fits_genres: [co-op, survival, roguelike, party-games]
+  source_games: [dont-starve-together]
+  why_transferable: Role interdependence is the core of good co-op in any genre.
+  implementation_cost: medium
+
+- slug: no-combat-keeps-fear
+  name: No combat keeps fear alive
+  kinds: [challenge, sensation]
+  description: Deny the player lethal weapons against major threats so fear and wonder never get neutralised by a power fantasy.
+  how_to_apply:
+    - Provide only avoidance tools (stasis, distraction, speed) against big creatures.
+    - Design routes and safe zones that make avoidance a skill.
+    - Signal threats with sound and silhouettes well before contact.
+  pitfalls:
+    - Some players feel helpless and quit; give enough escape tools.
+  fits_genres: [survival, horror, exploration, adventure]
+  source_games: [subnautica]
+  why_transferable: Removing the obvious answer (kill it) forces creative problem-solving and preserves tension.
+  implementation_cost: low
+
+- slug: depth-as-progression
+  name: Depth as the progression axis
+  kinds: [sensation, discovery]
+  description: Make one spatial direction (down, dark, far) the main progression path, where each upgrade unlocks scarier, more rewarding space.
+  how_to_apply:
+    - Gate access by a single stat (oxygen, depth rating, light radius).
+    - Make the environment visibly harsher along the axis.
+    - Place the best resources and story at the extremes.
+  pitfalls:
+    - If the axis is too narrow, the world feels linear.
+  fits_genres: [survival, exploration, roguelike, mining]
+  source_games: [subnautica, minecraft]
+  why_transferable: Progress becomes physically felt and easy to read in any exploration game.
+  implementation_cost: low
+
+- slug: scan-fragments-to-unlock
+  name: Scan fragments to unlock
+  kinds: [discovery]
+  description: Blueprints are unlocked by finding and scanning scattered fragments, tying tech progress to exploration rather than grinding.
+  how_to_apply:
+    - Scatter 2-4 fragments per blueprint in wrecks and points of interest.
+    - Show partial progress (2/3 scanned).
+    - Place high-tier fragments in dangerous areas.
+  pitfalls:
+    - Missing one fragment can stall progress; provide multiple locations.
+  fits_genres: [survival, exploration, metroidvania]
+  source_games: [subnautica]
+  why_transferable: Makes exploring itself the reward in any open world.
+  implementation_cost: low
+
+- slug: radio-signal-soft-quests
+  name: Radio-signal soft quests
+  kinds: [narrative, discovery]
+  description: Diegetic signals (radio calls, distress beacons) reveal coordinates on a timer, structuring a sandbox without a quest log.
+  how_to_apply:
+    - Release signals at intervals or after milestones.
+    - Mark the location as a beacon the player can follow or ignore.
+    - Reward with story logs and blueprints.
+  pitfalls:
+    - Too many signals feel like a checklist; too few leave players lost.
+  fits_genres: [survival, exploration, open-world]
+  source_games: [subnautica]
+  why_transferable: Keeps self-direction while preventing aimlessness.
+  implementation_cost: low
+
+- slug: self-revealing-bottlenecks
+  name: Self-revealing bottlenecks
+  kinds: [challenge]
+  description: Systems with hard throughput limits visibly back up, so fixing one bottleneck reveals the next and the player always knows the next problem.
+  how_to_apply:
+    - Make flows visible (items on belts, queues, idle machines).
+    - Give hard caps per connection so scale forces redesign.
+    - Provide stats panels for diagnosis.
+  pitfalls:
+    - Opaque numbers turn puzzles into spreadsheet work.
+  fits_genres: [automation, management, tycoon, idle]
+  source_games: [factorio, satisfactory]
+  why_transferable: A perpetual and self-generating goal stream is valuable in any management game.
+  implementation_cost: medium
+
+- slug: manual-first-then-automate
+  name: Do it by hand, then automate it
+  kinds: [submission, challenge]
+  description: Players perform a task manually first, then build or hire something to do it forever, making automation an earned relief.
+  how_to_apply:
+    - Make the manual version tactile but slow.
+    - Unlock automation once the player has done the task several times.
+    - Show the automated output piling up to celebrate.
+  pitfalls:
+    - Manual stage too long becomes tedious; automation too early removes meaning.
+  fits_genres: [automation, idle, business-sim, farming-sim]
+  source_games: [factorio, schedule-i, palworld]
+  why_transferable: The contrast between labour and delegation is a satisfying progression arc in any production game.
+  implementation_cost: low
+
+- slug: density-of-fun-qol
+  name: Density-of-fun QoL
+  kinds: [submission]
+  description: Systematically remove searching and repetitive actions (blueprints, copy-paste, robots, smart filters) so time is spent on design decisions.
+  how_to_apply:
+    - Log where players spend time on non-decisions.
+    - Add tools that automate repetition after the player shows mastery.
+    - Keep the decision, remove the tedium.
+  pitfalls:
+    - Removing too much can strip away satisfying physical play.
+  fits_genres: [automation, strategy, management, crafting]
+  source_games: [factorio]
+  why_transferable: Increases flow in any complex game.
+  implementation_cost: medium
+
+- slug: growth-generates-threat
+  name: Growth generates threat
+  kinds: [challenge]
+  description: The player's expansion produces the pressure (pollution, wealth, noise) that attracts enemies, creating expand-versus-defend trade-offs.
+  how_to_apply:
+    - Tie enemy spawn rates or event strength to a player growth metric.
+    - Offer mitigation (clean tech, defences) as research choices.
+  pitfalls:
+    - Players who only want to build may switch it off; provide peaceful mode.
+  fits_genres: [automation, colony-sim, strategy, survival]
+  source_games: [factorio, rimworld]
+  why_transferable: Self-scaling difficulty that the player controls feels fair in any growth game.
+  implementation_cost: low
+
+- slug: ai-storyteller-director
+  name: AI storyteller director
+  kinds: [narrative]
+  description: An event director chooses and paces incidents to form dramatic arcs (rising tension, crisis, recovery), with selectable personalities.
+  how_to_apply:
+    - Track time since last event and player strength.
+    - Schedule escalating waves with recovery breaks.
+    - Offer 2-3 director personalities (steady, relaxed, chaotic).
+  pitfalls:
+    - Random disasters can feel unfair; telegraph and allow recovery.
+  fits_genres: [colony-sim, survival, roguelike, management]
+  source_games: [rimworld]
+  why_transferable: Pacing for drama rather than difficulty improves any systemic game.
+  implementation_cost: medium
+
+- slug: mood-ledger-thoughts
+  name: Mood ledger of thoughts
+  kinds: [narrative]
+  description: Characters' moods are visible as a list of small, named thoughts with values, making inner states legible and personal.
+  how_to_apply:
+    - Log events as short thoughts with plus/minus values and durations.
+    - Trigger behaviour changes at mood thresholds.
+    - Let traits modify which thoughts appear.
+  pitfalls:
+    - Long lists become micromanagement; surface only key ones.
+  fits_genres: [colony-sim, life-sim, management, cozy-sim]
+  source_games: [rimworld]
+  why_transferable: Legible inner life makes simulated characters feel like people in any sim.
+  implementation_cost: medium
+
+- slug: failure-as-story
+  name: Failure as story
+  kinds: [narrative]
+  description: Design systems so that collapses cascade into memorable, retellable stories, making losing entertaining rather than purely punishing.
+  how_to_apply:
+    - Let incidents interact and chain.
+    - Record events in a log or tale system.
+    - Make endings dramatic, not abrupt.
+  pitfalls:
+    - Players who value efficiency may still feel cheated.
+  fits_genres: [colony-sim, roguelike, survival, strategy]
+  source_games: [rimworld, dont-starve-together]
+  why_transferable: Reframing failure sustains engagement and drives sharing.
+  implementation_cost: medium
+
+- slug: first-person-scale-awe
+  name: First-person scale awe
+  kinds: [sensation]
+  description: Let players inhabit the systems they build from ground level, turning abstract scale into awe-inspiring architecture.
+  how_to_apply:
+    - Use first-person or close camera inside player-built structures.
+    - Give traversal tools to view builds from above and inside.
+    - Support vertical building.
+  pitfalls:
+    - Planning large systems is harder without a top-down view; add a map or planner.
+  fits_genres: [automation, building, sandbox]
+  source_games: [satisfactory, schedule-i]
+  why_transferable: A perspective change can refresh any known genre.
+  implementation_cost: high
+
+- slug: free-refund-rebuild
+  name: Free refund on rebuild
+  kinds: [expression, submission]
+  description: Dismantling returns full resources, encouraging experimentation and redesign without fear.
+  how_to_apply:
+    - Refund 100% on deconstruction.
+    - Make dismantle fast and mass-selectable.
+  pitfalls:
+    - Removes some cost-of-mistake tension.
+  fits_genres: [building, automation, city-builder]
+  source_games: [satisfactory]
+  why_transferable: Lowering the cost of mistakes invites creativity in any builder.
+  implementation_cost: low
+
+- slug: effect-stacking-recipe-space
+  name: Effect-stacking recipe space
+  kinds: [discovery]
+  description: Adding ingredients layers or transforms effects in non-obvious ways, and each effect raises value, creating an experimental recipe space.
+  how_to_apply:
+    - Define 10-30 effects and ingredient rules that add or replace them.
+    - Show resulting value immediately.
+    - Let players save discovered recipes.
+  pitfalls:
+    - Guides and wikis can solve it quickly; add per-save or per-customer variation.
+  fits_genres: [crafting, business-sim, alchemy, cooking]
+  source_games: [schedule-i]
+  why_transferable: Discovery through combination works in any crafting system.
+  implementation_cost: low
+
+- slug: taboo-fantasy-soft-presentation
+  name: Taboo fantasy, soft presentation
+  kinds: [fantasy]
+  description: Pair a transgressive premise with cartoony, light-hearted visuals so it is intriguing yet approachable.
+  how_to_apply:
+    - Choose a widely recognised taboo fantasy.
+    - Use goofy art and humour to defuse grimness.
+  pitfalls:
+    - Platform, rating and PR risks.
+  fits_genres: [sim, business-sim, action]
+  source_games: [schedule-i, palworld]
+  why_transferable: Contrast creates curiosity and talkability.
+  implementation_cost: low
+
+- slug: tactile-crafting-minigames
+  name: Tactile crafting minigames
+  kinds: [sensation]
+  description: Replace crafting menus with short physical actions (pour, snip, drag, pack) that make production feel satisfying.
+  how_to_apply:
+    - Give each production step a 2-5 second hands-on action.
+    - Add sound and visual feedback per action.
+    - Allow automation later to avoid tedium.
+  pitfalls:
+    - Becomes chore-like if repeated too often without automation.
+  fits_genres: [sim, cozy-sim, crafting, business-sim]
+  source_games: [schedule-i]
+  why_transferable: Physicality makes routine tasks enjoyable in any production game.
+  implementation_cost: medium

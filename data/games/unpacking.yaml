@@ -1,0 +1,127 @@
+id: unpacking
+title: Unpacking
+ko_title: 언패킹
+category: cozy-sim
+year: 2021
+developer: Witch Beam
+genres: [ puzzle, narrative, cozy, decoration ]
+platforms: [ pc, switch, playstation, xbox, mobile ]
+links:
+  steam: https://store.steampowered.com/app/1135690/
+summary: A zen puzzle about taking a woman's belongings out of boxes across eight moves; you never see her, and the items, where they fit, and what is missing tell her life story.
+unique_hook: The whole narrative is inferred from about 1,000 household objects and where they will or will not fit, with no text or dialogue. The team calls this "empathy through detective work".
+audience: Cozy and puzzle players, non-gamers and lapsed players, people who enjoy tidying and organising; strong with women 20-40 who recognise the life stages.
+first_minutes: A childhood bedroom in 1997 with a few boxes; you pick up an item with a single, crisp foley sound and place it anywhere. In minutes you have unpacked a plush toy, a diary and school books and inferred a child's personality. Finishing the room snaps a polaroid into an album, so the format is clear before any story is told.
+
+core_loop:
+  - Open a box and pull out one item at a time
+  - Place each item on any valid surface or shelf; rotate, stack or move freely
+  - Read who this person is from the items (hobbies, job, relationships, culture)
+  - When all boxes are empty, fix any items flagged as out of place
+  - Finish the room, take a polaroid, and move on to the next room and the next life stage (8 moves, 1997-2018)
+
+fun_factors:
+  - kind: narrative
+    mechanic: About 1,000 items across 8 moves carry the story; the rule "no item, no trait" means every character trait has a physical object, and items that persist or vanish between moves show change.
+    why_it_works: Players build the story themselves from clues, which creates a strong sense of authorship and emotional payoff. Unpacking the same diploma move after move and seeing where it ends up makes life changes felt rather than told.
+    confidence: high
+    evidence:
+      - type: talk
+        title: "Game Developer (GDC 2022 recap): How the developers of Unpacking told a story with 1,000 items"
+        url: https://www.gamedeveloper.com/marketing/unpacking-a-narrative-through-1-000-household-items
+        needs_verification: false
+    patterns: [ environmental-lore-fragments ]
+  - kind: discovery
+    mechanic: In the boyfriend's apartment, his belongings occupy the space and some of hers have no place; the diploma ends up hung over the toilet, then under the bed, and some items cannot be placed anywhere sensible.
+    why_it_works: The puzzle rule (a valid place must exist) is used to make the player feel the character's discomfort. Friction becomes the storytelling, so the realisation that the relationship is wrong arrives as a personal discovery.
+    confidence: high
+    evidence:
+      - type: talk
+        title: "Game Developer: Unpacking narrative talk (the diploma example)"
+        url: https://www.gamedeveloper.com/marketing/unpacking-a-narrative-through-1-000-household-items
+        needs_verification: false
+    patterns: [ mechanics-as-metaphor ]
+  - kind: sensation
+    mechanic: About 14,000 foley files with realistic sounds recorded from the actual items; surface-dependent sounds (the softer material decides), short pick-up sounds to match one-frame animation, and mouse-speed-based shake.
+    why_it_works: Hyper-real sound against soft pixel art makes every placement tactile and satisfying, rewarding the most repeated action thousands of times. Hero sounds (a quacking duck) give small surprises.
+    patterns: [ juicy-core-verb ]
+    confidence: high
+    evidence:
+      - type: article
+        title: "Game Developer: Auditory tales from the making of zen puzzler Unpacking"
+        url: https://www.gamedeveloper.com/marketing/auditory-tales-from-the-making-of-zen-puzzler-unpacking
+        needs_verification: false
+      - type: article
+        title: "Kotaku: Unpacking features 14,000 audio files"
+        url: https://kotaku.com/hit-puzzle-game-unpacking-features-14-000-audio-fil-1848000220
+        needs_verification: true
+  - kind: submission
+    mechanic: No score, no timer, no fail state; the only constraint is that misplaced items are highlighted at the end until moved.
+    why_it_works: Removing evaluation turns organising into a calm, meditative activity. The single soft check gives closure without anxiety, much like the pleasure of tidying a real room.
+    patterns: [ collection-checklist ]
+    confidence: high
+    evidence:
+      - type: article
+        title: "Game Developer: Unpacking the design pillars of a chill puzzle game"
+        url: https://www.gamedeveloper.com/design/unpacking-the-design-pillars-of-a-chill-puzzle-game
+        needs_verification: false
+        note: Pillars are contemplation, discovery and expression; no scores, fail states or negative consequences.
+  - kind: expression
+    mechanic: Free placement within valid surfaces; players choose where the books, plants and photos go, while the story stays linear.
+    why_it_works: Players express their own sense of order inside someone else's life, which makes the home feel co-owned. The team deliberately avoided branching so players never fear making the "wrong" choice.
+    confidence: high
+    evidence:
+      - type: talk
+        title: "Game Developer: Unpacking avoided branching to prevent FOMO"
+        url: https://www.gamedeveloper.com/marketing/unpacking-a-narrative-through-1-000-household-items
+        needs_verification: false
+    patterns: [ environmental-lore-fragments ]
+  - kind: discovery
+    mechanic: Hidden achievements for small actions (for example flushing toilets) and items that rhyme across levels.
+    why_it_works: Rewarding curiosity about ordinary things encourages players to poke at everything; 14% of players flushed every toilet.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Game Developer: Unpacking design pillars (14% flushed every toilet)"
+        url: https://www.gamedeveloper.com/design/unpacking-the-design-pillars-of-a-chill-puzzle-game
+        needs_verification: false
+    patterns: [ achievement-gated-unlocks ]
+
+hooks: [ word_of_mouth, short_session, streamer_friendly ]
+
+success_signals:
+  - signal: Over 100,000 copies sold in its first 10 days
+    evidence:
+      type: article
+      title: "Game Developer: Unpacking topped 100K sales in 10 days"
+      url: https://gamedeveloper.com/business/-i-unpacking-i-topped-100k-sales-in-10-days
+      needs_verification: true
+  - signal: Reported 1 million copies sold around its first anniversary
+    evidence:
+      type: article
+      title: GamesHub report on 1 million sales
+      needs_verification: true
+  - signal: Won BAFTA Games Awards 2022 for Narrative and Game Beyond Entertainment
+    evidence:
+      type: wiki
+      title: Wikipedia - Unpacking (video game)
+      url: https://en.wikipedia.org/wiki/Unpacking_(video_game)
+      needs_verification: true
+
+monetization: Premium one-time purchase (about $20); no DLC.
+
+criticisms:
+  - Short, about 3-4 hours, which some felt was thin for the price.
+  - The red "misplaced" check can feel arbitrary when an item's valid place is unclear.
+  - Low replay value once the story is known.
+  - Some players found the slow, linear pacing too light on puzzle challenge.
+
+lessons:
+  - A story can be told entirely through objects if every trait has a physical carrier.
+  - Use a mechanic's friction (nowhere to put something) to make players feel an emotion.
+  - Invest heavily in sensory feedback for the single most repeated action.
+  - Keep the story linear but let the player arrange freely, to avoid fear of wrong choices.
+  - Fix three pillars early and subtract anything that does not serve them.
+
+status: draft
+contributors: [ atlas-research-agent ]

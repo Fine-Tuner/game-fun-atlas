@@ -1,0 +1,144 @@
+id: grow-a-garden
+title: Grow a Garden
+ko_title: 그로우 어 가든
+category: roblox
+year: 2025
+developer: BMWLux / Splitting Point Studios (Jandel), with DoBig Studios as minority owner
+genres: [ farming-sim, idle, collecting, social-sim ]
+platforms: [ roblox, pc, mobile, console ]
+links:
+  wikipedia: https://en.wikipedia.org/wiki/Grow_a_Garden
+summary: A no-combat Roblox farming idle game where crops keep growing while you are offline, a shared seed shop restocks every five minutes, and rare weather mutations turn a quiet plot into a jackpot you show off to the whole server.
+unique_hook: A global, timed seed shop plus server-wide weather mutations make an idle farm a shared, live event; everyone in the server watches the same restock and the same rare weather, so a solo chore becomes a group moment.
+audience: Roblox's young core (roughly 9-16), many of them casual or non-gamer players who want a calm, combat-free hangout; also families and older players drawn in by TikTok and YouTube coverage.
+first_minutes: You spawn on an empty plot in a row of other players' gardens with a few Sheckles and a carrot seed. Planting takes one tap, a sprout appears at once, and within a minute you harvest, walk to the sell stand and see coins jump. The seed shop timer is already ticking toward the next restock, and you can see a neighbour's giant glowing fruit next door, so you learn both the loop and the aspiration in under five minutes.
+
+core_loop:
+  - Plant seeds on your plot (one tap per seed, multi-harvest plants keep fruiting)
+  - Wait or go offline while crops grow; return to a fuller garden
+  - Harvest and sell at the stand for Sheckles
+  - Check the shared seed and gear shop every 5-minute restock for rare seeds before they sell out
+  - Buy better seeds, sprinklers and pets from eggs that boost growth or mutations
+  - Hope for weather (rain, thunderstorms, admin events) that mutates fruit into far more valuable variants
+  - Show off, trade or gift rare fruit and pets; chase new weekly update plants and limited events
+
+fun_factors:
+  - kind: submission
+    mechanic: Crops grow in real time even while the player is logged out; returning shows bigger plants and new fruit waiting to be harvested. There is no combat, no fail state and no time pressure to play.
+    why_it_works: Offline growth turns absence into progress, so the game rewards coming back rather than punishing leaving. The developer called offline growth novel for Roblox, and the calm, fail-free tone lets young players hang out without stress.
+    patterns: [ low-input-high-output, offline-progress-return-gift ]
+    confidence: high
+    evidence:
+      - type: article
+        title: Grow a Garden (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Grow_a_Garden
+        needs_verification: false
+        note: Confirms crops grow while offline and rotating seed stock.
+      - type: interview
+        title: How Grow a Garden took off on Roblox, Janzen 'Jandel' Madsen interview (GamesBeat)
+        url: https://gamesbeat.com/janzen-madsen-interview/
+        needs_verification: true
+        note: Page blocked (403); search snippet says Madsen credits offline growth and weekly live updates.
+  - kind: fellowship
+    mechanic: One seed shop and gear shop shared by the whole server restocks every 5 minutes with a random stock; rare seeds appear briefly and the restock countdown is always visible.
+    why_it_works: A visible shared timer creates appointment play in five-minute slices and a variable reward each time. Because everyone sees the same shop, players call out rare stock, rush together and talk about it, which YouTuber Leah Ashe credited with keeping players engaged.
+    confidence: high
+    evidence:
+      - type: article
+        title: Roblox video game Grow a Garden viral summer hit (Fortune, July 2025)
+        url: https://www.fortune.com/2025/07/30/roblox-video-game-grow-a-garden-viral-summer-hit
+        needs_verification: false
+        note: Seed shop refreshes every five minutes; creator quote on shared shop driving coordination.
+    patterns: [ shared-restock-shop ]
+  - kind: discovery
+    mechanic: Weather events (rain, frost, thunderstorms and developer-triggered "admin abuse" events) apply random mutations to growing fruit that multiply its sell value; mutated fruit is visibly different (glowing, frozen, shocked).
+    why_it_works: A slot-machine layer sits on top of a predictable farm. The player cannot control weather, so every storm is a lottery the whole server shares, and a lucky mutation creates a story and a screenshot. The predictable base keeps the gamble feeling like a bonus, not a loss.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Weather mutation system visible in play and widely covered by guides
+        needs_verification: true
+      - type: article
+        title: The Simulation Takeover, why casual sims rule Roblox in 2026 (RoWatcher)
+        url: https://rowatcher.com/news/the-simulation-takeover-why-casual-sims-rule-roblox-in-2026
+        needs_verification: false
+        note: Cites mutations as the deep optimization layer behind zero-skill entry.
+    patterns: [ world-jackpot-event, variant-and-mutation-collection ]
+  - kind: expression
+    mechanic: Gardens sit side by side on one server map; anyone can walk into a neighbour's plot and see what they have grown, including oversized and mutated fruit.
+    why_it_works: Making progress physically visible turns a private farm into a social flex. Naavik notes Roblox hits must make menu-based mobile systems walkable, visible and shareable, and neighbouring farms do exactly that for FarmVille-style progress.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Predicting the Next Big Hits on Roblox (Naavik, Miikka Ahonen, July 2025)
+        url: https://naavik.co/digest/predicting-the-next-big-hits-on-roblox/
+        needs_verification: false
+        note: Describes the remix of FarmVille/Hay Day, neighbouring farms as social layer, and visible/shareable design.
+    patterns: [ visible-status-in-shared-spaces ]
+  - kind: fellowship
+    mechanic: Live "admin abuse" events where the developer joins servers and triggers rare weather or giveaways, including the staged "admin war" with Steal a Brainrot on 23 August 2025.
+    why_it_works: Players log in at a fixed time because something rare and unrepeatable will happen to everyone at once. The scarcity and spectacle produce FOMO and creator content, and the rivalry framing turned two games' events into a platform-wide moment.
+    confidence: high
+    evidence:
+      - type: data
+        title: Roblox peak concurrent user count hits record 47.4m as Steal a Brainrot and Grow a Garden compete (PocketGamer.biz)
+        url: https://www.pocketgamer.biz/robloxs-peak-concurrent-user-count-hits-record-474m-as-steal-a-brainrot-and-grow-a-garden-compete
+        needs_verification: true
+        note: Search result; Wikipedia separately confirms the 23 August 2025 admin war and 22.3m peak.
+    patterns: [ world-jackpot-event ]
+  - kind: challenge
+    mechanic: Pets hatched from eggs give passive boosts (growth speed, mutation chance), and players optimise plant mix, sprinklers and pet loadouts to maximise income per hour.
+    why_it_works: Zero-skill entry hides a long optimisation tail. Casual players never need it, while engaged players get a numbers game that justifies months of play and gives them knowledge to share.
+    patterns: [ collection-checklist, easy-surface-deep-optimisation ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: The Simulation Takeover, why casual sims rule Roblox in 2026 (RoWatcher)
+        url: https://rowatcher.com/news/the-simulation-takeover-why-casual-sims-rule-roblox-in-2026
+        needs_verification: false
+
+hooks: [ short_session, word_of_mouth, free_updates, streamer_friendly ]
+
+success_signals:
+  - signal: Peaked at 21.3-21.6 million concurrent users in June 2025 and at least 22.3 million on 23 August 2025, beating Fortnite's 15.3 million single-game record.
+    evidence:
+      type: article
+      title: Grow a Garden (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Grow_a_Garden
+      needs_verification: false
+  - signal: Reached one billion visits in 33 days, the fastest for a Roblox game; over 35 billion visits by May 2026.
+    evidence:
+      type: article
+      title: Grow a Garden (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Grow_a_Garden
+      needs_verification: false
+  - signal: At its June 2025 peak it accounted for more than two-thirds of all concurrent Roblox players, with no ad spend.
+    evidence:
+      type: article
+      title: As Grow a Garden booms, a new report shows the marketing power of Roblox (Digiday)
+      url: https://digiday.com/media/in-graphic-detail-as-grow-a-garden-booms-a-new-report-shows-the-marketing-power-of-roblox/
+      needs_verification: false
+  - signal: Built in about three days by a 16-year-old; Splitting Point bought in at about 1,000 CCU in April 2025 and moved it to weekly updates.
+    evidence:
+      type: article
+      title: Grow a Garden (Wikipedia) and Fortune coverage
+      url: https://en.wikipedia.org/wiki/Grow_a_Garden
+      needs_verification: false
+
+monetization: Free to play. Robux developer products skip growth timers, buy restock-shop items and rare seeds instantly, buy eggs and gear, and (per Naavik and Wikipedia) steal crops from neighbours; limited-time event shops and weekly update items create urgency. Paid shortcuts sit on top of a loop that is fully playable for free, so spending feels like speeding up rather than unlocking, though co-owner DoBig drew criticism for excessive monetization.
+
+criticisms:
+  - Critics called it shallow, a standard AFK game that looks like a prototype; the depth is in luck and numbers, not play.
+  - Monetization pushed harder after DoBig's involvement, and paid stealing and shop skips feel unfair to young players.
+  - The trading economy was fragile; RoWatcher reports a duplication exploit and a roughly 99.8% CCU collapse from the peak, showing the risk of an economy that is the main reason to play.
+  - Analysts briefly alleged bot inflation of CCU (later retracted), a reminder that viral numbers attract scrutiny.
+
+lessons:
+  - Make absence productive (offline growth) so returning always feels like opening a present.
+  - A visible shared countdown (5-minute restock) gives a calm game a heartbeat and a reason to talk to strangers.
+  - Put a luck layer (mutations) on top of a predictable base loop so jackpots feel like a bonus, not a gamble you can lose.
+  - Turn menu progress into something other players can walk up to and see.
+  - Treat a live economy as critical infrastructure; one exploit can erase a hit faster than any competitor.
+
+status: draft
+contributors: [ atlas-research-agent ]

@@ -1,0 +1,33 @@
+id: single-fixed-defender
+name: Single fixed defender
+ko: 고정된 단 하나의 방어탑
+kinds:
+- challenge
+tier: signature
+description: Remove placement from tower defence - a single tower sits at the centre - and move all strategy into the upgrade economy, cards and modules. The visible result is how many waves the lone tower survives, which becomes the score.
+why_transferable: Subtracting a genre's spatial layer can reveal a simpler, more readable core.
+how_to_apply:
+- Fix the hero/tower position.
+- Express all choices as upgrades, perks and loadouts.
+- Make the wave count the single score.
+pitfalls:
+- Feels like watching if upgrades lack visible impact.
+- Strategy hidden in menus can feel abstract without visible change on the field.
+keywords:
+- single fixed defender
+- the tower
+- 고정된 단 하나의 방어탑
+related:
+- prestige-reset
+- slot-budget-loadout
+- single-number-to-beat
+- offline-progress-return-gift
+fits_categories:
+- idle-incremental
+cost: low
+scores:
+  producer: 5
+  psychology: 2
+  transfer: 4
+  market: 3
+debate_note: Psychology scored it 2 against producer's 5; kept as signature because it is a memorable hook a small team can build at small scale.

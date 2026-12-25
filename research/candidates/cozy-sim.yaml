@@ -1,0 +1,437 @@
+- slug: overnight-payoff-screen
+  name: Overnight payoff screen
+  kinds: [submission]
+  description: End each play cycle with an itemised summary of what was earned, and show visible change (growth, construction) the next time the player starts.
+  how_to_apply:
+    - Make each cycle short (10-20 real minutes) and end it with a summary screen of income, XP and unlocks.
+    - Queue changes that resolve between cycles (crops grow, buildings finish) so the next start opens on a reward.
+    - Save on the summary screen so it doubles as a natural stopping point.
+  pitfalls:
+    - A summary with nothing new on it feels like a chore.
+    - Cycles that are too long remove the "one more day" impulse.
+  fits_genres: [farming, management, idle, roguelite-meta]
+  source_games: [stardew-valley, animal-crossing-new-horizons, supermarket-simulator]
+  why_transferable: Closure plus anticipation is a universal retention rhythm; any loop with persistent state can resolve something between sessions.
+  implementation_cost: low
+
+- slug: checklist-as-guided-tour
+  name: Checklist as guided tour
+  kinds: [discovery, challenge]
+  description: One visible collection goal whose entries each require a different system, so finishing it quietly routes players through all your content in their own order.
+  how_to_apply:
+    - Group requirements into themed sets, each needing items from different activities.
+    - Reward each completed set with a world change (a new area, shortcut or machine).
+    - Show empty slots with hints so players know where to look.
+  pitfalls:
+    - Rare or season-locked entries can block completion for a long time and frustrate.
+    - Too many entries turn it into a wiki-checking exercise.
+  fits_genres: [sandbox, open-world, life-sim, survival]
+  source_games: [stardew-valley, animal-crossing-new-horizons]
+  why_transferable: Open games lose players who lack direction; a checklist gives direction without forcing order.
+  implementation_cost: low
+
+- slug: soft-time-budget
+  name: Soft time and energy budget
+  kinds: [challenge, submission]
+  description: A gentle daily limit (clock plus energy) that makes choosing what to do a planning puzzle under a relaxed surface.
+  how_to_apply:
+    - Limit actions per cycle with time and a stamina bar; let food or upgrades extend it.
+    - Ensure failure only costs a little (pass out and lose some gold, not progress).
+    - Make different activities compete for the same hours.
+  pitfalls:
+    - Too tight a budget in the early game feels punishing.
+    - Players who want pure relaxation may feel nagged by the clock.
+  fits_genres: [farming, life-sim, management]
+  source_games: [stardew-valley]
+  why_transferable: Scarcity creates meaningful choice in any sandbox; making the penalty soft keeps the tone cozy.
+  implementation_cost: low
+
+- slug: real-time-clock-ritual
+  name: Real-time clock ritual
+  kinds: [submission, fellowship]
+  description: The world runs on the real clock and calendar with capped daily refreshes, so the game becomes a short daily habit that keeps living while you are away.
+  how_to_apply:
+    - Tie resources, shop stock and events to the real day; cap how much refreshes each day.
+    - Make large changes complete overnight or in one to two real days.
+    - Sync seasons and holidays to the real calendar.
+  pitfalls:
+    - Players who want to binge hit walls; they may time-travel by changing the system clock.
+    - Missing days can create guilt; avoid harsh penalties for absence.
+  fits_genres: [life-sim, mobile, social, idle]
+  source_games: [animal-crossing-new-horizons]
+  why_transferable: Daily rituals are a strong habit loop, and a capped refresh respects the player's time.
+  implementation_cost: medium
+
+- slug: instant-agency-inside-slow-clock
+  name: Instant agency inside a slow clock
+  kinds: [expression]
+  description: Pair time-gated progress with tools that change the world immediately (crafting, terraforming, decorating), so players always have meaningful things to do.
+  how_to_apply:
+    - Identify the waiting points in your progression.
+    - Offer creative, self-directed tools usable at any time that do not depend on the gated systems.
+    - Make the instant tools' results visible in the shared or persistent world.
+  pitfalls:
+    - If instant tools need gated resources, they do not solve the wait.
+  fits_genres: [life-sim, mobile, builder]
+  source_games: [animal-crossing-new-horizons]
+  why_transferable: Any game with timers risks dead time; self-directed creativity fills it without breaking pacing.
+  implementation_cost: medium
+
+- slug: asymmetric-prices-drive-social-trade
+  name: Asymmetric prices drive social trade
+  kinds: [fellowship]
+  description: Give each player's world slightly different prices or resources so visiting and trading with others is profitable.
+  how_to_apply:
+    - Randomise sell prices per save or per server, changing on a schedule.
+    - Provide an easy visiting system (codes, invites).
+    - Keep the gain worthwhile but optional.
+  pitfalls:
+    - Can create exploitative economies or scams in public spaces.
+  fits_genres: [life-sim, mmo, survival, mobile]
+  source_games: [animal-crossing-new-horizons]
+  why_transferable: Differences between players create reasons to communicate; it works in any multiplayer economy.
+  implementation_cost: medium
+
+- slug: gather-then-convert-day-night
+  name: Gather then convert (day and night)
+  kinds: [challenge, fantasy]
+  description: Split play into a gathering phase and a converting phase linked by the same resource, so each catch has a purpose and each phase has focus.
+  how_to_apply:
+    - Make phase A risky or exploratory (dive, dungeon) and phase B a service or crafting rush.
+    - Let phase B's options be limited by what phase A produced.
+    - Add requests (VIPs, orders) that send players back to A for specific items.
+  pitfalls:
+    - If one phase is much weaker, players resent having to play it.
+    - Trying to run both phases at once loses focus (Dave the Diver's failed prototype).
+  fits_genres: [management, roguelite, action-adventure, crafting]
+  source_games: [dave-the-diver, cult-of-the-lamb, spiritfarer]
+  why_transferable: Purpose-tagged gathering and alternating rhythm work in many genres, from shooters with base phases to farming games.
+  implementation_cost: medium
+
+- slug: mechanic-drip-feed
+  name: Mechanic drip-feed via requests
+  kinds: [discovery]
+  description: Keep introducing new mechanics and side-genres over many hours, each delivered by a short-term request whose completion unlocks the new system.
+  how_to_apply:
+    - Plan a schedule of new verbs or minigames across the game's length.
+    - Gate each behind a time-limited mission that uses the existing loop.
+    - Make the new mechanic add to the core loop instead of replacing it.
+  pitfalls:
+    - Shallow one-off minigames feel like padding.
+    - Unlocks arriving at the wrong time can overwhelm; playtest the order.
+  fits_genres: [management, adventure, life-sim]
+  source_games: [dave-the-diver]
+  why_transferable: Novelty fights loop fatigue in any long game, and requests make unlocks feel earned.
+  implementation_cost: high
+
+- slug: closed-but-changing-space
+  name: Closed but changing space
+  kinds: [submission, discovery]
+  description: Reuse a small hand-built area but shuffle currents, spawns and layouts each visit, so it feels fresh without an expensive open world.
+  how_to_apply:
+    - Build a compact area with fixed landmarks.
+    - Randomise spawn points, hazards and minor layout each cycle.
+    - Unlock deeper or night variants over time.
+  pitfalls:
+    - Too little variation feels like a grind; too much loses familiarity.
+  fits_genres: [roguelite, survival, fishing, exploration]
+  source_games: [dave-the-diver]
+  why_transferable: A cheap way for small teams to get replayability.
+  implementation_cost: medium
+
+- slug: invest-then-tempt-to-sacrifice
+  name: Invest, then tempt to sacrifice
+  kinds: [fantasy, narrative]
+  description: Make the things players care about most also the most valuable things to destroy, so every big choice has moral tension.
+  how_to_apply:
+    - Let players name and level up characters or items.
+    - Scale the reward for sacrificing them with how much was invested.
+    - Keep a kind alternative path viable so the choice is real.
+  pitfalls:
+    - Without a counter-cost, the optimal play becomes always cruel and the tension disappears.
+    - Can upset players if the tone is not light enough.
+  fits_genres: [colony-sim, rpg, roguelite, strategy]
+  source_games: [cult-of-the-lamb]
+  why_transferable: Loss aversion plus reward creates strong emotion in any system with persistent attachments.
+  implementation_cost: low
+
+- slug: two-loop-mutual-feeding
+  name: Two loops that feed each other
+  kinds: [challenge]
+  description: Combine two genres where each produces the other's resources, so fatigue in one is relieved by the other and failure in one still helps.
+  how_to_apply:
+    - Map each loop's outputs to the other's inputs (dungeon loot builds base; base unlocks weapons).
+    - Keep a ticking state in one loop that gently calls the player back.
+    - Balance so players can lean toward either side.
+  pitfalls:
+    - Hard to balance; the weaker loop becomes a chore.
+  fits_genres: [roguelite, colony-sim, management, action]
+  source_games: [cult-of-the-lamb, dave-the-diver]
+  why_transferable: Hybrid hooks market well and the mutual feed makes every session productive.
+  implementation_cost: high
+
+- slug: cute-dark-contrast
+  name: Cute-dark contrast
+  kinds: [sensation, fantasy]
+  description: Pair adorable art with dark themes so the content is funny instead of upsetting and the contrast itself becomes the marketing hook.
+  how_to_apply:
+    - Start from a cute, readable art style.
+    - Add dark themes through actions and words, with restrained gore.
+    - Use the contrast in trailers and key art.
+  pitfalls:
+    - Overdoing gore makes it either cartoonish or genuinely disturbing.
+  fits_genres: [any]
+  source_games: [cult-of-the-lamb]
+  why_transferable: Tonal contrast is memorable and shareable in any genre.
+  implementation_cost: low
+
+- slug: invisible-mercy-drops
+  name: Invisible mercy drops
+  kinds: [challenge]
+  description: Quietly raise healing or helpful drops when the player struggles, keeping casual players in without a visible easy mode.
+  how_to_apply:
+    - Track health or failure streaks.
+    - Increase drop chance for hearts or helpful items under thresholds.
+    - Keep it subtle so experts do not notice.
+  pitfalls:
+    - If discovered, it can make skilled players feel patronised.
+  fits_genres: [roguelite, action, platformer]
+  source_games: [cult-of-the-lamb]
+  why_transferable: Widens audience for hybrids that attract non-core players.
+  implementation_cost: low
+
+- slug: story-through-inventory
+  name: Story through inventory
+  kinds: [narrative, discovery]
+  description: Tell a character's story only through the objects they own and how those change over time, so players infer it themselves.
+  how_to_apply:
+    - Write a character biography, then give every trait a physical item ("no item, no trait").
+    - Reuse some items across chapters so their placement shows change.
+    - Avoid text; let the player assemble the meaning.
+  pitfalls:
+    - Too subtle and players miss the story; too obvious and inference loses its charm.
+  fits_genres: [narrative, puzzle, exploration, horror]
+  source_games: [unpacking]
+  why_transferable: Inferred stories feel authored by the player and work in any environment-based game.
+  implementation_cost: medium
+
+- slug: mechanic-friction-as-emotion
+  name: Mechanic friction as emotion
+  kinds: [narrative]
+  description: Use a rule of the core mechanic (no valid place, an item you cannot move) to make the player feel what the character feels.
+  how_to_apply:
+    - Identify the emotion of a story beat (discomfort, compromise).
+    - Modify the mechanic in that level to create matching friction.
+    - Do not explain; let the player notice.
+  pitfalls:
+    - Friction that feels like a bug reads as bad design, not story.
+  fits_genres: [narrative, puzzle, sim]
+  source_games: [unpacking]
+  why_transferable: Ludonarrative alignment works in any genre with clear rules.
+  implementation_cost: low
+
+- slug: tactile-foley-per-object
+  name: Tactile foley per object
+  kinds: [sensation]
+  description: Give the most repeated action rich, realistic sound that varies by object and surface, so every repetition feels physical.
+  how_to_apply:
+    - Record real materials; use shared material sets with object-specific sweeteners.
+    - Keep pick-up sounds short to match responsive animation.
+    - Add surprise hero sounds for a few objects.
+  pitfalls:
+    - Asset count explodes without a material-sharing rule.
+  fits_genres: [puzzle, sim, cozy, crafting]
+  source_games: [unpacking, powerwash-simulator]
+  why_transferable: Audio feedback quality multiplies the satisfaction of any repeated verb.
+  implementation_cost: medium
+
+- slug: soft-completion-check
+  name: Soft completion check
+  kinds: [submission]
+  description: No score or timer; one gentle check at the end highlights what is not finished, giving closure without anxiety.
+  how_to_apply:
+    - Remove fail states and scores.
+    - At the end, highlight remaining issues and let the player fix them at leisure.
+  pitfalls:
+    - An unclear check can feel arbitrary.
+  fits_genres: [puzzle, cozy, decoration]
+  source_games: [unpacking, powerwash-simulator]
+  why_transferable: Closure without pressure suits any relaxing game.
+  implementation_cost: low
+
+- slug: do-it-yourself-then-automate
+  name: Do it yourself, then automate
+  kinds: [fantasy, submission]
+  description: The player first performs every job by hand, then buys staff or machines to take over, so automation feels like an earned reward.
+  how_to_apply:
+    - Make every role playable manually and tactile at first.
+    - Price automation so it arrives right when the manual task becomes tedious.
+    - Let the player return to manual tasks for fun.
+  pitfalls:
+    - Automating too late makes the mid game a grind; too early removes the core verb.
+  fits_genres: [management, tycoon, idle, crafting]
+  source_games: [supermarket-simulator, dave-the-diver, stardew-valley]
+  why_transferable: Felt progress from manual to automated is a core pleasure of any growth game.
+  implementation_cost: medium
+
+- slug: micro-skill-inside-routine
+  name: Micro-skill inside routine
+  kinds: [challenge]
+  description: Hide a tiny skill test inside a repetitive task (counting change, a fishing bar) to keep attention up and allow micro-mastery.
+  how_to_apply:
+    - Find a moment in the routine that can carry a small accuracy or speed test.
+    - Make mistakes cost a little, never a lot.
+  pitfalls:
+    - If too hard (Stardew fishing), it becomes a frustration point.
+  fits_genres: [job-sim, management, cozy]
+  source_games: [supermarket-simulator, stardew-valley]
+  why_transferable: Keeps repetitive loops engaging in any genre.
+  implementation_cost: low
+
+- slug: readable-mundane-for-streams
+  name: Readable mundane premise for streams
+  kinds: [fellowship]
+  description: A premise everyone instantly understands (run a shop, clean a van) that produces funny situations, making it ideal for streamers and viewers.
+  how_to_apply:
+    - Choose an everyday activity with zero explanation needed.
+    - Add light chaos (shoplifters, odd customers) for comedy.
+    - Price low so viewers buy on impulse.
+  pitfalls:
+    - Easy to clone; low content depth leads to rapid drop-off.
+  fits_genres: [job-sim, sim, party]
+  source_games: [supermarket-simulator, powerwash-simulator, webfishing]
+  why_transferable: Discoverability on streams depends on readability more than genre.
+  implementation_cost: low
+
+- slug: part-by-part-completion-pings
+  name: Part-by-part completion pings
+  kinds: [challenge, sensation]
+  description: Split a large task into many named parts that each signal completion with a sound and flash, with an overall percentage climbing.
+  how_to_apply:
+    - Divide objects or levels into sub-parts with their own progress.
+    - Play a satisfying cue on each completion.
+    - Show an overall percentage and a list of remaining parts.
+  pitfalls:
+    - The last 1% can become frustrating without a reveal tool.
+  fits_genres: [sim, puzzle, cleaning, building]
+  source_games: [powerwash-simulator]
+  why_transferable: Micro-closure works for any long task.
+  implementation_cost: low
+
+- slug: last-percent-hunt-with-reveal-tool
+  name: Last-percent hunt with reveal tool
+  kinds: [discovery]
+  description: Make the final few percent a hunt, but provide a tool that highlights what is left so completionism never turns into frustration.
+  how_to_apply:
+    - Add a button or item that briefly highlights remaining targets.
+    - Consider auto-highlight when the player is near the end.
+  pitfalls:
+    - Highlight that is too strong removes the hunt entirely.
+  fits_genres: [sim, collectathon, puzzle, open-world]
+  source_games: [powerwash-simulator]
+  why_transferable: Any 100% completion goal benefits.
+  implementation_cost: low
+
+- slug: care-builds-attachment
+  name: Care builds attachment
+  kinds: [narrative]
+  description: Use routine care tasks (cooking favorites, building homes, hugging) for specific characters so attachment accumulates through play, not cutscenes.
+  how_to_apply:
+    - Give each character specific needs and preferences.
+    - Make the player's resource loop serve those needs.
+    - Reveal backstory as needs are met.
+  pitfalls:
+    - Care tasks that become grind dilute attachment.
+  fits_genres: [management, rpg, life-sim, narrative]
+  source_games: [spiritfarer, stardew-valley]
+  why_transferable: Investment through action creates stronger bonds than exposition in any genre.
+  implementation_cost: medium
+
+- slug: mandatory-goodbye-payoff
+  name: Mandatory goodbye payoff
+  kinds: [narrative]
+  description: Require the player to actively let go of a character they cared for, with a ceremony and a lasting memorial.
+  how_to_apply:
+    - Make the goodbye a player-initiated action needed to progress.
+    - Stage it as a memorable sequence.
+    - Leave a remnant (constellation, empty house, item).
+  pitfalls:
+    - If players are not attached, it falls flat; invest first.
+  fits_genres: [narrative, rpg, management]
+  source_games: [spiritfarer]
+  why_transferable: Player agency in loss produces stronger emotion than scripted death.
+  implementation_cost: low
+
+- slug: affection-as-verb
+  name: Affection as a verb
+  kinds: [sensation, narrative]
+  description: A dedicated input for physical affection (hug, pet) with unique animations per character and a small systemic benefit.
+  how_to_apply:
+    - Add a hug or pet action with bespoke animation per character.
+    - Tie it to a small mood or friendship gain.
+  pitfalls:
+    - If spammable for big rewards, it becomes mechanical.
+  fits_genres: [cozy, rpg, pet-sim]
+  source_games: [spiritfarer]
+  why_transferable: Tactile affection is universally appealing and very shareable.
+  implementation_cost: low
+
+- slug: activity-as-social-excuse
+  name: Activity as social excuse
+  kinds: [fellowship, submission]
+  description: A low-attention shared activity (fishing) that keeps hands busy while players chat, making hanging out the real game.
+  how_to_apply:
+    - Make the core activity simple, slow and penalty-free.
+    - Keep the map small so players are near each other.
+    - Show chat as speech bubbles above avatars.
+  pitfalls:
+    - Public lobbies need moderation tools.
+    - Shallow activity leads to drop-off once novelty fades.
+  fits_genres: [social, multiplayer, mmo, cozy]
+  source_games: [webfishing, animal-crossing-new-horizons]
+  why_transferable: Third places need something to do; any multiplayer game can include a lounge activity.
+  implementation_cost: medium
+
+- slug: social-sandbox-toys
+  name: Social sandbox toys
+  kinds: [expression, fellowship]
+  description: Open-ended toys (chalk drawing, playable instruments, silly emotes) that let players create shared moments and clips.
+  how_to_apply:
+    - Add a drawing surface, an instrument and a physical silly action.
+    - Make results visible to everyone nearby.
+  pitfalls:
+    - Drawing tools invite offensive content; plan reporting and clearing.
+  fits_genres: [social, multiplayer, party]
+  source_games: [webfishing, powerwash-simulator]
+  why_transferable: Player-created moments drive word of mouth in any social game.
+  implementation_cost: low
+
+- slug: timer-as-reward-currency
+  name: Timer as reward currency
+  kinds: [challenge]
+  description: The session's remaining length (tiles, turns) is replenished by playing well, so skill buys more time in the calm activity.
+  how_to_apply:
+    - Use a finite stack or count as the game timer.
+    - Award extra stack for completing goals or perfect actions.
+    - End when it runs out, with a score.
+  pitfalls:
+    - RNG droughts can end good runs early; add a small safety net.
+  fits_genres: [puzzle, board-game, arcade, cozy]
+  source_games: [dorfromantik]
+  why_transferable: Elegant tension without punishment; works for any session-based game.
+  implementation_cost: low
+
+- slug: optional-score-layer
+  name: Optional score layer
+  kinds: [challenge, submission]
+  description: One ruleset that relaxed players can enjoy without caring about score, while scores, hard mode and leaderboards serve strategists.
+  how_to_apply:
+    - Make the score visible but never punishing.
+    - Add separate hard, monthly or leaderboard modes.
+    - Offer a creative mode with no limits.
+  pitfalls:
+    - Strategists can demand changes that break the calm.
+  fits_genres: [puzzle, builder, cozy]
+  source_games: [dorfromantik, powerwash-simulator]
+  why_transferable: Expands the audience of any relaxing game without splitting design.
+  implementation_cost: low

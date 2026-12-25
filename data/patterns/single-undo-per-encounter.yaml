@@ -1,0 +1,42 @@
+id: single-undo-per-encounter
+name: One-time safety net
+ko: 한 번뿐인 안전망
+kinds:
+- challenge
+tier: situational
+description: Each battle or lane offers exactly one rescue (a turn reset, an emergency clear), so a misclick or bad experiment is recoverable once but not twice.
+why_transferable: A scarce undo balances forgiveness and stakes in any deterministic tactics game.
+how_to_apply:
+- Grant one reset per battle or level.
+- Restore exact prior state.
+- Including randomness.
+- Give each lane or zone one automatic emergency clear.
+- Show whether the reset is used.
+- Optionally reward not using it.
+pitfalls:
+- Unlimited undo would remove tension; one may feel stingy for beginners.
+- Requires deterministic state.
+keywords:
+- one-time safety net
+- single undo per encounter
+- one-time lane save
+- one time lane save
+- plants vs zombies
+- into the breach
+- 한 번뿐인 안전망
+- 전투당 한 번 되돌리기
+- 한 번만 쓰는 최후 방어
+related:
+- protect-the-bystanders
+- displacement-over-damage
+- telegraphed-intent
+- new-toy-every-level
+fits_categories:
+- strategy-tactics
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 3
+debate_note: Merged one-time lane save here because they deliver the same mechanic and feeling.

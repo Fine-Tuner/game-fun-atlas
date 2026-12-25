@@ -1,0 +1,51 @@
+id: knowledge-as-progression
+name: Knowledge as progression
+ko: 아는 것이 유일한 진행
+kinds:
+- discovery
+- challenge
+tier: core
+description: 'Progress is what the player knows: hidden shortcuts, scanned fragments, a journal of seen and only-heard-of places, or a loop where nothing but knowledge carries over. Getting better means understanding, not stats.'
+why_transferable: Insight is the most personal reward a game can give, and it costs no content to grant; any game with secrets can shift some gates from items to understanding.
+how_to_apply:
+- List every gate in your game and replace item or stat gates with information gates (a timing, a hidden path, a code, a rule).
+- Make the world fully reachable from the start, but physically or temporally hard without knowing the trick.
+- Carry only a knowledge record across deaths or loops.
+- Scatter 2-4 fragments per blueprint in wrecks and points of interest.
+- Ensure a clear first path so nobody gets lost.
+- Audit each gate and ask whether a fact could replace the item.
+pitfalls:
+- Players without a clear question wander aimlessly; seed specific curiosities early.
+- One-time experience; zero replay value once known, and extremely spoiler-sensitive.
+- 'Ethics: Spoilers kill discovery; design so streams do not ruin it or lean into "watch first then play".'
+keywords:
+- knowledge as progression
+- scan fragments to unlock
+- obvious path is a decoy
+- question-mark knowledge map
+- curiosity only motivation
+- guaranteed shortcut
+- question mark knowledge map
+- curiosity gap journal
+- dont starve together
+- the exit 8
+- 아는 것이 유일한 진행
+- 조각을 스캔해 해금
+- 다시 할 때 보이는 지름길
+- 물음표 지식 지도
+related:
+- anomaly-as-hook
+- invisible-tutorial
+- streak-reset-tension
+- learn-the-baseline
+fits_categories:
+- survival-sandbox
+- narrative-puzzle
+- action-platformer
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Merged scan fragments to unlock, obvious path is a decoy, question-mark knowledge map here because they deliver the same mechanic and feeling.

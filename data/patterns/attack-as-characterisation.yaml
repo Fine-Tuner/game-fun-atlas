@@ -1,0 +1,37 @@
+id: attack-as-characterisation
+name: Attack patterns as characterisation
+ko: 공격 패턴이 곧 성격
+kinds:
+- challenge
+- narrative
+tier: signature
+description: 'Each enemy''s attack pattern visually expresses its personality, and patterns combine when enemies attack together. For example, in Undertale: short bullet-pattern attacks (inspired by Touhou and WarioWare) dodged inside a box.'
+why_transferable: Every fight becomes storytelling; works in any action game with authored enemies.
+how_to_apply:
+- Build short (a few seconds) dodge patterns per enemy themed to its personality.
+- Let multi-enemy encounters merge patterns.
+- Rarely repeat encounters.
+- Write each enemy's personality first, then derive its pattern.
+pitfalls:
+- Pattern authoring per enemy is costly.
+- Combined patterns can become unreadable or unfair.
+keywords:
+- attack patterns as characterisation
+- attack as characterisation
+- bite sized bullet patterns
+- undertale
+- 공격 패턴이 곧 성격
+related:
+- non-violent-resolution
+- fourth-wall-break
+- genre-shift-reveal
+- soft-presentation-of-dark-themes
+fits_categories:
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 5
+  market: 2
+debate_note: Market dropped it as craft detail; kept because enemy patterns that express personality work in any game with patterns.

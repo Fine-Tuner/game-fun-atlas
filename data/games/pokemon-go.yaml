@@ -1,0 +1,112 @@
+id: pokemon-go
+title: Pokémon GO
+ko_title: 포켓몬 GO
+category: mobile-casual-competitive
+year: 2016
+developer: Niantic (now Scopely)
+genres: [ location-based, ar, collection, casual ]
+platforms: [ ios, android ]
+summary: Your real neighbourhood becomes the game board. Walk to find and catch Pokémon, spin PokéStops at real landmarks, and meet strangers in person for raids and monthly Community Days.
+unique_hook: Physical movement through the real world is the core input, with points of interest crowdsourced from real landmarks, so exercise, local exploration and in-person social play are the game itself.
+audience: Pokémon fans of all ages, families and adults (the largest age group in Japan is 35-44), including many people who do not otherwise play games.
+first_minutes: Professor Willow appears, and the first three starters spawn around the player in camera view; walking a few metres in real life can reveal Pikachu as a secret starter. A flick-to-throw catch with a shrinking ring teaches timing, and the map immediately shows nearby real landmarks as PokéStops.
+
+core_loop:
+  - Walk in the real world; Pokémon spawn nearby on a map built from real geography
+  - Flick Poké Balls to catch (timing the shrinking ring, curveballs, berries)
+  - Spin PokéStops at real landmarks for items; hatch eggs by walking 2/5/10 km
+  - Power up and evolve with candy and stardust; fill the Pokédex
+  - Battle at gyms for your team and join group raids against boss Pokémon
+  - Attend monthly Community Days and seasonal events; trade with friends in person
+
+fun_factors:
+  - kind: discovery
+    mechanic: Spawns and PokéStops are tied to real locations (originally from Ingress' crowdsourced landmark database), with biome- and time-dependent spawns and eggs that hatch by distance walked.
+    why_it_works: Ordinary walks become treasure hunts, and players discover murals, statues and parks in their own town. Distance-based eggs reward routine movement with a delayed surprise.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Pokémon Go team discusses successes, challenges and the future (Game Informer, 2016)
+        url: https://gameinformer.com/b/features/archive/2016/07/11/pokemon-go-team-discusses-successes-challenges-and-the-future-niantic
+        needs_verification: false
+        note: Stops and gyms come from Ingress' location database; goal is to get people outside exploring.
+    patterns: []
+  - kind: fantasy
+    mechanic: Pokémon appear in the player's own surroundings (map and optional AR camera), and the player chooses one of three teams.
+    why_it_works: Fulfils a childhood fantasy of being a trainer in the real world; team colours give instant belonging and friendly rivalry.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Core presentation and three-team choice at level 5
+    patterns: [ pooled-co-op-goal ]
+  - kind: discovery
+    mechanic: Pokédex collection with regional exclusives, shiny variants (rare colour odds), evolutions and costumed event Pokémon.
+    why_it_works: A known, beloved checklist with rare variants gives both completionist goals and lottery-style excitement on every encounter.
+    patterns: [ collection-checklist, variant-and-mutation-collection ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Pokédex and shiny hunting as long-term goals
+  - kind: fellowship
+    mechanic: Raids at gyms where a group of up to 20 nearby players must cooperate to beat a boss within a time limit; launched in 2017.
+    why_it_works: Raids made strangers need each other, creating spontaneous meetups and local communities. Niantic's CEO called gyms and raids the most important update because it added a second loop beyond collecting.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Pokémon GO raids coordination study (CHI 2019, University of Washington)
+        url: https://faculty.washington.edu/aragon/pubs/PoGoRaids_CHI2019.pdf
+        needs_verification: true
+      - type: interview
+        title: John Hanke on the first year of Pokémon GO (Pokémon GO Hub)
+        url: https://pokemongohub.net/post/news/john-hanke-first-year-pokemon-go/
+        needs_verification: true
+    patterns: []
+  - kind: fellowship
+    mechanic: Community Day, a monthly few-hour window where one Pokémon spawns massively with boosted shiny odds and an exclusive move, encouraging players to gather in parks.
+    why_it_works: A scheduled appointment with a clear reward makes it a social ritual; seeing crowds of fellow players provides social proof and a sense of belonging.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Hanke statements on Community Day bringing different people together (reported in search coverage)
+        needs_verification: true
+    patterns: [ world-jackpot-event ]
+  - kind: sensation
+    mechanic: Flick-to-throw catching with a shrinking target ring, "Nice/Great/Excellent" ratings and curveball bonuses.
+    why_it_works: A tiny skill moment on each encounter gives tactile satisfaction and mastery without slowing the walking loop.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Catch mechanic
+    patterns: [ micro-skill-inside-routine ]
+
+hooks: [ word_of_mouth, co_op, free_updates ]
+
+success_signals:
+  - signal: Over $9B lifetime revenue and 800M+ downloads by its 10th anniversary in 2026 (Sensor Tower)
+    evidence:
+      type: data
+      title: Pokémon GO celebrates 10th anniversary with over $9bn in revenue (PocketGamer.biz)
+      url: https://www.pocketgamer.biz/pokemon-go-celebrates-10th-anniversary-with-over-9bn-in-revenue/
+      needs_verification: true
+  - signal: Niantic's games business, including Pokémon GO, was acquired by Scopely in 2025 for about $3.5B
+    evidence:
+      type: article
+      title: Industry coverage of Scopely's acquisition of Niantic games
+      needs_verification: true
+
+monetization: Free-to-play with PokéCoins for items, storage, raid passes (including remote raid passes), incubators and event tickets. Spending extends play (more raids, more hatching) rather than gating content; sponsored locations add revenue.
+
+criticisms:
+  - Safety and trespassing concerns, plus accessibility issues for rural and mobility-limited players.
+  - Launch was plagued by server failures and missing features (trading, tracking).
+  - Price rises and nerfs to remote raid passes angered players who relied on them.
+  - AR and GPS spoofing created fairness and cheating problems.
+
+lessons:
+  - Anchor play to the player's real routine and surroundings; the world itself can be content.
+  - Add a second, cooperative loop (raids) to a collection game to create community.
+  - Scheduled, short communal events become rituals that drive in-person social proof.
+  - Use a beloved, finite checklist plus rare variants to sustain years of collecting.
+
+status: draft
+contributors: [ atlas-research-agent ]

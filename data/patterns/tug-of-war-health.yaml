@@ -1,0 +1,35 @@
+id: tug-of-war-health
+name: Tug-of-war health scale
+ko: 줄다리기식 체력
+kinds:
+- challenge
+tier: signature
+description: Instead of separate health bars, both sides push a single scale; overkill damage tips it further, and a win comes at a set margin. Every point of damage is both offence and defence.
+why_transferable: A single shared scale simplifies duels and creates swingy drama in any card or combat game.
+how_to_apply:
+- Replace HP bars with one shared scale.
+- Carry overkill damage onto the scale.
+- Set the win margin (for example 5).
+- Visualise the scale physically.
+pitfalls:
+- Comebacks can feel impossible at big margins.
+- Players used to HP may find it confusing.
+keywords:
+- tug-of-war health scale
+- tug of war scale
+- inscryption
+- 줄다리기식 체력
+related:
+- sacrifice-economy
+- escape-room-meta-progression
+- legacy-from-past-runs
+- skills-as-inner-voices
+fits_categories:
+- narrative-puzzle
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 4
+  market: 1
+debate_note: Market (1) called it an Inscryption detail; kept because one shared scale rewires every duel decision for one UI element.

@@ -1,0 +1,119 @@
+id: block-blast
+title: Block Blast!
+ko_title: 블록 블라스트
+category: mobile-casual-competitive
+year: 2022
+developer: Hungry Studio
+genres: [ puzzle, block-puzzle, casual ]
+platforms: [ ios, android ]
+summary: Tetris-style line clearing with no gravity and no timer. Place three given shapes on an 8x8 grid, clear full rows and columns, chain combos, and lose only when the next shape cannot fit.
+unique_hook: Pure placement puzzle with zero time pressure and an adaptive piece generator, monetized almost entirely by ads. Its simplicity is so extreme that it became the most downloaded game of 2025.
+audience: Everyone, including non-gamers and older players; strong in Latin America, Japan and Korea. Serves the "two-minute break" and "wind down before sleep" moments.
+first_minutes: There is no tutorial text to read. The shapes and grid are instantly recognisable from Tetris, the first placements clear lines with satisfying bursts and praise words, and within a minute the player understands the only rule that matters, keeping space for the awkward pieces.
+
+core_loop:
+  - Receive three shapes; drag each onto the 8x8 grid in any order (no rotation)
+  - Complete full rows or columns to clear them with a burst effect
+  - Clear several lines at once or on consecutive turns to build combo and streak multipliers
+  - Get a new set of three when all are placed; the run ends when no remaining shape fits
+  - See score versus best, optionally watch an ad to continue, and restart instantly
+  - Alternate with goal-based adventure levels for variety
+
+fun_factors:
+  - kind: challenge
+    mechanic: Three shapes per turn, placed in any order, with no rotation and no timer; failure happens only when none of the remaining shapes fits.
+    why_it_works: Removing the falling clock turns Tetris anxiety into calm look-ahead planning; order of placement becomes the skill. Losses are self-inflicted and readable, so the player blames their layout and wants another try.
+    patterns: [ one-more-run, no-timer-placement-puzzle ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "The Post-Block Blast Playbook (Deconstructor of Fun)"
+        url: https://deconstructoroffun.com/blog/2026/1/19/from-tetris-to-block-blast-why-block-puzzles-never-stop-printing
+        needs_verification: false
+        note: Three objects per turn and no timing pressure; placement order is the skill.
+      - type: article
+        title: What makes Block Blast-style puzzle games popular (Lilach Bullock)
+        url: https://www.lilachbullock.com/what-makes-block-blast-style-puzzle-games-popular/
+        needs_verification: false
+        note: Describes 8x8 grid and three shapes at a time.
+  - kind: sensation
+    mechanic: Multi-line clears trigger escalating bursts, rainbow clear effects and praise words, with combo counters that grow across consecutive clearing turns.
+    why_it_works: Planning a double or triple clear and then seeing it explode is a tension-release spike; combos reward patience and make a big setup feel like a jackpot the player engineered.
+    patterns: [ juicy-core-verb ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "How Casual Games Build Global Audiences: The Block Blast! Approach (Global Games Forum)"
+        url: https://www.globalgamesforum.com/news/how-casual-games-build-global-audiences-the-block-blast-approach
+        needs_verification: false
+        note: Mentions tested rainbow elimination effect and motivational phrases.
+  - kind: challenge
+    mechanic: The piece generator is governed by rules that adjust pacing and difficulty according to recent actions and board state, tested with an in-house AI player and thousands of A/B experiments.
+    why_it_works: Players experience a run that tightens and loosens in waves, giving near-death rescues ("that one piece fit!") that feel like luck plus skill. Hidden rubber-banding keeps runs from ending too early or dragging.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "How Casual Games Build Global Audiences: The Block Blast! Approach (Global Games Forum)"
+        url: https://www.globalgamesforum.com/news/how-casual-games-build-global-audiences-the-block-blast-approach
+        needs_verification: false
+    patterns: [ sawtooth-difficulty-pacing ]
+  - kind: submission
+    mechanic: Sessions of a few minutes, instant restart, a single best-score number, and familiar Tetris-like shapes.
+    why_it_works: Zero learning cost and no commitment make it a default "fidget" game; the best-score target gives just enough purpose without stress.
+    patterns: [ one-more-run, familiar-ruleset-as-onboarding, single-number-to-beat ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "The Post-Block Blast Playbook (Deconstructor of Fun)"
+        url: https://deconstructoroffun.com/blog/2026/1/19/from-tetris-to-block-blast-why-block-puzzles-never-stop-printing
+        needs_verification: false
+        note: Recognisable Tetris pattern gives a user-acquisition advantage.
+  - kind: challenge
+    mechanic: On a loss the game shows how close the player was to their best and offers a rewarded-video continue (extra piece set or clear).
+    why_it_works: Near-miss framing triggers "so close" replay; the ad continue is offered at peak tension, when the perceived value of continuing is highest.
+    confidence: low
+    evidence:
+      - type: article
+        title: What makes Block Blast-style puzzle games popular (Lilach Bullock)
+        url: https://www.lilachbullock.com/what-makes-block-blast-style-puzzle-games-popular/
+        needs_verification: false
+        note: Opinion piece; psychology claims are the author's interpretation.
+    patterns: [ one-more-run ]
+
+hooks: [ short_session, word_of_mouth ]
+
+success_signals:
+  - signal: Most downloaded mobile game of 2025 with ~356M installs (AppMagic)
+    evidence:
+      type: data
+      title: The most downloaded mobile games of 2025 (PocketGamer.biz)
+      url: https://www.pocketgamer.biz/the-most-downloaded-mobile-games-of-2025
+      needs_verification: true
+  - signal: Over 40M daily active users worldwide (company-reported); later announced 70M DAU and 300M MAU in January 2026
+    evidence:
+      type: article
+      title: "How Casual Games Build Global Audiences: The Block Blast! Approach (Global Games Forum)"
+      url: https://www.globalgamesforum.com/news/how-casual-games-build-global-audiences-the-block-blast-approach
+      needs_verification: false
+  - signal: Crossed 30M installs per month at the start of 2025
+    evidence:
+      type: article
+      title: "The Post-Block Blast Playbook (Deconstructor of Fun)"
+      url: https://deconstructoroffun.com/blog/2026/1/19/from-tetris-to-block-blast-why-block-puzzles-never-stop-printing
+      needs_verification: false
+
+monetization: Almost purely ad-funded (interstitials between runs and rewarded continues); third-party estimates put IAP revenue as negligible. Ad cadence is heavily A/B tested; the game must stay frictionless enough to keep massive DAU because the ad model needs volume.
+
+criticisms:
+  - Frequent ads interrupt the calm loop; many players complain about ad volume.
+  - Piece generation feels rigged to some players (sudden runs of unplaceable shapes), undermining fairness.
+  - Shallow long-term goals; little to do beyond chasing a number.
+
+lessons:
+  - Take a universally known core and remove its single biggest stressor (here the timer) to reach a far broader audience.
+  - Give a small lookahead (three pieces) so planning replaces reflexes.
+  - Use hidden difficulty adaptation for pacing, but keep it subtle enough not to feel rigged.
+  - Resist feature creep; test relentlessly around the one loop that works.
+
+status: draft
+contributors: [ atlas-research-agent ]

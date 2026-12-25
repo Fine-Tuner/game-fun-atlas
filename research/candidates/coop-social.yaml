@@ -1,0 +1,452 @@
+- slug: proximity-voice-as-mechanic
+  name: Proximity voice as a mechanic
+  kinds: [fellowship, sensation]
+  description: Voice chat fades with distance and walls (and is cut on death), so staying in contact is a resource players can lose; losing a friend's voice mid-sentence becomes the scariest or funniest moment.
+  how_to_apply:
+    - Build in-game positional voice with falloff and room reverb rather than relying on Discord.
+    - Add items or roles (walkie-talkies, radios) that extend range at a cost (slot, battery).
+    - Design levels that naturally split groups (branching corridors, vertical shafts).
+  pitfalls:
+    - Without a reason to split up, proximity chat is just a worse Discord.
+    - Players bypass it with external voice apps; make in-game audio better than the alternative (echo, muffling, avatar mouth).
+  fits_genres: [co-op-horror, extraction, survival, social-deduction]
+  source_games: [lethal-company, repo, peak, phasmophobia]
+  why_transferable: Any co-op game where separation is possible gains tension and comedy when communication depends on position.
+  implementation_cost: medium
+
+- slug: dead-chat-commentary
+  name: Dead chat commentary
+  kinds: [fellowship, narrative]
+  description: Eliminated players stay in the session as spectators who can talk among themselves (but not to the living), turning death into a comedy booth.
+  how_to_apply:
+    - Route dead players to a separate voice channel and a free or follow camera.
+    - Let them see things the living cannot (the monster, the impostor) to create dramatic irony.
+    - Give small interactions (taunts, ghost tasks, whistles) so they still feel involved.
+  pitfalls:
+    - Letting the dead talk to the living breaks tension and deduction.
+    - Long rounds with nothing for the dead to do cause quitting.
+  fits_genres: [co-op-horror, social-deduction, battle-royale, party]
+  source_games: [lethal-company, among-us, meccha-chameleon, phasmophobia]
+  why_transferable: Elimination is the main source of boredom in multiplayer; making it a spectator show retains players and generates retellable stories.
+  implementation_cost: low
+
+- slug: dramatic-irony-spectators
+  name: Dramatic irony for spectators
+  kinds: [fellowship, narrative]
+  description: Those who know the truth (ghosts, tagged hiders, the van operator) watch others act without it, which is entertaining for them and for stream viewers.
+  how_to_apply:
+    - Reveal hidden information to eliminated players or a designated observer role.
+    - Keep their reactions visible or audible to each other but not to active players.
+  pitfalls:
+    - Leaks through external voice chat; works best with friends who respect the rule.
+  fits_genres: [social-deduction, hide-and-seek, horror]
+  source_games: [among-us, meccha-chameleon]
+  why_transferable: Theatre has used dramatic irony for centuries; any game with hidden information can give it to the people who are out of play.
+  implementation_cost: low
+
+- slug: licensed-betrayal
+  name: Licensed betrayal
+  kinds: [fellowship]
+  description: A secret role or bluffing rule gives players permission to lie to friends' faces, a taboo that is thrilling inside a safe frame.
+  how_to_apply:
+    - Assign a hidden role or require hidden claims (face-down cards, alibis).
+    - Make the lie verifiable later (ejection reveal, card flip) so there is a payoff moment.
+    - Keep rounds short so grudges stay playful.
+  pitfalls:
+    - Public lobbies with strangers lack the social stakes; it works best among people who know each other.
+    - Lies with no reveal leave players unsatisfied.
+  fits_genres: [social-deduction, party, card-game]
+  source_games: [among-us, liars-bar]
+  why_transferable: Breaking a social norm in a protected space is a universal pleasure; any group game can add a hidden-claim layer.
+  implementation_cost: low
+
+- slug: evidence-generating-phase
+  name: Evidence-generating phase plus argument phase
+  kinds: [challenge, fellowship]
+  description: Split play into an action phase that silently produces alibis and observations and a short talk phase where they are argued over.
+  how_to_apply:
+    - Give players spatial busywork that spreads them out and makes their positions observable.
+    - Ban or restrict talk in the action phase.
+    - Trigger a timed meeting on events (body found, button) followed by a vote.
+  pitfalls:
+    - If the action phase is too stressful there is no attention left for observation (Among Us's first version was always in crisis).
+    - Meetings with no time limit drag.
+  fits_genres: [social-deduction, party, mystery]
+  source_games: [among-us]
+  why_transferable: Separating doing from discussing makes both meaningful and is applicable to any group deduction game.
+  implementation_cost: medium
+
+- slug: busywork-as-alibi
+  name: Busywork as alibi
+  kinds: [challenge]
+  description: Mundane tasks are not fun by themselves but create locations, witnesses and fakeable behaviour, which deduction feeds on; visual tasks act as hard proof.
+  how_to_apply:
+    - Scatter short tasks across the map; give some a visible animation others can witness.
+    - Let the hidden role fake tasks but not complete them.
+    - Let hosts disable visual proof for harder games.
+  pitfalls:
+    - Tasks that take too long isolate players and kill pacing.
+  fits_genres: [social-deduction, co-op]
+  source_games: [among-us]
+  why_transferable: Any shared-space game can use simple chores as a source of social information.
+  implementation_cost: low
+
+- slug: rising-quota-pressure
+  name: Rising quota with a short deadline
+  kinds: [challenge]
+  description: A single shared number (profit or views) must be reached every few days; it rises each cycle and failure ends the run.
+  how_to_apply:
+    - Show the quota and days left permanently.
+    - Use 3-day cycles so each run has a beginning, a middle and a desperate last day.
+    - Let players choose riskier locations or behaviour to catch up.
+  pitfalls:
+    - If the quota scales faster than player power, runs feel doomed; if slower, tension vanishes.
+  fits_genres: [extraction, co-op-horror, roguelite, management]
+  source_games: [lethal-company, repo, content-warning]
+  why_transferable: A clear shared target gives emergent chaos a spine and creates natural run arcs in any genre.
+  implementation_cost: low
+
+- slug: greed-vs-extraction
+  name: Greed vs extraction
+  kinds: [challenge]
+  description: Players must physically bring loot back to safety before a deadline; staying longer earns more but risks losing everything.
+  how_to_apply:
+    - Make loot valuable only when extracted.
+    - Add a hard leave time (ship departs at midnight) and a group-wipe penalty.
+    - Make the trip back dangerous (heavy items, noise).
+  pitfalls:
+    - Without real loss on failure, players never feel the tension.
+  fits_genres: [extraction, roguelite, survival]
+  source_games: [lethal-company, repo]
+  why_transferable: Push-your-luck with a physical cash-out works in any loot game and creates group debates.
+  implementation_cost: low
+
+- slug: fragile-loot-value-decay
+  name: Fragile loot with visible value decay
+  kinds: [sensation, challenge]
+  description: Loot is a physics object whose displayed price drops each time it collides with something.
+  how_to_apply:
+    - Show a floating value tag that ticks down with an audio cue on each hit.
+    - Make bulky items need several players to carry.
+    - Place them in awkward geometry (stairs, doors, narrow halls).
+  pitfalls:
+    - Physics jank that breaks items without player fault feels unfair; tune collision thresholds.
+  fits_genres: [co-op, physics, extraction, delivery]
+  source_games: [repo]
+  why_transferable: Loss aversion attached to a visible physical action produces care and comedy in any carrying or delivery game.
+  implementation_cost: medium
+
+- slug: co-carry-physics
+  name: Co-carry physics
+  kinds: [fellowship, sensation]
+  description: Objects too heavy for one player must be lifted and steered together, forcing spontaneous coordination.
+  how_to_apply:
+    - Give items weights that require 2+ players at full speed.
+    - Let each player's grab point affect rotation so communication is needed.
+  pitfalls:
+    - Frustrating if network desync makes the object jitter.
+  fits_genres: [co-op, party, physics]
+  source_games: [repo, peak]
+  why_transferable: Shared physical tasks are the simplest way to force talk and create slapstick in co-op.
+  implementation_cost: medium
+
+- slug: noise-attracts-threat
+  name: Noise attracts threat
+  kinds: [challenge, sensation]
+  description: Monsters react to sound, including the players' real voices, so screaming in panic makes things worse.
+  how_to_apply:
+    - Feed mic volume and in-game sounds (doors, drops) into enemy perception.
+    - Visualise loudness (mouth flapping, sound rings) so players learn the rule.
+  pitfalls:
+    - Players with noisy environments get punished unfairly; offer push-to-talk or sensitivity settings.
+  fits_genres: [co-op-horror, stealth]
+  source_games: [repo, phasmophobia]
+  why_transferable: Coupling real behaviour to game danger makes any horror or stealth game more embodied.
+  implementation_cost: medium
+
+- slug: voice-as-input
+  name: Voice as input
+  kinds: [fantasy, discovery]
+  description: Speech recognition lets players speak to the game world (ask a ghost questions, say its name) and the world answers.
+  how_to_apply:
+    - Support a small set of keywords and phrases with offline recognition.
+    - Make answers ambiguous and atmospheric so recognition errors feel like spookiness.
+  pitfalls:
+    - Accent and language support is weak; always offer a non-voice fallback.
+  fits_genres: [horror, investigation, party]
+  source_games: [phasmophobia]
+  why_transferable: Talking to a game is uncanny and memorable; any game with a ritual or conversation can use it sparingly.
+  implementation_cost: high
+
+- slug: evidence-elimination-journal
+  name: Evidence elimination journal
+  kinds: [challenge, discovery]
+  description: A journal lists possible culprits; each evidence type gathered crosses some off until one remains, with higher difficulties giving less evidence.
+  how_to_apply:
+    - Define N culprits each showing a fixed subset of K evidence types.
+    - Provide a UI that auto-filters candidates as evidence is ticked.
+    - On harder difficulties, reduce evidence count and add behavioural tells.
+  pitfalls:
+    - Once memorised it becomes a checklist; add behavioural exceptions and forced evidence.
+  fits_genres: [investigation, horror, mystery, co-op]
+  source_games: [phasmophobia]
+  why_transferable: A clean deduction grid gives exploration a purpose in any genre.
+  implementation_cost: medium
+
+- slug: mission-control-role
+  name: Mission control role
+  kinds: [fellowship]
+  description: One player stays at a safe base with maps, cameras or a terminal and guides or helps those in danger.
+  how_to_apply:
+    - Give the base player unique information (radar, cameras) and actions (open doors, disable traps).
+    - Keep the channel between base and field narrow (radio) to create misunderstandings.
+  pitfalls:
+    - Can be boring if the base has nothing to do between emergencies.
+  fits_genres: [co-op-horror, heist, extraction]
+  source_games: [lethal-company, phasmophobia]
+  why_transferable: Asymmetric roles let timid or less skilled players contribute and create radio-drama comedy.
+  implementation_cost: medium
+
+- slug: rescue-is-a-mechanic
+  name: Rescue is a mechanic
+  kinds: [fellowship]
+  description: Core traversal or survival depends on teammates physically helping (grab a hand, boost, revive), so altruism is required not optional.
+  how_to_apply:
+    - Add hand-grab, boost and revive actions that work only with another player.
+    - Create failure states (exhaustion, unconsciousness) that only a teammate can reverse within a short window.
+  pitfalls:
+    - Solo play becomes miserable; scale or provide alternatives.
+  fits_genres: [co-op, climbing, survival, platformer]
+  source_games: [peak, repo, it-takes-two]
+  why_transferable: Last-second saves are among the strongest co-op emotions and cost little to implement.
+  implementation_cost: low
+
+- slug: anti-runaway-leash
+  name: Anti-runaway leash
+  kinds: [fellowship, challenge]
+  description: A threat or penalty appears when one player gets too far ahead, keeping the group together.
+  how_to_apply:
+    - Measure distance from the group centroid; spawn a hunter or apply a debuff past a threshold (PEAK's Scoutmaster at about 200 m).
+  pitfalls:
+    - Feels arbitrary if not communicated; telegraph it in-fiction.
+  fits_genres: [co-op, survival, exploration]
+  source_games: [peak]
+  why_transferable: Group cohesion is a constant problem in co-op; a diegetic leash solves it without invisible walls.
+  implementation_cost: low
+
+- slug: shrinking-max-resource
+  name: Shrinking max resource
+  kinds: [challenge]
+  description: One key bar (stamina) loses maximum capacity to each affliction until cured, so mistakes compound visibly.
+  how_to_apply:
+    - Show afflictions as coloured segments eating the bar.
+    - Tie each segment to a specific cure item.
+  pitfalls:
+    - Too many simultaneous afflictions read as noise; keep types few and distinct.
+  fits_genres: [survival, climbing, roguelite]
+  source_games: [peak]
+  why_transferable: A single readable tension gauge with clear causes works for any survival or endurance game.
+  implementation_cost: low
+
+- slug: friends-are-the-content
+  name: Friends are the content (friendslop)
+  kinds: [fellowship]
+  description: Build cheap, short, situation-generating games that assume friends will supply the comedy, rather than authored content.
+  how_to_apply:
+    - Prototype by asking whether a situation would be funny with friends.
+    - Keep price low and sessions short; prioritise systemic interactions over levels.
+    - Ship fast (jam-sized scope) and update if it lands.
+  pitfalls:
+    - Thin content leads to steep drop-off; plan a few updates.
+    - Copycat saturation; you need one unique hook.
+  fits_genres: [co-op, party, horror-comedy]
+  source_games: [peak, lethal-company, repo, content-warning, meccha-chameleon]
+  why_transferable: Social play is the cheapest content multiplier for small teams.
+  implementation_cost: low
+
+- slug: footage-as-loot
+  name: Footage as loot
+  kinds: [expression, fellowship]
+  description: The collectible is a recording; scoring rewards dangerous, well-framed shots, so players move towards risk for the content.
+  how_to_apply:
+    - Give one shared camera with limited film.
+    - Score clips on proximity, danger and interactions.
+    - Replay the clip to the group after the session.
+  pitfalls:
+    - Recording and replaying cost memory and bandwidth; keep resolution low.
+  fits_genres: [horror, comedy, exploration]
+  source_games: [content-warning]
+  why_transferable: Inverting the goal (seek danger instead of avoiding it) refreshes any threat-based game.
+  implementation_cost: high
+
+- slug: built-in-replay-theatre
+  name: Built-in replay theatre
+  kinds: [fellowship]
+  description: The session ends with the group rewatching its own highlights together inside the game.
+  how_to_apply:
+    - Record key moments automatically or via an in-game camera.
+    - Show them on a diegetic screen with score or comments overlaid.
+  pitfalls:
+    - Long replays bore players; cap to a minute or two.
+  fits_genres: [party, co-op, sports]
+  source_games: [content-warning]
+  why_transferable: Reliving a shared moment doubles its emotional payoff and encourages clipping.
+  implementation_cost: high
+
+- slug: paint-yourself-camouflage
+  name: Paint-yourself camouflage
+  kinds: [expression, challenge]
+  description: Hiders paint their own blank bodies with an eyedropper and brush to blend into the environment, making hiding a craft skill.
+  how_to_apply:
+    - Start avatars as blank white bodies; provide an eyedropper, brush and material sliders.
+    - Use varied textures and lighting so shading matters.
+    - Add a pose menu to break the human silhouette.
+  pitfalls:
+    - Shader or client-side tricks enable cheating (invisible players); validate on server.
+  fits_genres: [hide-and-seek, party, stealth]
+  source_games: [meccha-chameleon]
+  why_transferable: Turning a defence into a creative act raises investment; applicable to disguise, stealth or drawing games.
+  implementation_cost: medium
+
+- slug: known-odds-hidden-order
+  name: Known odds, hidden order
+  kinds: [challenge]
+  description: Reveal the composition of a random pool (e.g. 2 live, 3 blank shells) but not the order, turning luck into probability decisions.
+  how_to_apply:
+    - Display the counts at the start of each cycle.
+    - Add items that peek, skip or flip the next element.
+    - Give a tempo bonus for risky self-targeted plays.
+  pitfalls:
+    - With too few elements choices become obvious; with too many, counting is tedious.
+  fits_genres: [push-your-luck, tabletop, card-game, roguelite]
+  source_games: [buckshot-roulette]
+  why_transferable: Any random system becomes more strategic and less frustrating with partial information.
+  implementation_cost: low
+
+- slug: information-as-item
+  name: Information as item
+  kinds: [challenge]
+  description: The most powerful consumables reveal hidden state rather than deal damage.
+  how_to_apply:
+    - Create items that peek at the next card/shell, reveal a role or show enemy intent.
+    - Make them scarce and random so timing matters.
+  pitfalls:
+    - Too many information items remove all tension.
+  fits_genres: [tabletop, roguelite, social-deduction, card-game]
+  source_games: [buckshot-roulette]
+  why_transferable: Converting doubt into certainty at the right moment is satisfying in every game with hidden information.
+  implementation_cost: low
+
+- slug: escalating-consequence-roulette
+  name: Escalating consequence roulette
+  kinds: [challenge, sensation]
+  description: Losing a challenge triggers a chance-based elimination whose odds worsen each time (revolver chambers), ritualised with a dramatic animation.
+  how_to_apply:
+    - Attach a visible, ritual punishment to failure in a familiar social game.
+    - Increase its probability with each survival.
+    - Make the accuser also risk it when wrong.
+  pitfalls:
+    - Elimination leaves players waiting; add spectator or second-chance activity.
+  fits_genres: [party, bluffing, card-game]
+  source_games: [liars-bar, buckshot-roulette]
+  why_transferable: Escalating stakes turn small repeated decisions into dramatic peaks; easy to bolt onto old rule sets.
+  implementation_cost: low
+
+- slug: ritualized-table-ui
+  name: Ritualized table presentation
+  kinds: [sensation, fantasy]
+  description: Abstract tabletop rules are staged in first person at a physical table with tactile props (shotgun, revolver, cards, pills).
+  how_to_apply:
+    - Replace menus with objects on a table that players pick up.
+    - Animate every action with weight and sound.
+  pitfalls:
+    - Slow animations annoy repeat players; allow speed-up.
+  fits_genres: [tabletop, card-game, horror]
+  source_games: [buckshot-roulette, liars-bar]
+  why_transferable: Diegetic staging makes cheap rule sets feel premium and watchable.
+  implementation_cost: medium
+
+- slug: interlocking-abilities
+  name: Interlocking abilities
+  kinds: [fellowship, challenge]
+  description: Each player gets a different ability that only solves problems in combination with the partner's, changing every chapter.
+  how_to_apply:
+    - Design abilities as pairs (anchor and swing, magnet poles, rewind and clone).
+    - Build each puzzle so both are required.
+    - Retire the pair after one chapter.
+  pitfalls:
+    - High content cost; one player can feel like the helper if abilities are unbalanced.
+  fits_genres: [co-op, platformer, puzzle, adventure]
+  source_games: [it-takes-two]
+  why_transferable: Enforced interdependence guarantees communication in any co-op design.
+  implementation_cost: high
+
+- slug: friend-pass
+  name: Friend pass
+  kinds: [fellowship]
+  description: One purchase lets the buyer invite a friend to play online for free (or a free claim window removes purchase friction for groups).
+  how_to_apply:
+    - Allow guest play tied to the owner's session.
+    - Or launch with a short free window so whole groups can join.
+  pitfalls:
+    - Revenue per player drops; works best when it converts guests later.
+  fits_genres: [co-op, party]
+  source_games: [it-takes-two, content-warning]
+  why_transferable: Group buy-in is the biggest barrier for co-op games; removing it multiplies reach.
+  implementation_cost: low
+
+- slug: clumsy-body-comedy
+  name: Clumsy body comedy
+  kinds: [sensation]
+  description: Deliberately wobbly ragdoll bodies make falling and failing funny, narrowing skill gaps.
+  how_to_apply:
+    - Use ragdoll on hits and falls; add dive and grab actions.
+    - Keep restarts instant so failure stays light.
+  pitfalls:
+    - Imprecise controls frustrate competitive players.
+  fits_genres: [party, platformer, co-op, battle-royale]
+  source_games: [fall-guys, peak, repo]
+  why_transferable: Slapstick failure keeps group play light-hearted in any physical game.
+  implementation_cost: low
+
+- slug: three-word-rules
+  name: Three-word rules
+  kinds: [challenge]
+  description: Every round or mode must be explainable in about three words so strangers can play instantly.
+  how_to_apply:
+    - Write the three-word pitch first; cut any mechanic that does not fit.
+    - Show the phrase on the round intro screen.
+  pitfalls:
+    - Simplicity can mean shallow; rely on variety across rounds.
+  fits_genres: [party, battle-royale, minigame]
+  source_games: [fall-guys]
+  why_transferable: Instant readability is key for party games, streams and casual audiences.
+  implementation_cost: low
+
+- slug: blame-yourself-difficulty
+  name: Blame-yourself difficulty
+  kinds: [challenge]
+  description: Tune challenges so players feel failure was their own fault, which produces retries rather than quitting.
+  how_to_apply:
+    - Make hazards readable and consistent; avoid hidden or random insta-kills.
+    - Playtest by asking players why they failed.
+  pitfalls:
+    - Ragdoll randomness or netcode can undermine the feeling.
+  fits_genres: [platformer, party, action]
+  source_games: [fall-guys]
+  why_transferable: Fair failure underlies retry loops in every skill game.
+  implementation_cost: low
+
+- slug: instantly-readable-clip
+  name: Instantly readable clip
+  kinds: [fellowship]
+  description: Design peak moments that non-players understand from a few seconds of video (a reveal, a gunshot, a scream).
+  how_to_apply:
+    - Identify the game's single most dramatic beat and make it visually clear.
+    - Add before/after framing (hidden vs found, click vs bang).
+  pitfalls:
+    - Optimising for viewers can make the game more fun to watch than to play.
+  fits_genres: [party, horror, social]
+  source_games: [meccha-chameleon, buckshot-roulette, liars-bar, lethal-company]
+  why_transferable: Short-form video is the main discovery channel for small games.
+  implementation_cost: low

@@ -1,0 +1,130 @@
+id: brotato
+title: Brotato
+ko_title: 브로테이토
+year: 2022
+developer: Blobfish
+genres: [ roguelite, arena-shooter, bullet-heaven, auto-shooter ]
+category: roguelite
+platforms: [ pc, console, mobile ]
+links:
+  steam: https://store.steampowered.com/app/1942280/
+summary: A $5 survivors-like that chops the run into 20 short arena waves with an auto-chess style shop between each, so a potato wielding up to six auto-firing weapons becomes a stat-stacking build puzzle in under 30 minutes.
+unique_hook: Survivors-like action fused with an auto-battler shop. Each wave (20-90 s) ends in a shop with rerolls and locks, and materials double as XP and money, so build-crafting happens in calm, deliberate pauses rather than mid-action.
+audience: Survivors-like fans and auto-battler players who want fast, readable build-crafting; budget and Steam Deck/mobile players.
+first_minutes: >-
+  Pick a potato character (each with a twist like 'Lucky' or 'One Armed'), and wave 1 lasts only 20 seconds. Weapons fire automatically while you move. Green materials drop from aliens; the wave ends and a shop with four items appears, plus a level-up choosing 1 of 4 stat upgrades. By wave 5 you are reading numbers like '+3 Speed, -2 Armor' and planning a build. Short waves make the first 10 minutes dense with decisions.
+
+core_loop:
+  - Move to kite enemies while up to six weapons auto-attack in a single arena wave of 20-90 seconds
+  - Collect materials (money + XP) from enemies and trees; leftover materials go to the bag for next wave
+  - Level up and pick 1 of 4 stat upgrades
+  - Shop between waves; buy weapons and items, combine duplicate weapons into higher tiers, reroll (rising cost), lock items
+  - Survive 20 waves and the final boss; climb Danger levels 0-5 per character
+  - Unlock new characters, weapons and items via character-specific challenges
+
+fun_factors:
+  - kind: expression
+    mechanic: >-
+      Between every wave, a shop of four random weapons/items (tiered by rarity) with locking and increasingly expensive rerolls; weapons of the same type combine into higher tiers; items trade stats (e.g. +damage, -speed).
+    why_it_works: >-
+      The shop gives an auto-chess style planning rhythm: calm pauses to think after intense waves. Players feel clever composing a build, and the lock/reroll controls give agency over luck.
+    patterns: [ pick-one-of-few, shop-between-waves, duplicate-merge-ladder ]
+    confidence: high
+    evidence:
+      - type: store_page
+        title: Brotato 1.0 release press – combining survivor-likes with auto-chess
+        url: https://www.gamespress.com/Brotato-10-Release
+        needs_verification: false
+      - type: review_analysis
+        title: Adrian Hon – Brotato
+        url: https://adrianhon.substack.com/p/brotato
+        needs_verification: false
+  - kind: challenge
+    mechanic: >-
+      Waves start at 20 seconds and grow to 60-90 s; a boss at wave 20; if you are overpowered the wave ends soon, if underpowered you die quickly and restart.
+    why_it_works: >-
+      Short bursts keep the player in flow; the difficulty self-corrects through brevity, and deaths cost little time, feeding one more run.
+    patterns: [ one-more-run, shop-between-waves ]
+    confidence: high
+    evidence:
+      - type: review_analysis
+        title: Adrian Hon – Brotato (flow and wave timings)
+        url: https://adrianhon.substack.com/p/brotato
+        needs_verification: false
+      - type: store_page
+        title: Steam store page – waves of 20 to 90 seconds
+        url: https://store.steampowered.com/app/1942280/
+        needs_verification: false
+  - kind: expression
+    mechanic: >-
+      40+ characters (later 50+) each with hard rules (e.g. one with 12 weapon slots but weaker per-weapon damage, engineering-focused turret builds, melee-only) that redefine which shop items are good.
+    why_it_works: >-
+      Constraints act as pre-baked strategies, giving each run a fresh puzzle and a reason to try every character on every Danger level.
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Brotato 1.0 press release – 40+ characters
+        url: https://www.gamespress.com/Brotato-10-Release
+        needs_verification: false
+      - type: review_analysis
+        title: CGMagazine – Brotato PC review
+        url: https://www.cgmagonline.com/review/brotato-pc-review/
+        needs_verification: false
+    patterns: [ character-as-ruleset ]
+  - kind: submission
+    mechanic: >-
+      Weapons aim and fire automatically by default (manual aim optional); visible stats are simple numbers; only movement is required in the arena.
+    why_it_works: >-
+      Low input load and easy-to-hold-in-head choices create a compulsive, absorbing flow state; the shallowness is a feature for quick sessions.
+    patterns: [ low-input-high-output ]
+    confidence: medium
+    evidence:
+      - type: review_analysis
+        title: Adrian Hon – Brotato (easy to play, constrained choices)
+        url: https://adrianhon.substack.com/p/brotato
+        needs_verification: false
+  - kind: fantasy
+    mechanic: >-
+      Stacking the right items 'breaks' the simulation: a build can melt the wave-20 boss almost instantly with dozens of projectiles or turrets.
+    why_it_works: >-
+      Breaking the game feels like an earned discovery, and the escalation from fragile potato to screen-clearer is the payoff.
+    patterns: [ power-fantasy-escalation, hidden-combo-discovery ]
+    confidence: medium
+    evidence:
+      - type: review_analysis
+        title: Adrian Hon – Brotato (the simulation breaks)
+        url: https://adrianhon.substack.com/p/brotato
+        needs_verification: false
+
+hooks: [ low_price, short_session, early_access_iteration, word_of_mouth, co_op ]
+
+success_signals:
+  - signal: Over 2 million copies on Steam by the June 2023 1.0 release at a $5 price; demo had 40,000 wishlists before early access
+    evidence:
+      type: article
+      title: Brotato 1.0 press release (Gamespress)
+      url: https://www.gamespress.com/Brotato-10-Release
+      needs_verification: false
+  - signal: Overwhelmingly Positive on Steam (96% of 34,000+ English reviews)
+    evidence:
+      type: store_page
+      title: Steam store page
+      url: https://store.steampowered.com/app/1942280/
+      needs_verification: false
+
+monetization: Very low-priced premium game ($5) with paid DLC expansions (Abyssal Terrors, Primal Dread); mobile versions also exist.
+
+criticisms:
+  - Single arena and limited enemy variety make runs look alike.
+  - Late waves can hinge on shop luck; heavy rerolling can still miss key items.
+  - Shallow by design; no story or deep meta-progression.
+  - Compulsive enough that some players feel uneasy about the time it consumes.
+
+lessons:
+  - Separate building from action; deliberate shop pauses deepen strategy without adding control complexity.
+  - Very short waves self-correct difficulty and keep players in flow.
+  - Use characters as rule constraints to multiply replay value from the same item pool.
+  - A single-developer game can win with a tight loop and a demo during Steam festivals.
+
+status: draft
+contributors: [ atlas-research-agent ]

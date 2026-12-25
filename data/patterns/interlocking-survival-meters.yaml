@@ -1,0 +1,40 @@
+id: interlocking-survival-meters
+name: Interlocking survival meters
+ko: 서로 얽힌 생존 게이지
+kinds:
+- challenge
+tier: situational
+description: Several needs drain at different rates and affect each other, and some afflictions shrink a bar's maximum until cured, so most actions are trade-offs and mistakes compound visibly.
+why_transferable: Interaction between resources multiplies decisions without adding systems.
+how_to_apply:
+- Use 3 meters max and keep them always visible.
+- Give many items mixed effects (plus one meter, minus another).
+- Provide a crafting route (cooking) that restores several at once as mastery reward.
+- Show afflictions as coloured segments eating the bar.
+- Start with two meters and one cross-effect; add the third only if decisions feel obvious.
+pitfalls:
+- Too many meters becomes busywork; keep drain slow enough for exploration.
+- Interactions that are hidden make trade-offs feel arbitrary.
+keywords:
+- interlocking survival meters
+- shrinking max resource
+- single bar many threats
+- dont starve together
+- peak
+- 서로 얽힌 생존 게이지
+- 줄어드는 최대치
+related:
+- shared-daily-seed
+- rescue-is-a-mechanic
+- sanity-as-resource
+- mystery-consumable-gamble
+fits_categories:
+- survival-sandbox
+- coop-social
+cost: low
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 3
+debate_note: Merged shrinking max resource here because they deliver the same mechanic and feeling.

@@ -1,0 +1,118 @@
+id: blue-archive
+title: Blue Archive
+ko_title: 블루 아카이브
+category: mobile-rpg-idle
+year: 2021
+developer: Nexon Games (MX Studio)
+genres: [ gacha, tactical-rpg, visual-novel ]
+platforms: [ android, ios, pc ]
+links:
+  steam: https://store.steampowered.com/app/3557620/Blue_Archive/
+summary: A Korean-made gacha RPG built for the Japanese otaku market — you are "Sensei" to armed schoolgirls in the city of Kivotos — where comedic, sometimes heavy story, MomoTalk chats, a café and bond stories make each student feel like a person, and combat is light squad tactics.
+unique_hook: Daily intimacy systems (MomoTalk messenger chats and a café where students visit and you pat or gift them) that unlock personal bond story episodes, paired with a main story that swings from slapstick to serious arcs like Eden Treaty.
+audience: Japanese and global anime and subculture fans who value characters and story over combat depth; Japan is about 72% of revenue.
+first_minutes: A dramatic opening, then you arrive as the teacher of a federal investigation club; chibi 3D students run through a city street firing guns while you trigger EX skills by dragging cards onto the field. Between fights, story scenes with Live2D-style portraits and jokes introduce a cast you will soon text on MomoTalk.
+
+core_loop:
+  - Auto-battle stages with a squad of chibi students; manually drop EX skills (cost bar) for key moments
+  - Spend AP on stages for materials; level students, skills and gear
+  - Visit the café daily to collect income and pat or gift students; reply to MomoTalk messages
+  - Raise bond levels to unlock bond story episodes and stat bonuses
+  - Read main story volumes and event stories
+  - Compete in Total Assault (raid ranking) and tactical challenge arena
+  - Recruit new students on banners; 200-pull spark exchange
+
+fun_factors:
+  - kind: narrative
+    mechanic: MomoTalk — a fake messenger where students text you; choosing replies triggers short chats and unlocks bond story episodes as bond level rises.
+    why_it_works: The phone-chat format makes characters feel present in your daily life; small, low-cost vignettes reveal personality between missions and convert liking a character into attachment.
+    patterns: [ relationship-meter-events ]
+    confidence: high
+    evidence:
+      - type: talk
+        title: "Inven Global: 'Blue Archive' in Retrospect — A Director's View (NDC)"
+        url: https://www.invenglobal.com/articles/22899/blue-archive-in-retrospect-a-directors-view
+        needs_verification: false
+  - kind: submission
+    mechanic: Café — students wander a decorated room; you collect accumulated AP and credits, pat heads and give gifts for bond points; furniture raises comfort and income.
+    why_it_works: A cozy daily check-in that doubles as resource collection, so the daily task feels like visiting friends rather than doing chores.
+    patterns: [ daily-cycle-pacing, care-builds-attachment ]
+    confidence: medium
+    evidence:
+      - type: talk
+        title: "Director's NDC post-mortem: MomoTalk and Café added because the game had no out-of-combat content"
+        url: https://www.invenglobal.com/articles/22899/blue-archive-in-retrospect-a-directors-view
+        needs_verification: false
+  - kind: narrative
+    mechanic: Main story written for plot efficiency, conveying events through actions rather than exposition, and characters drive the plot; tone swings from comedy to serious arcs (Eden Treaty).
+    why_it_works: Players get to care about the cast through comedy, then the serious arcs hit harder; developers say the Eden Treaty update restored metrics after a content gap.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Denfaminicogamer interview with scenario director (isakusan)
+        url: https://news.denfaminicogamer.jp/interview/240628b_en
+        needs_verification: false
+      - type: talk
+        title: Director's NDC post-mortem on Eden Treaty rebound
+        url: https://www.invenglobal.com/articles/22899/blue-archive-in-retrospect-a-directors-view
+        needs_verification: false
+    patterns: [ soft-presentation-of-dark-themes ]
+  - kind: challenge
+    mechanic: Attack and armor type affinities readable from character appearance and color; strategy maps that need multiple parties; Total Assault ranked raid as end-content.
+    why_it_works: The design goal was "easy to learn, hard to master" — casuals read colors, competitive players optimise raid teams.
+    confidence: high
+    evidence:
+      - type: talk
+        title: Director's NDC post-mortem on affinity and Total Assault
+        url: https://www.invenglobal.com/articles/22899/blue-archive-in-retrospect-a-directors-view
+        needs_verification: false
+    patterns: [ counter-property-enemies ]
+  - kind: fantasy
+    mechanic: Player is "Sensei", a faceless adult teacher trusted by everyone; students are written as distinct personalities with school factions.
+    why_it_works: A protective, wholesome role lets players enjoy the cast safely (Inside Games' "safe moe" framing); the teacher role justifies every interaction.
+    confidence: low
+    evidence:
+      - type: article
+        title: Inside Games analysis of appeal
+        url: https://www.inside-games.jp/article/2021/02/23/131103.html
+        needs_verification: true
+    patterns: [ relationship-meter-events ]
+
+hooks: [ free_updates, word_of_mouth ]
+
+success_signals:
+  - signal: "About US$240M cumulative revenue by January 2023 (about 75% from Japan); reached #1 grossing in Japan after first anniversary"
+    evidence:
+      type: data
+      title: 데일리안 김용하 PD 인터뷰 (Sensor Tower)
+      url: https://www.dailian.co.kr/news/view/1207146
+      needs_verification: false
+  - signal: Global sales passed US$500M by February 2024 (Sensor Tower); TV anime from April 2024
+    evidence:
+      type: data
+      title: Denfaminicogamer interview article
+      url: https://news.denfaminicogamer.jp/interview/240628b_en
+      needs_verification: false
+  - signal: DAU exceeded 500% of target at Japan launch
+    evidence:
+      type: talk
+      title: Director's NDC post-mortem
+      url: https://www.invenglobal.com/articles/22899/blue-archive-in-retrospect-a-directors-view
+      needs_verification: false
+
+monetization: Student gacha (3% for 3-star) with a 200-pull spark exchange, monthly packs, AP refills, café furniture. Spending buys characters you are attached to through story and MomoTalk.
+
+criticisms:
+  - Early content gap after launch (only 1-3 months planned ahead); the director says 6+ months was needed.
+  - Daily interaction content must be made for every new character, which the director called the most expensive resource.
+  - Launch instability (server outage).
+  - Combat is shallow and largely auto; some doubted the auto-battle strategy.
+
+lessons:
+  - Small, daily intimacy systems (texts, hangout room) build attachment cheaply between big story drops.
+  - Readable affinities (by color or look) let casuals play right while experts optimise.
+  - Prepare at least six months of content before launching a live game.
+  - Every per-character system multiplies cost with roster size; budget for it.
+
+status: draft
+contributors: [ atlas-research-agent ]

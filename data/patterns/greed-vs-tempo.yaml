@@ -1,0 +1,53 @@
+id: greed-vs-tempo
+name: Greed vs safety
+ko: 욕심과 안전 사이
+kinds:
+- challenge
+- discovery
+tier: core
+description: 'Repeatedly force a choice between collecting more optional reward and staying safe: move on before the threat grows, explore the labelled dangerous pocket, invest in economy instead of defence early, or lower your own safety dial (torchlight) for better loot.'
+why_transferable: Push-your-luck decisions are universally engaging and cheap to create.
+how_to_apply:
+- Make optional loot visible but off the critical path.
+- Attach a cost in time, health or risk to each detour.
+- Let a successful greedy route snowball.
+- Hide content in fogged pockets with a visible danger tier.
+- Make one cheap unit whose only job is generating currency.
+- Show the scaling clock visibly so detours feel like a deliberate bet.
+pitfalls:
+- If the dominant strategy is always 'loot everything', the tension disappears.
+- Slow or careful players feel punished.
+- Must keep reward value high enough to tempt detours.
+keywords:
+- greed vs safety
+- greed vs. tempo
+- risk-tiered exploration
+- invest versus defend
+- self-tuned risk dial
+- greed vs tempo
+- time is difficulty
+- risk tiered exploration
+- fog pocket reveals
+- invest vs defend opening
+- 욕심과 안전 사이
+- 욕심과 속도의 줄다리기
+- 위험도별 탐험 구역
+- 투자냐 방어냐 초반 선택
+- 스스로 조절하는 위험 다이얼
+related:
+- meta-unlocks
+- shared-fragile-base
+- friend-squad-roles
+- mood-ledger-thoughts
+fits_categories:
+- roguelite
+- roblox
+- strategy-tactics
+- coop-social
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Market merged risk tiers here; the torchlight risk dial and invest-vs-defend opening joined as the same greed-versus-safety trade.

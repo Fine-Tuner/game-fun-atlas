@@ -1,0 +1,36 @@
+id: camouflage-and-perceptual-hunt
+name: Paint-yourself camouflage and perceptual hunt
+ko: 직접 칠하는 위장과 찾기
+kinds:
+- expression
+- challenge
+tier: signature
+description: 'Hiders paint their own blank bodies with an eyedropper and brush to blend into the environment, making hiding a craft skill. For example, in MECCHA CHAMELEON: hiders start as white characters and use a brush, eyedropper and metallic/roughness sliders to paint themselves to match the stage, then choose a pose to complete the illusion.'
+why_transferable: Turning a defence into a creative act raises investment; applicable to disguise, stealth or drawing games.
+how_to_apply:
+- Start avatars as blank white bodies; provide an eyedropper, brush and material sliders.
+- Use varied textures and lighting so shading matters.
+- Add a pose menu to break the human silhouette.
+pitfalls:
+- Shader or client-side tricks enable cheating (invisible players); validate on server.
+- Seekers may get frustrated if hiding becomes too strong; balance with tools or time.
+keywords:
+- paint-yourself camouflage and perceptual hunt
+- paint yourself camouflage
+- craft as defense
+- meccha chameleon
+- 직접 칠하는 위장과 찾기
+related:
+- host-tunable-ruleset
+- dead-chat-commentary
+- shareable-creations
+- instantly-readable-clip
+fits_categories:
+- coop-social
+cost: medium
+scores:
+  producer: 2
+  psychology: 3
+  transfer: 5
+  market: 4
+debate_note: Producer scored it 2 against transfer's 5; kept as signature because it is a memorable hook a small team can build at small scale.

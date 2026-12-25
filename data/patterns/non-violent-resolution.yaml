@@ -1,0 +1,36 @@
+id: non-violent-resolution
+name: Non-violent resolution and moral routes
+ko: 죽이지 않고 해결하기
+kinds:
+- narrative
+- challenge
+tier: signature
+description: 'Every enemy can be resolved without killing by figuring out the right social actions, with killing remaining possible and remembered. For example, in Undertale: mERCY system; every enemy can be spared by finding the right ACT options, and killing is optional for the entire game, leading to Pacifist, Neutral and Genocide routes.'
+why_transferable: Adds a moral and social dimension to combat systems, turning every enemy into a character.
+how_to_apply:
+- Give each enemy 2-4 ACT options and a hidden mood state leading to a spare.
+- Reward non-violence with story, not stats.
+- Make the route consequences visible at the ending.
+pitfalls:
+- Pure trial-and-error ACT choices become tedious; telegraph hints in flavour text.
+- Players may feel judged if violence is condemned too heavily.
+keywords:
+- non-violent resolution and moral routes
+- non violent resolution puzzle
+- morality route branches
+- undertale
+- 죽이지 않고 해결하기
+related:
+- attack-as-characterisation
+- fourth-wall-break
+- genre-shift-reveal
+- soft-presentation-of-dark-themes
+fits_categories:
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 2
+  psychology: 4
+  transfer: 5
+  market: 3
+debate_note: Producer scored it 2 against transfer's 5; kept as signature because it is a memorable hook a small team can build at small scale.

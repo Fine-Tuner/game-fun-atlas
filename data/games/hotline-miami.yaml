@@ -1,0 +1,126 @@
+id: hotline-miami
+title: Hotline Miami
+ko_title: 핫라인 마이애미
+year: 2012
+developer: Dennaton Games (Jonatan Söderström, Dennis Wedin)
+category: action-platformer
+genres: [ top-down-shooter, action, puzzle-action ]
+platforms: [ pc, playstation, switch, xbox ]
+links:
+  steam: https://store.steampowered.com/app/219150/
+  wikipedia: https://en.wikipedia.org/wiki/Hotline_Miami
+summary: A top-down massacre game where both you and every enemy die in one hit and pressing R restarts the floor instantly, turning each level into a violent choreography you rehearse to a pounding synthwave soundtrack.
+unique_hook: The hypnotic press-R loop - die, restart in under a second, try a new kill order - fused with neon 1989 Miami style and a soundtrack that cuts to silence when the floor is cleared, forcing you to walk back through what you did.
+audience: Players who like fast execution, trial-and-error planning and score chasing; fans of stylised violence, synth music and surreal stories.
+first_minutes: A cryptic scene with three masked figures questions you, then a phone message gives an address. You pick an animal mask, walk in, and die within seconds; R restarts instantly. Within five minutes you have killed a room with a thrown bat and a door slam, heard the music drop out, and walked back to your car through the bodies.
+
+core_loop:
+  - Get a phone call with an address and choose an animal mask that grants one perk
+  - Scout a floor; enemies patrol predictably and react inconsistently
+  - Kill everyone with melee, thrown weapons, doors and guns - one hit kills you or them
+  - Die and press R to restart the floor instantly, adjusting the kill order
+  - Clear the floor; the music stops and you walk back through the carnage
+  - Get a score and grade with a play-style label; high scores unlock new masks and weapons
+
+fun_factors:
+  - kind: challenge
+    mechanic: Symmetric one-hit death - any bullet, stab or punch kills the player, and nearly every enemy dies in one hit too; restart is a single key press and loads in well under a second.
+    why_it_works: Equal lethality makes every encounter a split-second puzzle and every death traceable to your own error, so it feels fair; the instant restart removes the frustration of losing progress and creates a flow-state loop players describe as hypnotic.
+    confidence: high
+    evidence:
+      - type: article
+        title: Over 10 years later, Hotline Miami remains the indie games gold standard - TechRadar
+        url: https://techradar.com/features/its-been-over-ten-years-but-indie-games-can-still-learn-a-lot-from-hotline-miami
+        needs_verification: false
+        note: Everything dies in one hit including the player; deaths feel fair because they are caused by player error.
+      - type: wiki
+        title: Hotline Miami - Wikipedia
+        url: https://en.wikipedia.org/wiki/Hotline_Miami
+        needs_verification: false
+        note: Confirms one hit kills either side and immediate restart; Wedin says co-op would break the press-R loop's vibe.
+    patterns: [ one-hit-choreography, instant-restart ]
+  - kind: challenge
+    mechanic: Floors are hand-placed enemy layouts with fixed patrols but semi-random weapon spawns and inconsistent AI reactions; success needs a choreographed plan that still adapts to surprises (a guard who turns early, a gun you didn't expect).
+    why_it_works: Planning gives agency, improvisation gives tension; the mix makes each clean clear feel authored by you, like executing a stunt sequence.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Why Hotline Miami is an important game - Game Developer
+        url: https://gamedeveloper.com/design/why-hotline-miami-is-an-important-game
+        needs_verification: false
+        note: Success needs a plan perfectly choreographed yet adaptive to surprises.
+    patterns: [ one-hit-choreography ]
+  - kind: sensation
+    mechanic: A driving electronic/synthwave soundtrack (licensed from Bandcamp artists like M.O.O.N. and Perturbator plus Scattle) plays during the slaughter, screen sways and pulses, and the music abruptly cuts out after the last kill.
+    why_it_works: The music pushes tempo and aggression; the sudden silence acts as an emotional release and a moment of reflection, making the player confront what they did and giving each floor a clear end beat.
+    confidence: high
+    evidence:
+      - type: article
+        title: Why Hotline Miami is an important game - Game Developer
+        url: https://gamedeveloper.com/design/why-hotline-miami-is-an-important-game
+        needs_verification: false
+        note: Music pushes faster killing and drops out after the final kill.
+      - type: wiki
+        title: Hotline Miami - Wikipedia (music)
+        url: https://en.wikipedia.org/wiki/Hotline_Miami
+        needs_verification: false
+    patterns: [ juicy-core-verb ]
+  - kind: expression
+    mechanic: Before each chapter you pick an animal mask with a single perk (e.g., start with a knife, doors kill, faster executions, dogs ignore you); end-of-floor scoring rewards combos, variety and speed and labels your style (e.g., coward, sadist).
+    why_it_works: One small rule tweak per run reframes the same level, and the score and label reflect the player's personal style back to them, encouraging replays for different approaches.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Hotline Miami - Wikipedia (gameplay)
+        url: https://en.wikipedia.org/wiki/Hotline_Miami
+        needs_verification: false
+    patterns: [ character-as-ruleset, single-number-to-beat ]
+  - kind: narrative
+    mechanic: A surreal, unreliable story - masked figures ask whether you like hurting other people, scenes repeat with changes, and a second playable perspective reframes events.
+    why_it_works: The game implicates the player in the violence it rewards, creating discomfort and discussion that made it more than a score attack and fuelled critical attention.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Why Hotline Miami is an important game - Game Developer
+        url: https://gamedeveloper.com/design/why-hotline-miami-is-an-important-game
+        needs_verification: false
+    patterns: [ mechanics-as-metaphor ]
+
+hooks: [ low_price, word_of_mouth, short_session, streamer_friendly ]
+
+success_signals:
+  - signal: 130,000 units in seven weeks, 300,000 by February 2013, over 1.5 million across platforms by May 2015
+    evidence:
+      type: wiki
+      title: Hotline Miami - Wikipedia
+      url: https://en.wikipedia.org/wiki/Hotline_Miami
+      needs_verification: false
+  - signal: Made by two people in about nine months in GameMaker; Metacritic 85-87; spawned a sequel and a wave of imitators (including Katana Zero)
+    evidence:
+      type: wiki
+      title: Hotline Miami - Wikipedia
+      url: https://en.wikipedia.org/wiki/Hotline_Miami
+      needs_verification: false
+  - signal: Its soundtrack became a cultural hit in its own right, with a Kickstarter-funded vinyl raising over US$75,000
+    evidence:
+      type: wiki
+      title: Hotline Miami - Wikipedia
+      url: https://en.wikipedia.org/wiki/Hotline_Miami
+      needs_verification: false
+
+monetization: Premium at about US$10; the low price matched its short (about five hours) length.
+
+criticisms:
+  - Controls felt poor on some platforms (notably console ports) and aiming lock-on takes time to learn.
+  - Boss fights were seen as arbitrary and out of step with the core loop.
+  - Some critics felt the story lacked depth and did not justify its violence.
+  - Inconsistent enemy AI and bugs (GameMaker limitations) occasionally make deaths feel random.
+
+lessons:
+  - Symmetric lethality plus instant restart turns trial and error into flow rather than frustration.
+  - A short, dense level is a choreography puzzle; let the player plan but keep some randomness so execution still matters.
+  - Use audio state changes (silence after the last kill) as an emotional punctuation mark.
+  - A single-perk run modifier is a cheap way to multiply replay value of hand-made levels.
+
+status: draft
+contributors: [ atlas-research-agent ]

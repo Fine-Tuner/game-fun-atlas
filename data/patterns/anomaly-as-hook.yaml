@@ -1,0 +1,49 @@
+id: anomaly-as-hook
+name: Anomaly as hook
+ko: 이상한 점이 호기심을 끈다
+kinds:
+- discovery
+- narrative
+tier: core
+description: Provoke curiosity with specific oddities against a known background (a distant visible landmark, a repeating signal, a radio call with coordinates), so there is always something pulling the player onward.
+why_transferable: A nameable question is a stronger motivator than a waypoint in any genre.
+how_to_apply:
+- First teach the normal (a home area the player knows well).
+- Place one exception in a series (three screens, only one has a disc).
+- Plant a contradiction between two sources and let the player resolve it.
+- Release signals at intervals or after milestones.
+- Use tall landmarks and glinting collectibles.
+- Make important places visible on the horizon before they are reachable.
+pitfalls:
+- Anomalies before the baseline is learned do not register; the crash-into-village test in Outer Wilds failed for this reason.
+- Red herrings that lead nowhere breed distrust.
+keywords:
+- anomaly as hook
+- radio-signal soft quests
+- always a landmark in view
+- contradiction clue
+- radio signal soft quests
+- environmental mystery pull
+- procedural horizon curiosity
+- minecraft
+- genshin impact
+- the exit 8
+- 이상한 점이 호기심을 끈다
+- 무전 신호로 이끄는 탐험
+- 언제나 보이는 다음 랜드마크
+related:
+- depth-as-progression
+- knowledge-as-progression
+- streak-reset-tension
+- learn-the-baseline
+fits_categories:
+- narrative-puzzle
+- survival-sandbox
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Merged radio-signal soft quests, always a landmark in view here because they deliver the same mechanic and feeling.

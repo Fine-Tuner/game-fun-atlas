@@ -1,0 +1,35 @@
+id: interest-on-savings
+name: Interest on savings
+ko: 저축 이자
+kinds:
+- challenge
+- expression
+tier: signature
+description: Unspent currency earns interest each round (for example +1 per 5 held, capped), so players choose between spending now and saving for a bigger economy later. It turns the shop into a tempo decision.
+why_transferable: Interest adds an economy layer to any round-based shop with one rule.
+how_to_apply:
+- Pay a small interest per fixed amount held at round end.
+- Cap the interest so hoarding has a limit.
+- Show the projected interest next to the wallet.
+- Show projected interest at the moment of a tempting purchase.
+- Add occasional items that reward or punish saving.
+pitfalls:
+- Uncapped interest makes saving dominant.
+- Players new to the system may never notice it without a UI hint.
+keywords:
+- interest on savings
+- balatro
+- 저축 이자
+related:
+- multiplicative-scoring-engine
+- shop-between-waves
+- watch-the-machine-run
+- power-fantasy-escalation
+fits_categories:
+- roguelite
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3

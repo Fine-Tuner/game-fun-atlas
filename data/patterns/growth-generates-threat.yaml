@@ -1,0 +1,40 @@
+id: growth-generates-threat
+name: Growth generates threat
+ko: 성장이 위협을 부른다
+kinds:
+- challenge
+tier: signature
+description: The player's expansion produces the pressure (pollution, wealth, noise) that attracts enemies, and those enemies target what the player built, so growth and defence are one decision.
+why_transferable: Self-scaling difficulty that the player controls feels fair in any growth game.
+how_to_apply:
+- Tie enemy spawn rates or event strength to a player growth metric.
+- Offer mitigation (clean tech, defences) as research choices.
+- Show the threat metric (pollution cloud.
+- Give at least one enemy type that destroys player structures (e.g. an exploding creeper).
+- Expose the coupling as a visible meter so players feel responsible for the next attack.
+- Make the threat metric visible on the map so players connect cause and effect.
+pitfalls:
+- Players who only want to build may switch it off; provide peaceful mode.
+- Runaway threat can punish experimentation with expansion.
+keywords:
+- growth generates threat
+- threat targets what you made
+- minecraft
+- factorio
+- rimworld
+- 성장이 위협을 부른다
+- 내가 만든 것을 노리는 위협
+related:
+- self-revealing-bottlenecks
+- depth-as-progression
+- shareable-creations
+- satisfying-visible-cleanup
+fits_categories:
+- survival-sandbox
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 5
+  market: 3
+debate_note: Merged threat targets what you made here because they deliver the same mechanic and feeling.

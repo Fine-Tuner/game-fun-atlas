@@ -1,0 +1,120 @@
+id: phasmophobia
+title: Phasmophobia
+ko_title: 파스모포비아
+year: 2020
+developer: Kinetic Games
+category: coop-social
+genres: [ co-op, horror, investigation, deduction ]
+platforms: [ pc, vr, playstation, xbox ]
+links:
+  steam: https://store.steampowered.com/app/739630/
+  wikipedia: https://en.wikipedia.org/wiki/Phasmophobia_(video_game)
+summary: Up to four ghost hunters use real-feeling equipment to collect three of seven evidence types and identify one of about 30 ghost types, while sanity drains and the ghost listens to their voices.
+unique_hook: The ghost hears you - speech recognition lets players say a ghost's name or ask questions through the Spirit Box and Ouija board, so your own voice is both the investigation tool and the thing that gets you killed.
+audience: Friend groups who enjoy horror and puzzle-solving, VR players, streamers (Halloween especially); players who like learning deep systems.
+first_minutes: You pull up in a van outside a dark house, carry an EMF reader and thermometer inside, and nervously ask "are you here?" into a Spirit Box. A reply crackles back, the lights flicker, and a friend in the van watches your sanity meter drop. The game sets up its two jobs at once - gather evidence and get out alive.
+
+core_loop:
+  - Choose contract, difficulty and loadout from unlocked equipment
+  - Set up in the van (cameras, sound monitors, sanity monitor), then enter the location
+  - Find the ghost room; use equipment and voice to provoke evidence (EMF 5, spirit box, fingerprints, ghost orbs, writing, freezing temps, D.O.T.S.)
+  - Cross off ghost types in the journal; take photos/video/audio for extra money
+  - Survive hunts when sanity is low by hiding, staying silent or using crucifixes and smudge sticks
+  - Leave, get paid and XP per correct ID and objectives; unlock and upgrade gear
+
+fun_factors:
+  - kind: fantasy
+    mechanic: Speech recognition - certain equipment, cursed possessions and the ghost respond to spoken keywords and phrases (Spirit Box questions, saying the ghost's name), and talking near the ghost during a hunt can draw it to you.
+    why_it_works: Speaking into the dark is an act of courage that feels like a real séance, and the game answering is uncanny. Because voice also attracts danger, players whisper and hush each other, which makes real-world behaviour part of the horror.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Phasmophobia - Wikipedia (voice recognition, hunts)
+        url: https://en.wikipedia.org/wiki/Phasmophobia_(video_game)
+        needs_verification: false
+      - type: article
+        title: Phasmophobia Voice Recognition Mode, explained (Pro Game Guides)
+        url: https://progameguides.com/phasmophobia/phasmophobia-voice-recognition-mode-explained/
+        needs_verification: true
+    patterns: [ noise-attracts-threat ]
+  - kind: challenge
+    mechanic: Each ghost type shows exactly three of seven evidence types, recorded in a journal that crosses off candidates; higher difficulties show two, one or zero evidence so players must read behaviour (speed, hunt thresholds).
+    why_it_works: A clean elimination puzzle (like Clue) gives the fear a purpose and a satisfying "aha" when the list narrows to one. Reducing evidence on higher difficulty turns beginners' checklist into experts' behavioural reading, a long mastery curve.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Phasmophobia - Wikipedia (evidence, journal, difficulty)
+        url: https://en.wikipedia.org/wiki/Phasmophobia_(video_game)
+        needs_verification: false
+    patterns: [ evidence-elimination ]
+  - kind: challenge
+    mechanic: Sanity starts at 100% and drains in darkness and during ghost events; low sanity enables hunts where doors lock, lights flicker and electronics fail.
+    why_it_works: A slow-rising danger meter makes every minute spent investigating a risk, so the group must choose between more evidence and safety. Hunts are the release of accumulated dread.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Phasmophobia - Wikipedia (sanity, hunts)
+        url: https://en.wikipedia.org/wiki/Phasmophobia_(video_game)
+        needs_verification: false
+    patterns: [ sanity-as-resource, greed-vs-tempo ]
+  - kind: fellowship
+    mechanic: Role split between the van (watching cameras, sound sensors and sanity monitor) and the investigators inside; walkie-talkie style comms; dead players become ghosts who can still roam but not be heard.
+    why_it_works: The person in the van hears screams and watches meters without being able to help, while those inside feel watched - asymmetric information creates funny and scary radio drama.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Phasmophobia - Wikipedia (van equipment)
+        url: https://en.wikipedia.org/wiki/Phasmophobia_(video_game)
+        needs_verification: false
+    patterns: [ friend-squad-roles, dead-chat-commentary ]
+  - kind: sensation
+    mechanic: Diegetic, physical tools (EMF reader, thermometer, UV light, video camera, parabolic mic) held in hand, plus VR support and strong positional audio.
+    why_it_works: Hands-on tools ground the fantasy of being a real paranormal investigator and make each reading a small reveal; a needle jumping on an EMF reader is an exciting confirmation.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Equipment design and VR support
+    patterns: [ diegetic-minimal-ui ]
+  - kind: discovery
+    mechanic: Cursed possessions (Ouija board, music box, tarot cards, monkey paw, voodoo doll, summoning circle, haunted mirror) trade sanity or safety for information or rewards.
+    why_it_works: Tempting gambles with clear costs give players stories ("we used the monkey paw and it went horribly") and add push-your-luck choices to a deduction game.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Phasmophobia - Wikipedia (cursed possessions)
+        url: https://en.wikipedia.org/wiki/Phasmophobia_(video_game)
+        needs_verification: false
+    patterns: [ mystery-consumable-gamble ]
+
+hooks: [ streamer_friendly, word_of_mouth, early_access_iteration, co_op, free_updates ]
+
+success_signals:
+  - signal: Best-selling game on Steam globally for weeks in October-November 2020; nearly 22 million copies sold by December 2024
+    evidence:
+      type: wiki
+      title: Phasmophobia - Wikipedia (sales)
+      url: https://en.wikipedia.org/wiki/Phasmophobia_(video_game)
+      needs_verification: false
+  - signal: The Game Awards 2020 Best Debut Game; GDC Awards 2021 Best Debut
+    evidence:
+      type: wiki
+      title: Phasmophobia - Wikipedia (awards)
+      url: https://en.wikipedia.org/wiki/Phasmophobia_(video_game)
+      needs_verification: false
+
+monetization: Premium early access (US$14 at launch), free content updates and reworks over several years.
+
+criticisms:
+  - Many bugs and rough animations in early access.
+  - Voice recognition is unreliable for some accents and languages.
+  - Fear fades once players learn the system; the game becomes a checklist for veterans.
+  - Long early access and slow major updates (console versions delayed by a studio fire).
+
+lessons:
+  - Make the player's voice an input the game reacts to; it bridges real and virtual fear.
+  - Pair horror with a clean deduction puzzle so fear has a goal.
+  - Raise difficulty by removing information rather than adding damage.
+  - A slow-rising danger meter creates push-your-luck decisions in an investigation.
+
+status: draft
+contributors: [ atlas-research-agent ]

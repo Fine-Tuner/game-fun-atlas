@@ -1,0 +1,53 @@
+id: single-number-to-beat
+name: A number to beat
+ko: 깨야 할 숫자 하나
+kinds:
+- challenge
+- fellowship
+tier: core
+description: 'The game reduces to one target shown on every game-over screen: a personal best, tiered medals with a hidden developer-record medal, or a friend''s score placed right where the player decides to continue. Small brackets of similar players keep the target reachable.'
+why_transferable: A single, legible best score is the simplest retention goal for casual and arcade games.
+how_to_apply:
+- Pick one number that captures overall skill or progress.
+- Show the best and the current run side by side at game over.
+- Celebrate a new best loudly.
+- Run on a fixed weekly calendar.
+- Set Bronze to Gold times reachable by most, an Ace for experts.
+- Keep the number climbing via permanent upgrades if it is idle.
+pitfalls:
+- One number may hide progress players made elsewhere.
+- Plateaus kill motivation without intermediate goals.
+- 'Ethics: Brackets that reward spenders need care; separate free brackets where possible.'
+keywords:
+- a number to beat
+- single number to beat
+- small-bracket competition
+- graded targets and beating the developer
+- friend comparison nudges
+- single number goal
+- single score to beat
+- bracket tournament for idle
+- fresh server cohorts
+- beat the dev time
+- 깨야 할 숫자 하나
+- 깰 숫자 하나
+- 작은 그룹 순위 경쟁
+- 등급과 개발자 기록 도전
+- 친구와 나란히 비교
+related:
+- instant-restart
+- every-roll-pays-something
+- single-fixed-defender
+- sawtooth-difficulty-pacing
+fits_categories:
+- mobile-casual-competitive
+- idle-incremental
+- mobile-rpg-idle
+- action-platformer
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 2
+  market: 4
+debate_note: Transfer scored it 2 against producer's 5; kept as core because it is a broadly reusable foundation; merged small-bracket competition, graded targets and beating the developer, friend comparison nudges here because they deliver the same mechanic and feeling.

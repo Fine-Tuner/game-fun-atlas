@@ -1,0 +1,50 @@
+id: interface-as-progression
+name: Interface as progression
+ko: 화면이 곧 해금
+kinds:
+- discovery
+- expression
+tier: core
+description: The game starts with one button and new panels, resources, verbs and skill-tree nodes appear only when earned, so the interface itself is a map of discoveries. Branching upgrade paths that lock each other out make each reveal a choice.
+why_transferable: A curiosity gap about what the game even is keeps players across many genres.
+how_to_apply:
+- Ship a near-empty screen with one verb.
+- Reveal a new panel every few minutes early, then every phase.
+- Never pre-announce what comes next.
+- Hide nodes until adjacent ones are purchased.
+- Make each path change behaviour, not just stats.
+- Start with one button; reveal the second panel within 60 seconds.
+pitfalls:
+- Players may think the game is shallow before the first reveal; the first one must come fast.
+- Late reveals must reframe the game, not just add a currency.
+- UI overload and pop-up clutter.
+keywords:
+- interface as progression
+- unfolding skill tree map
+- three-path upgrade tree with crosspath cap
+- progressive system reveal
+- three path upgrade tree
+- crosspath limit
+- bloons td 6
+- legend of mushroom
+- honkai star rail
+- 화면이 곧 해금
+- 펼쳐지는 스킬 트리 지도
+- 세 갈래 업그레이드와 교차 제한
+related:
+- finite-idle-with-ending
+- counter-property-enemies
+- out-of-turn-ultimate
+- deliver-the-target
+fits_categories:
+- mobile-rpg-idle
+- mobile-casual-competitive
+- idle-incremental
+- strategy-tactics
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 4
+debate_note: Merged unfolding skill tree map, three-path upgrade tree with crosspath cap here because they deliver the same mechanic and feeling.

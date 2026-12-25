@@ -1,0 +1,118 @@
+id: factorio
+title: Factorio
+ko_title: 팩토리오
+category: survival-sandbox
+year: 2016
+developer: Wube Software
+genres: [ automation, factory-building, strategy, sandbox ]
+platforms: [ pc, switch ]
+links:
+  steam: https://store.steampowered.com/app/427520/
+  official: https://factorio.com/
+summary: A top-down factory game where you replace your own manual crafting with belts, inserters and assemblers, then scale those systems endlessly while bottlenecks, pollution and native biters keep demanding redesign.
+unique_hook: The game is about automating yourself out of the game - every hand-crafted item is an invitation to build a machine that makes it forever, and the factory itself is the player's evolving solution to a giant logistics puzzle.
+audience: Systems-minded, engineering and programming types; optimisers who enjoy debugging; long-session PC players; multiplayer megabase groups.
+first_minutes: You crash-land with a pickaxe and quickly mine iron and coal by hand, feeding a stone furnace manually. The first burner drill placed on ore and pointed into a furnace produces iron plates with no input from you - the "aha" of automation within ten minutes. Hand-crafting soon becomes slow enough that you build an assembler and belts to make it for you, and a research screen lights up with dozens of technologies.
+
+core_loop:
+  - Hand-mine and hand-craft the first machines
+  - Automate production chains with drills, belts, inserters, furnaces and assemblers
+  - Feed science packs to labs to research new technology, each tier needing a more complex production chain
+  - Find and fix bottlenecks (throughput, power, ratios) and rebuild sections at larger scale
+  - Defend against biters drawn by pollution with turrets and walls, and expand to new ore patches
+  - Launch a rocket (or reach other planets in Space Age), then keep optimising for megabases
+
+fun_factors:
+  - kind: challenge
+    mechanic: Every product requires a chain of intermediate products with fixed recipe ratios and crafting times; belts have hard throughput caps (15/30/45 items per second), so growth exposes bottlenecks that must be diagnosed and redesigned.
+    why_it_works: The game is an endless series of self-revealing puzzles. Each fix creates a new visible bottleneck elsewhere, a perfect "one more fix" engine. Debugging your own system gives the engineer's satisfaction of understanding and control.
+    patterns: [ one-more-run, self-revealing-bottlenecks ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Automated design of Factorio blueprints (arXiv 2310.01505)
+        url: https://arxiv.org/pdf/2310.01505.pdf
+        needs_verification: true
+        note: Frames Factorio design as bin-packing, routing, network design and scheduling problems.
+  - kind: sensation
+    mechanic: Everything visibly moves - items ride belts, inserters swing, trains run - and the developers optimise so huge factories run smoothly ("everything is moving, everything has a purpose").
+    why_it_works: Watching a self-running machine you designed is intrinsically satisfying; the visible flow makes abstract throughput tangible and lets players spot problems by eye.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Software Engineering Daily episode 1762 - Factorio with Michal Kovarik
+        url: https://softwareengineeringdaily.com/wp-content/uploads/2024/10/SED1762-Factorio.txt
+        needs_verification: false
+        note: Kovarik describes everything moving with purpose and belt/sleeping-entity optimisations.
+    patterns: [ earned-automation ]
+  - kind: submission
+    mechanic: Growth is exponential - better tech increases expansion speed, which increases growth rate - and the team optimises for "density of fun" (less searching, more designing) via quality-of-life tools like blueprints, copy-paste and robots.
+    why_it_works: Increasing power compounds, so players feel constant acceleration; QoL tools remove drudgery so time is spent on the satisfying design decisions. This produces flow states measured in hours.
+    patterns: [ power-fantasy-escalation, geometric-cost-curve, earned-automation ]
+    confidence: high
+    evidence:
+      - type: interview
+        title: Software Engineering Daily episode 1762 - Factorio with Michal Kovarik
+        url: https://softwareengineeringdaily.com/wp-content/uploads/2024/10/SED1762-Factorio.txt
+        needs_verification: false
+        note: Kovarik on growth rate increasing over time and on improving the density of fun; fun over realism.
+  - kind: challenge
+    mechanic: Pollution spreads from the factory and triggers biter attacks; biters evolve over time and with pollution, forcing defences and pollution management.
+    why_it_works: An external pressure tied to your own growth adds stakes and trade-offs (expand fast versus clean and defend) and prevents purely static optimisation.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Factorio forum discussion of pollution versus growth
+        url: https://forums.factorio.com/viewtopic.php?p=595830
+        needs_verification: true
+    patterns: [ growth-generates-threat ]
+  - kind: expression
+    mechanic: No single correct layout; main bus, city blocks, spaghetti and train networks are all viable; blueprints can be shared as strings; circuit network allows programmable logic.
+    why_it_works: Solutions are personal and recognisable, which gives pride, shareability and a community of design styles.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Blueprint strings and design communities
+    patterns: [ easy-surface-deep-optimisation, shareable-creations ]
+  - kind: fellowship
+    mechanic: Lockstep deterministic multiplayer with large co-op factories, plus extensive official mod support.
+    why_it_works: Shared factories let groups specialise (trains, defence, production) and mods extend the long tail indefinitely.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Multiplayer and mod portal
+    patterns: [ friend-squad-roles ]
+
+hooks: [ word_of_mouth, early_access_iteration, free_updates, genre_revival ]
+
+success_signals:
+  - signal: 3.5 million copies sold by end of 2021, at around 500,000 per year, never discounted
+    evidence:
+      type: article
+      title: Factorio has sold 3.5 million copies (PC Gamer)
+      url: https://www.pcgamer.com/factorio-has-sold-35-million-copies
+      needs_verification: true
+  - signal: Space Age expansion sold over 400,000 copies in under a week in October 2024 with a record concurrent player count
+    evidence:
+      type: article
+      title: Factorio Space Age sold over 400,000 copies (GamingOnLinux)
+      url: https://www.gamingonlinux.com/2024/10/factorio-space-age-sold-over-400000-copies-and-sets-a-new-player-count-record
+      needs_verification: true
+
+monetization: Premium with a strict no-discount policy; one paid expansion (Space Age); weekly Friday Facts dev blogs drive community loyalty.
+
+criticisms:
+  - Very steep learning curve and long time to "get it"; casual players bounce.
+  - Biters annoy players who just want to build (many turn them off).
+  - Late game can become repetitive scaling rather than new problems.
+  - Sessions consume huge amounts of time, which some players see as a downside.
+
+lessons:
+  - Let players replace their own manual labour with systems; automation is a powerful reward.
+  - Make throughput limits visible so the next problem is always obvious.
+  - Invest in QoL that removes searching and repetition so time goes to decisions.
+  - Tie external threat to player growth to create trade-offs.
+  - Transparent dev blogs build a long-lived, loyal community.
+
+status: draft
+contributors: [ atlas-research-agent ]

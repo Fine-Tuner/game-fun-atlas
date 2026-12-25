@@ -1,0 +1,420 @@
+- slug: death-advances-story
+  name: Death advances the story
+  kinds: [narrative, challenge]
+  description: Every failed run returns the player to a hub where characters deliver new, context-specific story beats, so losing pays out narrative progress.
+  how_to_apply:
+    - Build a hub the player always returns to after failure.
+    - Write a priority queue of dialogue events with conditions (cause of death, furthest area, items used) and weights.
+    - Guarantee at least one fresh line or scene per return for the first many hours.
+    - Tie relationship progress to small gifts collected during runs.
+  pitfalls:
+    - Requires a very large volume of writing and voice; repeats break the illusion.
+    - Story can run out long before the mechanical endgame.
+  fits_genres: [roguelite, action, survival, puzzle]
+  source_games: [hades, hades-ii]
+  why_transferable: Any game with repeated failure can convert frustration into anticipation by attaching a narrative reward to the retry moment.
+  implementation_cost: high
+- slug: reactive-dialogue-priority-queue
+  name: Reactive dialogue priority queue
+  kinds: [narrative]
+  description: A system that picks the most relevant pre-written line based on current game state, making NPCs feel aware of what the player just did.
+  how_to_apply:
+    - Tag each line with required conditions and a priority.
+    - Track a set of flags (recent deaths, bosses, equipment, relationship levels).
+    - On each NPC interaction, play the highest-priority unplayed line whose conditions match.
+  pitfalls:
+    - Needs fallback lines so characters are never silent.
+    - Over-specific conditions mean most content is never seen.
+  fits_genres: [roguelite, rpg, sim, sports]
+  source_games: [hades, hades-ii]
+  why_transferable: Being noticed by the game is a universal motivator; the technique works with text-only budgets too.
+  implementation_cost: medium
+- slug: watch-the-machine-run
+  name: Watch the machine run
+  kinds: [sensation, expression]
+  description: Resolve a player's combo step by step with each contributor visibly adding its value and rising audio, instead of showing a single final number.
+  how_to_apply:
+    - Order contributors deterministically (cards, then modifiers by slot).
+    - Animate each addition or multiplication with a pop, sound pitch rise and color code by type.
+    - Escalate visual effects (fire, shake) at thresholds.
+    - Offer a speed setting for veterans.
+  pitfalls:
+    - Long animations slow experts; needs fast-forward.
+    - Without readable color coding the sequence becomes noise.
+  fits_genres: [deckbuilder, idle, puzzle, auto-battler, slots]
+  source_games: [balatro, vampire-survivors]
+  why_transferable: Any system where the player builds an engine benefits from making the engine's operation visible and dramatic.
+  implementation_cost: low
+- slug: hidden-outcome-reveal
+  name: Hidden outcome reveal
+  kinds: [sensation, challenge]
+  description: Deliberately withhold the exact result of a committed action (no score preview) so every play carries suspense.
+  how_to_apply:
+    - Show enough information to estimate but not a calculated result.
+    - Make the reveal fast and dramatic.
+    - Consider unlocking an optional preview for experts late.
+  pitfalls:
+    - Optimizers will use spreadsheets and feel the game wastes their time.
+    - Can feel unfair if the result is not actually calculable.
+  fits_genres: [deckbuilder, gacha, puzzle, casual]
+  source_games: [balatro]
+  why_transferable: Suspense from an uncertain but earned outcome works wherever a player commits to a plan.
+  implementation_cost: low
+- slug: multiplicative-scoring-engine
+  name: Multiplicative scoring engine
+  kinds: [expression, discovery]
+  description: Split output into a base value and a multiplier, and let upgrades add to either or multiply the multiplier, so combinations grow exponentially.
+  how_to_apply:
+    - Define output as base x multiplier.
+    - Create three upgrade families - +base, +mult, xmult - with xmult rarest.
+    - Make order or slot position affect the result to add a placement puzzle.
+    - Scale targets exponentially to demand engines.
+  pitfalls:
+    - Numbers can overflow or trivialize content; plan a ceiling or endless mode.
+    - Balance becomes dominated by the rarest xmult pieces.
+  fits_genres: [deckbuilder, idle, auto-battler, arcade]
+  source_games: [balatro, risk-of-rain-2]
+  why_transferable: Exponential growth creates memorable spikes and 'what if' curiosity in any build-based game.
+  implementation_cost: low
+- slug: familiar-ruleset-as-onboarding
+  name: Familiar ruleset as onboarding
+  kinds: [challenge]
+  description: Use a rule system players already know (poker hands, Breakout, Zelda rooms) as the base so the first decision needs no tutorial.
+  how_to_apply:
+    - Pick a widely known game or real-world system with clear vocabulary.
+    - Keep its surface terms even if rules diverge.
+    - Spend novelty on the layer you add on top.
+  pitfalls:
+    - Purists notice where rules deviate.
+    - Theme may carry baggage (e.g. gambling ratings).
+  fits_genres: [roguelite, casual, puzzle, mobile]
+  source_games: [balatro, the-binding-of-isaac, ball-x-pit]
+  why_transferable: Removing the learning wall broadens the audience of any systemic game.
+  implementation_cost: low
+- slug: time-is-difficulty
+  name: Time is difficulty
+  kinds: [challenge]
+  description: Tie enemy scaling to elapsed time rather than progress, so every detour for rewards is a gamble against a harder world.
+  how_to_apply:
+    - Show a visible timer or difficulty bar.
+    - Scale enemy level and spawn rate with time.
+    - Place optional rewards that cost time to collect.
+    - Reward speed with easier stages.
+  pitfalls:
+    - Slow or careful players feel punished.
+    - Must keep reward value high enough to tempt detours.
+  fits_genres: [roguelite, shooter, survival, co-op]
+  source_games: [risk-of-rain-2, megabonk, vampire-survivors]
+  why_transferable: Any exploration game gains constant tension when the clock is the antagonist.
+  implementation_cost: low
+- slug: greed-vs-tempo
+  name: Greed vs. tempo
+  kinds: [challenge]
+  description: Repeatedly force a choice between collecting more optional rewards and moving on before the threat grows.
+  how_to_apply:
+    - Make optional loot visible but off the critical path.
+    - Attach a cost in time, health or risk to each detour.
+    - Let a successful greedy route snowball.
+  pitfalls:
+    - If the dominant strategy is always 'loot everything', the tension disappears.
+  fits_genres: [roguelite, survival, extraction, platformer]
+  source_games: [risk-of-rain-2, megabonk, dead-cells]
+  why_transferable: Push-your-luck decisions are universally engaging and cheap to create.
+  implementation_cost: low
+- slug: bank-at-checkpoint-or-lose
+  name: Bank at checkpoint or lose
+  kinds: [challenge]
+  description: Rewards collected in a level are only kept if the player reaches the exit, creating loss aversion and tension until banking.
+  how_to_apply:
+    - Show the unbanked total prominently.
+    - Make the exit a safe room with a satisfying banking animation.
+    - Keep unbanked carry moderate so death stings but is not devastating.
+  pitfalls:
+    - Too-large losses cause rage quits.
+  fits_genres: [roguelite, extraction, platformer, mobile]
+  source_games: [dead-cells]
+  why_transferable: The tension-release of carrying something precious to safety works in any segmented level structure.
+  implementation_cost: low
+- slug: ability-gated-run-routes
+  name: Ability-gated run routes
+  kinds: [discovery]
+  description: Permanent movement abilities earned across runs unlock new branches in a randomized run structure.
+  how_to_apply:
+    - Design branch exits that visibly require an ability.
+    - Award abilities via bosses or milestones, permanently.
+    - Make new routes contain new enemies and rewards.
+  pitfalls:
+    - Players feel locked out early if gates are too frequent.
+  fits_genres: [roguelite, metroidvania, platformer]
+  source_games: [dead-cells]
+  why_transferable: Expanding the world, not just stats, makes meta-progression feel like discovery.
+  implementation_cost: medium
+- slug: forgiving-input-tolerance
+  name: Forgiving input tolerance
+  kinds: [sensation, challenge]
+  description: Silently forgive near-miss inputs (ledge grabs, late jumps, auto-aim) so deaths come from designed challenges, not controls.
+  how_to_apply:
+    - Add pixel tolerances to ledges, coyote time and input buffering.
+    - Lock control feel before designing enemies and levels.
+    - A/B test with and without tolerance.
+  pitfalls:
+    - Too much assist can make skilled players feel the game plays itself.
+  fits_genres: [platformer, action, roguelite]
+  source_games: [dead-cells]
+  why_transferable: Fairness perception is critical in any high-difficulty game.
+  implementation_cost: low
+- slug: visible-item-stacking
+  name: Visible item stacking
+  kinds: [discovery, sensation]
+  description: Every item changes how the player character or projectiles look, so accumulated power is visible at a glance.
+  how_to_apply:
+    - Give each item a visual layer on the avatar or its attacks.
+    - Stack effects without hard caps where possible.
+    - Ensure readability with distinct silhouettes.
+  pitfalls:
+    - Visual clutter at high stacks; art cost scales with item count.
+  fits_genres: [roguelite, action, co-op, shooter]
+  source_games: [the-binding-of-isaac, risk-of-rain-2]
+  why_transferable: Visible progress is felt progress and is shareable in screenshots and co-op.
+  implementation_cost: medium
+- slug: undocumented-effects-to-share
+  name: Undocumented effects to share
+  kinds: [discovery, fellowship]
+  description: Leave some item effects or recipes unexplained so players experiment and share findings with each other.
+  how_to_apply:
+    - Hide recipes or exact numbers, but make results visible when triggered.
+    - Record discoveries in an in-game compendium after first trigger.
+  pitfalls:
+    - Most players go to wikis; can frustrate those who want clarity.
+  fits_genres: [roguelite, sandbox, crafting, survivors-like]
+  source_games: [the-binding-of-isaac, vampire-survivors, ball-x-pit]
+  why_transferable: Community knowledge-sharing is free marketing and content.
+  implementation_cost: low
+- slug: the-game-keeps-getting-bigger
+  name: The game keeps getting bigger
+  kinds: [discovery]
+  description: After the apparent ending, reveal new chapters, characters and endings, repeatedly resetting the player's sense of the game's size.
+  how_to_apply:
+    - Hide a post-credits layer behind the first win.
+    - Gate further layers behind wins with each character or on harder modes.
+    - Tease locked content visibly.
+  pitfalls:
+    - Repetitive gating can feel like padding.
+  fits_genres: [roguelite, action, puzzle, metroidvania]
+  source_games: [the-binding-of-isaac, slay-the-spire, hades]
+  why_transferable: Repeated curiosity gaps extend lifetime in any content-driven game.
+  implementation_cost: medium
+- slug: power-with-a-drawback
+  name: Power with a drawback
+  kinds: [challenge, expression]
+  description: Offer very strong rewards that carry a meaningful cost, making acceptance a memorable gamble.
+  how_to_apply:
+    - Pair a large upside with a downside that changes play (no healing, max HP loss, map collapse).
+    - Present these at high-stakes moments (boss reward, act start).
+  pitfalls:
+    - If downsides are trivial, the choice is fake; if huge, nobody picks them.
+  fits_genres: [roguelite, rpg, deckbuilder]
+  source_games: [slay-the-spire, slay-the-spire-2, risk-of-rain-2, the-binding-of-isaac]
+  why_transferable: Trade-offs generate stories and identity in any build system.
+  implementation_cost: low
+- slug: act-start-boon-offer
+  name: Act-start boon offer
+  kinds: [expression]
+  description: At the start of each chapter, a character offers a non-skippable choice of run-shaping boons, often with trade-offs.
+  how_to_apply:
+    - Create a pool of benefactor characters per chapter.
+    - Each offers 2-3 options drawn from its themed pool.
+    - Heal or reset the player at this moment to mark a fresh start.
+  pitfalls:
+    - Forced choices can feel bad if all options are weak for the build.
+  fits_genres: [roguelite, deckbuilder, rpg]
+  source_games: [slay-the-spire-2]
+  why_transferable: Punctuating chapters with a defining choice refreshes identity mid-run.
+  implementation_cost: low
+- slug: parallel-decks-shared-fight
+  name: Parallel builds, shared fight
+  kinds: [fellowship]
+  description: In co-op, each player keeps full ownership of their own build while fighting a shared encounter, with some cards that help teammates.
+  how_to_apply:
+    - Keep individual decks/builds and rewards.
+    - Add a small set of team-synergy cards or items.
+    - Revive downed players at the end of the fight if one survives.
+  pitfalls:
+    - Turn-based co-op can be slow; alpha-player problem.
+  fits_genres: [deckbuilder, tactics, roguelite]
+  source_games: [slay-the-spire-2, risk-of-rain-2]
+  why_transferable: Ownership plus cooperation suits any build-based game moving into co-op.
+  implementation_cost: medium
+- slug: shop-between-waves
+  name: Shop between waves
+  kinds: [expression]
+  description: Split action into short waves separated by a calm shop phase with rerolls and locks where all build decisions happen.
+  how_to_apply:
+    - Waves of 20-90 seconds; shop of ~4 offers.
+    - Escalating reroll cost and a lock button.
+    - Merge duplicates to upgrade tiers.
+  pitfalls:
+    - Shop luck can decide runs; offer pity mechanics.
+  fits_genres: [survivors-like, auto-battler, tower-defense, arena]
+  source_games: [brotato, balatro]
+  why_transferable: Separating thinking from reflexes deepens strategy without control complexity.
+  implementation_cost: low
+- slug: micro-wave-structure
+  name: Micro-wave structure
+  kinds: [challenge, submission]
+  description: Chop a run into many very short waves so difficulty self-corrects and each session is dense with decisions.
+  how_to_apply:
+    - Start with very short waves (~20 s) and grow length gradually.
+    - End each wave with a reward or decision.
+    - Cap total run under 30 minutes.
+  pitfalls:
+    - Can feel choppy if transitions are slow.
+  fits_genres: [survivors-like, arcade, mobile]
+  source_games: [brotato]
+  why_transferable: Short loops fit mobile and commute play in any action genre.
+  implementation_cost: low
+- slug: character-as-ruleset
+  name: Character as ruleset
+  kinds: [expression]
+  description: Each playable character imposes a hard rule twist that redefines which items are good.
+  how_to_apply:
+    - Give each character a strong constraint and bonus (e.g. 12 weapon slots but less damage each).
+    - Track wins per character and difficulty as goals.
+  pitfalls:
+    - Some characters become unplayable if rules are too harsh.
+  fits_genres: [roguelite, survivors-like, auto-battler]
+  source_games: [brotato, ball-x-pit, slay-the-spire-2]
+  why_transferable: Multiplies replay value from the same content pool cheaply.
+  implementation_cost: low
+- slug: slot-reveal-for-rewards
+  name: Slot-style reward reveal
+  kinds: [sensation]
+  description: Reveal rewards of variable size with an anticipation animation, jingle and coin shower.
+  how_to_apply:
+    - Vary reward count (1/3/5) and make big results rare.
+    - Build anticipation with spinning or delayed reveal and music.
+  pitfalls:
+    - Gambling association can attract rating scrutiny and criticism.
+  fits_genres: [survivors-like, idle, mobile, rpg]
+  source_games: [vampire-survivors]
+  why_transferable: Anticipation amplifies reward value in any loot moment.
+  implementation_cost: low
+- slug: game-becomes-idle
+  name: The game becomes idle
+  kinds: [submission]
+  description: A meta layer gradually automates the core play (auto-harvest, auto-pick upgrades), rewarding long-term players with less effort.
+  how_to_apply:
+    - Unlock automation buildings or characters through meta-progression.
+    - Keep manual play optimal but not mandatory.
+  pitfalls:
+    - Core action may feel pointless; critics may feel manipulated by stat-driven progress.
+  fits_genres: [incremental, roguelite, base-building]
+  source_games: [ball-x-pit]
+  why_transferable: Incremental satisfaction appeals to broad audiences and lengthens playtime.
+  implementation_cost: medium
+- slug: fusion-recipes
+  name: Fusion recipes
+  kinds: [discovery]
+  description: Combining two maxed items creates a new, stronger item, often by undisclosed recipe.
+  how_to_apply:
+    - Define pairs that fuse into evolved forms.
+    - Show a hint or silhouette after first discovery.
+  pitfalls:
+    - Recipe knowledge becomes wiki homework.
+  fits_genres: [survivors-like, roguelite, crafting]
+  source_games: [vampire-survivors, ball-x-pit]
+  why_transferable: Cheap discovery content that rewards experimentation.
+  implementation_cost: low
+- slug: explore-under-a-timer
+  name: Explore under a timer
+  kinds: [discovery, challenge]
+  description: Combine an auto-combat loop with a spatial goal (find the boss/exit) under a hard time limit.
+  how_to_apply:
+    - Scatter optional points of interest across the map.
+    - Hide the objective so it must be located.
+    - Add a hard fail state when time runs out.
+  pitfalls:
+    - Getting lost feels bad; provide navigation hints.
+  fits_genres: [survivors-like, roguelite, 3d-action]
+  source_games: [megabonk]
+  why_transferable: Adds routing decisions to any passive-combat genre.
+  implementation_cost: low
+- slug: opt-in-assist-that-scales-with-failure
+  name: Opt-in assist that scales with failure
+  kinds: [challenge]
+  description: An optional mode that gives a bit more protection after each death, guaranteeing eventual progress.
+  how_to_apply:
+    - Offer the toggle without shame messaging.
+    - Increase damage resistance per death up to a cap.
+  pitfalls:
+    - Must not disable content or achievements harshly.
+  fits_genres: [roguelite, action, platformer]
+  source_games: [hades, hades-ii]
+  why_transferable: Lets narrative-driven players finish any hard game.
+  implementation_cost: low
+- slug: a-la-carte-difficulty-modifiers
+  name: A-la-carte difficulty modifiers
+  kinds: [challenge, expression]
+  description: Experts pick individual difficulty modifiers to build their own challenge, with rewards per level of heat.
+  how_to_apply:
+    - Create 10-20 independent modifiers with point values.
+    - Reward higher totals with cosmetic or meta bounties.
+  pitfalls:
+    - Players may cherry-pick trivial modifiers.
+  fits_genres: [roguelite, action, tactics]
+  source_games: [hades, hades-ii, slay-the-spire]
+  why_transferable: Extends the life of the same content for experts in any genre.
+  implementation_cost: low
+- slug: budgeted-meta-loadout
+  name: Budgeted meta loadout
+  kinds: [expression]
+  description: Permanent perks are equipped under a point budget before each run, turning meta progression into a puzzle.
+  how_to_apply:
+    - Give each perk a cost; grow the budget slowly.
+    - Include perks that synergize with specific builds.
+  pitfalls:
+    - Optimal loadouts get solved; keep enough variety.
+  fits_genres: [roguelite, action, rpg]
+  source_games: [hades-ii]
+  why_transferable: Makes pre-session prep meaningful in any game with permanent upgrades.
+  implementation_cost: low
+- slug: gather-to-unlock-systems
+  name: Gather to unlock systems
+  kinds: [submission, discovery]
+  description: Materials gathered during runs are spent in a hub to unlock new systems and features, not just stats.
+  how_to_apply:
+    - Place gathering nodes in runs with light tool interaction.
+    - Spend materials on 'incantations' that add mechanics or QoL.
+  pitfalls:
+    - Grind if costs outpace collection.
+  fits_genres: [roguelite, survival, cozy]
+  source_games: [hades-ii]
+  why_transferable: Gives failed runs a tangible, player-paced payout.
+  implementation_cost: medium
+- slug: pick-rate-telemetry-balancing
+  name: Pick-rate telemetry balancing
+  kinds: [challenge]
+  description: Log every offered vs. picked option and its win correlation, then balance from the data in frequent patches.
+  how_to_apply:
+    - Record offer, pick, skip and run outcome per option.
+    - Flag low pick rate (effectively absent) and high win presence (overpowered).
+    - Patch weekly during early access.
+  pitfalls:
+    - Data cannot show feel; combine with qualitative feedback.
+  fits_genres: [roguelite, deckbuilder, auto-battler]
+  source_games: [slay-the-spire, slay-the-spire-2, hades-ii]
+  why_transferable: Any game with random choices can use this to keep options viable.
+  implementation_cost: medium
+- slug: unlimited-stacking
+  name: Unlimited stacking
+  kinds: [fantasy]
+  description: Allow items to stack without caps in PvE so builds can snowball into absurd power.
+  how_to_apply:
+    - Use diminishing (hyperbolic) curves for defensive items and linear for offense.
+    - Scale enemies to keep pressure.
+  pitfalls:
+    - Visual noise and balance blowouts.
+  fits_genres: [roguelite, co-op, shooter, survivors-like]
+  source_games: [risk-of-rain-2, the-binding-of-isaac]
+  why_transferable: Runaway builds are the memories players share.
+  implementation_cost: low

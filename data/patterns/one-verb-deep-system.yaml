@@ -1,0 +1,36 @@
+id: one-verb-deep-system
+name: One verb, deep system
+ko: 한 동작을 깊게
+kinds:
+- discovery
+tier: core
+description: 'Add new complexity by changing how the world responds to the core verb (gels on surfaces) rather than adding new buttons. For example, in Portal 2: gels (blue repulsion bounce, orange propulsion speed, white conversion makes surfaces portal-able) painted by flowing liquid.'
+why_transferable: Keeps controls simple while depth grows, which suits any game.
+how_to_apply:
+- List what your core verb interacts with.
+- Add elements that modify those interactions.
+- Introduce each alone, then combine.
+pitfalls:
+- Motion sickness or readability issues when altering physics.
+- If added elements never combine.
+- The verb stops feeling deep.
+keywords:
+- one verb, deep system
+- extend existing verb
+- one verb deep system
+- portal 2
+- baba is you
+- 한 동작을 깊게
+related:
+- one-insight-per-puzzle
+- rules-as-objects
+- parallel-puzzle-gating
+- interlocking-abilities
+fits_categories:
+- narrative-puzzle
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3

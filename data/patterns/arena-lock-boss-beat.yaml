@@ -1,0 +1,47 @@
+id: arena-lock-boss-beat
+name: Arena-lock boss beats
+ko: 원형 결계 보스 구간
+kinds:
+- challenge
+- sensation
+- discovery
+tier: situational
+description: In a long or open run, a warning appears, the arena closes or a timer starts, and a boss must be beaten to continue, giving the run act structure; each boss phase can reveal a new spectacle.
+why_transferable: Peaks and acts make any long timer-based session readable and anticipatory.
+how_to_apply:
+- Schedule bosses on a fixed cadence (e.g., every 5 minutes).
+- Clear trash before the boss and telegraph its arrival.
+- Give each boss a distinct pattern and reward.
+- Give each phase a dramatic visual transformation.
+- Place a boss every N stages with a clear timer.
+pitfalls:
+- Repetitive if every boss behaves the same.
+- Locking players in can feel bad if they were unprepared.
+keywords:
+- arena-lock boss beats
+- phase reveal as reward
+- timed boss wall
+- arena lock boss beat
+- shrink the arena escalation
+- cuphead
+- survivor io
+- clicker heroes
+- 원형 결계 보스 구간
+- 보스 페이즈 자체가 보상
+- 제한 시간 보스 벽
+related:
+- random-golden-window
+- distinctive-constrained-art-style
+- offense-funds-healing
+- diegetic-minimal-ui
+fits_categories:
+- mobile-rpg-idle
+- action-platformer
+- idle-incremental
+cost: low
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 2
+  market: 3
+debate_note: Transfer called timed boss walls an idle convention; merged here because both are boss checkpoints that give a flat run act structure.

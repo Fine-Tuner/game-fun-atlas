@@ -1,0 +1,39 @@
+id: every-roll-pays-something
+name: Every roll pays something
+ko: 꽝도 뭔가 준다
+kinds:
+- submission
+- expression
+tier: core
+description: Bad random outcomes still convert into progress (EXP, dust, pack points), and new units can join at the team's level, removing the sting of duplicates and late picks.
+why_transferable: Loss aversion is universal; consolation progress keeps players rolling.
+how_to_apply:
+- Attach a guaranteed secondary reward to every random draw.
+- Show the secondary reward as prominently as the item.
+- Let secondary currency buy a guaranteed target after enough rolls.
+- Set the shared level from the lowest of the best N units.
+pitfalls:
+- Conversion rates too low feel insulting (e.g., 300 packs for one card).
+- Players may feel the secondary reward exists only to hide bad odds.
+keywords:
+- every roll pays something
+- shared roster level
+- legend of mushroom
+- pokemon tcg pocket
+- afk journey
+- 꽝도 뭔가 준다
+- 팀 공유 레벨
+related:
+- ritualized-reveal
+- single-number-to-beat
+- visible-status-in-shared-spaces
+- offline-progress-return-gift
+fits_categories:
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 2
+  market: 4
+debate_note: Merged shared roster level here because they deliver the same mechanic and feeling.

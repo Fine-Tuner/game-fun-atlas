@@ -7,6 +7,8 @@ import { buildAtlas, gameBrief, patternBrief } from "../lib/load.mjs";
 
 const atlas = buildAtlas();
 const KINDS = Object.keys(atlas.taxonomy.fun_kinds);
+const CATEGORIES = Object.keys(atlas.taxonomy.categories ?? {});
+const playbookById = new Map(atlas.playbooks.map((p) => [p.id, p]));
 const gameById = new Map(atlas.games.map((g) => [g.id, g]));
 const patternById = new Map(atlas.patterns.map((p) => [p.id, p]));
 
@@ -22,9 +24,9 @@ function score(text, query) {
   return terms.reduce((s, t) => s + (hay.includes(t) ? 1 : 0), 0);
 }
 const patternText = (p) => [p.id, p.name, p.ko, p.description, ...(p.keywords ?? []), ...p.kinds].join(" ");
-const gameText = (g) => [g.id, g.title, g.summary, ...g.genres, ...g.core_loop, ...g.fun_factors.map((f) => `${f.mechanic} ${f.why_it_works}`)].join(" ");
+const gameText = (g) => [g.id, g.title, g.ko_title ?? "", g.unique_hook ?? "", g.category ?? "", g.summary, ...g.genres, ...g.core_loop, ...g.fun_factors.map((f) => `${f.mechanic} ${f.why_it_works}`)].join(" ");
 
-const server = new McpServer({ name: "game-fun-atlas", version: "0.1.0" });
+const server = new McpServer({ name: "game-fun-atlas", version: "0.2.0" });
 
 server.registerTool(
   "search_games",
@@ -34,13 +36,15 @@ server.registerTool(
     inputSchema: {
       query: z.string().optional().describe("Free text, e.g. 'deckbuilder' or 'cozy farming'"),
       genre: z.string().optional(),
+      category: z.enum(CATEGORIES).optional(),
       fun_kind: z.enum(KINDS).optional(),
       pattern: z.string().optional().describe("Pattern id, e.g. 'pick-one-of-few'"),
       limit: z.number().int().min(1).max(50).default(10),
     },
   },
-  async ({ query, genre, fun_kind, pattern, limit }) => {
+  async ({ query, genre, category, fun_kind, pattern, limit }) => {
     let list = atlas.games;
+    if (category) list = list.filter((g) => g.category === category);
     if (genre) list = list.filter((g) => g.genres.includes(norm(genre)));
     if (fun_kind) list = list.filter((g) => g.fun_factors.some((f) => f.kind === fun_kind));
     if (pattern) list = list.filter((g) => g.fun_factors.some((f) => (f.patterns ?? []).includes(pattern)));
@@ -95,6 +99,39 @@ server.registerTool(
 );
 
 server.registerTool(
+  "list_categories",
+  {
+    title: "List game categories",
+    description: "Game categories covered by the atlas, with game counts and whether a design playbook exists.",
+    inputSchema: {},
+  },
+  async () =>
+    json(
+      CATEGORIES.map((id) => ({
+        id,
+        ...atlas.taxonomy.categories[id],
+        games: atlas.games.filter((g) => g.category === id).length,
+        playbook: playbookById.has(id),
+      }))
+    )
+);
+
+server.registerTool(
+  "get_playbook",
+  {
+    title: "Get category playbook",
+    description:
+      "Design playbook for a game category: what players come for, core loop archetypes, must-have and signature patterns, first 10 minutes, retention, monetization, common failures, fresh twists and a director checklist.",
+    inputSchema: { category: z.enum(CATEGORIES) },
+  },
+  async ({ category }) => {
+    const p = playbookById.get(category);
+    if (!p) return fail(`No playbook yet for "${category}". Available: ${[...playbookById.keys()].join(", ") || "none"}`);
+    return json(p);
+  }
+);
+
+server.registerTool(
   "suggest_patterns",
   {
     title: "Suggest patterns for a concept",
@@ -103,10 +140,11 @@ server.registerTool(
     inputSchema: {
       concept: z.string().describe("e.g. 'cozy fishing roguelite where you build a village'"),
       fun_kinds: z.array(z.enum(KINDS)).optional().describe("Kinds of fun the designer wants to emphasise"),
+      category: z.enum(CATEGORIES).optional().describe("Boost patterns that fit this category"),
       limit: z.number().int().min(1).max(20).default(5),
     },
   },
-  async ({ concept, fun_kinds, limit }) => {
+  async ({ concept, fun_kinds, category, limit }) => {
     // Games similar to the concept lend weight to the patterns they use.
     const gameScores = new Map(atlas.games.map((g) => [g.id, score(gameText(g), concept)]));
     const ranked = atlas.patterns
@@ -114,6 +152,8 @@ server.registerTool(
         let s = score(patternText(p), concept) * 2;
         s += p.examples.reduce((acc, e) => acc + (gameScores.get(e.game) ?? 0), 0) * 0.5;
         if (fun_kinds?.length) s += p.kinds.filter((k) => fun_kinds.includes(k)).length * 3;
+        if (category && (p.fits_categories ?? []).includes(category)) s += 3;
+        if (p.tier === "signature") s += 0.5;
         return { p, s };
       })
       .filter((x) => x.s > 0)

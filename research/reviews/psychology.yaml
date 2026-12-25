@@ -1,0 +1,1515 @@
+# Player-psychology / UX review of research/clusters.yaml (one entry per cluster).
+- id: pick-one-of-few
+  score: 5
+  verdict: keep
+  reason: 'Small curated choice is one of the best-evidenced agency generators: 19 source games across genres and the choice-overload literature both support 2-4 options.'
+  improve: 'Measure regret: if players frequently say "none of these fit", raise synergy weighting before adding rerolls.'
+- id: drafted-toolset
+  score: 3
+  verdict: keep
+  reason: Plausible improvisation and mastery feeling, but evidence is a single game and the felt risk (unwinnable runs) is acknowledged rather than solved.
+  improve: Guarantee a fallback route for every core need so a missed draft creates adaptation, not helplessness.
+- id: power-with-a-drawback
+  score: 5
+  verdict: keep
+  reason: Visible trade-offs reliably produce memorable gambles and build identity across four strong games; the "write both sides on one card" step directly prevents trap-feel.
+  improve: Make the drawback change behaviour the player can plan around; pure stat penalties read as tax, not gamble.
+- id: flawless-bonus-offer
+  score: 3
+  verdict: keep
+  reason: Converts skill into reward and softens failure with a consolation spin, but evidence is only Archero and restart-farming can turn it into compulsion.
+  improve: Keep the consolation meaningful so getting hit does not trigger an immediate quit-and-restart loop.
+- id: mystery-consumable-gamble
+  score: 4
+  verdict: keep
+  reason: Unknown items used in front of friends reliably create shared dare moments (Peak, Phasmophobia); the claim is specific and the pitfalls address arbitrariness.
+  improve: Let the group learn item tendencies over sessions so daring evolves into informed risk-taking.
+- id: character-as-ruleset
+  score: 4
+  verdict: keep
+  reason: Rule-twisting characters refresh mastery and curiosity from the same pool, well shown in Brotato and Slay the Spire 2.
+  improve: Surface a one-line "this character wants X" hint so the inversion reads as a puzzle, not as items suddenly being bad.
+- id: perk-and-drawback-roles
+  score: 3
+  verdict: merge_into:friend-squad-roles
+  reason: Role interdependence is a real belonging driver but the evidence is one game and it overlaps heavily with friend-squad-roles.
+- id: character-roster-as-product
+  score: 3
+  verdict: keep
+  reason: Character attachment is real, but the cluster mixes identity with monetisation cadence and power-creep risk, and the felt claim is broad.
+  improve: Track per-character mastery as the main reward so attachment grows from play rather than from purchase.
+- id: one-more-run
+  score: 4
+  verdict: keep
+  reason: Very broad evidence (22 games) for the short-session hook, but the description's example is about unlocks rather than the hook itself, and it shades into compulsion if the hook is only a number.
+  improve: End sessions on a player-specific near goal (a build idea, a nearly unlocked item), not a generic bigger number.
+- id: micro-wave-structure
+  score: 3
+  verdict: merge_into:shop-between-waves
+  reason: Short waves self-correcting difficulty is plausible but evidenced only by Brotato, where it is inseparable from the shop cadence.
+- id: meta-unlocks
+  score: 5
+  verdict: keep
+  reason: Turning failure into progress is among the most robust retention and frustration-softening patterns, with 32 source games.
+  improve: Favour unlocks that add options; raw stat meta can make players feel the game rather than their skill improved.
+- id: achievement-gated-unlocks
+  score: 4
+  verdict: keep
+  reason: Stated challenges as unlock conditions turn content into self-chosen goals and push new behaviours; solid in Into the Breach and Risk of Rain 2.
+  improve: Make the unlocked item thematically echo the challenge so the reward confirms the newly learned skill.
+- id: escape-room-meta-progression
+  score: 3
+  verdict: keep
+  reason: Mystery-flavoured persistence is a genuine curiosity driver but rests on Inscryption alone and stops motivating once solved.
+- id: slot-budget-loadout
+  score: 5
+  verdict: keep
+  reason: Budgeted slots create clear agency and personal identity in five well-loved games (Hollow Knight charms, Hades II), with a concrete pricing rule.
+  improve: Rotate encounter demands so players revisit loadouts; a solved build kills the expression feeling.
+- id: gear-defined-class
+  score: 3
+  verdict: keep
+  reason: Swapping identity through gear supports experimentation, but evidence is thin (two games) and the felt outcome depends on very distinct families.
+- id: legacy-from-past-runs
+  score: 4
+  verdict: keep
+  reason: Authoring a persistent artifact from a loss is a strong reframe of failure into authorship, evidenced by Inscryption and Umamusume.
+  improve: Show the inherited artifact appearing in the next run early, so the loss pays off emotionally while it is still fresh.
+- id: death-advances-story
+  score: 5
+  verdict: keep
+  reason: Hades shows convincingly that narrative payout on death converts frustration into anticipation; the how-to is specific about guaranteeing fresh lines.
+  improve: Prioritise lines that react to the exact cause of death; specificity is what makes players feel seen.
+- id: diegetic-restart
+  score: 4
+  verdict: keep
+  reason: Fictionalised restarts soften loss and preserve immersion across five games, though the felt effect depends heavily on writing quality.
+  improve: Carry one concrete thread (item, character) forward; framing alone without continuity reads as a skin.
+- id: reactive-dialogue-priority-queue
+  score: 5
+  verdict: keep
+  reason: Being noticed by the game is a robust motivator and the technique is concrete and scalable, shown in Hades and Disco Elysium.
+  improve: Log how many lines each player actually sees; over-specific conditions waste the budget on unseen content.
+- id: watch-the-machine-run
+  score: 5
+  verdict: keep
+  reason: Sequential, escalating resolution creates anticipation and visible competence; Balatro is the definitive evidence and the speed setting addresses expert fatigue.
+- id: hidden-outcome-reveal
+  score: 3
+  verdict: merge_into:watch-the-machine-run
+  reason: The suspense claim is real but uses the same Balatro evidence as watch-the-machine-run and is essentially one aspect of it.
+- id: multiplicative-scoring-engine
+  score: 4
+  verdict: keep
+  reason: Exponential spikes reliably produce "what if" curiosity and big payoff moments, but evidence is two games and balance collapse is a real risk.
+  improve: Give players a readable formula display so the spike feels earned rather than random.
+- id: familiar-ruleset-as-onboarding
+  score: 4
+  verdict: keep
+  reason: Borrowed rule literacy lowers the learning wall and gives early competence; seven games support it.
+- id: familiar-loop-fresh-setting
+  score: 3
+  verdict: keep
+  reason: Lowers learning cost, but the felt claim is mostly market positioning and loops risk staying shallow; evidence is strong on reach, weak on fun.
+- id: idle-remake-of-beloved-game
+  score: 3
+  verdict: keep
+  reason: Nostalgia can carry attachment, but the effect depends on IP equity and the cluster is closer to a business strategy than a mechanic.
+- id: ride-a-living-meme
+  score: 2
+  verdict: keep
+  reason: Borrowed familiarity is a marketing claim, not a mechanic that creates a play feeling, and memes decay quickly.
+- id: forgiving-input
+  score: 5
+  verdict: keep
+  reason: Coyote time and buffering reliably raise perceived fairness and flow at near-zero cost; Celeste is canonical and the steps are precise.
+- id: assisted-aim-with-manual-ceiling
+  score: 4
+  verdict: keep
+  reason: Lets mixed-skill players share competence while preserving an expert ceiling; Brawl Stars is good evidence.
+  improve: Make the manual-aim payoff visible (hit markers, range) so beginners notice there is a skill to grow into.
+- id: input-never-waits
+  score: 4
+  verdict: keep
+  reason: Responsiveness directly supports flow and is well executed in Royal Match, though evidence is two games and the feeling is often unnoticed rather than positive.
+- id: greed-vs-tempo
+  score: 5
+  verdict: keep
+  reason: Push-your-luck between loot and time pressure produces strong tension and agency across six games.
+  improve: Make the cost of greed legible before the detour, otherwise losses feel like ambushes.
+- id: risk-tiered-exploration
+  score: 3
+  verdict: keep
+  reason: Labelled danger tiers turn exploration into deliberate risk choices; strong single example in Against the Storm; plausible, but single-source evidence keeps it below 4.
+- id: extract-or-lose-it
+  score: 5
+  verdict: keep
+  reason: Loss aversion paired with a voluntary cash-out reliably creates group tension and stories across five games.
+  improve: Keep partial extraction possible so a wipe feels dramatic rather than a wasted evening.
+- id: corpse-run-recovery
+  score: 4
+  verdict: keep
+  reason: Recoverable loss creates a tense second attempt; Hollow Knight shows it works, though long run-backs are a known source of quitting.
+- id: hidden-combo-discovery
+  score: 5
+  verdict: keep
+  reason: Undocumented combos drive curiosity and community sharing across 19 games; the hinting step addresses wiki dependency.
+- id: capstone-fusion
+  score: 3
+  verdict: merge_into:hidden-combo-discovery
+  reason: Fusion is a specific case of hidden combo discovery and shares the same curiosity mechanism and pitfalls.
+- id: duplicate-merge-ladder
+  score: 3
+  verdict: keep
+  reason: Turns duplicates into goals, but the 16x requirement and trading pressure in Adopt Me-like economies drift toward grind and spending.
+  improve: Keep tier-two reachable without trading so the goal does not become a monetisation lever.
+- id: themed-power-sources
+  score: 4
+  verdict: keep
+  reason: Personified upgrade pools make builds memorable and give a chase target; Hades duos are strong evidence.
+- id: cross-character-reactions
+  score: 3
+  verdict: keep
+  reason: Team synergy is satisfying in Genshin, but evidence is one game and readability problems are noted.
+- id: pick-rate-telemetry
+  score: 2
+  verdict: keep
+  reason: A development process, not a player-facing mechanic; it does not itself produce a feeling and data cannot measure feel, as the pitfalls admit.
+  improve: Pair with post-run qualitative prompts to capture whether choices felt meaningful.
+- id: build-in-public
+  score: 2
+  verdict: keep
+  reason: Co-authorship can create belonging, but this is studio process with no in-game mechanic and evidence is anecdotal.
+- id: shop-between-waves
+  score: 5
+  verdict: keep
+  reason: Separating calm decisions from reflex play produces a clear rhythm of tension and agency; Brotato, Balatro and Backpack Battles show it well.
+- id: interest-on-savings
+  score: 4
+  verdict: keep
+  reason: A one-rule tempo decision that gives saving a strategic feel; well proven in Balatro and autobattlers.
+- id: a-la-carte-difficulty-modifiers
+  score: 4
+  verdict: keep
+  reason: Self-chosen challenge supports autonomy and mastery for experts; Hades Heat is strong evidence.
+- id: opt-in-challenge-layers
+  score: 5
+  verdict: keep
+  reason: Layered optional difficulty serves both casual and expert players without shame; Celeste, Cuphead and Hollow Knight are strong evidence.
+  improve: Keep optional rewards non-power so experts feel pride and casuals do not feel excluded.
+- id: optional-pressure-layer
+  score: 4
+  verdict: keep
+  reason: Visible but non-punishing score lets relaxed and competitive players coexist; Dorfromantik is good evidence.
+- id: hard-as-identity
+  score: 3
+  verdict: keep
+  reason: Declared difficulty attracts a niche and makes wins brag-worthy, but the claim is about audience framing and only fair challenges make it work.
+- id: visible-assist-options
+  score: 5
+  verdict: keep
+  reason: Non-judgmental assists expand access while preserving the default experience; Celeste's assist mode is widely cited evidence.
+- id: invisible-dynamic-difficulty
+  score: 3
+  verdict: keep
+  reason: Can keep casual players in flow, but covert manipulation risks a "rigged" feeling once detected and evidence is limited.
+  improve: Bias toward help, never toward engineered loss, and never tie it to monetised moments.
+- id: sawtooth-difficulty-pacing
+  score: 4
+  verdict: keep
+  reason: Tension-release pacing is well supported in level-based games and improves session feel.
+- id: labelled-difficulty-spike
+  score: 3
+  verdict: merge_into:sawtooth-difficulty-pacing
+  reason: Expectation-setting labels are effective but evidenced only by Royal Match and work as part of sawtooth pacing.
+- id: incremental-difficulty-ladder
+  score: 5
+  verdict: keep
+  reason: One new element at a time is a textbook learning curve, supported by 17 games and core flow theory.
+- id: chapter-mechanic-then-discard
+  score: 4
+  verdict: keep
+  reason: Novelty-driven pacing reliably keeps curiosity high in It Takes Two, though it is expensive and only one game is cited.
+- id: new-toy-every-level
+  score: 4
+  verdict: keep
+  reason: A steady stream of new tools sustains curiosity in PvZ and Dave the Diver.
+- id: interface-as-progression
+  score: 5
+  verdict: keep
+  reason: A UI that grows with the player creates a powerful curiosity gap; Universal Paperclips and shapez 2 are strong evidence, though the mobile examples dilute it.
+  improve: Separate the curiosity version (unannounced reveals) from the mobile daily-system cadence, which drives obligation rather than curiosity.
+- id: one-verb-deep-system
+  score: 4
+  verdict: keep
+  reason: Deepening through world response keeps controls simple and creates insight moments; Portal 2 and Baba Is You are strong but few.
+- id: earned-automation
+  score: 5
+  verdict: keep
+  reason: Manual-then-automated is a robust relief and mastery arc across eight games.
+  improve: Time automation to arrive just as the manual task becomes boring, measured by playtest drop-off.
+- id: visible-automation
+  score: 4
+  verdict: keep
+  reason: Animated workers make progress legible and satisfying across four games.
+- id: the-game-keeps-getting-bigger
+  score: 5
+  verdict: keep
+  reason: Repeated "there is more" reveals create strong curiosity and word of mouth; Isaac, Hades and Animal Well are strong evidence.
+- id: nested-secret-layers
+  score: 4
+  verdict: keep
+  reason: Deep secrets drive curiosity and community, but most players never see them.
+- id: visible-item-stacking
+  score: 4
+  verdict: keep
+  reason: Visible accumulation makes power felt and shareable; Isaac and Risk of Rain 2 are good evidence.
+- id: power-fantasy-escalation
+  score: 5
+  verdict: keep
+  reason: Weak-to-overpowered arcs reliably deliver satisfaction across 16 games, especially survivor-likes.
+  improve: Keep one threat class that still demands attention so the fantasy does not become disengagement.
+- id: raise-the-world-not-nerf-the-hero
+  score: 3
+  verdict: keep
+  reason: Sensible design principle, but evidence is one game and the felt effect is hard to verify.
+- id: ritualized-reveal
+  score: 3
+  verdict: keep
+  reason: Anticipation amplifies rewards, but this is the gacha-opening ritual with known gambling associations; the cluster acknowledges ethics without resolving them.
+  improve: Use the ceremony for earned rewards; avoid applying it to paid random purchases.
+- id: juicy-reward-feedback
+  score: 4
+  verdict: keep
+  reason: Feedback juice reliably lifts satisfaction across 23 games, but the casino-style edge should be flagged more strongly.
+  improve: Scale intensity to rarity and keep the loudest effects for player-earned moments.
+- id: juicy-core-verb
+  score: 5
+  verdict: keep
+  reason: Tuning the most repeated verb is the foundation of moment-to-moment flow; Celeste, Hades and Ori are strong evidence.
+- id: quiet-tactile-feedback
+  score: 4
+  verdict: keep
+  reason: Rich, varied foley makes repetition calming and physical; Unpacking and PowerWash show it convincingly.
+- id: satisfying-visible-cleanup
+  score: 5
+  verdict: keep
+  reason: Immediate visible transformation creates a meditative flow state; PowerWash and Unpacking are strong evidence.
+- id: daily-cycle-pacing
+  score: 4
+  verdict: keep
+  reason: Day-chunked planning with a payoff summary is well evidenced (Stardew, Animal Crossing), but the 14-game list mixes cozy days with mobile daily obligations.
+  improve: Distinguish an in-game day (planning puzzle) from a real-day reset (habit pressure); only the first reliably feels cozy.
+- id: shared-daily-seed
+  score: 3
+  verdict: keep
+  reason: A shared daily layout gives a common talking point, but evidence is only Peak.
+- id: real-time-clock-ritual
+  score: 3
+  verdict: keep
+  reason: Creates a gentle habit and sense of a living world, but absence guilt is a known side effect and evidence is two games.
+  improve: Never punish missed days; let returning players find something pleasant, not weeds and complaints.
+- id: offline-progress-return-gift
+  score: 4
+  verdict: keep
+  reason: Returning to accumulated progress reliably creates a pleasant return moment across nine games.
+  improve: Avoid selling cap extensions; the gift framing collapses into leash framing.
+- id: low-input-high-output
+  score: 4
+  verdict: keep
+  reason: Minimal input driving large output delivers effortless power, with 17 games of evidence.
+  improve: Keep one real skill input; spectating feels good briefly but erodes agency.
+- id: move-or-shoot-tension
+  score: 3
+  verdict: keep
+  reason: A clear one-input risk-reward choice, but only Archero is cited and stat meta can erase it.
+- id: geometric-cost-curve
+  score: 5
+  verdict: keep
+  reason: The always-reachable next purchase is the core motivational engine of incrementals, well documented in Cookie Clicker.
+- id: escalating-scale-reveal
+  score: 4
+  verdict: keep
+  reason: Absurd tier names create curiosity about the next joke; Egg, Inc. and Paperclips show it.
+- id: prestige-reset
+  score: 4
+  verdict: keep
+  reason: Voluntary resets give a felt proof of growth when the next run is visibly faster, across six games.
+  improve: Show the speed-up within the first minute after reset.
+- id: nested-prestige
+  score: 2
+  verdict: merge_into:prestige-reset
+  reason: Adds layers without a distinct feeling; the pitfalls admit layers feel hollow, and the evidence is the same games as prestige-reset.
+- id: nested-currency-loops
+  score: 2
+  verdict: keep
+  reason: Three time-scale currencies mainly create waiting and pay-to-skip pressure; the felt benefit is not demonstrated.
+- id: idle-vs-active-build
+  score: 3
+  verdict: keep
+  reason: Choosing engagement style supports autonomy, but only Clicker Heroes is cited.
+- id: random-golden-window
+  score: 4
+  verdict: keep
+  reason: Rare, brief bonuses add delight to a deterministic loop; golden cookies are iconic evidence.
+  improve: Keep misses cheap so players feel delight on catching it, not anxiety about missing it.
+- id: finite-idle-with-ending
+  score: 4
+  verdict: keep
+  reason: A definitive ending gives closure and meaning that infinite prestige lacks; Universal Paperclips is strong evidence.
+- id: end-before-stability
+  score: 3
+  verdict: keep
+  reason: Keeps play in the tense middle game, but players who love the late game feel robbed and evidence is two games.
+- id: ambient-input-as-play
+  score: 2
+  verdict: keep
+  reason: Progress without attention provides little agency or feeling beyond novelty; Bongo Cat's success is largely meme and marketing.
+- id: desktop-strip-ui
+  score: 3
+  verdict: keep
+  reason: Peripheral-vision play is a real niche companionship feeling but evidence is two titles.
+- id: flavor-text-escalation
+  score: 4
+  verdict: keep
+  reason: Escalating flavour text creates curiosity and delight over a numeric loop; Cookie Clicker and Paperclips are strong evidence.
+- id: complicit-mechanic
+  score: 4
+  verdict: keep
+  reason: Making the compulsion the subject creates a memorable reflective feeling; Paperclips and Hotline Miami are strong evidence.
+- id: mechanics-as-metaphor
+  score: 5
+  verdict: keep
+  reason: Mechanic friction that mirrors emotion (Celeste, Unpacking) is a convincing, evidenced way to make players feel a story rather than read it.
+- id: tactile-spawn-button
+  score: 2
+  verdict: merge_into:visible-automation
+  reason: A narrow presentation trick from one game, best treated as part of visible automation.
+- id: single-fixed-defender
+  score: 2
+  verdict: keep
+  reason: Moves all agency into menus; the cluster itself warns it can feel like watching, and evidence is one game.
+- id: deliver-the-target
+  score: 3
+  verdict: keep
+  reason: Concrete targets decomposed into pipelines create clear goals and a satisfying planning flow in shapez 2; plausible, but single-source evidence keeps it below 4.
+- id: no-scarcity-sandbox
+  score: 3
+  verdict: keep
+  reason: Removing pressure isolates the puzzle, but it also removes the feeling of overcoming limits.
+- id: free-revision
+  score: 4
+  verdict: keep
+  reason: Free undo encourages experimentation and reduces fear, supporting creative agency across five games.
+- id: interlocking-skill-economy
+  score: 3
+  verdict: keep
+  reason: Interlocking chains create planning decisions, but only Melvor is cited and early skills can feel like chores.
+- id: pooled-co-op-goal
+  score: 4
+  verdict: keep
+  reason: Pooled progress gives belonging without competition, shown in Egg, Inc. contracts and Brawl Stars events.
+- id: small-bracket-competition
+  score: 3
+  verdict: keep
+  reason: Small brackets make ranking feel attainable, but spender dominance can create resentment.
+- id: async-ghost-pvp
+  score: 4
+  verdict: keep
+  reason: Asynchronous PvP gives social competition without live pressure, well proven in Backpack Battles.
+- id: play-fills-the-purchase
+  score: 1
+  verdict: drop
+  reason: A monetisation lever that converts play into a locked, growing reward; it creates teasing and regret rather than fun.
+- id: toy-as-marketing-funnel
+  score: 1
+  verdict: drop
+  reason: A marketing strategy with no claimed player feeling to evaluate; out of scope for a fun-pattern library.
+- id: show-the-odds
+  score: 4
+  verdict: keep
+  reason: Transparent odds build trust and let players quantify luck; the MapleStory refund case is strong evidence of the downside of hiding them.
+- id: unfolding-skill-tree-map
+  score: 3
+  verdict: keep
+  reason: Revealed neighbouring nodes create curiosity, but only Nodebuster is cited.
+- id: build-then-watch
+  score: 4
+  verdict: keep
+  reason: A watched resolution after planning creates anticipation and a payoff moment across four games.
+  improve: Make the cause of a loss readable in the replay so watching teaches, not just entertains.
+- id: active-run-as-faucet
+  score: 3
+  verdict: keep
+  reason: Short active runs feeding upgrades work in Nodebuster and The Tower, but repetition fatigue is likely.
+- id: toy-economics
+  score: 3
+  verdict: keep
+  reason: A small, reactive market can feel like discovery, but evidence is two games and opaque formulas undercut it.
+- id: asymmetric-prices-drive-social-trade
+  score: 4
+  verdict: keep
+  reason: Turnip prices in Animal Crossing created strong social trading behaviour; the evidence is one but very strong game.
+- id: achievements-feed-power
+  score: 3
+  verdict: keep
+  reason: Task lists guide varied play, but mixing missions into power invites chore feeling.
+- id: ai-storyteller-director
+  score: 4
+  verdict: keep
+  reason: Paced incident arcs produce dramatic narratives in RimWorld; strong but single-game evidence.
+- id: failure-as-story
+  score: 5
+  verdict: keep
+  reason: Cascading, retellable collapses make losing entertaining; RimWorld, FTL and Don't Starve are strong evidence.
+- id: material-tier-ladder
+  score: 4
+  verdict: keep
+  reason: Self-explaining tier ladders give clear competence progression across five sandbox games.
+- id: player-summoned-boss
+  score: 4
+  verdict: keep
+  reason: Player-initiated fights turn preparation into agency; Terraria and Valheim are strong evidence.
+- id: needs-as-buffs
+  score: 4
+  verdict: keep
+  reason: Rewarding care rather than punishing neglect reduces chore feel; Valheim is widely praised for it.
+- id: functional-decor
+  score: 3
+  verdict: keep
+  reason: Mechanical purpose for decor helps motivation, but it can push players toward ugly optimised layouts.
+- id: collectibles-as-workforce
+  score: 3
+  verdict: keep
+  reason: Gives catches practical value, but evidence is Palworld alone and the feeling is utility rather than attachment.
+- id: density-of-fun-qol
+  score: 3
+  verdict: keep
+  reason: Removing tedium after mastery protects flow; Factorio's design philosophy is strong evidence; plausible, but single-source evidence keeps it below 4.
+- id: shareable-creations
+  score: 4
+  verdict: keep
+  reason: Creating something to show supports expression and belonging across four building games.
+- id: depth-as-progression
+  score: 4
+  verdict: keep
+  reason: A single scary progression axis creates mounting anticipation and awe; Subnautica is strong evidence.
+- id: designed-for-conversation
+  score: 2
+  verdict: keep
+  reason: A marketing heuristic; shock and meme value do not reliably create lasting fun, as the pitfalls admit.
+- id: lo-fi-as-feature
+  score: 2
+  verdict: keep
+  reason: Jank can be funny but it is not a reliable mechanic, and the claim mixes art budget with meme luck.
+- id: distinctive-constrained-art-style
+  score: 3
+  verdict: keep
+  reason: A recognisable style aids identity and immersion, but it is an art direction claim more than a felt mechanic.
+- id: first-person-scale-awe
+  score: 3
+  verdict: keep
+  reason: Ground-level views of one's own builds can create awe, but evidence is two games and motion sickness is real.
+- id: growth-generates-threat
+  score: 4
+  verdict: keep
+  reason: Expansion creating pressure gives meaningful trade-offs; Factorio and RimWorld are strong evidence.
+- id: threat-targets-what-you-made
+  score: 4
+  verdict: keep
+  reason: Loss aversion around self-made things motivates defence; Minecraft creepers are iconic evidence.
+  improve: Make damage partial and repairable so builders feel challenged, not robbed.
+- id: interlocking-survival-meters
+  score: 4
+  verdict: keep
+  reason: Interacting needs make most actions trade-offs; Don't Starve is canonical, but only one game is cited.
+- id: shrinking-max-resource
+  score: 3
+  verdict: keep
+  reason: Compounding visible mistakes adds tension in Peak, but single-game evidence.
+- id: knowledge-as-progression
+  score: 5
+  verdict: keep
+  reason: Knowledge-only progression creates intense curiosity and insight; Outer Wilds, Obra Dinn and Exit 8 are strong evidence.
+- id: logistics-restriction-creates-journeys
+  score: 3
+  verdict: keep
+  reason: Planned risky journeys can become stories in Valheim, but players may resent the rule.
+- id: mood-ledger-thoughts
+  score: 4
+  verdict: keep
+  reason: Legible named thoughts make inner states personal and generate stories across three games.
+- id: stress-and-breaking-point
+  score: 4
+  verdict: keep
+  reason: Stress as a separate will-to-fight resource creates vivid drama in Darkest Dungeon.
+- id: command-not-control
+  score: 4
+  verdict: keep
+  reason: A leader role with pause gives strategic agency and is well evidenced in FTL and RimWorld.
+- id: no-combat-keeps-fear
+  score: 4
+  verdict: keep
+  reason: Denying lethal weapons preserves fear and awe; Subnautica is strong evidence.
+- id: radio-signal-soft-quests
+  score: 3
+  verdict: keep
+  reason: Diegetic signals steer exploration without a quest log, but only Subnautica is cited.
+- id: sanity-as-resource
+  score: 3
+  verdict: keep
+  reason: Distorting the world at low sanity adds tension, but punishing versions push players away.
+- id: scan-fragments-to-unlock
+  score: 3
+  verdict: keep
+  reason: Ties tech to exploration, but becomes a checklist when fragments are poorly placed.
+- id: self-revealing-bottlenecks
+  score: 5
+  verdict: keep
+  reason: Visible bottlenecks always show the next problem, sustaining flow in Factorio and Satisfactory.
+- id: easy-surface-deep-optimisation
+  score: 5
+  verdict: keep
+  reason: Letting every skill level feel smart is a strong, broadly evidenced design for competence across audiences.
+- id: tactile-crafting-minigames
+  score: 3
+  verdict: keep
+  reason: Short physical actions can make production satisfying, but only Schedule I is cited and repetition turns into chores.
+- id: micro-skill-inside-routine
+  score: 4
+  verdict: keep
+  reason: Small skill tests keep attention on routine tasks across four games, though Stardew fishing shows the frustration risk.
+- id: uniform-editable-world
+  score: 4
+  verdict: keep
+  reason: A fully editable world maximises creative agency; Minecraft and Terraria are strong evidence.
+- id: scheduled-danger-cycle
+  score: 5
+  verdict: keep
+  reason: Predictable danger cycles give sandboxes rhythm and tension across six games.
+- id: world-state-flip-midgame
+  score: 3
+  verdict: keep
+  reason: A transformed known world creates renewed curiosity; Terraria Hardmode is strong evidence; plausible, but single-source evidence keeps it below 4.
+- id: soft-presentation-of-dark-themes
+  score: 3
+  verdict: keep
+  reason: Cute-dark contrast is a strong hook, but this is tone and marketing rather than a mechanic.
+- id: low-stakes-cozy
+  score: 5
+  verdict: keep
+  reason: Mild failure and care-based rewards reliably create comfort; 14 games of evidence.
+- id: activity-as-social-excuse
+  score: 4
+  verdict: keep
+  reason: Low-attention shared activities make hanging out the game; Webfishing and Animal Crossing are good evidence.
+- id: social-space-first
+  score: 3
+  verdict: keep
+  reason: Social hangout first, collectibles later works in Adopt Me, but the claim is more about business history than a felt mechanic.
+- id: drop-in-shared-worlds
+  score: 4
+  verdict: keep
+  reason: Persistent shared worlds create belonging and shared history in Minecraft, Terraria and Valheim.
+- id: props-not-progression
+  score: 3
+  verdict: keep
+  reason: Free roleplay tools enable improvised stories in Brookhaven, but single-game evidence and needs critical mass.
+- id: care-builds-attachment
+  score: 5
+  verdict: keep
+  reason: Attachment through routine care is well evidenced in Spiritfarer and Stardew, and the how-to ties loops to character needs.
+- id: checklist-as-guided-tour
+  score: 4
+  verdict: keep
+  reason: A collection goal that routes through all systems gives self-directed purpose; Stardew's bundles are strong evidence.
+- id: closed-but-changing-space
+  score: 3
+  verdict: keep
+  reason: Reuses a compact area with variation; plausible but single-game evidence.
+- id: gather-then-convert
+  score: 4
+  verdict: keep
+  reason: Two complementary phases relieve fatigue and give purpose; Dave the Diver is strong evidence.
+- id: tension-calm-alternation
+  score: 5
+  verdict: keep
+  reason: Comfort-threat oscillation is a robust emotional rhythm across five games.
+- id: light-radius-as-safety
+  score: 4
+  verdict: keep
+  reason: A visible, upgradable safe zone makes safety tangible; 99 Nights and Frostpunk show it.
+- id: instant-agency-inside-slow-clock
+  score: 4
+  verdict: keep
+  reason: Instant creative tools fill time-gated waits with agency; Animal Crossing terraforming is strong evidence.
+- id: invest-then-tempt-to-sacrifice
+  score: 3
+  verdict: keep
+  reason: Sacrificing what you invested in creates real moral tension in Cult of the Lamb, though single-game evidence; plausible, but single-source evidence keeps it below 4.
+- id: choose-your-society-doctrine
+  score: 4
+  verdict: keep
+  reason: Doctrines with mechanical effects let players express values; Cult of the Lamb and RimWorld show it.
+- id: irreversible-moral-tradeoffs
+  score: 4
+  verdict: keep
+  reason: Permanent laws create sliding moral discomfort in Frostpunk; strong single-game evidence.
+- id: dual-social-fail-state
+  score: 4
+  verdict: keep
+  reason: A morale fail state makes ruthless efficiency self-defeating, felt strongly in Frostpunk.
+- id: mechanics-as-moral-pressure
+  score: 4
+  verdict: keep
+  reason: Tying kindness to a needed resource creates genuine guilt in Papers, Please; widely cited but single-game.
+- id: last-percent-hunt-with-reveal-tool
+  score: 3
+  verdict: keep
+  reason: A reveal tool prevents completionist frustration; a precise fix for a known pain point; plausible, but single-source evidence keeps it below 4.
+- id: mandatory-goodbye-payoff
+  score: 4
+  verdict: keep
+  reason: Forced, ceremonial goodbyes create powerful grief and meaning in Spiritfarer.
+- id: part-by-part-completion-pings
+  score: 3
+  verdict: keep
+  reason: Named sub-parts with chimes give constant micro-completion; PowerWash shows it clearly; plausible, but single-source evidence keeps it below 4.
+  improve: Ship it with a reveal tool for the last parts, or the final percent turns satisfaction into frustration.
+- id: readable-mundane-premise
+  score: 3
+  verdict: keep
+  reason: A mundane premise is understood instantly and is streamable, but the feeling claimed is reach, not fun.
+- id: social-sandbox-toys
+  score: 3
+  verdict: keep
+  reason: Open toys create spontaneous shared moments in Webfishing, but evidence is thin.
+- id: soft-completion-check
+  score: 4
+  verdict: keep
+  reason: One gentle end check gives closure without anxiety; Unpacking is strong evidence.
+- id: story-through-inventory
+  score: 4
+  verdict: keep
+  reason: Inferring story from objects creates active curiosity and empathy; Unpacking is strong evidence.
+- id: timer-as-reward-currency
+  score: 3
+  verdict: keep
+  reason: Skill buying more time is elegant in Dorfromantik, but single-game evidence.
+- id: no-timer-placement-puzzle
+  score: 4
+  verdict: keep
+  reason: Removing the clock turns placement into calm spatial planning; Block Blast and Dorfromantik show broad appeal.
+- id: graded-performance-targets
+  score: 4
+  verdict: keep
+  reason: Tiered medals give layered mastery goals; Neon White's dev medal is strong evidence.
+- id: friend-comparison
+  score: 4
+  verdict: keep
+  reason: Beating someone you know motivates more than global rank; Candy Crush and Neon White are good evidence.
+- id: single-number-to-beat
+  score: 3
+  verdict: keep
+  reason: A personal best is instantly understood, but plateaus kill motivation.
+- id: burst-heal-on-full-meter
+  score: 3
+  verdict: keep
+  reason: Tension-release healing in Silksong is plausible, but single-game and swingy.
+- id: offense-funds-healing
+  score: 4
+  verdict: keep
+  reason: Healing earned through aggression creates bold, flowing combat across four games.
+- id: diegetic-minimal-ui
+  score: 4
+  verdict: keep
+  reason: Diegetic resource cues keep eyes on play and support immersion; Celeste is strong evidence.
+- id: community-scale-puzzle
+  score: 3
+  verdict: keep
+  reason: Collective solving creates belonging, but only Animal Well is cited and most players are excluded.
+- id: near-miss-progress-display
+  score: 2
+  verdict: split
+  reason: Mixes honest progress display (Cuphead death meter, which reframes failure) with engineered near-miss tuning used to sell continues, which feels rigged once noticed.
+  improve: Split into "show how far you got" (keep) and "near-miss tuning" (flag as manipulative).
+- id: revive-at-peak-investment
+  score: 1
+  verdict: drop
+  reason: A monetisation pattern exploiting sunk cost at the moment of highest frustration; it creates regret and pay-to-win perception.
+- id: narrator-reacts-to-failure
+  score: 4
+  verdict: keep
+  reason: Reactive narration turns failure into a shared experience in Darkest Dungeon, Getting Over It and Portal 2.
+- id: dual-use-resource
+  score: 3
+  verdict: keep
+  reason: Every pickup as a dilemma creates fast, interesting decisions in Neon White; plausible, but single-source evidence keeps it below 4.
+- id: earned-map
+  score: 4
+  verdict: keep
+  reason: Earned maps make exploration feel like discovery in Hollow Knight.
+- id: enemies-as-platforms
+  score: 3
+  verdict: keep
+  reason: Merging traversal and combat is satisfying in Ori, but single-game evidence.
+- id: hide-hp-to-focus-on-tells
+  score: 3
+  verdict: keep
+  reason: Hiding boss HP keeps attention on tells in Cuphead, but needs a compensating progress meter.
+- id: instant-restart
+  score: 5
+  verdict: keep
+  reason: Instant restart keeps failure cheap and flow intact; eight games, including Celeste and Hotline Miami, show it clearly.
+- id: interrupt-as-choice
+  score: 3
+  verdict: keep
+  reason: Interrupting as characterisation is memorable in Katana Zero, but single-game evidence.
+- id: losable-physical-progress
+  score: 3
+  verdict: keep
+  reason: Losable progress creates intense stakes, but appeals to a narrow audience and invites rage-quits.
+- id: multi-use-tools-unexplained
+  score: 4
+  verdict: keep
+  reason: Discovering a second use feels like invention; Animal Well is strong evidence.
+- id: music-tied-to-play-state
+  score: 4
+  verdict: keep
+  reason: Music shifts amplify release and reflection; Hotline Miami and Undertale show it.
+- id: procedural-music-from-player-actions
+  score: 3
+  verdict: keep
+  reason: Player-built soundscapes are calming in Mini Metro, but single-game evidence.
+- id: shortcut-for-replays
+  score: 4
+  verdict: keep
+  reason: Decoy obvious paths make replays feel like uncovering secrets; Neon White is strong evidence.
+- id: invisible-tutorial
+  score: 5
+  verdict: keep
+  reason: Learning by doing is well established and evidenced in Plants vs. Zombies and others.
+- id: tutorial-betrayal
+  score: 3
+  verdict: keep
+  reason: Subverting expectations early is memorable in Undertale, but single-game evidence.
+- id: phase-reveal-as-reward
+  score: 3
+  verdict: keep
+  reason: New boss phases reward survival with spectacle in Cuphead, but single-game evidence.
+- id: escape-sequence-climax
+  score: 3
+  verdict: keep
+  reason: Escape sequences act as emotional peaks and final exams; Ori is strong evidence; plausible, but single-source evidence keeps it below 4.
+- id: player-placed-checkpoints
+  score: 2
+  verdict: keep
+  reason: Ori dropped it in the sequel, which is evidence the feeling it creates is anxiety for forgetful players.
+- id: post-clear-highlight-replay
+  score: 3
+  verdict: keep
+  reason: Replaying a clean run makes players feel like experts; Katana Zero is strong evidence; plausible, but single-source evidence keeps it below 4.
+- id: one-hit-choreography
+  score: 4
+  verdict: keep
+  reason: One-hit death makes failure attributable and encounters puzzle-like; Hotline Miami and Katana Zero are strong evidence.
+- id: timed-deflect-and-slowmo
+  score: 3
+  verdict: keep
+  reason: Deflects and slow-mo feel great in Katana Zero, but single-game evidence.
+- id: worthless-bragging-collectible
+  score: 3
+  verdict: merge_into:opt-in-challenge-layers
+  reason: Non-power collectibles are the core of opt-in challenge layers and share the same evidence (Celeste).
+- id: awkward-but-deterministic-controls
+  score: 3
+  verdict: keep
+  reason: Mastering awkward but fair controls is memorable in Getting Over It, but most players bounce.
+- id: anti-runaway-leash
+  score: 3
+  verdict: keep
+  reason: Keeps groups together in Peak, but fast players feel held back.
+- id: blame-yourself-difficulty
+  score: 4
+  verdict: keep
+  reason: Attributing failure to oneself encourages retries; widely accepted principle, although only Fall Guys is cited.
+  improve: Add a second source game; this principle is broader than Fall Guys.
+- id: built-in-replay-theatre
+  score: 4
+  verdict: keep
+  reason: Rewatching highlights together creates shared laughter and belonging in Content Warning.
+- id: alibi-and-argument-phases
+  score: 5
+  verdict: keep
+  reason: Action phases producing alibis for argument phases is the core of Among Us's social deduction success.
+- id: clumsy-body-comedy
+  score: 4
+  verdict: keep
+  reason: Ragdoll comedy makes failure funny and narrows skill gaps across four games.
+- id: co-carry-physics
+  score: 4
+  verdict: keep
+  reason: Carrying heavy objects together forces spontaneous coordination; Peak and REPO are good evidence.
+- id: dead-chat-commentary
+  score: 5
+  verdict: keep
+  reason: Dead players chatting keeps them engaged and creates comedy across four games.
+- id: dramatic-irony-spectators
+  score: 4
+  verdict: keep
+  reason: Dramatic irony entertains spectators and stream viewers in Among Us.
+- id: escalating-consequence-roulette
+  score: 3
+  verdict: keep
+  reason: Ritualised elimination creates tension in Liar's Bar and Buckshot Roulette, but luck-heavy elimination can feel unfair.
+- id: evidence-elimination
+  score: 4
+  verdict: keep
+  reason: Evidence-based elimination makes deduction legible and satisfying in Phasmophobia and Obra Dinn.
+- id: batch-verification
+  score: 4
+  verdict: keep
+  reason: Batch confirmation prevents brute force and makes verification thrilling in Obra Dinn.
+- id: footage-as-loot
+  score: 3
+  verdict: keep
+  reason: Rewarding filmed danger pushes players toward risk for content; Content Warning is strong evidence; plausible, but single-source evidence keeps it below 4.
+- id: fragile-loot-value-decay
+  score: 3
+  verdict: keep
+  reason: Visible value decay creates tension and comedy in REPO, but single-game evidence.
+- id: friend-pass
+  score: 3
+  verdict: keep
+  reason: Removes purchase friction for groups, but is a business model rather than a felt mechanic.
+- id: friends-are-the-content
+  score: 4
+  verdict: keep
+  reason: Friend-supplied comedy makes cheap games fun across five games.
+- id: information-as-item
+  score: 4
+  verdict: keep
+  reason: Information items make decisions tense in Buckshot Roulette.
+- id: interlocking-abilities
+  score: 5
+  verdict: keep
+  reason: Complementary abilities force cooperation; It Takes Two and Portal 2 are strong evidence.
+- id: known-odds-hidden-order
+  score: 4
+  verdict: keep
+  reason: Known odds and hidden order turn luck into probability decisions in Buckshot Roulette.
+- id: licensed-betrayal
+  score: 5
+  verdict: keep
+  reason: Hidden roles grant permission to lie within a safe frame; Among Us is strong evidence.
+- id: tiny-hidden-role-round
+  score: 4
+  verdict: keep
+  reason: Short hidden-role rounds are easy to understand and replay; Murder Mystery 2 and Forsaken show it.
+- id: mission-control-role
+  score: 4
+  verdict: keep
+  reason: An asymmetric base role creates distinct belonging and tension in Lethal Company and Phasmophobia.
+- id: noise-attracts-threat
+  score: 4
+  verdict: keep
+  reason: Real voice attracting monsters creates panic comedy in Phasmophobia and REPO.
+- id: proximity-voice-as-mechanic
+  score: 5
+  verdict: keep
+  reason: Distance-faded voice makes contact a resource; Lethal Company, Peak and Phasmophobia show strong social moments.
+- id: voice-as-input
+  score: 3
+  verdict: keep
+  reason: Speaking to the game creates immersion in Phasmophobia, but recognition quality limits it.
+- id: camouflage-and-perceptual-hunt
+  score: 3
+  verdict: keep
+  reason: Paint-yourself camouflage is creative in Meccha Chameleon, but single-game evidence.
+- id: parallel-builds-shared-fight
+  score: 3
+  verdict: keep
+  reason: Individual builds in shared fights balance ownership and cooperation, but evidence is limited.
+- id: rescue-is-a-mechanic
+  score: 5
+  verdict: keep
+  reason: Required physical rescue creates strong belonging across six games.
+- id: rising-quota-pressure
+  score: 4
+  verdict: keep
+  reason: Rising shared quotas create tension and group stories across three games.
+- id: ritualized-table-ui
+  score: 3
+  verdict: keep
+  reason: Tactile table props create atmosphere in Buckshot Roulette, but evidence is limited.
+- id: three-word-rules
+  score: 4
+  verdict: keep
+  reason: Very simple rules let strangers play instantly; Fall Guys and Exit 8 show it.
+- id: sayable-identities
+  score: 4
+  verdict: keep
+  reason: Sayable identities speed social communication; Among Us colours are strong evidence.
+- id: instantly-readable-clip
+  score: 3
+  verdict: keep
+  reason: Readable peak moments help virality, but this is marketing rather than player feeling.
+- id: backseat-friendly-decisions
+  score: 3
+  verdict: keep
+  reason: Simple decisions let viewers participate, but this is mainly a streaming claim.
+- id: friend-squad-roles
+  score: 4
+  verdict: keep
+  reason: Natural job splits create interdependence and belonging across four games.
+- id: shared-fragile-base
+  score: 4
+  verdict: keep
+  reason: Dependence on one fragile object creates teamwork and tension in 99 Nights and Dead Rails.
+- id: moving-base
+  score: 3
+  verdict: keep
+  reason: A moving base makes the journey the progress bar, but single-game evidence.
+- id: coop-with-rivalry-breaks
+  score: 3
+  verdict: keep
+  reason: Short rivalry breaks add variety in It Takes Two, but single-game evidence.
+- id: random-round-elimination
+  score: 3
+  verdict: keep
+  reason: Random rounds with cut-offs create varied tension in Fall Guys; plausible, but single-source evidence keeps it below 4.
+- id: shared-co-op-economy
+  score: 3
+  verdict: keep
+  reason: Shared wallets create negotiation moments, but can lead to griefing.
+- id: host-tunable-ruleset
+  score: 4
+  verdict: keep
+  reason: Host settings let groups shape the game to their taste; Among Us is strong evidence.
+- id: asymmetric-1-vs-many
+  score: 4
+  verdict: keep
+  reason: One versus many gives two distinct experiences; Forsaken and Murder Mystery 2 show it.
+- id: bait-and-switch-onboarding
+  score: 2
+  verdict: keep
+  reason: Opening with a misleading sub-game risks betrayal and churn; this is closer to ad strategy than fun.
+- id: genre-shift-reveal
+  score: 4
+  verdict: keep
+  reason: Genre disguise creates shock and reflection in DDLC and Inscryption.
+- id: compressed-match-arc
+  score: 4
+  verdict: keep
+  reason: Short matches with escalating finales create intense sessions in Brawl Stars and Clash Royale.
+- id: core-loop-feeds-every-event
+  score: 3
+  verdict: keep
+  reason: Single sessions advancing many goals feels efficient, but endless chaining risks treadmill fatigue.
+- id: one-gesture-one-action
+  score: 3
+  verdict: keep
+  reason: Simple swipe mapping is learnable in seconds, but low ceiling and single-game evidence.
+- id: player-set-bet-multiplier
+  score: 1
+  verdict: drop
+  reason: A wager mechanic tied to purchasable resources in Monopoly GO; it creates gambling-style regret rather than fun.
+- id: radical-rules-shrink
+  score: 3
+  verdict: merge_into:familiar-ruleset-as-onboarding
+  reason: Shrinking known rules is a variant of familiar-ruleset onboarding, evidenced by one game.
+- id: real-world-as-board
+  score: 4
+  verdict: keep
+  reason: Real-world maps create discovery and exercise in Pokemon GO, with strong but single-game evidence.
+- id: group-help-and-donation
+  score: 3
+  verdict: keep
+  reason: Group donation builds reciprocity, but becomes mindless if it is the only social act.
+- id: quick-duels
+  score: 3
+  verdict: keep
+  reason: Short duels with instant rematch create quick competition, but evidence is limited.
+- id: input-fair-matchmaking
+  score: 3
+  verdict: keep
+  reason: Input-based matchmaking supports fairness, but it is infrastructure rather than a felt mechanic.
+- id: reactive-mascot-face
+  score: 3
+  verdict: keep
+  reason: A reacting mascot adds emotional colour in Royal Match, but effects can become wallpaper.
+- id: rotating-mode-schedule
+  score: 3
+  verdict: keep
+  reason: Rotating modes keep variety, but splitting population and removing favourites hurts.
+- id: rotating-setting-same-rules
+  score: 2
+  verdict: keep
+  reason: Reskins mostly provide surface novelty; the pitfalls admit novelty fades.
+- id: predictable-update-cadence
+  score: 3
+  verdict: keep
+  reason: Fixed updates create anticipation and community gathering, but this is live-ops rather than a mechanic.
+- id: update-expands-the-world
+  score: 3
+  verdict: keep
+  reason: Region updates give lapsed players a reason to return, but this is live-ops.
+- id: dev-live-presence
+  score: 2
+  verdict: keep
+  reason: Developer events create excitement but rely on exclusive drops and FOMO, especially for minors.
+- id: scheduled-community-ritual
+  score: 3
+  verdict: keep
+  reason: Community Day gathers players, but excludes those who miss windows.
+- id: crossover-event
+  score: 2
+  verdict: keep
+  reason: Crossovers are marketing, and the claimed feeling (cheering for a side) is not reliably shown.
+- id: shared-resource-clock
+  score: 4
+  verdict: keep
+  reason: Shared regeneration makes advantage come from efficient trades; Clash Royale is strong evidence.
+- id: story-as-currency-sink
+  score: 3
+  verdict: keep
+  reason: Story-only currency sink gives coins meaning in Gossip Harbor, but weak writing makes it a chore.
+- id: streak-at-risk
+  score: 2
+  verdict: keep
+  reason: Loss aversion paired with paid continues feels coercive; the cluster itself admits this.
+  improve: Cap the streak and never pair loss previews with purchase prompts.
+- id: streak-reset-tension
+  score: 3
+  verdict: keep
+  reason: A short full-reset streak creates focused tension in Exit 8, and short steps keep it fair; plausible, but single-source evidence keeps it below 4.
+- id: tiny-deck-big-identity
+  score: 4
+  verdict: keep
+  reason: Tiny decks make each slot a weighty identity choice; Clash Royale is strong evidence.
+- id: tradeable-collection-album
+  score: 3
+  verdict: keep
+  reason: Tradeable albums create social exchange, but deadline pressure and scams are risks.
+- id: warmth-survival-framing
+  score: 2
+  verdict: keep
+  reason: Survival framing without real stakes can feel deceptive, as the cluster admits.
+- id: lives-as-session-pacer
+  score: 2
+  verdict: keep
+  reason: Lives regenerate on timers to drive purchases; feels punitive to engaged players.
+- id: visible-ladder-map
+  score: 4
+  verdict: keep
+  reason: A visible path with upcoming rewards gives a clear sense of progress across two major games.
+- id: trackable-hidden-cycle
+  score: 3
+  verdict: keep
+  reason: Card cycle tracking rewards attention in Clash Royale, but beginners may not notice.
+- id: pick-a-team-identity
+  score: 3
+  verdict: keep
+  reason: Factions give belonging in Pokemon GO, but faction imbalance and toxicity are risks.
+- id: always-a-landmark-in-view
+  score: 4
+  verdict: keep
+  reason: Visible landmarks continuously provoke curiosity in Genshin and Minecraft.
+- id: arena-lock-boss-beat
+  score: 3
+  verdict: keep
+  reason: Arena-locked bosses structure horde runs, but single-game evidence.
+- id: timed-boss-wall
+  score: 3
+  verdict: keep
+  reason: Timed boss walls create checkpoints in Clicker Heroes, but walls can cause churn.
+- id: parallel-growth-tracks
+  score: 2
+  verdict: keep
+  reason: Many growth tracks with a guided fix mainly create checklist pressure; mostly mobile monetisation.
+- id: collection-as-build-deck
+  score: 3
+  verdict: keep
+  reason: Collection shaping runs is interesting in Umamusume, but collection pressure can be expensive.
+- id: every-roll-pays-something
+  score: 3
+  verdict: keep
+  reason: Guaranteed secondary rewards soften gacha disappointment, but may hide bad odds.
+- id: gacha-as-core-verb
+  score: 1
+  verdict: drop
+  reason: Making a slot-machine roll the core verb creates compulsion and regulatory risk rather than reliable fun.
+- id: idle-core-explorable-shell
+  score: 3
+  verdict: keep
+  reason: An explorable shell adds curiosity to idle progress in AFK Journey, but content runs out fast.
+- id: in-game-messenger-intimacy
+  score: 3
+  verdict: keep
+  reason: Fake messenger chats can build intimacy, but notifications can annoy.
+- id: relationship-meter-events
+  score: 4
+  verdict: keep
+  reason: Relationship thresholds with personal scenes build attachment across nine games.
+- id: glue-protagonist
+  score: 3
+  verdict: keep
+  reason: A trusted central protagonist makes players feel needed, but evidence is two games.
+- id: out-of-turn-ultimate
+  score: 3
+  verdict: keep
+  reason: Real-time ultimates add timing to turn-based combat, but single-game evidence.
+- id: pick-from-others-luck
+  score: 2
+  verdict: keep
+  reason: Picking from others' pulls is FOMO-driven and monetised, as the cluster notes.
+- id: push-your-luck-training
+  score: 3
+  verdict: keep
+  reason: Visible failure percentages create push-your-luck tension in Umamusume, but RNG can feel rigged.
+- id: readable-affinity-colors
+  score: 4
+  verdict: keep
+  reason: Colour-coded affinities let casual players choose correctly at a glance across three games.
+- id: seasonal-soft-reset
+  score: 2
+  verdict: keep
+  reason: Seasonal resets create fresh competition but risk loss feelings and fatigue; single-game evidence.
+- id: shared-action-economy
+  score: 3
+  verdict: keep
+  reason: A team skill-point pool creates trade-offs in Honkai Star Rail, but single-game evidence.
+- id: shared-roster-level
+  score: 3
+  verdict: keep
+  reason: Shared levels remove experimentation cost in AFK Journey, but reduce investment feeling.
+- id: tiny-first-purchase-big-spike
+  score: 1
+  verdict: drop
+  reason: Designed to convert players at a frustration wall; exploitative monetisation that creates regret.
+- id: timer-gated-free-pull
+  score: 2
+  verdict: keep
+  reason: Timer-gated pulls become check-in obligations with little play.
+- id: upgrade-the-gacha-odds
+  score: 1
+  verdict: drop
+  reason: Selling better odds turns progression into a paywall and erodes trust.
+- id: visible-status-in-shared-spaces
+  score: 4
+  verdict: keep
+  reason: Showing progress in shared spaces creates status and belonging across seven games, though wealth gaps can discourage.
+- id: status-not-power-monetisation
+  score: 4
+  verdict: keep
+  reason: Cosmetic-only monetisation preserves fairness and feeling of earned victory across four games.
+- id: comedy-to-pathos-contrast
+  score: 4
+  verdict: keep
+  reason: Comedic baselines make sincere beats land harder in Undertale and Blue Archive.
+- id: real-world-reference-content
+  score: 3
+  verdict: keep
+  reason: Real-world references supply emotional hooks, but licensing and accuracy are concerns.
+- id: anomaly-as-hook
+  score: 5
+  verdict: keep
+  reason: Specific anomalies against a known baseline reliably provoke curiosity; Outer Wilds is strong evidence.
+- id: attack-as-characterisation
+  score: 3
+  verdict: keep
+  reason: Attack patterns as personality make combat narrative in Undertale; plausible, but single-source evidence keeps it below 4.
+- id: beliefs-as-equipment
+  score: 3
+  verdict: keep
+  reason: Thought Cabinet expresses identity in Disco Elysium, but it is complex and single-game.
+- id: clockwork-world-schedule
+  score: 4
+  verdict: keep
+  reason: A fixed world schedule makes timing a puzzle in Outer Wilds.
+- id: daily-rule-bulletin
+  score: 4
+  verdict: keep
+  reason: Daily rule additions keep a routine task challenging in Papers, Please.
+- id: exploit-becomes-variant-level
+  score: 3
+  verdict: keep
+  reason: Variant levels reward exploit discovery in Baba Is You, but single-game evidence.
+- id: one-insight-per-puzzle
+  score: 5
+  verdict: keep
+  reason: One insight per puzzle creates clean aha moments; Baba Is You and Portal 2 are strong evidence.
+- id: ruthless-curation
+  score: 3
+  verdict: keep
+  reason: Dense meaning drives careful exploration in Animal Well, but it is a production principle.
+- id: failure-is-content
+  score: 4
+  verdict: keep
+  reason: Written failure branches make failure entertaining in Disco Elysium.
+- id: frozen-moment-investigation
+  score: 3
+  verdict: keep
+  reason: Frozen tableaux invite careful investigation in Obra Dinn; plausible, but single-source evidence keeps it below 4.
+- id: fourth-wall-break
+  score: 4
+  verdict: keep
+  reason: Fourth-wall breaks create unforgettable moments in DDLC and Inscryption.
+- id: game-remembers-reloads
+  score: 4
+  verdict: keep
+  reason: Persistent memory across reloads creates eerie attachment in Undertale and DDLC.
+- id: learn-the-baseline
+  score: 4
+  verdict: keep
+  reason: Learning a baseline then spotting changes creates focused attention in Exit 8.
+- id: slow-burn-unease
+  score: 4
+  verdict: keep
+  reason: Slow-burn unease builds tension in DDLC and Exit 8.
+- id: non-violent-resolution
+  score: 4
+  verdict: keep
+  reason: Non-violent routes create moral choice and memorable endings in Undertale.
+- id: parallel-puzzle-gating
+  score: 3
+  verdict: keep
+  reason: Parallel puzzles let stuck players switch problems in Baba Is You; plausible, but single-source evidence keeps it below 4.
+- id: question-mark-knowledge-map
+  score: 5
+  verdict: keep
+  reason: Knowledge maps with blanks guide curiosity without markers; Outer Wilds, Obra Dinn and Disco Elysium.
+- id: rules-as-objects
+  score: 5
+  verdict: keep
+  reason: Manipulable rules create unique insight moments in Baba Is You.
+- id: skills-as-inner-voices
+  score: 4
+  verdict: keep
+  reason: Skills as voices make builds shape personality in Disco Elysium.
+- id: tactile-desk-ui
+  score: 4
+  verdict: keep
+  reason: Physical desk interfaces create tactile immersion in Papers, Please and Backpack Battles.
+- id: talking-game-pieces
+  score: 3
+  verdict: keep
+  reason: Talking pieces add personality in Inscryption and Portal 2, but chattiness can annoy.
+- id: environmental-lore-fragments
+  score: 4
+  verdict: keep
+  reason: Scattered lore lets players assemble narrative in Hollow Knight and Outer Wilds.
+- id: small-dense-world
+  score: 4
+  verdict: keep
+  reason: Small dense worlds reward revisits in Disco Elysium and Silksong.
+- id: emotional-cold-open
+  score: 3
+  verdict: keep
+  reason: Wordless emotional prologues create attachment in Ori; plausible, but single-source evidence keeps it below 4.
+  improve: Let the player act during the prologue; passive tragedy reads as manipulation rather than earned attachment.
+- id: variant-and-mutation-collection
+  score: 3
+  verdict: keep
+  reason: Visible mutations add excitement to collection, but invisible multipliers and dupes cause problems.
+- id: collection-checklist
+  score: 4
+  verdict: keep
+  reason: Visible blanks motivate completion across 31 games, though the description's example is about trading rather than the checklist.
+  improve: Fix the description example; use a collection log, not a trade window.
+- id: curiosity-achievements
+  score: 3
+  verdict: keep
+  reason: Hidden achievements acknowledge poking at things in Unpacking, but single-game evidence.
+- id: scarcity-appreciation
+  score: 2
+  verdict: keep
+  reason: Retired items create FOMO for kids and grey markets, as the cluster admits.
+- id: player-trading-economy
+  score: 3
+  verdict: keep
+  reason: Trading creates negotiation and social value, but scams and exploits are serious.
+- id: public-jackpot-announcement
+  score: 3
+  verdict: keep
+  reason: Server-wide rare announcements create public excitement, but can pressure spending.
+- id: shared-loot-conveyor
+  score: 3
+  verdict: keep
+  reason: A shared conveyor creates competition in Steal a Brainrot, but fastest-clicker races feel unfair.
+- id: shared-restock-shop
+  score: 3
+  verdict: keep
+  reason: Shared restock timers create urgency and return visits, but paid rerolls read as paywalls.
+- id: world-jackpot-event
+  score: 3
+  verdict: keep
+  reason: Server-wide events create excitement, but overuse dulls them.
+- id: stealable-income-engine
+  score: 3
+  verdict: keep
+  reason: Stealable income creates tension, but young players can be upset and paid defences are pay-to-win.
+- id: title-is-the-pitch
+  score: 2
+  verdict: keep
+  reason: A naming strategy for reach, not a mechanic that creates a play feeling.
+- id: upgrade-is-the-key
+  score: 3
+  verdict: keep
+  reason: Stat-gated areas make goals visible, but paid stat boosts become pay-to-skip.
+- id: movement-as-currency
+  score: 3
+  verdict: keep
+  reason: Movement rewards make progress felt, but shallow long-term.
+- id: creation-round-and-vote
+  score: 3
+  verdict: keep
+  reason: Timed creation and peer voting create expression and social judgement in Dress to Impress; plausible, but single-source evidence keeps it below 4.
+- id: hero-handoff
+  score: 3
+  verdict: keep
+  reason: Hero handoff creates dramatic moments in Murder Mystery 2, but single-game evidence.
+- id: iconic-kid-safe-monster
+  score: 3
+  verdict: keep
+  reason: A memorable monster creates identity, but this is mainly art and marketing.
+- id: one-rule-per-monster
+  score: 5
+  verdict: keep
+  reason: One telegraph and counter per monster makes horror learnable; DOORS and Lethal Company show it.
+- id: random-section-assembly
+  score: 4
+  verdict: keep
+  reason: Random chunk assembly creates variety across three games.
+- id: scripted-peaks-in-procedural-run
+  score: 3
+  verdict: keep
+  reason: Scripted peaks add highlights in DOORS, but become predictable.
+- id: shared-clock-race
+  score: 3
+  verdict: keep
+  reason: Shared accelerating clocks create pressure in Tower of Hell, but feel unfair to slower players.
+- id: discord-gated-codes
+  score: 1
+  verdict: drop
+  reason: Gating rewards behind a community platform is a growth tactic that excludes young players and creates no play feeling.
+- id: creator-tools-and-ugc
+  score: 4
+  verdict: keep
+  reason: Creator tools extend expression and community across five games.
+- id: advancing-doom-front
+  score: 4
+  verdict: keep
+  reason: A visible advancing front prices exploration in FTL.
+- id: build-gated-event-options
+  score: 3
+  verdict: keep
+  reason: Build-gated options reward build choices with special moments in FTL; plausible, but single-source evidence keeps it below 4.
+- id: counter-property-enemies
+  score: 4
+  verdict: keep
+  reason: Counter properties force diverse compositions in Bloons TD 6 and PvZ.
+- id: displacement-over-damage
+  score: 4
+  verdict: keep
+  reason: Displacement tools make positioning the core puzzle in Into the Breach.
+- id: one-verb-interface
+  score: 3
+  verdict: keep
+  reason: A single coin verb is elegant in Kingdom Two Crowns, but opaque mechanics push to wikis.
+- id: invest-vs-defend-opening
+  score: 4
+  verdict: keep
+  reason: Greed versus safety tempo bets make openings meaningful in PvZ.
+- id: perfect-information-puzzle-combat
+  score: 5
+  verdict: keep
+  reason: Fully telegraphed turns create deterministic, fair puzzles in Into the Breach.
+- id: telegraphed-intent
+  score: 5
+  verdict: keep
+  reason: Showing enemy intent enables planning and fairness across ten games.
+- id: power-budget-allocation
+  score: 3
+  verdict: keep
+  reason: Live power allocation creates priority decisions in FTL; plausible, but single-source evidence keeps it below 4.
+- id: preview-enemy-roster-before-loadout
+  score: 3
+  verdict: merge_into:telegraphed-intent
+  reason: Previewing threats before committing is the loadout-time form of telegraphed intent and rests on PvZ alone.
+- id: protect-the-bystanders
+  score: 4
+  verdict: keep
+  reason: Protecting third parties reframes units as tools in Into the Breach and PvZ.
+- id: race-two-bars
+  score: 3
+  verdict: keep
+  reason: Parallel goal and doom bars create clear tension in Against the Storm; plausible, but single-source evidence keeps it below 4.
+- id: self-tuned-risk-dial
+  score: 4
+  verdict: keep
+  reason: A self-tuned risk resource lets players set difficulty in Darkest Dungeon and Phasmophobia.
+- id: spatial-inventory-as-build
+  score: 4
+  verdict: keep
+  reason: Spatial arrangement as build creates expression and puzzle in Backpack Battles.
+- id: three-path-upgrade-tree
+  score: 3
+  verdict: keep
+  reason: Three-path trees with caps force identity choices in Bloons TD 6; plausible, but single-source evidence keeps it below 4.
+- id: visible-overload-timer
+  score: 3
+  verdict: keep
+  reason: Node overload timers make failure readable in Mini Metro; plausible, but single-source evidence keeps it below 4.
+- id: expendable-roster
+  score: 4
+  verdict: keep
+  reason: Expendable rosters make loss sting but not end in Darkest Dungeon.
+- id: positional-skill-requirements
+  score: 3
+  verdict: keep
+  reason: Positional skills create formation puzzles in Darkest Dungeon, but shuffles feel bad.
+- id: fixed-turn-survival-clock
+  score: 3
+  verdict: keep
+  reason: Fixed-turn survival keeps battles dense in Into the Breach; plausible, but single-source evidence keeps it below 4.
+- id: single-undo-per-encounter
+  score: 4
+  verdict: keep
+  reason: One undo forgives mistakes without removing tension in Into the Breach.
+- id: one-time-lane-save
+  score: 3
+  verdict: keep
+  reason: One emergency clear per lane forgives mistakes in PvZ; plausible, but single-source evidence keeps it below 4.
+- id: remix-modes-from-same-assets
+  score: 3
+  verdict: keep
+  reason: Remix modes multiply content in PvZ, but low-quality remixes feel like filler.
+- id: resource-cost-on-attacks
+  score: 3
+  verdict: keep
+  reason: Attack costs balance offence and sustain in Backpack Battles, but are hard to read.
+- id: scarce-connectors
+  score: 4
+  verdict: keep
+  reason: Scarce connectors force redesign as demand grows in Mini Metro.
+- id: tug-of-war-health
+  score: 3
+  verdict: keep
+  reason: A shared scale makes every point both offence and defence in Inscryption, but can confuse players.
+- id: sacrifice-economy
+  score: 3
+  verdict: keep
+  reason: Sacrifice costs create grim trade-offs in Inscryption, but fodder balance is delicate.
+- id: social-feed-progress-meter
+  score: 3
+  verdict: keep
+  reason: A social feed as progress adds flavour in Dave the Diver, but single-game evidence.
+- id: ability-gated-run-routes
+  score: 3
+  verdict: keep
+  reason: Permanent abilities opening routes add curiosity in Dead Cells; plausible, but single-source evidence keeps it below 4.
+- id: route-choice-map
+  score: 5
+  verdict: keep
+  reason: Branching maps with visible node types enable risk planning across six games.

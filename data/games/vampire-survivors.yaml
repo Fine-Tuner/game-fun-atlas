@@ -1,84 +1,131 @@
 id: vampire-survivors
 title: Vampire Survivors
+ko_title: 뱀파이어 서바이버즈
 year: 2021
 developer: poncle
-genres: [roguelite, auto-shooter, bullet-heaven]
-platforms: [pc, console, mobile]
+genres: [ roguelite, auto-shooter, bullet-heaven ]
+category: roguelite
+platforms: [ pc, console, mobile ]
 links:
   steam: https://store.steampowered.com/app/1794680/
-summary: One-button-simple controls (move only) turned into a 30-minute power fantasy where every level-up choice snowballs into screen-filling chaos.
+  wikipedia: https://en.wikipedia.org/wiki/Vampire_Survivors
+summary: Move-only controls turned into a 30-minute power fantasy where every level-up choice snowballs into screen-filling chaos, wrapped in slot-machine chest reveals and a giant checklist of secrets.
+unique_hook: The player only steers; everything else (aiming, firing) is automatic, and the depth lives in rapid pick-1-of-3/4 level-up choices and hidden weapon evolutions, which founded the 'bullet heaven' genre.
+audience: Extremely broad — lapsed and casual players, Steam Deck/mobile players, streamers; anyone with 30 minutes and no patience for complex controls.
+first_minutes: >-
+  You walk; whips fire automatically. Within 30 seconds the first XP gems level you up and you pick a new weapon from a short list. Enemies thicken, and around minute five a boss drops a treasure chest whose opening plays a slot-machine style animation with music and coins raining. By minute ten you are a small storm; you will likely die before 30 minutes, but gold earned buys permanent upgrades and a new character unlock pops, so the restart is instant.
 
 core_loop:
   - Move to dodge; weapons fire automatically
-  - Collect XP gems dropped by enemies
-  - Level up and pick 1 of 3–4 offered weapons/passives
-  - Combine a maxed weapon with its paired passive to evolve it
-  - Survive until the timer ends, spend gold on permanent upgrades and unlocks
+  - Collect XP gems dropped by enemies, pulled in by magnet range
+  - Level up and pick 1 of 3-4 offered weapons/passives (with reroll, skip and banish once unlocked)
+  - Max a weapon, own its paired passive and open a boss chest after minute 10 to evolve it
+  - Survive until the 30-minute mark when the Reaper appears
+  - Spend gold on permanent PowerUps; unlock characters, stages, Arcanas and secrets from the collection grid
 
 fun_factors:
   - kind: fantasy
-    mechanic: Enemy counts and your firepower both escalate until you are a walking screen-clearing storm.
-    why_it_works: The early run feels fragile, so the late-run power spike is felt as a personal earned transformation, not just bigger numbers.
-    patterns: [power-fantasy-escalation]
+    mechanic: >-
+      Enemy waves and your firepower both escalate over a 30-minute run until you are a walking screen-clearing storm; the run alternates easy dominance with spikes of dense swarms.
+    why_it_works: >-
+      The early run feels fragile, so the late-run power spike is felt as a personal earned transformation; alternating easy and hard phases maintains flow.
+    patterns: [ power-fantasy-escalation ]
     confidence: medium
     evidence:
-      - type: review_analysis
-        title: Steam user reviews frequently cite the feeling of becoming overpowered
-        url: https://store.steampowered.com/app/1794680/
-        needs_verification: true
+      - type: article
+        title: The Conversation – Vampire Survivors, how developers used gambling psychology
+        url: https://theconversation.com/vampire-survivors-how-developers-used-gambling-psychology-to-create-a-bafta-winning-game-203613
+        needs_verification: false
+        note: Describes alternating easy dominance with larger enemy groups to keep players in flow.
   - kind: expression
-    mechanic: Level-up choice of 1 among 3–4 random weapons/passives.
-    why_it_works: Many tiny, low-cost decisions per run let players shape a build without reading menus or stopping the action.
-    patterns: [pick-one-of-few]
+    mechanic: >-
+      Each level-up offers 3-4 random weapons/passives from a limit of six weapon slots and six passive slots; reroll, skip and banish tools are unlocked later.
+    why_it_works: >-
+      Dozens of tiny, quick decisions per run let players shape a build without stopping the action; slot limits make each pick a commitment.
+    patterns: [ pick-one-of-few ]
     confidence: high
     evidence:
       - type: observation
         title: Core rule visible in the first minute of play
+        needs_verification: true
   - kind: discovery
-    mechanic: Hidden weapon evolutions (max-level weapon + specific passive + chest) and secret unlocks.
-    why_it_works: Recipes are not explained in-game at first, so finding one feels like a personal discovery and fuels wiki/community sharing.
-    patterns: [hidden-combo-discovery, collection-checklist]
+    mechanic: >-
+      Hidden weapon evolutions (max-level weapon + specific passive + chest after minute 10), secret characters, stages and relics; a collection grid shows blanks to fill.
+    why_it_works: >-
+      Recipes are not explained at first, so finding one feels personal and fuels community sharing; the grid of blanks is a constant curiosity gap.
+    patterns: [ hidden-combo-discovery, collection-checklist ]
     confidence: medium
     evidence:
-      - type: observation
-        title: Evolution recipes are discovered through play; the in-game collection grid shows blanks to fill
+      - type: wiki
+        title: Vampire Survivors (Wikipedia) – evolutions and chests
+        url: https://en.wikipedia.org/wiki/Vampire_Survivors
+        needs_verification: false
   - kind: sensation
-    mechanic: Gem vacuum, coin sounds, damage numbers and treasure-chest slot animation.
-    why_it_works: Constant reward feedback borrowed from slot-machine presentation makes passive progress feel exciting.
-    patterns: [juicy-reward-feedback]
+    mechanic: >-
+      Treasure chests open with a long, flashy slot-machine style animation, coin shower and jingle that reveals 1, 3 or 5 items; gems, coins and damage numbers pour across the screen.
+    why_it_works: >-
+      Variable-size reveals with anticipation-building animation make reward moments feel like jackpots. Galante, who previously built mobile slot games, says this background shaped the chest openings specifically.
+    patterns: [ juicy-core-verb, ritualized-reveal ]
+    confidence: high
+    evidence:
+      - type: article
+        title: Game Developer – Vampire Survivors development sounds like an open source-fueled fever dream
+        url: https://gamedeveloper.com/design/vampire-survivors-development-sounds-like-an-open-source-fueled-fever-dream
+        needs_verification: false
+        note: Gambling-app programming background influenced only the treasure chest openings.
+  - kind: challenge
+    mechanic: >-
+      Runs that end before 30 minutes still earn gold for permanent PowerUps and progress toward unlock achievements.
+    why_it_works: >-
+      Near-miss and multilayered rewards: every failed run feels close to the next chest, level or unlock, and no run feels wasted.
+    patterns: [ meta-unlocks, one-more-run ]
     confidence: medium
     evidence:
       - type: article
-        title: Developer background in gambling-game art is widely cited as an influence on the chest presentation
-        needs_verification: true
+        title: The Conversation – near-miss effect and multilayered rewards
+        url: https://theconversation.com/vampire-survivors-how-developers-used-gambling-psychology-to-create-a-bafta-winning-game-203613
+        needs_verification: false
   - kind: submission
     mechanic: Only movement is controlled; aiming and firing are automatic.
-    why_it_works: Extremely low input load makes it relaxing and playable while tired, while positioning still leaves room for skill.
-    patterns: [low-input-high-output]
+    why_it_works: >-
+      Extremely low input load makes it relaxing and playable while tired, while positioning still leaves room for skill.
+    patterns: [ low-input-high-output ]
     confidence: medium
     evidence:
       - type: observation
         title: Control scheme is movement only
+        needs_verification: true
 
-hooks: [low_price, short_session, streamer_friendly, early_access_iteration, word_of_mouth]
+hooks: [ low_price, short_session, streamer_friendly, early_access_iteration, word_of_mouth, free_updates ]
 
 success_signals:
-  - signal: Won Best Game and Game Design at the BAFTA Games Awards 2023
+  - signal: Won Best Game and Game Design at the BAFTA Games Awards 2023, plus Golden Joystick Breakthrough and D.I.C.E. Action Game of the Year
     evidence:
-      type: article
-      title: BAFTA Games Awards 2023 winners list
-      needs_verification: true
-  - signal: Steam rating "Overwhelmingly Positive"
+      type: wiki
+      title: Vampire Survivors (Wikipedia) – awards
+      url: https://en.wikipedia.org/wiki/Vampire_Survivors
+      needs_verification: false
+  - signal: Passed 70,000 concurrent Steam players in February 2022 during early access; spawned the 'bullet heaven' genre
     evidence:
-      type: store_page
-      title: Steam store page
-      url: https://store.steampowered.com/app/1794680/
+      type: wiki
+      title: Vampire Survivors (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Vampire_Survivors
+      needs_verification: false
+
+monetization: Very low-priced premium game on PC/console (priced 'fairly' for its asset-store origins), cheap DLCs; mobile is free-to-play with optional ads for rewards.
+
+criticisms:
+  - Late runs become visually unreadable chaos; the player is often just watching.
+  - Meta-progression and evolution recipes push many players to wikis.
+  - Simple asset-store art and presentation drew early criticism.
+  - Gambling-like reward presentation is debated by some critics.
 
 lessons:
   - Cut controls to the minimum and move all depth into choices between moments of action.
   - Let power escalation outpace enemy escalation in the last third of a session — the payoff is the memory players share.
   - Leave combos undocumented at first; discovery is content you don't have to build.
+  - Present rewards with anticipation (variable-size reveals) to amplify their value.
   - A low price plus very short sessions lowers the barrier enough for viral streaming spread.
 
 status: draft
-contributors: [game-fun-atlas-seed]
+contributors: [ atlas-research-agent ]

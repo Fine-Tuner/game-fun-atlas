@@ -1,0 +1,45 @@
+id: geometric-cost-curve
+name: Geometric cost curve with multiplicative upgrades
+ko: 기하급수 가격 곡선
+kinds:
+- challenge
+tier: situational
+description: Each copy of a producer costs a fixed ratio more while upgrades multiply output, and many small tracks point the player to the cheapest next step past a wall.
+why_transferable: Any game with an economy benefits from a purchase decision that is always open and always slightly different.
+how_to_apply:
+- Pick a cost growth ratio between 1.07 and 1.20 per copy.
+- Add multiplicative upgrades at copy milestones (10, 25, 50, 100) to create ROI spikes.
+- Show cost, rate and payback time so the decision is legible.
+- Show power contribution per track.
+pitfalls:
+- Ratios too high create early dead zones; too low lets one producer dominate forever.
+- Hiding payback math forces players to external calculators.
+- 'Ethics: Many paid verticals is a whale-oriented design; keep a free path.'
+keywords:
+- geometric cost curve with multiplicative upgrades
+- parallel growth tracks with a guided fix
+- geometric cost curve
+- always a next purchase
+- parallel growth tracks
+- stage wall with guided fix
+- cookie clicker
+- egg inc
+- legend of mushroom
+- 기하급수 가격 곡선
+- 여러 성장 트랙과 막힘 안내
+related:
+- random-golden-window
+- offline-progress-return-gift
+- prestige-reset
+- escalating-scale-reveal
+fits_categories:
+- survival-sandbox
+- idle-incremental
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 2
+  market: 3
+debate_note: Transfer scored it 2 against producer's 5; kept as situational because it is strong in the genres it fits, even if narrow; merged parallel growth tracks with a guided fix here because they deliver the same mechanic and feeling.

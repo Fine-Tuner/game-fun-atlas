@@ -1,0 +1,34 @@
+id: push-your-luck-training
+name: Push-your-luck training
+ko: 확률을 건 훈련 턴
+kinds:
+- challenge
+tier: signature
+description: 'Each turn choose a training with a visible failure percentage that rises as energy drops; rest costs a turn. For example, in Umamusume: Pretty Derby: turn-limited training with energy, mood and failure-rate risk (failure starts climbing below 50% energy.'
+why_transferable: Transparent risk turns routine choices into tense decisions.
+how_to_apply:
+- Show exact failure % per action.
+- Limit turns so rest has a real cost.
+- Give a rest action that restores energy at the cost of a turn.
+pitfalls:
+- Heavy RNG late in a long run feels unfair.
+- Low displayed odds that fail often feel rigged to players.
+keywords:
+- push-your-luck training
+- push your luck training
+- turn budget run
+- umamusume pretty derby
+- 확률을 건 훈련 턴
+related:
+- legacy-from-past-runs
+- collectibles-as-workforce
+- watch-the-machine-run
+- hidden-combo-discovery
+fits_categories:
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 5
+  psychology: 3
+  transfer: 4
+  market: 3

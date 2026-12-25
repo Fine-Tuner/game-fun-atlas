@@ -1,80 +1,142 @@
 id: slay-the-spire
 title: Slay the Spire
+ko_title: 슬레이 더 스파이어
 year: 2017
 developer: Mega Crit
-genres: [roguelite, deckbuilder, turn-based]
-platforms: [pc, console, mobile]
+genres: [ roguelite, deckbuilder, turn-based ]
+category: roguelite
+platforms: [ pc, console, mobile ]
 links:
   steam: https://store.steampowered.com/app/646570/
-summary: Fused roguelike runs with deckbuilding and made every fight a fully-informed puzzle by showing what each enemy will do next.
+  wikipedia: https://en.wikipedia.org/wiki/Slay_the_Spire
+summary: Fused roguelike runs with deckbuilding and made every fight a fully-informed puzzle by showing what each enemy will do next, while relics and synergies let each run's deck become a personal combo machine.
+unique_hook: Enemy intent icons show the exact next action and damage number, turning a random card game into a solvable turn-by-turn puzzle where every loss feels like your own misplay.
+audience: Strategy and card-game players, from casual deckbuilder newcomers to optimizers grinding Ascension 20; runs of 45-90 minutes.
+first_minutes: >-
+  Neow offers a starting blessing, the act map appears with every node type visible, and the first fight shows a Jaw Worm with a sword icon and '11' above its head. You immediately understand the puzzle: block 11 or kill it first. After the win, three new cards are offered and you can skip. Within ten minutes you have chosen a path, gained a relic that changes a rule, and lost or won a fight because of your own plan, which makes the game feel fair from the start.
 
 core_loop:
-  - Choose a path on a branching map (fight, elite, event, shop, rest)
-  - Play turn-based card combat against enemies whose next move is shown
-  - After a win, pick 1 of 3 card rewards or skip
-  - Gain relics that bend the rules of your deck
-  - Beat the act boss; die or win, then unlock cards/characters and higher difficulty
+  - Choose a path on a branching act map (monster, elite, event '?', shop, rest site, treasure)
+  - Play turn-based card combat with 3 energy per turn against enemies whose intent is shown
+  - After a win, pick 1 of 3 card rewards or skip; collect gold and potions
+  - Gain relics (from elites, chests, shops, bosses) that bend the rules of your deck
+  - At rest sites heal or upgrade a card; in shops buy or remove cards
+  - Beat the act boss and choose 1 of 3 boss relics with strong upsides and downsides; three acts per run
+  - Win or die, then fill the unlock bar for new cards/relics and climb Ascension levels
 
 fun_factors:
   - kind: challenge
-    mechanic: Enemy "intent" icons reveal each enemy's next action and damage.
-    why_it_works: Turns combat from guessing into planning; losses feel like your mistake, which makes players want to retry instead of quitting.
-    patterns: [telegraphed-intent]
+    mechanic: >-
+      Intent icons above each enemy show its next action (attack with damage value and hit count, block, buff, debuff, unknown). Players plan block and damage against exact numbers each turn.
+    why_it_works: >-
+      Information converts luck into planning: the player can calculate the right answer, so a loss is traced to a decision, which drives retries instead of rage-quits. Each turn becomes a satisfying small optimization puzzle.
+    patterns: [ telegraphed-intent ]
     confidence: medium
     evidence:
       - type: observation
         title: Intent system is the central combat UI element
+        needs_verification: true
   - kind: expression
-    mechanic: Card rewards are pick-1-of-3 with an explicit skip option; relics modify rules.
-    why_it_works: Skipping is a real choice, so deck building is about saying no; each run's deck becomes a personal strategy.
-    patterns: [pick-one-of-few, hidden-combo-discovery]
+    mechanic: >-
+      Card rewards are pick-1-of-3 with an explicit Skip; shops sell card removal; 75+ cards per character with archetypes (strength, exhaust, poison, shivs, orbs, stances).
+    why_it_works: >-
+      Saying no is a real decision, so deck building is about restraint and focus; the developers design for combos and treat a strong deck as a Rube Goldberg machine, which rewards mastery with explosive turns.
+    patterns: [ pick-one-of-few, hidden-combo-discovery ]
     confidence: high
     evidence:
-      - type: observation
-        title: Core reward rule
+      - type: interview
+        title: Game Developer – Road to the IGF Mega Crit Games' Slay the Spire
+        url: https://www.gamedeveloper.com/disciplines/road-to-the-igf-mega-crit-games-i-slay-the-spire-i-
+        needs_verification: false
+        note: Giovannetti calls combos and strong synergies a hallmark of the design; compares decks to Rube Goldberg machines.
   - kind: challenge
-    mechanic: Branching map with visible node types.
-    why_it_works: Risk/reward routing (elites for relics vs. rest sites for safety) adds strategy between fights and makes each run's arc a player decision.
-    patterns: [route-choice-map]
+    mechanic: >-
+      Each act shows a full branching map up front with node types (elites marked, rest sites, shops, unknown events); path inspired by FTL.
+    why_it_works: >-
+      Routing is risk/reward planning (fight elites for relics while HP allows, or path to rest sites), giving the run a strategic arc and a sense of authorship over the difficulty.
+    patterns: [ route-choice-map ]
+    confidence: high
+    evidence:
+      - type: interview
+        title: Game Developer – Road to the IGF Mega Crit Games' Slay the Spire
+        url: https://www.gamedeveloper.com/disciplines/road-to-the-igf-mega-crit-games-i-slay-the-spire-i-
+        needs_verification: false
+        note: Map paths inspired by FTL.
+  - kind: discovery
+    mechanic: >-
+      Relics (around 180) are passive rule-changers; boss relics offer big power with drawbacks (e.g. extra energy but cannot see intents or cannot rest).
+    why_it_works: >-
+      Relics make each run's ruleset slightly different, creating 'this run is special' moments; boss relic trade-offs are memorable high-stakes decisions.
+    patterns: [ hidden-combo-discovery, power-with-a-drawback ]
     confidence: medium
     evidence:
       - type: observation
-        title: Map is shown fully at the start of each act
+        title: Boss relic choice after each act boss
+        needs_verification: true
   - kind: challenge
-    mechanic: Ascension levels add one modifier at a time after a win.
-    why_it_works: Gives experts a long, granular difficulty ladder without fragmenting content.
-    patterns: [incremental-difficulty-ladder]
+    mechanic: >-
+      Ascension: 20 cumulative difficulty levels unlocked one at a time after a win, each adding one modifier (more elites, less healing, harder bosses).
+    why_it_works: >-
+      A granular ladder gives experts long-term goals without new content and lets each step feel achievable.
+    patterns: [ incremental-difficulty-ladder ]
     confidence: medium
     evidence:
       - type: observation
         title: Ascension unlocks after a first victory
+        needs_verification: true
+  - kind: challenge
+    mechanic: >-
+      Balance tuned with telemetry from every run: pick rate when offered, what was skipped for it, presence in winning decks, damage taken per enemy. Weekly Early Access patches (e.g. Dual Wield nerfed after enabling infinites; Awakened One retuned).
+    why_it_works: >-
+      Players experience a pool where almost every card is a live option and enemies test different strategies, so many archetypes feel viable and runs stay varied.
+    confidence: high
+    evidence:
+      - type: article
+        title: Game Developer – How Slay the Spire's devs use data to balance their roguelike deck-builder
+        url: https://gamedeveloper.com/design/how-i-slay-the-spire-i-s-devs-use-data-to-balance-their-roguelike-deck-builder
+        needs_verification: false
+      - type: talk
+        title: "Slay the Spire: Metrics Driven Design and Balance (GDC 2019)"
+        url: https://gdconf.com/news/learn-slay-spires-successful-metrics-driven-approach-game-balancing-gdc-2019
+        needs_verification: true
+    patterns: []
   - kind: discovery
-    mechanic: Unlocking new cards, relics and characters across runs.
-    why_it_works: Losing runs still pay out progress, which keeps "one more run" alive.
-    patterns: [meta-unlocks, one-more-run]
+    mechanic: Unlock bar after each run fills toward new cards, relics and characters; a fourth character and a hidden Act 4 require keys.
+    why_it_works: Losing runs still pay out progress and a secret act rewards curious players, keeping 'one more run' alive.
+    patterns: [ meta-unlocks, one-more-run ]
     confidence: medium
     evidence:
       - type: observation
         title: Unlock bar after each run
+        needs_verification: true
 
-hooks: [early_access_iteration, word_of_mouth, streamer_friendly, genre_revival]
+hooks: [ early_access_iteration, word_of_mouth, streamer_friendly, genre_revival ]
 
 success_signals:
-  - signal: Widely credited with popularizing the roguelike deckbuilder genre
+  - signal: Sold more than 1.5 million copies by early 2019 after a slow start (about 800 copies in the first three days); a Chinese streamer drove a surge and China made up 30% of sales
+    evidence:
+      type: article
+      title: Game Developer – After a worrisome start, Slay the Spire has sold more than 1.5 million copies
+      url: https://gamedeveloper.com/business/after-a-worrisome-start-i-slay-the-spire-i-has-sold-more-than-1-5-million-copies
+      needs_verification: false
+  - signal: Widely credited with launching the roguelike deckbuilder genre wave
     evidence:
       type: article
       title: Industry coverage of the roguelike deckbuilder wave after 2019
       needs_verification: true
-  - signal: Developers presented their metrics-driven balancing approach (player run data from Early Access) at GDC 2019
-    evidence:
-      type: talk
-      title: "Slay the Spire: Metrics Driven Design and Balance (GDC 2019)"
-      needs_verification: true
+
+monetization: Premium one-time purchase (~$25); free content updates (Watcher character), no microtransactions.
+
+criticisms:
+  - Simple, static art and animation were criticized early on as looking unpolished.
+  - Some character archetypes and Ascension 20 Heart runs can feel dependent on offered cards.
+  - Long runs (an hour or more) make losses in Act 3 painful.
 
 lessons:
   - Showing the enemy's next move removes randomness frustration while keeping difficulty — information is a design tool.
   - Make skipping a reward a valid choice; restraint creates identity.
-  - Collect run data during Early Access and balance from numbers, not only forum opinions.
+  - Show the whole route up front so players plan risk instead of reacting to it.
+  - Collect per-decision telemetry (offered vs. picked vs. won) from day one and balance from it.
 
 status: draft
-contributors: [game-fun-atlas-seed]
+contributors: [ atlas-research-agent ]

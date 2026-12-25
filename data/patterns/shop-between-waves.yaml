@@ -1,0 +1,45 @@
+id: shop-between-waves
+name: Shop between waves
+ko: 웨이브 사이 상점
+kinds:
+- expression
+- challenge
+- submission
+tier: core
+description: Split action into very short waves (20 seconds at first) separated by a calm shop phase with rerolls and locks where all build decisions happen.
+why_transferable: Separating thinking from reflexes deepens strategy without control complexity.
+how_to_apply:
+- Waves of 20-90 seconds; shop of ~4 offers.
+- Escalating reroll cost and a lock button.
+- Merge duplicates to upgrade tiers.
+- Start with very short waves (~20 s) and grow length gradually.
+- Add lock and reroll before adding more items.
+- Start at 20 s waves and grow; tune with spawn count alone before adding enemy types.
+pitfalls:
+- Shop luck can decide runs; offer pity mechanics.
+- Long shop phases kill momentum; keep them optional to rush.
+keywords:
+- shop between waves
+- micro-wave structure
+- low risk shop pivoting
+- micro wave structure
+- balatro
+- brotato
+- backpack battles
+- 웨이브 사이 상점
+- 짧은 웨이브 쪼개기
+related:
+- spatial-inventory-as-build
+- interest-on-savings
+- watch-the-machine-run
+- tactile-desk-ui
+fits_categories:
+- roguelite
+- strategy-tactics
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: The rebuttal argued short waves are a pacing tool on their own; merged because every source pairs them with the shop, and wave length is kept as a step.

@@ -1,0 +1,111 @@
+id: fall-guys
+title: Fall Guys
+ko_title: 폴 가이즈
+year: 2020
+developer: Mediatonic
+category: coop-social
+genres: [ party, battle-royale, platformer ]
+platforms: [ pc, playstation, xbox, switch ]
+links:
+  wikipedia: https://en.wikipedia.org/wiki/Fall_Guys
+summary: A game-show battle royale where dozens of wobbly jellybeans race through randomly chosen obstacle, survival, team and logic rounds, eliminated round by round until one wins a crown.
+unique_hook: Battle royale structure without weapons - elimination comes from a TV game show's obstacle courses (inspired by Takeshi's Castle and Total Wipeout), with deliberately clumsy ragdoll bodies that make losing funny.
+audience: Families, kids and casual players, streamers; people who like battle royale tension but not shooting.
+first_minutes: You queue, a game-show host intro plays, and 40+ beans sprint down a course of spinning hammers and doors. You get bumped, fall, laugh, qualify on the last second, and the next round is a completely different game. Within five minutes you have played three minigames and either won or watched the finalists.
+
+core_loop:
+  - Queue into a show with dozens of players
+  - Play a random round (race, survival, team, points, logic) with a cut-off for qualification
+  - Survivors advance; eliminated players can spectate or requeue instantly
+  - Final round decides one winner who earns a crown
+  - Earn currency and season pass progress for cosmetics; seasons add themed rounds
+
+fun_factors:
+  - kind: sensation
+    mechanic: Wobbly ragdoll physics, dives and grabs; falling over is intentional because the team believed falling is funny.
+    why_it_works: Clumsy bodies make failure slapstick rather than humiliating, so losing does not feel bad, and mass pile-ups are spectacle. Imprecision levels the field between skilled and casual players.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Fall Guys - Wikipedia (development pillars)
+        url: https://en.wikipedia.org/wiki/Fall_Guys
+        needs_verification: false
+    patterns: [ clumsy-body-comedy ]
+  - kind: challenge
+    mechanic: Rounds must be simple, replayable and capable of memorable one-in-a-million moments; each mode should be explainable in three words; the target difficulty is when players blame themselves for failing.
+    why_it_works: Instant readability means no learning time between rounds, and self-blame produces "one more go" rather than quitting. Memorable moments generate clips and stories.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Q&A - Designing for seasons in Fall Guys (Game Developer)
+        url: https://gamedeveloper.com/design/q-a-designing-for-seasons-in-bumbling-platform-royale-i-fall-guys-i-
+        needs_verification: false
+      - type: wiki
+        title: Fall Guys - Wikipedia (pillars, explained in three words)
+        url: https://en.wikipedia.org/wiki/Fall_Guys
+        needs_verification: false
+    patterns: [ three-word-rules, forgiving-input ]
+  - kind: discovery
+    mechanic: Each show draws rounds at random from several types (Course, Survival, Points, Team, Logic, Final), so no two shows are the same and rounds vary in skill demand.
+    why_it_works: Variety resets attention every two minutes and gives different players their moment; a weak racer might win the logic round. Uncertainty about the next round keeps anticipation high.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Fall Guys - Wikipedia (level types)
+        url: https://en.wikipedia.org/wiki/Fall_Guys
+        needs_verification: false
+    patterns: [ compressed-match-arc ]
+  - kind: fellowship
+    mechanic: Mass elimination with a cut-off count per round and team rounds (e.g. Wall Guys, team games) that create brief cooperation among strangers.
+    why_it_works: Battle royale tension (only one wins) without violence; team rounds create temporary alliances and grudges, and grabbing other players creates spontaneous rivalries.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Joe Walsh on team rounds (Game Developer)
+        url: https://gamedeveloper.com/design/q-a-designing-for-seasons-in-bumbling-platform-royale-i-fall-guys-i-
+        needs_verification: false
+    patterns: [ compressed-match-arc ]
+  - kind: expression
+    mechanic: Vinyl-toy-inspired bean characters with extensive costume cosmetics; themed seasons (e.g. medieval) bring new rounds and outfits together.
+    why_it_works: Costumes are visible in a crowd of 40 beans, giving identity and status; seasonal themes create fresh novelty for both play and collection.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Joe Walsh on season themes (Game Developer)
+        url: https://gamedeveloper.com/design/q-a-designing-for-seasons-in-bumbling-platform-royale-i-fall-guys-i-
+        needs_verification: false
+    patterns: [ rotating-setting-same-rules ]
+
+hooks: [ streamer_friendly, short_session, free_updates, word_of_mouth ]
+
+success_signals:
+  - signal: Most downloaded PlayStation Plus monthly game ever at launch (August 2020); over 10 million Steam copies by November 2020 and an estimated US$185M first-month PC revenue
+    evidence:
+      type: wiki
+      title: Fall Guys - Wikipedia (launch)
+      url: https://en.wikipedia.org/wiki/Fall_Guys
+      needs_verification: false
+  - signal: Over 50 million players within two weeks of the June 2022 free-to-play relaunch
+    evidence:
+      type: wiki
+      title: Fall Guys - Wikipedia (free-to-play)
+      url: https://en.wikipedia.org/wiki/Fall_Guys
+      needs_verification: false
+
+monetization: Started premium (US$20) with cosmetics; became free-to-play in 2022 with a season pass (Fame Pass), Show-Bucks currency and a cosmetic shop. Cosmetics never affect play.
+
+criticisms:
+  - Imprecise ragdoll controls and grabbing can feel unfair.
+  - Limited round variety and repetitive rounds; vaulting levels hurt replay.
+  - Cheaters on PC at launch and server problems.
+  - After the free-to-play move, shop prices and slow content drew a #savefallguys campaign.
+
+lessons:
+  - Clumsy, wobbly control makes losing funny and narrows skill gaps in party games.
+  - Rules you can explain in three words let strangers jump into any round instantly.
+  - Tune difficulty so players blame themselves, not the game.
+  - Randomising round types in a session keeps attention and lets different players shine.
+  - Battle royale tension does not need weapons.
+
+status: draft
+contributors: [ atlas-research-agent ]

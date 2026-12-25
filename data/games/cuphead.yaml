@@ -1,0 +1,134 @@
+id: cuphead
+title: Cuphead
+ko_title: 컵헤드
+year: 2017
+developer: Studio MDHR
+category: action-platformer
+genres: [ run-and-gun, boss-rush, action-platformer ]
+platforms: [ pc, xbox, switch, playstation, mac ]
+links:
+  steam: https://store.steampowered.com/app/268910/
+  wikipedia: https://en.wikipedia.org/wiki/Cuphead
+summary: A boss-rush run-and-gun drawn like a 1930s rubber-hose cartoon, where each boss is a multi-phase animated spectacle you learn by dying, with a parry that turns danger into super meter.
+unique_hook: Every frame is hand-drawn and watercolor-backed in authentic 1930s Fleischer-style animation with a live big-band score, so a hard boss fight doubles as a cartoon you unlock by beating it.
+audience: Players who love old-school difficulty and pattern learning, animation and jazz fans, couch co-op pairs; heavy streamer/viewer appeal because the spectacle reads instantly.
+first_minutes: A storybook intro explains the devil's bargain, a short tutorial teaches jump, dash, shoot and the pink-object parry, and within minutes you are on an overworld map choosing the first bosses (a potato-onion-carrot trio, a frog duo). The first death shows a progress line telling you how close you were - and the art alone makes you want to see the next phase.
+
+core_loop:
+  - Pick a boss or run-and-gun stage from an overworld map
+  - Fight through 3-4 animated phases with 3 hit points, shooting, dashing and parrying pink objects
+  - Die and see a progress bar showing how far into the fight you got, then retry instantly
+  - Win, get a letter grade (time, HP left, parries, super use, difficulty) and collect the boss's soul contract
+  - Spend coins from run-and-gun stages on weapons and charms to change your loadout
+  - Clear each isle's bosses to unlock the next; return for Expert mode and S/P ranks
+
+fun_factors:
+  - kind: sensation
+    mechanic: Fully hand-drawn 1930s rubber-hose animation for every boss and attack, watercolor backgrounds, film grain filter and a 51-track live big-band jazz score; bosses transform between phases into new animated characters.
+    why_it_works: Each new phase is a reveal, so the desire to see what comes next pulls players through repeated deaths; the authentic style is novel enough that it sold the game from a single trailer and makes clips shareable.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Cuphead - Wikipedia (development)
+        url: https://en.wikipedia.org/wiki/Cuphead
+        needs_verification: false
+        note: Hand-drawn 1930s rubber hose style, watercolor backgrounds, 51-track big-band score; art and soundtrack praised.
+      - type: article
+        title: How Studio MDHR builds a Cuphead boss - Game Informer
+        url: https://gameinformer.com/feature/2022/12/27/how-studio-mdhr-builds-a-cuphead-boss
+        needs_verification: false
+        note: 300+ hours on one phase background; ideas cut when too visually distracting.
+    patterns: [ arena-lock-boss-beat, distinctive-constrained-art-style ]
+  - kind: challenge
+    mechanic: No boss health bar. On death a progress line with phase markers shows how far you got; the developers said health bars felt wrong for the cartoon look and would push players to watch a DPS meter instead of attack cues.
+    why_it_works: Hiding the bar keeps eyes on the boss's tells (readability), while the post-death progress line converts every loss into measurable progress ('I got 80% this time'), which is a powerful one-more-try motivator.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Cuphead devs explain why the bosses don't have health bars (EDGE via GoNintendo)
+        url: https://gonintendo.com/comments/6169
+        needs_verification: false
+        note: Chad Moldenhauer on cartoon feel and players optimizing DPS while missing visual cues.
+    patterns: [ one-more-run, diegetic-minimal-ui ]
+  - kind: challenge
+    mechanic: Pink objects (projectiles, enemies) can be parried by jumping and pressing jump again on them; each parry fills a super meter (5 cards), spent for EX shots or a full-meter Super Art.
+    why_it_works: Parry converts the most dangerous moment into a reward, adding a risk-reward layer that experts can chase for grades and that turns defense into offense.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Cuphead - Wikipedia (gameplay)
+        url: https://en.wikipedia.org/wiki/Cuphead
+        needs_verification: false
+    patterns: [ offense-funds-healing ]
+  - kind: challenge
+    mechanic: Bosses use pattern pools with some randomness per phase, a small arena, 3 HP, and phases designed so the final phase is not the longest or hardest - difficulty rises by shrinking space rather than adding attacks.
+    why_it_works: Short fights (often 1-3 minutes) make retries cheap; learnable patterns build a sense of mastery, and the slight randomness prevents pure rote memorisation.
+    confidence: medium
+    evidence:
+      - type: article
+        title: How Studio MDHR builds a Cuphead boss - Game Informer
+        url: https://gameinformer.com/feature/2022/12/27/how-studio-mdhr-builds-a-cuphead-boss
+        needs_verification: false
+        note: Team avoids making the final phase longest/hardest; phase 3 of Glumstone removes platforms to raise difficulty.
+    patterns: [ instant-restart, arena-lock-boss-beat ]
+  - kind: expression
+    mechanic: Two weapon slots and one charm slot bought with coins from run-and-gun stages; simple, regular and expert difficulty per boss; letter grades up to S (and P for pacifist run-and-gun stages).
+    why_it_works: Loadout swaps give stuck players a lever to change the matchup, and the grade system gives experts a reason to replay mastered bosses.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Cuphead - Wikipedia (gameplay)
+        url: https://en.wikipedia.org/wiki/Cuphead
+        needs_verification: false
+    patterns: [ slot-budget-loadout, single-number-to-beat ]
+  - kind: fellowship
+    mechanic: Two-player local co-op (Cuphead and Mugman), where a downed partner can be revived by parrying their ghost.
+    why_it_works: Shared suffering and revives create memorable couch moments; parry-to-revive reuses the core skill for a social act.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Cuphead - Wikipedia (gameplay)
+        url: https://en.wikipedia.org/wiki/Cuphead
+        needs_verification: false
+        note: Confirms local co-op; ghost-parry revive is from play knowledge.
+    patterns: [ rescue-is-a-mechanic ]
+
+hooks: [ streamer_friendly, word_of_mouth, co_op, genre_revival ]
+
+success_signals:
+  - signal: Over 1 million copies in two weeks; 6 million by July 2020; DLC The Delicious Last Course sold over 2 million by December 2022
+    evidence:
+      type: wiki
+      title: Cuphead - Wikipedia
+      url: https://en.wikipedia.org/wiki/Cuphead
+      needs_verification: false
+  - signal: Three Game Awards 2017 wins including Best Art Direction and Best Independent Game; soundtrack album topped Billboard's Jazz Albums chart
+    evidence:
+      type: wiki
+      title: Cuphead - Wikipedia
+      url: https://en.wikipedia.org/wiki/Cuphead
+      needs_verification: false
+  - signal: Its 2014 E3 trailer became famous on art alone, years before release; a Netflix animated series followed
+    evidence:
+      type: article
+      title: How Cuphead's devs gambled on a dream - GameSpot
+      url: https://www.gamespot.com/articles/how-cupheads-devs-gambled-on-a-dream/1100-6454860/
+      needs_verification: true
+
+monetization: Premium at about US$20, with one paid DLC expansion.
+
+criticisms:
+  - The final bosses were seen by some critics as going too far in difficulty.
+  - Run-and-gun stages were considered less inventive than the bosses; 8-direction aiming felt clunky to some.
+  - Simple mode does not let you progress past each isle's end, which critics and players saw as judgmental (cited by the Celeste team as something to avoid).
+  - GameSpot felt the game failed to show progress or player capability.
+
+lessons:
+  - Spectacle can be the reward for difficulty - each phase transition is a reveal worth dying for.
+  - If you hide a boss health bar, give a post-death progress meter so losses still feel like progress.
+  - A parry that converts danger into resource rewards bold play over safe play.
+  - Keep fights short so a death costs a minute, not ten.
+  - A difficulty mode that gates content signals judgment; avoid it if accessibility is a goal.
+
+status: draft
+contributors: [ atlas-research-agent ]

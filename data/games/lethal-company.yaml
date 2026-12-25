@@ -1,0 +1,127 @@
+id: lethal-company
+title: Lethal Company
+ko_title: 리썰 컴퍼니
+year: 2023
+developer: Zeekerss
+category: coop-social
+genres: [ co-op, horror, extraction, roguelite ]
+platforms: [ pc ]
+links:
+  steam: https://store.steampowered.com/app/1966720/
+  wikipedia: https://en.wikipedia.org/wiki/Lethal_Company
+summary: Four employees loot scrap from procedurally generated facilities on hostile moons to hit a rising profit quota, while proximity voice and slapstick monsters turn death into comedy.
+unique_hook: A horror game designed to be laughed at - Zeekerss calls it a game about laughing at death - where proximity voice chat makes friends vanish mid-sentence and the dead stay in the call to commentate.
+audience: Groups of 2-4 friends on voice chat, streamers and clip makers, players who like horror more as a shared joke than as a solo ordeal.
+first_minutes: You spawn in the ship orbiting a moon, read a few terminal commands, land, and walk into a dark facility with a flashlight. Someone gets separated, their voice fades, a scream echoes down a corridor, and the survivors carry a cash register back to the ship before midnight. The first quota deadline is visible from minute one.
+
+core_loop:
+  - Route the ship to a moon via the terminal (riskier moons pay better and may cost credits)
+  - Enter the procedurally generated facility in a group; split up to cover ground
+  - Find scrap (4 hand slots plus weight), avoid traps and creatures, keep in voice range or use walkie-talkies
+  - One player stays on the ship terminal to watch the radar, open doors and disable turrets
+  - Return before the ship auto-departs at midnight; if nobody alive is aboard, the scrap is lost
+  - Sell scrap at the Company moon to meet the 3-day quota; quotas rise every cycle
+  - Spend credits on tools and ship furniture; fail a quota and the crew is ejected into space
+
+fun_factors:
+  - kind: fellowship
+    mechanic: Proximity voice chat with room echo; you hear teammates only when close or via walkie-talkies; dead players' voices are cut off for the living but keep talking with each other.
+    why_it_works: Communication itself becomes a resource you can lose. The moment a friend's voice cuts out mid-scream is scarier than any monster, and the dead commentating together converts fear into laughter, so the session alternates between terror and comedy.
+    confidence: high
+    evidence:
+      - type: interview
+        title: The 10-Year Journey Behind Lethal Company's Success (Push To Talk)
+        url: https://www.pushtotalk.gg/p/how-lethal-company-sold-10-million-copies
+        needs_verification: false
+        note: Proximity chat pushes groups together; Zeekerss describes it as a game about laughing at death and players fake-mourning friends.
+      - type: wiki
+        title: Lethal Company - Wikipedia
+        url: https://en.wikipedia.org/wiki/Lethal_Company
+        needs_verification: false
+    patterns: [ proximity-voice-as-mechanic, dead-chat-commentary ]
+  - kind: challenge
+    mechanic: Profit quota due every 3 days that rises each cycle; selling price and moon choice are the levers; failing means game over for the whole crew.
+    why_it_works: A clear shared number gives the chaos a purpose and a ticking clock. Greed vs safety ("one more trip inside?") is decided as a group, so arguments about risk are part of the fun and the run builds toward a dramatic last day.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Lethal Company - Wikipedia (quota and moons)
+        url: https://en.wikipedia.org/wiki/Lethal_Company
+        needs_verification: false
+    patterns: [ rising-quota-pressure, extract-or-lose-it ]
+  - kind: challenge
+    mechanic: Ship autopilot leaves at midnight; heavy two-handed scrap blocks ladders and slows you; scrap is lost if the whole crew dies.
+    why_it_works: Hauling loot is a physical commitment that makes you vulnerable, so every big item is a tense escort mission. The midnight timer forces a "leave now or risk it all" decision every day.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Lethal Company - Wikipedia (inventory, autopilot)
+        url: https://en.wikipedia.org/wiki/Lethal_Company
+        needs_verification: false
+    patterns: [ extract-or-lose-it ]
+  - kind: discovery
+    mechanic: Creatures with single readable rules - the Bracken flees when looked at, the Coil-head moves only when unobserved, the Thumper is fast but turns poorly, the Jester winds up then hunts everyone - learned by dying.
+    why_it_works: Each monster is a puzzle with one rule, so the first encounter is a scary mystery and later ones become mastery ("everyone look at it!"). Learning happens socially - the group shares discoveries and tells each other stories of how they died.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Lethal Company - Wikipedia (monster list)
+        url: https://en.wikipedia.org/wiki/Lethal_Company
+        needs_verification: false
+      - type: observation
+        title: Monster behaviours as single exploitable rules
+    patterns: [ one-rule-per-monster ]
+  - kind: fellowship
+    mechanic: Asymmetric ship operator role - the player at the terminal sees teammates on a radar, can open blast doors and disable turrets and landmines by typing codes.
+    why_it_works: Gives a less brave or dead-weight player a vital job and creates a radio-operator fantasy; information asymmetry between the operator and the people inside creates frantic, funny coordination.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Lethal Company - Wikipedia (terminal functions)
+        url: https://en.wikipedia.org/wiki/Lethal_Company
+        needs_verification: false
+    patterns: [ friend-squad-roles ]
+  - kind: sensation
+    mechanic: Lo-fi, grainy visuals with minimal UI that appears only when needed (e.g. climb prompt at the ladder), strong sound design and ragdoll deaths.
+    why_it_works: Low-fidelity hides detail so the imagination fills the dark, and an unobtrusive UI keeps the horror tension. Ragdoll deaths make the end of a life a punchline instead of a punishment.
+    confidence: medium
+    evidence:
+      - type: article
+        title: What's behind the interface of Lethal Company (Indieklem)
+        url: https://indieklem.substack.com/p/11-whats-behind-the-interface-of
+        needs_verification: false
+    patterns: [ clumsy-body-comedy, diegetic-minimal-ui ]
+
+hooks: [ low_price, streamer_friendly, word_of_mouth, early_access_iteration, co_op, free_updates ]
+
+success_signals:
+  - signal: Concurrent players grew from about 611 shortly after the October 2023 launch to over 43,000 three weeks later, then about 100,000 in November; estimated over 10 million copies sold by January 2024
+    evidence:
+      type: article
+      title: Push To Talk analysis (Boxleiter estimate)
+      url: https://www.pushtotalk.gg/p/how-lethal-company-sold-10-million-copies
+      needs_verification: false
+  - signal: Won Steam Award Better With Friends 2023, Golden Joystick Best Early Access Game 2024 and Streamer Awards Stream Game of the Year
+    evidence:
+      type: wiki
+      title: Lethal Company - Wikipedia (awards)
+      url: https://en.wikipedia.org/wiki/Lethal_Company
+      needs_verification: false
+
+monetization: Premium, about US$10, no microtransactions; low price makes a whole friend group buy in together.
+
+criticisms:
+  - Limited content and missing systems at launch; long-term groups exhaust moons and monsters quickly.
+  - Solo play is weak; the game relies on friends to supply the fun.
+  - Rough visuals and occasional bugs/desync; heavy reliance on mods for variety.
+  - Updates were slow and sparse for a solo developer.
+
+lessons:
+  - Make communication a resource that can be cut; losing a friend's voice is a stronger scare than a monster.
+  - Let the dead keep talking - it turns failure into a comedy show and keeps eliminated players engaged.
+  - A single rising number plus a hard daily deadline gives emergent chaos a clear spine.
+  - Design monsters around one learnable rule so groups can discover and teach them.
+  - Horror and slapstick reinforce each other in co-op; tension makes the release of laughter bigger.
+
+status: draft
+contributors: [ atlas-research-agent ]

@@ -1,0 +1,139 @@
+id: into-the-breach
+title: Into the Breach
+ko_title: 인투 더 브리치
+year: 2018
+developer: Subset Games
+category: strategy-tactics
+genres: [ tactics, turn-based, roguelite, puzzle ]
+platforms: [ pc, switch, mobile ]
+links:
+  steam: https://store.steampowered.com/app/590380/
+  wikipedia: https://en.wikipedia.org/wiki/Into_the_Breach
+summary: Turn-based mech tactics on an 8x8 board where every enemy attack is shown before it lands, so each turn is a solvable puzzle about pushing monsters into each other while protecting the city that is your real health bar.
+unique_hook: The enemy declares every attack and its exact target tile before you move, and your best tool is not damage but displacement - you win by redirecting their attacks onto each other, not by out-damaging them.
+audience: Strategy and puzzle players who want XCOM-style tactics in 20-40 minute bites, and chess-minded players who enjoy perfect-information problem solving.
+first_minutes: A short tutorial battle teaches move, attack and push on one screen; within the first mission you see a Vek target a building, shove it so its attack hits another Vek instead, and the game clicks. Losing is framed by time travel, so the first death sends a pilot back to a new timeline rather than to a menu.
+
+core_loop:
+  - Read the board - every Vek shows its attack tile, damage and resolution order; emerging Vek are marked on the ground
+  - Move three mechs and use push, pull and blocking to redirect or cancel attacks (one Reset Turn per battle as a safety valve)
+  - Survive a fixed number of turns (usually 4-5) while completing a bonus objective for rewards
+  - Pick the next battle on an island map, trading safety for reputation, power or cores
+  - Spend reputation on power grid, cores and weapons; level up pilots
+  - Clear 2-4 corporate islands in any order, then the final volcano mission
+  - Win or lose, send one pilot back in time and unlock new squads and pilots via achievements
+
+fun_factors:
+  - kind: challenge
+    mechanic: Every Vek attack is telegraphed with its target tile and damage, and attacks resolve in a displayed numbered order; maps are 8x8 so the whole fight fits on one screen.
+    why_it_works: Perfect information turns a strategy game into a deterministic puzzle. The player never feels cheated because the threat was visible; the felt emotion is the "aha" of finding a move that defuses three threats at once, and every loss reads as a solvable mistake.
+    patterns: [ telegraphed-intent ]
+    confidence: high
+    evidence:
+      - type: article
+        title: Reimagining failure in strategy game design in Into the Breach (Game Developer)
+        url: https://gamedeveloper.com/design/reimagining-failure-in-strategy-game-design-in-i-into-the-breach-i-
+        needs_verification: false
+        note: Developers state players always know where the Vek will attack next so they can disrupt it; flooding the board with enemies was rejected as too complex.
+      - type: wiki
+        title: Into the Breach (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Into_the_Breach
+        needs_verification: false
+        note: 8x8 grid, three mechs, fixed turn limits, telegraphed attacks.
+  - kind: challenge
+    mechanic: The run's health is a shared Power Grid (max 7 points) that drops when civilian buildings take damage; mechs fully heal after every battle and a destroyed mech returns next battle with an AI pilot.
+    why_it_works: Moving the loss condition from your units to bystanders flips the usual tactics instinct. Mechs become tools you are willing to sacrifice, so players take bold body-block plays; the felt tension is protectiveness rather than self-preservation. Keeping the grid short (7) makes every single point matter.
+    confidence: high
+    evidence:
+      - type: article
+        title: Reimagining failure in strategy game design in Into the Breach (Game Developer)
+        url: https://gamedeveloper.com/design/reimagining-failure-in-strategy-game-design-in-i-into-the-breach-i-
+        needs_verification: false
+        note: Longer and upgradeable grid bars were tried; players stopped caring late game, so values were kept low. Repair costs were rejected because they discouraged risking mechs.
+    patterns: [ protect-the-bystanders ]
+  - kind: discovery
+    mechanic: Weapons mostly push, pull, swap or block rather than just deal damage; terrain (water, chasms, mountains), fire, smoke and acid interact with displacement.
+    why_it_works: Damage is weak, so players look for leverage - shoving a Vek into water, into another Vek's line of fire, or onto an emerging spawn. Discovering these chain interactions gives the pleasure of judo, using the enemy's power against itself.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Into the Breach (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Into_the_Breach
+        needs_verification: false
+        note: Critics compare it to chess, emphasizing position control and sacrifice.
+      - type: observation
+        title: Most starter-squad weapons (Rift Walkers artillery and punch) push targets one tile
+    patterns: [ displacement-over-damage ]
+  - kind: challenge
+    mechanic: Battles last a fixed 4-5 turns with a "survive" goal plus optional bonus objectives; one Reset Turn per battle rewinds the current turn.
+    why_it_works: A short turn limit forces aggressive play and keeps battles to minutes, unlike XCOM's long attrition. The single Reset Turn forgives misclicks without removing stakes, so experimentation feels safe once per fight.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Into the Breach (Wikipedia) - development section
+        url: https://en.wikipedia.org/wiki/Into_the_Breach
+        needs_verification: false
+        note: Subset aimed for shorter battles than XCOM using turn limits and telegraphed enemy moves.
+    patterns: [ telegraphed-intent, single-undo-per-encounter ]
+  - kind: narrative
+    mechanic: Time-travel framing - when a timeline is lost, the player picks one surviving pilot (with XP) to jump to a new timeline; islands can be cleared in any order.
+    why_it_works: Permadeath becomes a story beat instead of a punishment screen, and carrying a veteran pilot gives a thread of continuity that softens restarting.
+    patterns: [ one-more-run, death-advances-story ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Into the Breach (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Into_the_Breach
+        needs_verification: false
+        note: Losing lets you send a pilot back in time, keeping that pilot's experience.
+  - kind: expression
+    mechanic: 8+ mech squads (more in Advanced Edition) with very different toolkits, unlocked by achievement coins; pilots have unique passive abilities.
+    why_it_works: Each squad rewrites the puzzle grammar (e.g. a squad that relies on swapping vs one relying on fire), so replays feel like learning a new language, and achievement-locked squads give a clear next goal.
+    patterns: [ meta-unlocks, achievement-gated-unlocks ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Squad select screen, coins earned from achievements
+  - kind: sensation
+    mechanic: UI shows animated tooltips where the player's own unit demonstrates a weapon; hovering previews push arrows and resulting damage.
+    why_it_works: Showing instead of telling reduces cognitive load so the brain spends effort on planning, not decoding rules. The team cut cool weapons that testers could not read.
+    confidence: high
+    evidence:
+      - type: article
+        title: Into the Breach dev on UI design - sacrifice cool ideas for the sake of clarity every time (Game Developer)
+        url: https://gamedeveloper.com/design/-i-into-the-breach-i-dev-on-ui-design-sacrifice-cool-ideas-for-the-sake-of-clarity-every-time-
+        needs_verification: false
+    patterns: [ telegraphed-intent ]
+
+hooks: [ short_session, word_of_mouth, free_updates ]
+
+success_signals:
+  - signal: Metacritic 90 (PC), Metacritic's best-reviewed PC game of 2018; GDC Award Best Design, D.I.C.E. Strategy/Simulation GOTY, The Game Awards Best Strategy, BAFTA Original Property
+    evidence:
+      type: wiki
+      title: Into the Breach (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Into_the_Breach
+      needs_verification: false
+  - signal: Design postmortem given at GDC 2019 by Matthew Davis
+    evidence:
+      type: talk
+      title: "'Into the Breach' Design Postmortem (GDC 2019)"
+      url: https://www.gdcvault.com/play/1026333/
+      needs_verification: true
+
+monetization: Premium (about $15), no microtransactions; a free Advanced Edition update in 2022 added squads, enemies and Unfair difficulty.
+
+criticisms:
+  - Short campaign; some players exhaust the variety of maps and enemies quickly once solved.
+  - Deterministic puzzles can feel solved rather than played for players who like improvisation under uncertainty.
+  - Small hard-to-read cases (attack order, environmental effects) cause frustrating misreads despite heavy clarity work.
+
+lessons:
+  - Show the enemy's next move and let difficulty come from combining threats; perfect information makes losses feel fair.
+  - Make the thing the player protects not the player's units - it changes what risk feels like.
+  - Give tools that redirect threats rather than only removing them; leverage feels smarter than damage.
+  - Keep health pools and numbers small so each point is felt.
+  - Cut features that hurt readability, even good ones.
+
+status: draft
+contributors: [ atlas-research-agent ]

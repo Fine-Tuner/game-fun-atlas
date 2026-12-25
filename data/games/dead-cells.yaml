@@ -1,0 +1,134 @@
+id: dead-cells
+title: Dead Cells
+ko_title: 데드 셀
+year: 2017
+developer: Motion Twin
+genres: [ roguelite, metroidvania, action-platformer ]
+category: roguelite
+platforms: [ pc, console, mobile ]
+links:
+  steam: https://store.steampowered.com/app/588650/
+  wikipedia: https://en.wikipedia.org/wiki/Dead_Cells
+summary: A 'roguevania' that fuses permadeath runs with Metroidvania ability gates and tight, forgiving 2D combat, where cells banked between biomes buy permanent unlocks and runes permanently open new routes.
+unique_hook: Metroidvania progression inside a roguelite—permanent movement runes (vine, teleport, ground smash) unlock new branching paths through randomly assembled biomes, so each run gets longer and wider instead of just stronger.
+audience: Action-platformer and Souls-like fans who want fast, skillful 2D combat in 20-60 minute runs; mobile and console players looking for a deep pick-up action game.
+first_minutes: >-
+  A blob of cells slithers into a corpse and you are fighting in the Prisoners' Quarters within seconds. Movement feels instantly good (forgiving ledge grabs, roll through enemies, fast attacks), weapon drops appear in the first rooms, and enemies have readable wind-ups. The first death sends you back to the start, but the cells you banked at the Collector already unlock a health flask upgrade or new weapon blueprints, so the restart feels like progress.
+
+core_loop:
+  - Fight and platform through a hand-built-chunk, procedurally stitched biome with two weapons and two skills
+  - Collect gold, scrolls of power (scaling Brutality, Tactics or Survival), new gear and blueprints
+  - Survive to the biome exit to bank cells and blueprints with the Collector; die before and they are lost
+  - Pick the next biome from branching exits, some requiring runes or Boss Cells
+  - Defeat bosses; on death, spend banked cells on permanent unlocks and restart
+  - Gain runes that open new routes and raise Boss Cell difficulty for new content
+
+fun_factors:
+  - kind: sensation
+    mechanic: >-
+      Forgiving controls by design. Jumps and landings near ledges tolerate pixel-level misses, attacks allow free direction change and auto-aim, and rolling passes through enemies. The team locked control feel before designing enemies.
+    why_it_works: >-
+      Deaths come from enemies and level design, never from fighting the controls, so failure reads as fair and the moment-to-moment flow feels fluid and powerful.
+    confidence: high
+    evidence:
+      - type: talk
+        title: Game Watch report on Sébastien Bénard's GDC 2019 Dead Cells talk
+        url: https://game.watch.impress.co.jp/docs/news/1176126.html
+        needs_verification: false
+    patterns: [ forgiving-input ]
+  - kind: challenge
+    mechanic: >-
+      Cells dropped by enemies can only be banked at the end of a biome; dying first loses them. Blueprints must also be carried out of the level.
+    why_it_works: >-
+      Carrying unbanked rewards creates loss aversion and rising tension in each biome, then a release at the exit door; every stretch of level has stakes.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Dead Cells (Wikipedia) – gameplay
+        url: https://en.wikipedia.org/wiki/Dead_Cells
+        needs_verification: false
+    patterns: [ extract-or-lose-it ]
+  - kind: discovery
+    mechanic: >-
+      Runes, each requiring the previous one, grant new traversal (vine, teleport, ram, spider) and open alternate biome branches; progression stays mostly one-directional with branching routes.
+    why_it_works: >-
+      Permanent ability unlocks give the Metroidvania 'now I can go there' payoff across runs, so knowledge plus abilities expand the world rather than only adding stats.
+    patterns: [ meta-unlocks, route-choice-map ]
+    confidence: high
+    evidence:
+      - type: talk
+        title: Game Watch report on Bénard's GDC 2019 talk (Metroidvania fusion)
+        url: https://game.watch.impress.co.jp/docs/news/1176126.html
+        needs_verification: false
+      - type: wiki
+        title: Dead Cells (Wikipedia) – runes
+        url: https://en.wikipedia.org/wiki/Dead_Cells
+        needs_verification: false
+  - kind: expression
+    mechanic: >-
+      About 50+ weapons with distinct animations; scrolls raise one of three color-coded stats (Brutality red, Tactics purple, Survival green) and gear scales with its colors, pushing each run toward a build identity.
+    why_it_works: >-
+      Fewer but more impactful items make each run feel different while three colors keep decisions readable mid-action.
+    patterns: [ pick-one-of-few, themed-power-sources ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Dead Cells (Wikipedia) – weapons and scrolls
+        url: https://en.wikipedia.org/wiki/Dead_Cells
+        needs_verification: false
+  - kind: challenge
+    mechanic: >-
+      Level generation is about 50/50 random and hand-curated, stitching hand-designed room chunks; enemy placement was reworked to avoid unwinnable combinations. Boss Cells (0-5) add stacking difficulty and new content.
+    why_it_works: >-
+      Variety without unfairness keeps runs fresh while preserving trust; Boss Cells provide a long, clear mastery ladder.
+    patterns: [ incremental-difficulty-ladder, random-section-assembly ]
+    confidence: high
+    evidence:
+      - type: interview
+        title: PC Games Insider – How Motion Twin stopped Dead Cells being just another roguelike
+        url: https://www.pcgamesinsider.biz/indie-interview/66988/how-motion-twin-stopped-dead-cells-being-just-another-roguelike-pixel-art-metroidvania-game/
+        needs_verification: false
+  - kind: fellowship
+    mechanic: >-
+      Early access from May 2017 launched with polished core combat and about half the content; the designer estimated 40-50% of final features came from community feedback; 35 free updates followed launch.
+    why_it_works: >-
+      Players watched their requests appear, building loyalty and repeated return spikes with each update.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Dead Cells (Wikipedia) – development
+        url: https://en.wikipedia.org/wiki/Dead_Cells
+        needs_verification: false
+    patterns: []
+
+hooks: [ early_access_iteration, free_updates, word_of_mouth, genre_revival ]
+
+success_signals:
+  - signal: Over 10 million copies sold by June 2023 (2 million by May 2019, 5 million by March 2021)
+    evidence:
+      type: wiki
+      title: Dead Cells (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Dead_Cells
+      needs_verification: false
+  - signal: Best Action Game at The Game Awards 2018 and Golden Joystick Best Indie Game 2018
+    evidence:
+      type: wiki
+      title: Dead Cells (Wikipedia) – awards
+      url: https://en.wikipedia.org/wiki/Dead_Cells
+      needs_verification: false
+
+monetization: Premium one-time purchase with free updates and paid DLC biomes; mobile is premium.
+
+criticisms:
+  - Early biomes become repetitive after dozens of runs before new runes unlock.
+  - Boss Cell difficulty spikes are steep and some unlocks require long grinds of cells.
+  - Some players find random weapon drops can leave a run without a viable build.
+
+lessons:
+  - Polish the parts that are not the challenge; forgiving inputs make hard games feel fair.
+  - Make rewards bankable only at checkpoints to create tension within a level.
+  - Let meta-progression unlock new routes and abilities, not just numbers.
+  - Combine hand-made chunks with random stitching for variety without unfair layouts.
+
+status: draft
+contributors: [ atlas-research-agent ]

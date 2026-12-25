@@ -1,0 +1,121 @@
+id: dave-the-diver
+title: Dave the Diver
+ko_title: 데이브 더 다이버
+category: cozy-sim
+year: 2022
+developer: MINTROCKET (Nexon)
+genres: [ adventure, management-sim, fishing, pixel-art ]
+platforms: [ pc, switch, playstation, xbox, mobile ]
+links:
+  steam: https://store.steampowered.com/app/1868140/
+summary: By day you harpoon fish in a shifting Blue Hole; by night you serve them as sushi. The day/night split gives each catch a purpose, and a steady stream of new minigames, characters and comic cutscenes keeps the loop fresh.
+unique_hook: Two tightly coupled loops, a roguelite-ish dive (gather) and a restaurant rush (convert), linked by the fish themselves. Then the game keeps layering surprise side-genres (farming, fish farm, boss fights, rhythm game, Pokemon-like card) on top.
+audience: Broad PC/console players who like varied, story-driven management; fans of Korean and Japanese pop humor; players who would bounce off pure sims but enjoy a cozy loop with action.
+first_minutes: Dave is dragged to the Blue Hole by his friend Cobra; the first dive teaches harpooning and the oxygen meter in a few minutes. That evening you are told to serve what you caught at Bancho's sushi bar, which shows the whole loop in the first 15 minutes. Bancho's over-the-top cooking cutscene sets the tone.
+
+core_loop:
+  - Morning dive into a Blue Hole whose shallow layout shuffles daily; oxygen doubles as health, and cargo has a weight limit
+  - Harpoon, net or tranquilise fish, collect ingredients and loot, and surface before oxygen runs out
+  - Evening, pick tonight's menu from the catch and run service by serving dishes, pouring tea and refilling wasabi as customers wait
+  - Earn gold and followers on the Cooksta social app, which ranks up the restaurant
+  - Upgrade gear (oxygen tank, harpoon, weapons) and recipes, hire staff
+  - Story missions, VIP orders and parties request specific fish and unlock new mechanics or side modes
+
+fun_factors:
+  - kind: challenge
+    mechanic: The dive and the restaurant are separate phases, but tonight's menu is limited by what you caught this morning; VIP and party requests ask for specific species under a time limit.
+    why_it_works: Gathering has a concrete purpose ("I am catching dinner"), so every fish has value beyond loot. The director said separating day and night fixed an early prototype where players could not focus on either half.
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Game Developer: Into the depths of genre-bending restaurant and fishing sim Dave the Diver"
+        url: https://www.gamedeveloper.com/design/dave-the-diver
+        needs_verification: false
+        note: Early automated-sushi plus gathering prototype failed; inspired by a Jeju bar owner who dives by day and serves at night.
+    patterns: [ gather-then-convert ]
+  - kind: discovery
+    mechanic: New systems are revealed for dozens of hours, including beer pouring, farming, a fish farm, night dives, a mermaid village, photo missions, minigames like Storm Shark Party, and boss fights.
+    why_it_works: Constant novelty fights loop fatigue. Each VIP mission is a short-term goal that ends in a new mechanic, so players keep playing to see what the game does next.
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Game Developer: Dave the Diver design interview (VIPs unlock mechanics, minigames counter repetition)"
+        url: https://www.gamedeveloper.com/design/dave-the-diver
+        needs_verification: false
+    patterns: [ new-toy-every-level ]
+  - kind: sensation
+    mechanic: Pixel characters over 3D environments; exaggerated anime-style cutscenes for Bancho's cooking, recipe upgrades and boss intros.
+    why_it_works: Big, comic presentation turns routine actions (a new dish) into a show, so progress feels celebrated. Humor and personality make players screenshot and share.
+    patterns: [ juicy-core-verb, ritualized-reveal ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Cooking and upgrade cutscenes
+  - kind: submission
+    mechanic: The Blue Hole is a closed but changing area; currents and fish placement are randomised, while the restaurant rush is short and readable.
+    why_it_works: Randomness keeps a small hand-built space feeling fresh without a huge open world. The two loops alternate tension (oxygen, sharks, rush hour) and calm (drifting, planning), a rhythm that is easy to keep playing.
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Game Developer: closed but changing environment for a small team"
+        url: https://www.gamedeveloper.com/design/dave-the-diver
+        needs_verification: false
+    patterns: [ small-dense-world, tension-calm-alternation ]
+  - kind: narrative
+    mechanic: A cast of quirky characters (Cobra, Bancho, Duff the otaku weapon maker, the Sea People) delivered through story missions that feel like unexpected days in Dave's life.
+    why_it_works: Tying everything to one everyman protagonist makes genre switches feel natural instead of arbitrary, and comic characters give players a reason to follow the story.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: "Game Developer: everything is tied to Dave, side events as ordinary unexpected days"
+        url: https://www.gamedeveloper.com/design/dave-the-diver
+        needs_verification: false
+    patterns: [ relationship-meter-events ]
+  - kind: fantasy
+    mechanic: Restaurant progression through Cooksta followers and star rank; recipe upgrades raise dish prices; staff can be hired and trained.
+    why_it_works: The small-business owner fantasy has visible growth (more customers, better reviews) that directly reflects how well you dived, tying effort to status.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Cooksta follower rank and recipe upgrades
+    patterns: [ visible-ladder-map ]
+
+hooks: [ word_of_mouth, early_access_iteration, streamer_friendly ]
+
+success_signals:
+  - signal: Over 10 million copies sold across platforms by August 2026; In the Jungle expansion passed 1 million
+    evidence:
+      type: article
+      title: "PC Gamer: Dave the Diver has now sold more than 10 million copies"
+      url: https://www.pcgamer.com/games/life-sim/dave-the-diver-has-now-sold-more-than-10-million-copies-mintrocket-cant-wait-to-share-our-future-plans/
+      needs_verification: true
+  - signal: 1 million in about 10 days after 1.0 (July 2023), 3 million by January 2024, 5 million by November 2024
+    evidence:
+      type: article
+      title: "Gematsu: Dave the Diver sales top three million"
+      url: https://www.gematsu.com/2024/01/dave-the-diver-sales-top-three-million
+      needs_verification: true
+  - signal: Community feedback during Early Access led to moving mechanics that appeared at the wrong time
+    evidence:
+      type: interview
+      title: "Game Developer: Dave the Diver design interview"
+      url: https://www.gamedeveloper.com/design/dave-the-diver
+      needs_verification: false
+
+monetization: Premium (about $20) with a paid DLC expansion (In the Jungle) and later a mobile release; no microtransactions in the base game.
+
+criticisms:
+  - Pacing is uneven; some players feel the game becomes passive or a chore list in the middle, and the director admitted keeping players entertained for over five hours is hard.
+  - Many minigames are shallow one-offs, and some feel like padding.
+  - Late-game restaurant management becomes repetitive once staff automate service.
+  - Some humor and stereotyped characters did not land with every player.
+
+lessons:
+  - Split gathering and converting into separate phases so each has focus, and link them with the same resource.
+  - Use requests (VIPs) as both a short-term goal and the delivery system for new mechanics.
+  - A small, closed but randomised space can replace an expensive open world.
+  - Celebrate routine progress with oversized presentation.
+  - One relatable protagonist can hold many genres together.
+
+status: draft
+contributors: [ atlas-research-agent ]

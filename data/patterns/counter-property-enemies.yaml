@@ -1,0 +1,41 @@
+id: counter-property-enemies
+name: Counter-property enemies
+ko: 특정 대응이 필요한 적 속성
+kinds:
+- challenge
+tier: situational
+description: Enemies carry properties (camo, armour, immunity) that need specific counters, signalled by colour and silhouette so even casual players pick the right tool at a glance.
+why_transferable: Composition decisions are interesting in any squad/loadout game.
+how_to_apply:
+- Define 4-6 properties with clear visual tells.
+- Introduce each gradually and preview them before waves.
+- Give at least two counters per property so builds stay flexible.
+- Use few types with strong color coding.
+pitfalls:
+- Hard counters can feel unfair without preview.
+- Too many properties make compositions mandatory.
+keywords:
+- counter-property enemies
+- readable affinity colors
+- counter property enemies
+- form follows function units
+- plants vs zombies
+- bloons td 6
+- honkai star rail
+- 특정 대응이 필요한 적 속성
+- 한눈에 읽히는 상성 색
+related:
+- out-of-turn-ultimate
+- telegraphed-intent
+- soft-presentation-of-dark-themes
+- interface-as-progression
+fits_categories:
+- strategy-tactics
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 2
+  market: 3
+debate_note: Merged readable affinity colors here because they deliver the same mechanic and feeling.

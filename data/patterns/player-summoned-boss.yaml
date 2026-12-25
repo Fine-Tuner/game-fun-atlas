@@ -1,0 +1,36 @@
+id: player-summoned-boss
+name: Player-summoned boss
+ko: 플레이어가 부르는 보스
+kinds:
+- challenge
+- fellowship
+tier: situational
+description: 'Big fights start only when the player uses a crafted or found summon item at a place of their choosing, so preparation is part of the challenge. For example, in Terraria: a sequential boss ladder (Eye of Cthulhu, Eater of Worlds/Brain, Skeletron, Wall of Flesh, mechanical bosses, Plantera, Golem, Moon Lord) where each boss drops materials needed for the gear to beat the next.'
+why_transferable: Control over when to commit lowers frustration and makes groups coordinate around an event.
+how_to_apply:
+- Require gathering an offering or crafting a summon item.
+- Let players build arenas, buffs and traps before triggering.
+- Mark victory with a trophy or world change.
+pitfalls:
+- Players may over-prepare and trivialise fights; scale challenge or limit cheese.
+- Players may never summon the boss and stall progress; add soft nudges.
+keywords:
+- player-summoned boss
+- player summoned boss
+- trophy as unlock token
+- terraria
+- valheim
+- 플레이어가 부르는 보스
+related:
+- needs-as-buffs
+- logistics-restriction-creates-journeys
+- material-tier-ladder
+- slot-budget-loadout
+fits_categories:
+- survival-sandbox
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3

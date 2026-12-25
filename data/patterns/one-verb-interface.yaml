@@ -1,0 +1,43 @@
+id: one-verb-interface
+name: One-verb interface
+ko: 동작 하나로 운영하는 경제
+kinds:
+- discovery
+- sensation
+tier: situational
+description: Run the whole game through a single physical action or one gesture per direction, on visible markers, with no menus.
+why_transferable: Lowers the entry barrier dramatically and makes learning feel like discovery.
+how_to_apply:
+- Show cost slots over interactable objects.
+- Make every purchase produce an immediately visible change.
+- Teach by a silent guide or first-island scripting.
+- Limit to 4 gestures mapped to clear verbs.
+pitfalls:
+- Opaque mechanics push players to wikis.
+- Large numbers cannot be represented 1:1.
+keywords:
+- one-verb interface
+- one gesture, one action
+- one verb interface
+- physical currency 1to1
+- one gesture one action
+- escalating speed flow
+- kingdom two crowns
+- subway surfers
+- 동작 하나로 운영하는 경제
+- 한 제스처 한 동작
+related:
+- command-not-control
+- invisible-tutorial
+- achievement-gated-unlocks
+- watch-the-machine-run
+fits_categories:
+- strategy-tactics
+- mobile-casual-competitive
+cost: low
+scores:
+  producer: 5
+  psychology: 3
+  transfer: 3
+  market: 3
+debate_note: Merged one gesture, one action here because they deliver the same mechanic and feeling.

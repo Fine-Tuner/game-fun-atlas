@@ -1,0 +1,116 @@
+id: the-exit-8
+title: The Exit 8
+ko_title: 8번 출구
+category: narrative-puzzle
+year: 2023
+developer: Kotake Create
+genres: [ walking-sim, spot-the-difference, liminal-horror ]
+platforms: [ pc, console, mobile ]
+links:
+  steam: https://store.steampowered.com/app/2653790/
+  wikipedia: https://en.wikipedia.org/wiki/The_Exit_8
+summary: A looping Japanese subway passage where you must spot whether anything is wrong; turn back if there is an anomaly, keep going if not, and eight correct calls in a row get you out.
+unique_hook: A complete game from one binary rule (anomaly, turn back; no anomaly, go forward) applied to a single realistic hallway, where any mistake resets the counter to 0.
+audience: Casual players and streamers; viewers who enjoy shouting "go back!"; Japanese and Asian audiences who know such passages; liminal-space fans.
+first_minutes: A sign on the wall states the rules. You walk a white-tiled underground corridor past ads and a salaryman walking toward you. The next loop looks the same, and you start studying posters, doors and lights; within minutes something subtly wrong appears and you must decide whether you really saw it.
+
+core_loop:
+  - Walk the same corridor and study every detail
+  - Decide whether something is different (anomaly) or normal
+  - Turn back if anomalous, continue if normal
+  - Correct call raises the exit number; wrong call resets to Exit 0
+  - Learn the baseline corridor ever more precisely and reach Exit 8
+
+fun_factors:
+  - kind: challenge
+    mechanic: One binary decision per loop (go forward or turn back) with an exit counter from 0 to 8; any wrong judgement resets to 0.
+    why_it_works: Ultra-clear rules make the stakes legible to players and viewers instantly. The streak-reset creates escalating tension as the counter rises, because loss aversion grows with every correct loop.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: The Exit 8 (Wikipedia)
+        url: https://en.wikipedia.org/wiki/The_Exit_8
+        needs_verification: false
+      - type: interview
+        title: The Exit 8 dev reveals how he made a top-selling Steam game in UE5 in 9 months (Automaton)
+        url: https://automaton-media.com/en/news/20240214-27192/
+        needs_verification: false
+        note: Photographing or shooting anomalies was dropped; final design only asks the player to proceed or turn back.
+    patterns: [ streak-reset-tension ]
+  - kind: discovery
+    mechanic: Anomalies range from blatant (flooding, a smiling salaryman) to tiny (a poster detail, a door handle) in a hallway modelled on real Japanese passages with a wide-angle lens and camera shake.
+    why_it_works: Spot-the-difference against an intimately learned baseline turns the player's memory into the game; realism makes small wrongnesses uncanny and the player doubts their own perception.
+    confidence: high
+    evidence:
+      - type: interview
+        title: The Exit 8 dev reveals how he made a top-selling Steam game in UE5 in 9 months (Automaton)
+        url: https://automaton-media.com/en/news/20240214-27192/
+        needs_verification: false
+        note: Inspired by I'm on Observation Duty (anomaly spotting), Twelve Minutes (loops), P.T. and The Shining.
+    patterns: [ learn-the-baseline ]
+  - kind: sensation
+    mechanic: A "borderline horror" tone; anomalies are unsettling rather than frightening, and the player is never killed (even scares end in a fade to black).
+    why_it_works: Liminal unease without gore widens the audience and keeps players calm enough to observe, while the dread keeps attention high.
+    confidence: high
+    evidence:
+      - type: interview
+        title: The Exit 8 dev reveals how he made a top-selling Steam game in UE5 in 9 months (Automaton)
+        url: https://automaton-media.com/en/news/20240214-27192/
+        needs_verification: false
+    patterns: [ slow-burn-unease ]
+  - kind: fellowship
+    mechanic: Short (15-30 minute) session with readable, binary stakes; viewers can spot anomalies alongside the streamer.
+    why_it_works: Audience participation; chat often sees the anomaly first, creating shared tension and comedy when the streamer misses it, which drove massive streaming and word of mouth.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Widely streamed in Japan and abroad; viewers commonly call out anomalies
+    patterns: [ instantly-readable-clip ]
+  - kind: challenge
+    mechanic: Tiny scope; solo developer, about 6 months planning/prototype and 3 months production, reusing assets like the walking salaryman, cutting costly features.
+    why_it_works: For developers, a single tightly polished rule beats breadth; for players, the focus makes the experience feel crafted rather than cheap.
+    confidence: high
+    evidence:
+      - type: interview
+        title: The Exit 8 dev reveals how he made a top-selling Steam game in UE5 in 9 months (Automaton)
+        url: https://automaton-media.com/en/news/20240214-27192/
+        needs_verification: false
+    patterns: [ three-word-rules ]
+
+hooks: [ low_price, short_session, streamer_friendly, word_of_mouth ]
+
+success_signals:
+  - signal: 30,000 copies on launch day; 2 million sold by August 2025; reported 3 million by September 2026
+    evidence:
+      type: wiki
+      title: The Exit 8 (Wikipedia)
+      url: https://en.wikipedia.org/wiki/The_Exit_8
+      needs_verification: false
+  - signal: Japan Game Awards 2024 Breakthrough Award, CEDEC Awards game design excellence; live-action Toho film premiered at Cannes 2025
+    evidence:
+      type: wiki
+      title: The Exit 8 (Wikipedia)
+      url: https://en.wikipedia.org/wiki/The_Exit_8
+      needs_verification: false
+  - signal: Spawned a wave of "exit-like" anomaly-loop copycats and a sequel, Platform 8
+    evidence:
+      type: article
+      title: The Exit 8 developer expresses surprising opinion on copycat games (Automaton)
+      url: https://automaton-media.com/en/news/20231225-24850/
+      needs_verification: true
+
+monetization: Very low-priced premium purchase on PC, ports on console and mobile.
+
+criticisms:
+  - Very short (roughly 15-30 minutes), with little replay value.
+  - Less scary than hoped for some players.
+  - Resetting to 0 after one missed anomaly can feel frustrating, especially with very subtle anomalies.
+
+lessons:
+  - A single binary decision is enough for a full game if the input is perception, not dexterity.
+  - Teach the normal first; anomalies only matter against a known baseline.
+  - Streak counters with full reset create rising tension cheaply.
+  - Design stakes readable in one sentence and the game becomes streamable.
+
+status: draft
+contributors: [ atlas-research-agent ]

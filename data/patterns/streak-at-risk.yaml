@@ -1,0 +1,35 @@
+id: streak-at-risk
+name: Streak at risk
+ko: 잃을 수 있는 연승 보너스
+kinds:
+- challenge
+tier: situational
+description: 'Consecutive wins build a visible bonus (free power-ups, multipliers) that is lost on a failure or quit. For example, in Royal Match: streak-at-risk systems. Butler''s Gift and Win Streak place up to three power-ups on the next board for consecutive wins.'
+why_transferable: Turning isolated attempts into a run with stakes raises tension in any repeated-attempt game.
+how_to_apply:
+- Show streak tiers and the next-attempt bonus clearly.
+- Preview what will be lost when the player tries to quit after a fail.
+- Cap the streak so it doesn't snowball.
+- Cap the streak and never pair loss previews with purchase prompts.
+pitfalls:
+- Strong loss aversion can feel coercive, especially when paired with paid continues.
+- Losing a long streak can make players quit for the day.
+- 'Ethics: Loss-aversion streaks can be manipulative; avoid paid streak saves for minors.'
+keywords:
+- streak at risk
+- loss preview on quit
+- royal match
+- 잃을 수 있는 연승 보너스
+related:
+- easy-surface-deep-optimisation
+- sawtooth-difficulty-pacing
+- forgiving-input
+- reactive-dialogue-priority-queue
+fits_categories:
+- mobile-casual-competitive
+cost: low
+scores:
+  producer: 4
+  psychology: 2
+  transfer: 3
+  market: 4

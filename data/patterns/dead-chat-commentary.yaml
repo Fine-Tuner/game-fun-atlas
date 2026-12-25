@@ -1,0 +1,41 @@
+id: dead-chat-commentary
+name: Dead chat commentary
+ko: 죽은 사람들의 관전 수다
+kinds:
+- fellowship
+- narrative
+tier: signature
+description: Eliminated players stay as spectators who can talk among themselves and watch the living act without knowing the truth, turning dramatic irony into comedy.
+why_transferable: Elimination is the main source of boredom in multiplayer; making it a spectator show retains players and generates retellable stories.
+how_to_apply:
+- Route dead players to a separate voice channel and a free or follow camera.
+- Let them see things the living cannot (the monster, the impostor) to create dramatic irony.
+- Give small interactions (taunts, ghost tasks, whistles) so they still feel involved.
+- Reveal hidden information to eliminated players or a designated observer role.
+pitfalls:
+- Letting the dead talk to the living breaks tension and deduction.
+- Long rounds with nothing for the dead to do cause quitting.
+keywords:
+- dead chat commentary
+- dramatic irony for spectators
+- role rotation
+- dramatic irony spectators
+- lethal company
+- phasmophobia
+- meccha chameleon
+- 죽은 사람들의 관전 수다
+- 아는 사람만 보는 극적 아이러니
+related:
+- host-tunable-ruleset
+- proximity-voice-as-mechanic
+- camouflage-and-perceptual-hunt
+- instantly-readable-clip
+fits_categories:
+- coop-social
+cost: low
+scores:
+  producer: 3
+  psychology: 5
+  transfer: 4
+  market: 4
+debate_note: Merged dramatic irony for spectators here as the reviewers suggested.

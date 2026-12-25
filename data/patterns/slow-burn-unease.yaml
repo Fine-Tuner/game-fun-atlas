@@ -1,0 +1,38 @@
+id: slow-burn-unease
+name: Slow-burn unease
+ko: 서서히 스며드는 불안
+kinds:
+- sensation
+- narrative
+tier: situational
+description: Horror comes from unease rather than jump scares - small wrong details, characters revealing inner lives in glimpses, a player who is never actually killed. The tension accumulates and players stay on edge.
+why_transferable: Unease is cheap to produce and reaches players who avoid gore or jump scares.
+how_to_apply:
+- Establish a normal baseline first.
+- Introduce small.
+- Deniable wrong details.
+- Avoid cheap jump scares and death penalties.
+- Escalate only after the player is invested.
+pitfalls:
+- Too subtle and players miss it.
+- Escalation without payoff disappoints.
+keywords:
+- slow-burn unease
+- slow burn unease
+- borderline horror unease
+- the exit 8
+- doki doki literature club
+- 서서히 스며드는 불안
+related:
+- streak-reset-tension
+- learn-the-baseline
+- fourth-wall-break
+- genre-shift-reveal
+fits_categories:
+- narrative-puzzle
+cost: low
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 3

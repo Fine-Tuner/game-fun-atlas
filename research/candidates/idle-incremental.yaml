@@ -1,0 +1,415 @@
+- slug: geometric-cost-curve
+  name: Geometric cost curve with multiplicative upgrades
+  kinds: [challenge]
+  description: Each copy of a producer costs a fixed ratio more (Cookie Clicker uses about 1.15x) while upgrades multiply output, so the best next purchase keeps changing and there is always a reachable goal.
+  how_to_apply:
+    - Pick a cost growth ratio between 1.07 and 1.20 per copy
+    - Add multiplicative upgrades at copy milestones (10, 25, 50, 100) to create ROI spikes
+    - Show cost, rate and payback time so the decision is legible
+  pitfalls:
+    - Ratios too high create early dead zones; too low lets one producer dominate forever
+    - Hiding payback math forces players to external calculators
+  fits_genres: [idle, tycoon, management, roguelite-meta]
+  source_games: [cookie-clicker, clicker-heroes, egg-inc]
+  why_transferable: Any game with an economy benefits from a purchase decision that is always open and always slightly different.
+  implementation_cost: low
+- slug: random-golden-window
+  name: Random golden window
+  kinds: [sensation, challenge]
+  description: A rare, short-lived clickable bonus appears at random intervals on top of a deterministic economy and grants a large temporary multiplier.
+  how_to_apply:
+    - Spawn every few minutes with jitter; keep it on screen only a few seconds
+    - Make buffs stackable so skilled players can chain combos
+    - Give a clear sound and visual cue
+  pitfalls:
+    - Too frequent and it becomes a chore; too rare and players never learn it exists
+    - Punishing missed windows breeds anxiety rather than delight
+  fits_genres: [idle, tycoon, farming, city-builder]
+  source_games: [cookie-clicker, egg-inc, clicker-heroes]
+  why_transferable: Variable reward on top of predictable growth rewards attention without punishing absence.
+  implementation_cost: low
+- slug: flavor-text-escalation
+  name: Flavor text escalation
+  kinds: [narrative]
+  description: A news ticker, item descriptions and project names comment on the player's growing output and slowly reveal a darker or absurd story.
+  how_to_apply:
+    - Write ticker lines keyed to milestones and building counts
+    - Start mundane, add small wrong notes, then escalate
+    - Tie one optional story turn to a mechanical trade-off
+  pitfalls:
+    - Repetitive lines become noise; needs a large pool
+    - Story too heavy breaks the casual tone
+  fits_genres: [idle, management, sandbox, roguelite]
+  source_games: [cookie-clicker, universal-paperclips, egg-inc]
+  why_transferable: Story through text costs almost nothing to produce and turns raw numbers into meaning.
+  implementation_cost: low
+- slug: interface-as-progression
+  name: Interface as progression
+  kinds: [discovery]
+  description: The game starts with one button and new panels, resources and verbs appear only when earned, so the UI itself is the unlock.
+  how_to_apply:
+    - Ship a near-empty screen with one verb
+    - Reveal a new panel every few minutes early, then every phase
+    - Never pre-announce what comes next
+  pitfalls:
+    - Players may think the game is shallow before the first reveal; the first one must come fast
+    - Late reveals must reframe the game, not just add a currency
+  fits_genres: [idle, narrative, puzzle, management]
+  source_games: [universal-paperclips, nodebuster, shapez-2]
+  why_transferable: A curiosity gap about what the game even is keeps players across many genres.
+  implementation_cost: low
+- slug: mechanic-as-theme
+  name: Mechanic as theme
+  kinds: [narrative]
+  description: The core loop's compulsion is itself the story's subject (an optimizing AI that cannot stop), making the player complicit.
+  how_to_apply:
+    - Identify what the core loop asks of the player psychologically
+    - Choose a fiction where that behaviour has consequences
+    - Let scale and system text show those consequences without cutscenes
+  pitfalls:
+    - Preachy framing alienates players
+    - Theme must be discovered, not explained up front
+  fits_genres: [idle, narrative, strategy, art-games]
+  source_games: [universal-paperclips]
+  why_transferable: Aligning fiction with mechanics makes the game memorable and discussable.
+  implementation_cost: medium
+- slug: finite-idle-with-ending
+  name: Finite incremental with an ending
+  kinds: [narrative, submission]
+  description: A short incremental arc (a few hours) that ends with a definitive finale instead of infinite prestige.
+  how_to_apply:
+    - Plan the full curve to a fixed end (3-10 hours)
+    - Make the final act reframe or reverse the loop
+    - Price as an impulse buy
+  pitfalls:
+    - Ending too abrupt or too padded
+    - Low replay value; needs volume of sales, not retention
+  fits_genres: [idle, short-games, puzzle]
+  source_games: [universal-paperclips, nodebuster]
+  why_transferable: Completed games are recommended; finite arcs fit players who fear endless time sinks.
+  implementation_cost: low
+- slug: prestige-reset
+  name: Prestige reset as a gift
+  kinds: [discovery, challenge]
+  description: Voluntarily reset progress for a permanent multiplier, so the next run blazes through early content as proof of growth.
+  how_to_apply:
+    - Grant prestige currency scaling sublinearly with lifetime earnings
+    - Show the projected bonus before confirming
+    - Make the first minutes after reset visibly faster
+  pitfalls:
+    - Forcing resets too early feels like loss
+    - Without new content per layer it becomes rote
+  fits_genres: [idle, roguelite, tycoon]
+  source_games: [cookie-clicker, egg-inc, clicker-heroes]
+  why_transferable: Reframes stagnation into a choice and replays the most satisfying part of any growth curve.
+  implementation_cost: low
+- slug: nested-prestige
+  name: Nested prestige layers
+  kinds: [discovery]
+  description: Multiple reset layers at different scales (egg type changes inside soul-egg prestige; ascension inside transcension).
+  how_to_apply:
+    - Add a small soft reset every 15-60 minutes with a new name
+    - Add a larger reset after many small ones
+    - Give each layer its own currency and upgrade tree
+  pitfalls:
+    - Too many layers become opaque
+    - Layers that only multiply numbers feel hollow
+  fits_genres: [idle, roguelite]
+  source_games: [egg-inc, clicker-heroes]
+  why_transferable: Gives short, medium and long goals simultaneously.
+  implementation_cost: medium
+- slug: absurd-escalating-tiers
+  name: Absurd escalating tiers
+  kinds: [discovery, fantasy]
+  description: Each new tier carries a funny escalating name and look (edible egg to antimatter egg), making curiosity about the next joke a goal.
+  how_to_apply:
+    - Write a ladder of 10-20 tier names that escalate in scale and absurdity
+    - Show the next tier as a silhouette or teaser
+  pitfalls:
+    - Running out of ideas mid-ladder
+    - Jokes wear thin if mechanics do not change
+  fits_genres: [idle, tycoon, merge, crafting]
+  source_games: [egg-inc, cookie-clicker]
+  why_transferable: Cheap content that makes number tiers feel like new places.
+  implementation_cost: low
+- slug: ambient-input-as-play
+  name: Ambient input as play
+  kinds: [submission]
+  description: The player's normal computer activity (keystrokes, clicks) is counted as play, so the game progresses without attention.
+  how_to_apply:
+    - Count global inputs (respecting privacy - counts only, no content)
+    - Show a reactive mascot per input
+    - Convert counts into slow rewards
+  pitfalls:
+    - Privacy concerns about keylogging; be explicit
+    - Trivially botted if rewards are tradable
+  fits_genres: [desktop-companion, idle, pet-sim]
+  source_games: [bongo-cat]
+  why_transferable: Zero attention cost means players keep it installed for months.
+  implementation_cost: low
+- slug: desktop-strip-ui
+  name: Desktop strip UI
+  kinds: [submission]
+  description: The whole game lives in a thin always-on-top bar along a screen edge so it is played in peripheral vision while working.
+  how_to_apply:
+    - Design for a one-row layout readable at a glance
+    - Offer horizontal and vertical modes and zoom
+    - Keep inputs rare and progress visible
+  pitfalls:
+    - Distracting animations annoy workers
+    - Small laptops lack space
+  fits_genres: [idle, farming, desktop-companion, city-builder]
+  source_games: [rustys-retirement, bongo-cat]
+  why_transferable: Captures hours of screen time in contexts where games normally cannot run.
+  implementation_cost: low
+- slug: visible-automation-workers
+  name: Visible automation workers
+  kinds: [fantasy, sensation]
+  description: Each automation upgrade is a character visibly performing a chore (robots watering, chickens running, trucks driving).
+  how_to_apply:
+    - Map each upgrade to an animated worker doing a specific job
+    - Increase visible activity as output scales
+  pitfalls:
+    - Screen clutter at high scale; aggregate visuals later
+  fits_genres: [idle, tycoon, farming, factory]
+  source_games: [rustys-retirement, egg-inc, shapez-2]
+  why_transferable: Makes abstract rate increases readable without numbers.
+  implementation_cost: medium
+- slug: tactile-spawn-button
+  name: Tactile spawn button
+  kinds: [sensation]
+  description: The core tap spawns a living thing that moves across the world (hold to release chickens), making the input physical.
+  how_to_apply:
+    - Replace a number increment with a creature or object spawn
+    - Support hold for continuous stream
+    - Let the spawned things visibly contribute
+  pitfalls:
+    - Performance with many entities; cap and aggregate
+  fits_genres: [idle, mobile-casual, tycoon]
+  source_games: [egg-inc]
+  why_transferable: Any repeated input feels better when it produces something visible.
+  implementation_cost: low
+- slug: offline-cap-as-return-trigger
+  name: Offline cap as return trigger
+  kinds: [submission]
+  description: Offline earnings accumulate to an openly stated cap; nothing dies or decays, you just stop earning.
+  how_to_apply:
+    - Show the cap and time remaining
+    - Let players raise the cap through upgrades
+    - Never punish absence beyond lost accumulation
+  pitfalls:
+    - Caps too short feel like a leash
+    - Selling cap extensions aggressively breeds resentment
+  fits_genres: [idle, mobile, farming]
+  source_games: [egg-inc, melvor-idle]
+  why_transferable: Creates a guilt-free reason to come back.
+  implementation_cost: low
+- slug: play-fills-the-purchase
+  name: Play fills the purchase
+  kinds: [challenge]
+  description: An offer grows in value as the player plays (Piggy Bank gains an egg per purchase) and is unlocked by paying.
+  how_to_apply:
+    - Tie accumulation to core actions
+    - Show current value and cap
+    - Keep price fixed so value grows
+  pitfalls:
+    - Feels manipulative if the cap is hidden or the price rises
+  fits_genres: [mobile-f2p, idle]
+  source_games: [egg-inc]
+  why_transferable: Aligns monetization with engagement; spenders feel they earned the deal.
+  implementation_cost: low
+- slug: pooled-co-op-goal
+  name: Pooled co-op goal
+  kinds: [fellowship]
+  description: A time-limited goal where every member's output is pooled, so any contribution helps and nobody competes.
+  how_to_apply:
+    - Set a deadline and tiered reward thresholds
+    - Show each member's share and total progress
+    - Offer public and private groups
+  pitfalls:
+    - Free riders frustrate active players
+    - Coordination overhead for casual players
+  fits_genres: [idle, mobile, farming, guild-games]
+  source_games: [egg-inc]
+  why_transferable: Adds social obligation to solitary loops without PvP stress.
+  implementation_cost: medium
+- slug: bracket-tournament-for-idle
+  name: Bracket tournament for idle runs
+  kinds: [fellowship, challenge]
+  description: Scheduled tournaments place players in small brackets comparing run results, rewarding a key currency.
+  how_to_apply:
+    - Run on a fixed weekly calendar
+    - Use small brackets of similar power
+    - Reward a currency obtainable mostly here
+  pitfalls:
+    - Spenders dominate; separate leagues by tier
+  fits_genres: [idle, roguelite, tower-defense, mobile]
+  source_games: [the-tower]
+  why_transferable: Gives a calendar and social stakes to single-player loops.
+  implementation_cost: medium
+- slug: nested-currency-loops
+  name: Three currencies at three time scales
+  kinds: [challenge]
+  description: Temporary in-run currency, permanent post-run currency and real-time research timers run in parallel.
+  how_to_apply:
+    - In-run cash resets each run (seconds)
+    - Post-run coins buy permanent stats (sessions)
+    - Research timers run hours to days (calendar)
+  pitfalls:
+    - Real-time timers invite pay-to-skip resentment
+    - Too many currencies confuse new players
+  fits_genres: [idle, roguelite, mobile, tower-defense]
+  source_games: [the-tower, egg-inc]
+  why_transferable: Always provides a near goal and a far goal.
+  implementation_cost: medium
+- slug: single-fixed-defender
+  name: Single fixed defender
+  kinds: [challenge]
+  description: Remove placement from tower defense - one tower at centre - and move all strategy into the upgrade economy.
+  how_to_apply:
+    - Fix the hero/tower position
+    - Express all choices as upgrades, perks and loadouts
+    - Make the wave count the single score
+  pitfalls:
+    - Feels like watching if upgrades lack visible impact
+  fits_genres: [tower-defense, idle, roguelite]
+  source_games: [the-tower]
+  why_transferable: Subtracting a genre's spatial layer can reveal a simpler, more readable core.
+  implementation_cost: low
+- slug: active-run-as-faucet
+  name: Active run as faucet
+  kinds: [sensation]
+  description: Short hands-on runs (cursor sweeping enemies) generate currency, then an upgrade screen spends it.
+  how_to_apply:
+    - Keep runs 30 seconds to 2 minutes early
+    - Make the upgrade screen the reward between runs
+    - Shift toward idle play late
+  pitfalls:
+    - Repetitive if runs do not change visibly with upgrades
+  fits_genres: [incremental, roguelite, arcade]
+  source_games: [nodebuster, the-tower]
+  why_transferable: Mixes tactile play with incremental planning.
+  implementation_cost: low
+- slug: unfolding-skill-tree-map
+  name: Unfolding skill tree map
+  kinds: [discovery]
+  description: A large visual upgrade tree reveals neighbouring nodes only when bought, so the tree is a map of the unknown.
+  how_to_apply:
+    - Hide nodes until adjacent ones are purchased
+    - Branch in several directions with distinct themes
+    - Put new currencies or systems behind certain nodes
+  pitfalls:
+    - Dead-end branches feel wasteful
+  fits_genres: [incremental, roguelite, rpg]
+  source_games: [nodebuster]
+  why_transferable: Turns upgrading into exploration.
+  implementation_cost: low
+- slug: interlocking-skill-economy
+  name: Interlocking skill economy
+  kinds: [challenge]
+  description: Many skills feed each other (logs to fire to cooking to combat food), so choosing what to train while away is a planning decision.
+  how_to_apply:
+    - Design 6+ skills with input/output chains
+    - Allow one active action at a time to force prioritisation
+    - Show what each output unlocks downstream
+  pitfalls:
+    - Single-action restriction can feel slow
+  fits_genres: [idle, rpg, crafting, survival]
+  source_games: [melvor-idle]
+  why_transferable: Gives automatic actions meaningful planning.
+  implementation_cost: medium
+- slug: idle-version-of-beloved-grind
+  name: Idle version of a beloved grind
+  kinds: [fantasy, submission]
+  description: Take the grindiest systems of a loved genre (MMO skilling, farming sim) and make them idle while keeping long-term goals.
+  how_to_apply:
+    - Identify the genre's long goals and remove its manual repetition
+    - Keep familiar names, tiers and progressions
+  pitfalls:
+    - IP and trademark risk; inspire, do not copy
+  fits_genres: [idle, rpg, farming]
+  source_games: [melvor-idle, rustys-retirement]
+  why_transferable: Nostalgia plus low commitment reaches lapsed players.
+  implementation_cost: medium
+- slug: no-scarcity-sandbox
+  name: No-scarcity sandbox
+  kinds: [submission, challenge]
+  description: Remove failure, enemies and resource limits so only the core puzzle remains (free buildings, infinite ore, undo).
+  how_to_apply:
+    - Make building free and reversible
+    - Keep goals as clear targets
+    - Add unlimited undo
+  pitfalls:
+    - Without goals it feels aimless
+  fits_genres: [factory, puzzle, city-builder]
+  source_games: [shapez-2]
+  why_transferable: Lowers barrier for players scared off by survival pressure.
+  implementation_cost: low
+- slug: deliver-the-shape-goal
+  name: Deliver the target goal
+  kinds: [challenge]
+  description: Each milestone requests a specific composite item the player must decompose into a production pipeline.
+  how_to_apply:
+    - Define items as compositions of simple operations
+    - Each goal introduces or combines one new operation
+    - Late-game, randomize targets to test flexible designs
+  pitfalls:
+    - Opaque targets frustrate; show a clear preview
+  fits_genres: [factory, puzzle, crafting]
+  source_games: [shapez-2]
+  why_transferable: Clear target, open solution is a universal puzzle structure.
+  implementation_cost: medium
+- slug: idle-vs-active-build
+  name: Idle vs active build choice
+  kinds: [expression]
+  description: Prestige upgrades favour either leaving the game running or actively clicking, so players choose their engagement style.
+  how_to_apply:
+    - Offer upgrades that scale with idle time and others with click rate
+    - Let players respec at reset
+  pitfalls:
+    - One style becoming strictly dominant
+  fits_genres: [idle, clicker]
+  source_games: [clicker-heroes]
+  why_transferable: Respects different player schedules.
+  implementation_cost: low
+- slug: timed-boss-wall
+  name: Timed boss wall
+  kinds: [challenge]
+  description: Regular bosses with countdown timers that must be beaten before progress continues; fail means farm and retry.
+  how_to_apply:
+    - Place a boss every N stages with a clear timer
+    - Show current DPS vs required
+  pitfalls:
+    - Walls too long cause churn
+  fits_genres: [idle, rpg, clicker]
+  source_games: [clicker-heroes]
+  why_transferable: Turns accumulation into a clear target and breakthrough.
+  implementation_cost: low
+- slug: rarity-tier-drops
+  name: Published rarity tier drops
+  kinds: [discovery]
+  description: Slow periodic cosmetic drops with published odds from Common to ultra-rare, optionally tradable.
+  how_to_apply:
+    - Publish drop rates
+    - Keep drops cosmetic
+    - Add anti-bot limits if tradable
+  pitfalls:
+    - Bot farming, gambling concerns
+  fits_genres: [desktop-companion, idle, social]
+  source_games: [bongo-cat]
+  why_transferable: Long tail of variable rewards keeps players returning.
+  implementation_cost: medium
+- slug: toy-as-marketing-funnel
+  name: Free toy as marketing funnel
+  kinds: [fellowship]
+  description: A tiny free game reaches massive audiences and rewards players for wishlisting the studio's next game.
+  how_to_apply:
+    - Ship a minimal viral toy on the same store as the main game
+    - Grant in-toy cosmetics for wishlisting or watching a trailer
+  pitfalls:
+    - Toy audience may not match main game audience
+    - Running costs with little revenue
+  fits_genres: [any]
+  source_games: [bongo-cat]
+  why_transferable: Cheap way to build wishlists before a launch.
+  implementation_cost: low

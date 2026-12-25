@@ -1,0 +1,48 @@
+id: post-clear-highlight-replay
+name: Highlight replay
+ko: 하이라이트 다시 보기
+kinds:
+- fantasy
+- sensation
+- fellowship
+tier: situational
+description: After a clear or a session, replay the run or the group's highlights inside the game, so players relive and share their best moments.
+why_transferable: Showing players an idealised version of their own performance is a cheap, powerful power fantasy and a natural share hook.
+how_to_apply:
+- Record inputs or positions per attempt; keep only the successful one.
+- Play it back at full speed with a stylised filter (VHS, film).
+- Make it skippable and optionally shareable as a clip.
+- Record key moments automatically or via an in-game camera.
+- Record the clean run automatically and offer a one-tap clip export.
+- Cap the reel at a minute and add audience reactions or a score overlay.
+pitfalls:
+- Long replays after every room become tedious; keep them short or skippable.
+- Replays only show success.
+- So they can hide how much luck was involved.
+keywords:
+- highlight replay
+- post-clear highlight replay
+- built-in replay theatre
+- post clear highlight replay
+- edit out the struggle
+- built in replay theatre
+- katana zero
+- content warning
+- 하이라이트 다시 보기
+- 클리어 후 멋진 리플레이
+- 함께 보는 하이라이트 극장
+related:
+- footage-as-loot
+- one-hit-choreography
+- rising-quota-pressure
+- distinctive-constrained-art-style
+fits_categories:
+- action-platformer
+- coop-social
+cost: medium
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 5
+  market: 4
+debate_note: Merged built-in replay theatre here because they deliver the same mechanic and feeling.

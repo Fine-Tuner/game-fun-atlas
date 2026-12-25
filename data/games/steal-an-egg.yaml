@@ -1,0 +1,96 @@
+id: steal-an-egg
+title: Steal An Egg
+ko_title: 스틸 언 에그
+category: roblox
+year: 2026
+developer: Collect Rare Pets (Roblox group)
+genres: [ tycoon, collecting, pet-sim, chase ]
+platforms: [ roblox, pc, mobile, console ]
+summary: The 2026 breakout of the "steal" wave; run into monster-guarded biomes to grab eggs, escape back to your pen, hatch pets that earn cash per second, and spend on speed to reach richer biomes, with night-time growth boosts and periodic rare egg spawns.
+unique_hook: A one-line premise in the title (steal an egg) fused with a chase; speed is both the upgrade and the key to richer biomes, so every purchase makes the next heist bigger and riskier.
+audience: Young Roblox players (roughly 8-14) primed by Steal a Brainrot and Grow a Garden; short mobile sessions.
+first_minutes: You stand by your empty pen next to a forest biome full of eggs. You run in, grab one, and a monster chases you back; if it catches you, you lose the egg. Once home, the egg grows and hatches into a pet that starts earning cash per second, which you spend on speed so the next run is easier. The whole loop is clear in under three minutes, and the name told you most of it.
+
+core_loop:
+  - Run into a biome and grab an egg while its monster chases you
+  - Escape back to your pen; place the egg to grow (faster at night)
+  - Hatch it into a pet that earns cash every second
+  - Buy speed upgrades that unlock richer biomes (from Forest up to Cosmic)
+  - Watch for timed egg resets and rare or limited eggs; fuse eggs for better odds
+  - Return for weekly updates (new biomes, mounts, limited eggs)
+
+fun_factors:
+  - kind: challenge
+    mechanic: Each steal is a short chase; the biome monster pursues you and sends you back with nothing if it catches you; speed gates which biomes you can enter (Forest needs none, Cosmic needs 700 million).
+    why_it_works: Tension and release in seconds. Speed is both the reward and the tool, so upgrades are felt immediately in the next run, and the gate thresholds give clear goals.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Steal An Egg, every hidden secret worth knowing (All Things How)
+        url: https://allthings.how/steal-an-egg-every-hidden-secret-worth-knowing-roblox/
+        needs_verification: false
+        note: Monster chase, speed gates per biome, 30x night growth, fusing for luck.
+    patterns: [ extract-or-lose-it, movement-as-currency ]
+  - kind: discovery
+    mechanic: Eggs grow on a timer in your pen and hatch into pets of random rarity; egg size affects pet weight; incubator mutations (e.g. 2.5% Spirit); eggs grow 30x faster at night; collected eggs vanish from the shared spawn across servers.
+    why_it_works: Layered randomness (egg type, size, mutation) gives a jackpot chance on every steal, and night boosts create appointment windows.
+    patterns: [ collection-checklist, random-golden-window, variant-and-mutation-collection ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Steal An Egg, every hidden secret worth knowing (All Things How)
+        url: https://allthings.how/steal-an-egg-every-hidden-secret-worth-knowing-roblox/
+        needs_verification: false
+  - kind: fellowship
+    mechanic: Stealing and theft between players; a theft can thrill one player and frustrate another, and short sessions around 15 minutes.
+    why_it_works: Social conflict gives stories and rivalry; the title is the pitch, which is perfect for word of mouth on a playground or TikTok.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Roblox's Steal An Egg is beating some of the platform's biggest games (Player.One)
+        url: https://www.player.one/robloxs-steal-egg-beating-some-platforms-biggest-games-164086
+        needs_verification: false
+        note: Describes stealing eggs from other players, easy goal from the name, social conflict, ~15-minute sessions.
+    patterns: [ three-word-rules, stealable-income-engine ]
+  - kind: submission
+    mechanic: Pets in your pen generate a fixed amount of cash per second, so income accumulates between runs.
+    why_it_works: Idle income backs up the active chase, so even failed runs do not feel wasted and every return shows growth.
+    patterns: [ low-input-high-output ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Steal An Egg guides (All Things How)
+        url: https://allthings.how/steal-an-egg-how-to-get-more-money-fast-in-roblox/
+        needs_verification: true
+
+hooks: [ short_session, word_of_mouth, free_updates, streamer_friendly ]
+
+success_signals:
+  - signal: Launched 25 July 2026 and hit the highest Roblox peak of 2026, over 14 million concurrent players on 19 September, about eight weeks after launch; second by total playtime in Roblox Replay 2026.
+    evidence:
+      type: data
+      title: Roblox 2026 Replay stats reveal the most popular games (Beebom)
+      url: https://beebom.com/roblox-2026-replay-stats-revealed/
+      needs_verification: false
+  - signal: About 6 billion visits and a 14.2m peak per an Aream & Co Q3 2026 report; trackers show a fall to under 1m CCU afterwards.
+    evidence:
+      type: data
+      title: Steal An Egg reaches 6 billion visits and 14.2 million peak concurrent players (OtakuKart)
+      url: https://otakukart.com/robloxs-steal-an-egg-reaches-6-billion-visits-and-14-2-million-peak-concurrent-players/
+      needs_verification: true
+
+monetization: Free to play with Robux speed and luck boosts, limited eggs (some items such as the Bee Gun tied to limited eggs) and in-game offers; free speed bonuses for liking the game and joining the group exploit Roblox's discovery signals. Details beyond guides are unverified.
+
+criticisms:
+  - A derivative of Steal a Brainrot and Grow a Garden; its staying power is unproven and CCU fell sharply after the peak.
+  - Theft frustrates younger players.
+  - Information on the developer and monetization is thin; most coverage is from guide sites.
+
+lessons:
+  - A title that explains the whole game is a marketing asset on a discovery-driven platform.
+  - Make the upgrade you buy the key to the next challenge so progress is felt immediately.
+  - Pair a short active risk loop with idle income so failed runs still pay.
+  - Trend-chasing remixes can peak fast; plan retention before the wave arrives.
+
+status: draft
+contributors: [ atlas-research-agent ]

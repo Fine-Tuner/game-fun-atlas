@@ -1,0 +1,33 @@
+id: scarce-connectors
+name: Scarce connectors
+ko: 부족한 연결 수단
+kinds:
+- challenge
+tier: situational
+description: The player has only a few lines, trains or tunnels to connect a growing network, so where to spend each connector is the key decision. Scarcity forces redesign as demand grows.
+why_transferable: Scarce links create planning tension in any network or logistics game.
+how_to_apply:
+- Limit connector supply to a few units.
+- Grow demand steadily.
+- Add connectors occasionally as rewards.
+- Let players freely re-place existing connectors.
+pitfalls:
+- Too scarce and failure feels inevitable.
+- Too generous removes tension.
+keywords:
+- scarce connectors
+- mini metro
+- 부족한 연결 수단
+related:
+- advancing-doom-front
+- distinctive-constrained-art-style
+- free-revision
+- pick-one-of-few
+fits_categories:
+- strategy-tactics
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 3

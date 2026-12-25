@@ -1,0 +1,35 @@
+id: spatial-inventory-as-build
+name: Spatial inventory as build
+ko: 가방 배치가 곧 빌드
+kinds:
+- expression
+- discovery
+tier: signature
+description: 'Items with shapes placed on a grid where adjacency triggers synergies and merges; arrangement is the build. For example, in Backpack Battles: items have physical shapes on a grid backpack.'
+why_transferable: Adds a spatial puzzle to any build system and taps packing satisfaction.
+how_to_apply:
+- Give items shapes and star markers showing which neighbours buff them.
+- Merge adjacent recipe items between rounds.
+- Let containers expand and modify space.
+- Use adjacency rules a player can read at a glance (stars/arrows).
+pitfalls:
+- Item text overload; hard to read many interactions.
+- Rearranging items is slow on mobile.
+keywords:
+- spatial inventory as build
+- adjacency synergy grid
+- backpack battles
+- 가방 배치가 곧 빌드
+related:
+- tactile-desk-ui
+- async-ghost-pvp
+- shop-between-waves
+- watch-the-machine-run
+fits_categories:
+- strategy-tactics
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 5
+  market: 4

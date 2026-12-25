@@ -1,0 +1,290 @@
+- slug: light-radius-as-safety
+  name: Light radius as safety and progress
+  kinds: [sensation, challenge]
+  description: A visible safe zone (campfire, lamp) that grows when fed resources and shrinks when neglected; threats only act outside it.
+  how_to_apply: [Make the safe zone radius a direct function of an upgradable resource, Show its edge clearly at night, Put valuable resources just beyond the edge]
+  pitfalls: [Radius grows too large and removes tension late game, Darkness too dark on low-brightness phones]
+  fits_genres: [survival, horror, co-op, roguelite]
+  source_games: [99-nights-in-the-forest]
+  why_transferable: Turns abstract progress into space the player can see and feel; works in any game with a day/night or danger cycle.
+  implementation_cost: low
+- slug: cozy-horror-hybrid
+  name: Cozy-horror hybrid
+  kinds: [fantasy, submission]
+  description: Pair a warm, safe home loop (campfire, cabin, crafting) with an outside threat so players oscillate between comfort and fear.
+  how_to_apply: [Design a cozy base with soft audio and lighting, Make leaving the base necessary for resources, Keep threats scary but non-gory]
+  pitfalls: [Too cozy kills tension, Too scary loses young players]
+  fits_genres: [survival, horror, co-op]
+  source_games: [99-nights-in-the-forest]
+  why_transferable: Contrast amplifies both emotions; widens a horror game's audience to players who dislike pure horror.
+  implementation_cost: low
+- slug: iconic-kid-safe-monster
+  name: Iconic kid-safe monster
+  kinds: [fantasy]
+  description: One memorable antagonist with a strong silhouette and uncanny detail but no gore, designed to be the thumbnail and meme.
+  how_to_apply: [Pick one uncanny trait (stance, mouth, eyes), Give it a simple behaviour rule, Use it in every key art and the game icon]
+  pitfalls: [Generic monster nobody remembers, Graphic content that triggers parental bans]
+  fits_genres: [horror, survival, party]
+  source_games: [99-nights-in-the-forest, doors, forsaken]
+  why_transferable: A mascot antagonist drives fan art, clips and word of mouth in any horror-adjacent game.
+  implementation_cost: low
+- slug: one-rule-per-monster
+  name: One rule per monster
+  kinds: [challenge, discovery]
+  description: Every threat has one clear telegraph and one counter-action (hide, look away, stay still, run), so horror becomes a learnable rule set.
+  how_to_apply: [Give each enemy a unique audio or visual tell, Map each to exactly one counter, Kill the player on first encounter but show a hint on death, Mix rules late to test recall]
+  pitfalls: [Tells too subtle on mobile audio, Too many rules at once]
+  fits_genres: [horror, roguelite, co-op, puzzle]
+  source_games: [doors]
+  why_transferable: Fair, learnable danger is the core of mastery in any action game; knowledge becomes progression.
+  implementation_cost: low
+- slug: scripted-peaks-in-procedural-run
+  name: Scripted peaks in procedural runs
+  kinds: [sensation, narrative]
+  description: Place hand-crafted set pieces (chases, boss rooms, puzzles) at fixed beats inside otherwise procedural content.
+  how_to_apply: [Choose 2-3 fixed beats per run (e.g. room 50 and 100), Make them visually distinct and longer, Use them as checkpoints for difficulty]
+  pitfalls: [Set pieces get stale after many runs - add variants]
+  fits_genres: [roguelite, horror, action]
+  source_games: [doors]
+  why_transferable: Gives procedural games memorable peaks and a narrative rhythm.
+  implementation_cost: medium
+- slug: shared-fragile-base
+  name: Shared fragile base
+  kinds: [fellowship, challenge]
+  description: The whole team depends on one breakable/fuelled object (fire, train, generator), creating interdependence and natural roles.
+  how_to_apply: [Make the base consume a resource over time, Require someone to stay and maintain it, Let threats target it]
+  pitfalls: [One player stuck babysitting is bored - give the keeper something to do]
+  fits_genres: [co-op, survival, tower-defense]
+  source_games: [99-nights-in-the-forest, dead-rails]
+  why_transferable: Any co-op game benefits from one shared stake that forces communication.
+  implementation_cost: low
+- slug: moving-base
+  name: Moving base
+  kinds: [challenge, discovery]
+  description: The base is a vehicle travelling along a route; the journey is the progress bar and every stop is a decision.
+  how_to_apply: [Show distance remaining, Let fuel burn while stopped, Place loot stops of varied value along the route]
+  pitfalls: [Route becomes known and stale - randomize stops]
+  fits_genres: [survival, roguelite, co-op]
+  source_games: [dead-rails]
+  why_transferable: Combines exploration, defense and resource pressure in one simple frame.
+  implementation_cost: medium
+- slug: push-your-luck-stops
+  name: Push-your-luck stops
+  kinds: [challenge]
+  description: Optional detours that give loot at the cost of time, fuel or safety, with the clock visibly running.
+  how_to_apply: [Make the cost of staying visible (fuel, timer, night), Escalate threats the longer you stay, Reward greed meaningfully]
+  pitfalls: [Optimal play becomes always-skip or always-loot]
+  fits_genres: [roguelite, survival, extraction]
+  source_games: [dead-rails, 99-nights-in-the-forest]
+  why_transferable: Greed vs safety is a universal, tension-producing decision.
+  implementation_cost: low
+- slug: familiar-loop-fresh-skin
+  name: Familiar loop, fresh skin (MAYA)
+  kinds: [fantasy]
+  description: Take a loop players already know from platform hits and wrap it in an under-used setting so it reads new in a thumbnail but plays instantly.
+  how_to_apply: [List the top loops on your platform, Pick an unclaimed setting/theme, Keep controls identical to the genre standard]
+  pitfalls: [Pure clone with no reason to switch, Setting too alien for the audience]
+  fits_genres: [any]
+  source_games: [dead-rails, 99-nights-in-the-forest, forsaken]
+  why_transferable: Reduces learning cost while giving a reason to share; core of most Roblox breakouts.
+  implementation_cost: low
+- slug: platform-folklore-cast
+  name: Platform folklore cast
+  kinds: [fantasy, fellowship]
+  description: Build characters from the community's own myths, memes or history so players recognize them instantly.
+  how_to_apply: [Research the audience's in-jokes and legends, Turn each into a character with a kit, Announce characters as events]
+  pitfalls: [IP/trademark issues, Inside jokes alienate newcomers]
+  fits_genres: [hero-shooter, asymmetric, party]
+  source_games: [forsaken]
+  why_transferable: Existing fan lore gives instant attachment and free marketing in any community-driven game.
+  implementation_cost: low
+- slug: asymmetric-1-vs-many
+  name: Asymmetric 1 vs many
+  kinds: [challenge, fellowship]
+  description: One powerful player hunts a group of weaker ones with different goals, giving two games in one.
+  how_to_apply: [Give the group an objective (generators) and the hunter a timer, Give each side distinct abilities, Rotate the hunter role]
+  pitfalls: [Balance swings, Queue imbalance for the hunter role]
+  fits_genres: [horror, party, pvp]
+  source_games: [forsaken, murder-mystery-2]
+  why_transferable: Asymmetry creates varied experiences from one map and strong spectating appeal.
+  implementation_cost: medium
+- slug: rare-power-role-lottery
+  name: Rare power-role lottery
+  kinds: [fantasy, challenge]
+  description: Each round randomly assigns one rare high-power role (murderer, killer); waiting for it drives replay.
+  how_to_apply: [Assign 1 power role per round, Show the role reveal dramatically, Optionally sell or earn small chance boosts]
+  pitfalls: [Long droughts frustrate - add pity timers]
+  fits_genres: [party, social-deduction, asymmetric]
+  source_games: [murder-mystery-2, forsaken]
+  why_transferable: Variable reward on role assignment works in any round-based multiplayer game.
+  implementation_cost: low
+- slug: hero-handoff
+  name: Hero hand-off
+  kinds: [sensation, fellowship]
+  description: When the designated defender falls, their key item drops and anyone can pick it up to become the hero.
+  how_to_apply: [Make the item visible on the map, Mark the drop on everyone's HUD, Give the picker a short window of power]
+  pitfalls: [Griefing by hoarding the item]
+  fits_genres: [social-deduction, party, battle-royale]
+  source_games: [murder-mystery-2]
+  why_transferable: Comeback mechanics keep every player invested until round end.
+  implementation_cost: low
+- slug: tiny-hidden-role-round
+  name: Tiny hidden-role round
+  kinds: [fellowship]
+  description: A 2-4 minute round with three roles (killer, detective, innocent) that kids understand without tutorial.
+  how_to_apply: [Show role card at round start, Give innocents a busywork objective (coins), Give the detective one risky shot]
+  pitfalls: [Teaming and metagaming in public lobbies]
+  fits_genres: [party, social-deduction]
+  source_games: [murder-mystery-2]
+  why_transferable: Minimal rules, maximal social drama; fits any multiplayer party game.
+  implementation_cost: low
+- slug: player-trading-economy
+  name: Player trading economy
+  kinds: [fellowship, expression]
+  description: Let players trade rare items so luck becomes negotiation and items gain community-set values.
+  how_to_apply: [Add secure two-sided trade windows, Make items scarce and visible, Let community value lists emerge]
+  pitfalls: [Scams, dupes, real-money trading, younger audiences being exploited]
+  fits_genres: [rpg, collection, shooter]
+  source_games: [blox-fruits, murder-mystery-2]
+  why_transferable: Creates a long-lived meta-game and gives paid items resale value.
+  implementation_cost: high
+- slug: seasonal-scarcity-appreciation
+  name: Seasonal scarcity appreciation
+  kinds: [expression]
+  description: Limited-time event items enter abundant and grow more valuable after the event as supply shrinks.
+  how_to_apply: [Make event items unobtainable after the event, Rotate events yearly, Display item origin/year]
+  pitfalls: [FOMO pressure on kids, Power items in limited events feel unfair]
+  fits_genres: [any live-service]
+  source_games: [murder-mystery-2, 99-nights-in-the-forest]
+  why_transferable: Drives event participation and long-term collector behaviour.
+  implementation_cost: low
+- slug: cosmetic-as-status
+  name: Cosmetic revealed at the moment of power
+  kinds: [expression]
+  description: Cosmetics that show most at the key moment (the kill, the finisher) are perceived as more valuable.
+  how_to_apply: [Tie skins to the climactic action, Add finisher emotes, Make rare tiers visually loud]
+  pitfalls: [Visual noise affecting readability in competitive play]
+  fits_genres: [shooter, party, pvp]
+  source_games: [murder-mystery-2, rivals]
+  why_transferable: Concentrates status display into memorable moments in any multiplayer game.
+  implementation_cost: low
+- slug: cosmetic-only-competitive
+  name: Cosmetic-only competitive monetization
+  kinds: [expression, challenge]
+  description: Sell only cosmetics in a skill game so fairness is part of the product.
+  how_to_apply: [Mirror skin culture players admire (cases, wraps, charms), Let keys be earned free, Season pass that refunds currency]
+  pitfalls: [Loot-box regulation for minors]
+  fits_genres: [shooter, fighting, sports]
+  source_games: [rivals]
+  why_transferable: Keeps competitive integrity while still topping revenue charts.
+  implementation_cost: medium
+- slug: short-duel-rounds
+  name: Short duel rounds with instant rematch
+  kinds: [challenge]
+  description: First-to-N rounds lasting seconds, queued from physical lobby pads, with instant rematch.
+  how_to_apply: [Rounds under 30 seconds, First to 5, Rematch button, Visible pads others can watch]
+  pitfalls: [Snowballing loadouts]
+  fits_genres: [shooter, fighting, sports]
+  source_games: [rivals]
+  why_transferable: Fastest feedback loop for any competitive game and great for mobile sessions.
+  implementation_cost: low
+- slug: input-fair-matchmaking
+  name: Input-fair matchmaking
+  kinds: [challenge]
+  description: Match players by input device (touch vs mouse vs controller) so losses feel earned.
+  how_to_apply: [Detect input at queue time, Separate pools when large enough, Show the pool to the player]
+  pitfalls: [Small pools mean long queues]
+  fits_genres: [shooter, competitive]
+  source_games: [rivals]
+  why_transferable: Cross-platform games on mobile-heavy platforms need it to keep competitive players.
+  implementation_cost: medium
+- slug: no-checkpoint-stakes
+  name: No-checkpoint stakes
+  kinds: [challenge]
+  description: Short courses where any failure resets to the start, making late progress precious.
+  how_to_apply: [Keep the full course short (under ~8 min), Make the early part easy, Show how high you got]
+  pitfalls: [Frustration for casual players - keep a casual mode]
+  fits_genres: [platformer, obby, rage-game]
+  source_games: [tower-of-hell]
+  why_transferable: Loss aversion produces intense focus and a big win release.
+  implementation_cost: low
+- slug: shared-clock-race
+  name: Shared clock race (winner accelerates timer)
+  kinds: [fellowship, challenge]
+  description: Everyone plays the same course on one timer; when someone finishes, the timer speeds up for the rest.
+  how_to_apply: [Start all players together, Show other players' progress, Accelerate the clock on first finish]
+  pitfalls: [Experts end rounds too fast for newcomers]
+  fits_genres: [platformer, racing, puzzle]
+  source_games: [tower-of-hell]
+  why_transferable: Turns solo challenges into social races with built-in late-round panic.
+  implementation_cost: low
+- slug: random-section-assembly
+  name: Random section assembly
+  kinds: [discovery]
+  description: Build each level from a pool of hand-made chunks chosen at random, many made by the community.
+  how_to_apply: [Define a chunk size and connector, Build 30+ chunks, Randomize per round, Accept community submissions with credit]
+  pitfalls: [Difficulty spikes from bad combinations - tag chunk difficulty]
+  fits_genres: [platformer, roguelite, runner]
+  source_games: [tower-of-hell, doors]
+  why_transferable: Replayability without procedural generation tech.
+  implementation_cost: low
+- slug: appointment-update-countdown
+  name: Appointment update countdown
+  kinds: [discovery, fellowship]
+  description: Big updates announced with a fixed date and in-game countdown so the player base arrives together.
+  how_to_apply: [Tease with leaks/trailers, Countdown in lobby, Launch with cap raise or new zone, Pair with live dev event]
+  pitfalls: [Delays and vague dates breed frustration, Server crashes on launch]
+  fits_genres: [live-service, rpg, survival]
+  source_games: [blox-fruits, 99-nights-in-the-forest]
+  why_transferable: Synchronizes the community and generates chart spikes and press.
+  implementation_cost: low
+- slug: live-dev-update-party
+  name: Live dev update party
+  kinds: [fellowship]
+  description: Developers host a short live sandbox session before each update where they hand out items and play with fans.
+  how_to_apply: [Schedule weekly 30-45 min session, Give limited cosmetics to attendees, Use it to catch bugs]
+  pitfalls: [Burnout for small teams]
+  fits_genres: [live-service, any multiplayer]
+  source_games: [99-nights-in-the-forest]
+  why_transferable: Builds parasocial loyalty and doubles as QA.
+  implementation_cost: low
+- slug: world-spawned-jackpot
+  name: World-spawned jackpot
+  kinds: [discovery]
+  description: Rare power items spawn randomly in the world on a timer, so roaming has a lottery attached.
+  how_to_apply: [Spawn rare items at random points on a timer, Despawn after a while, Optionally sell a notifier]
+  pitfalls: [Campers and bots farming spawns]
+  fits_genres: [rpg, survival, sandbox]
+  source_games: [blox-fruits]
+  why_transferable: Variable reward embedded in exploration in any open world.
+  implementation_cost: low
+- slug: movement-as-currency
+  name: Movement as currency
+  kinds: [sensation]
+  description: The reward directly changes how the avatar moves (speed, jump, size), so progress is felt, not just seen.
+  how_to_apply: [Grant +1 speed/jump per action, Gate areas by that stat, Add rebirth multipliers]
+  pitfalls: [Physics breaks at extreme values, Shallow long-term]
+  fits_genres: [obby, simulator, incremental]
+  source_games: [plus-1-speed-keyboard-escape]
+  why_transferable: Embodied progression feels better than numbers in any action game.
+  implementation_cost: low
+- slug: stat-gated-obby
+  name: Stat-gated obby
+  kinds: [challenge, submission]
+  description: Simulator stats unlock physical obstacles you can see but cannot yet pass.
+  how_to_apply: [Show the next gap from the start, Tie clear distance to the stat, Let idle earning fill the gap]
+  pitfalls: [Pay-to-skip dominates]
+  fits_genres: [obby, simulator, idle]
+  source_games: [plus-1-speed-keyboard-escape]
+  why_transferable: Gives grind numbers a visible, concrete purpose.
+  implementation_cost: low
+- slug: rotating-shop-stock
+  name: Rotating shop stock
+  kinds: [discovery, expression]
+  description: The shop offers a random subset of items on a timer, creating urgency and return visits.
+  how_to_apply: [Rotate a small subset on a fixed schedule, Show the timer, Allow free reroll occasionally]
+  pitfalls: [Paid rerolls read as paywall (player petitions)]
+  fits_genres: [rpg, survival, roguelite]
+  source_games: [blox-fruits, 99-nights-in-the-forest]
+  why_transferable: Drives return visits and decision tension in any game with a shop.
+  implementation_cost: low

@@ -1,0 +1,51 @@
+id: shareable-creations
+name: Shareable creations
+ko: 공유할 수 있는 창작물
+kinds:
+- expression
+- fellowship
+tier: situational
+description: Every session leaves something the player made that can be shared, and creator tools or workshops let the best community work flow back into the game.
+why_transferable: Shareable output is free marketing and expression for any building or creative game.
+how_to_apply:
+- Make the player's creation look good from a free camera or overview.
+- Add one-click screenshot or blueprint export/import.
+- Give each session's result a unique look so no two are alike.
+- Expose the same tools the team uses.
+- Add one-click screenshot or blueprint export to make sharing frictionless.
+- Surface shared creations in-game or on a workshop.
+pitfalls:
+- Copy-paste sharing can trivialise the puzzle for some players.
+- Ugly default camera angles kill the urge to share.
+keywords:
+- shareable creations
+- creator tools and user content
+- shareable blueprints
+- shareable build screenshots
+- creator tools for longevity
+- player level editor
+- bloons td 6
+- minecraft
+- factorio
+- 공유할 수 있는 창작물
+- 창작 도구와 유저 콘텐츠
+related:
+- self-revealing-bottlenecks
+- growth-generates-threat
+- timer-as-reward-currency
+- deliver-the-target
+fits_categories:
+- survival-sandbox
+- cozy-sim
+- idle-incremental
+- roguelite
+- coop-social
+- narrative-puzzle
+- strategy-tactics
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 5
+debate_note: Merged creator tools and user content here because they deliver the same mechanic and feeling.

@@ -1,0 +1,35 @@
+id: escape-room-meta-progression
+name: Escape-room meta progression
+ko: 방탈출식 메타 진행
+kinds:
+- discovery
+tier: signature
+description: 'Wrap a repeatable loop (card runs) in a physical room the player can explore between attempts, solving puzzles for permanent items and a way out. For example, in Inscryption: escape-room puzzles in the cabin around the card table, solved between runs, grant permanent items and progress toward breaking out.'
+why_transferable: Gives roguelite persistence a mystery-flavoured form instead of plain stat upgrades.
+how_to_apply:
+- Make the hub a first-person room with interactable objects.
+- Gate puzzle solutions partly on things learned during runs.
+- Make the final escape change the game.
+- Pick a hub fiction where the room itself is the mystery; the loop should feed clues to the room, not just currency.
+pitfalls:
+- Once solved, the room no longer motivates further runs.
+- Puzzle hints are needed or players stall outside the core loop.
+keywords:
+- escape-room meta progression
+- escape room meta progression
+- inscryption
+- 방탈출식 메타 진행
+related:
+- tug-of-war-health
+- sacrifice-economy
+- legacy-from-past-runs
+- skills-as-inner-voices
+fits_categories:
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 2
+  psychology: 3
+  transfer: 5
+  market: 1
+debate_note: Market scored it 1 and others wanted it folded into meta-unlocks; kept because it is the only answer to "what goes between runs" that is not a stat shop.

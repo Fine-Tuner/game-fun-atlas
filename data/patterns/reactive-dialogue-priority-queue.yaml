@@ -1,0 +1,54 @@
+id: reactive-dialogue-priority-queue
+name: Reactive commentary
+ko: 상황에 반응하는 대사와 표정
+kinds:
+- narrative
+- sensation
+- fantasy
+tier: core
+description: 'A system picks the most relevant pre-written line (or face) from the current game state, so narrators, NPCs and mascots seem to notice what just happened: a failure gets encouragement or a tease, a big combo gets a cheer, a near-loss gets panic.'
+why_transferable: Being noticed by the game is a universal motivator; the technique works with text-only budgets too.
+how_to_apply:
+- Tag each line with required conditions and a priority.
+- Track a set of flags (recent deaths, bosses, equipment, relationship levels).
+- On each NPC interaction, play the highest-priority unplayed line whose conditions match.
+- Trigger lines on significant failures (big falls, many deaths).
+- Place a character face near the key resource counter.
+- Use tag-based conditions and a 'not seen yet' flag; start with 30 lines covering the top 5 events.
+pitfalls:
+- Needs fallback lines so characters are never silent.
+- Over-specific conditions mean most content is never seen.
+keywords:
+- reactive commentary
+- reactive dialogue priority queue
+- narrator reacts to play
+- reactive mascot face
+- reactive straight man companion
+- designer voice narration
+- consolation on failure
+- reactive mascot
+- hades
+- hades ii
+- 상황에 반응하는 대사와 표정
+- 상황 반응형 대사 큐
+- 실패에 반응하는 내레이터
+- 반응하는 마스코트 얼굴
+related:
+- visible-assist-options
+- skills-as-inner-voices
+- death-advances-story
+- streak-at-risk
+fits_categories:
+- roguelite
+- narrative-puzzle
+- action-platformer
+- strategy-tactics
+- mobile-casual-competitive
+- idle-incremental
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Merged narrator reacts to play, reactive mascot face here because they deliver the same mechanic and feeling.

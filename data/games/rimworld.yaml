@@ -1,0 +1,111 @@
+id: rimworld
+title: RimWorld
+ko_title: 림월드
+category: survival-sandbox
+year: 2013
+developer: Ludeon Studios
+genres: [ colony-sim, management, survival, story-generator ]
+platforms: [ pc, console ]
+links:
+  steam: https://store.steampowered.com/app/294100/
+summary: A colony sim built explicitly as a story generator - colonists with traits, moods and relationships are hit by events chosen by an AI Storyteller, so players remember dramas, not efficiency.
+unique_hook: An AI Storyteller (Cassandra, Phoebe, Randy) paces incidents like a dramatist rather than a difficulty curve, and the game is designed backwards from the stories players will tell.
+audience: PC players who enjoy management plus emergent drama; Dwarf Fortress-curious players wanting readable UI; heavy modders.
+first_minutes: You pick a storyteller and difficulty, then a scenario (three crash-landed survivors). Colonist cards show randomised backstories and traits like Pyromaniac or Bloodlust that you cannot edit. Within minutes you designate a stockpile, zone a field, and draft a bedroom; the first raid or a wandering mad animal tests whether your colonists will cooperate, and the first mental break ("Sam is binge-eating") makes it clear these are people, not units.
+
+core_loop:
+  - Give indirect orders (zones, priorities, build designations); colonists act on their own schedules
+  - Keep colonists fed, safe and happy enough to avoid mental breaks
+  - Respond to Storyteller events - raids, sickness, eclipses, traders, wanderers joining
+  - Research technology and expand the base, recruit prisoners, form relationships
+  - Endure cascading disasters as colonists die, grieve, fight or fall in love
+  - Leave the planet by ship (or not) - most games end in a memorable collapse
+
+fun_factors:
+  - kind: narrative
+    mechanic: An AI Storyteller selects and paces incidents (raids, plagues, cold snaps, ship parts crashing) based on colony wealth and time since last event; Cassandra builds tension in rising waves, Phoebe gives long breaks, Randy is random.
+    why_it_works: Events are tuned for dramatic arcs (build-up, crisis, recovery) rather than pure difficulty, so play feels like a story with rising action. Choosing a storyteller lets players choose their tone.
+    confidence: high
+    evidence:
+      - type: talk
+        title: How RimWorld found success through ridiculous contrarian design (GDC 2017, Game Developer)
+        url: https://gamedeveloper.com/design/video-how-i-rimworld-i-found-success-through-ridiculous-contrarian-design
+        needs_verification: false
+        note: Sylvester frames RimWorld as a story generator rather than a game.
+      - type: article
+        title: RimWorld, Dwarf Fortress and procedurally generated storytelling (Game Developer)
+        url: https://gamedeveloper.com/design/rimworld-dwarf-fortress-and-procedurally-generated-story-telling
+        needs_verification: false
+    patterns: [ ai-storyteller-director ]
+  - kind: narrative
+    mechanic: Colonists have fixed traits, backstories, skills, needs and a mood ledger of thoughts (e.g. "ate without table -3", "saw corpse -5"); low mood triggers mental breaks; relationships, rivalries and grief form automatically.
+    why_it_works: Indirect control gives colonists autonomy, so their behaviour surprises you and feels like personality. Players attach meaning to small signals (apophenia), filling gaps with their own interpretation - which makes events feel personal and memorable.
+    confidence: high
+    evidence:
+      - type: article
+        title: RimWorld, Dwarf Fortress and procedurally generated storytelling (Game Developer)
+        url: https://gamedeveloper.com/design/rimworld-dwarf-fortress-and-procedurally-generated-story-telling
+        needs_verification: false
+        note: Covers apophenia, sparse visuals letting players fill gaps, and uneditable traits creating autonomy.
+    patterns: [ mood-ledger-thoughts, command-not-control ]
+  - kind: narrative
+    mechanic: Systems overlap and chain - a raid injures the doctor, an infection spreads, a colonist breaks and sets fire to the freezer, starving everyone in winter.
+    why_it_works: Interacting incidents produce unique cascades that players retell; failure becomes a story ("losing is fun") rather than just a loss, which lowers the sting and drives sharing on Reddit and YouTube.
+    confidence: high
+    evidence:
+      - type: article
+        title: RimWorld, Dwarf Fortress and procedurally generated storytelling (Game Developer)
+        url: https://gamedeveloper.com/design/rimworld-dwarf-fortress-and-procedurally-generated-story-telling
+        needs_verification: false
+        note: Describes spiraling events with lasting consequences and losing being fun.
+    patterns: [ ai-storyteller-director ]
+  - kind: challenge
+    mechanic: Tactical drafted combat with cover and body-part damage (lost limbs, prosthetics, scars), plus base defence design (killboxes, walls, traps).
+    why_it_works: Granular injury makes every fight consequential and creates persistent narrative marks on characters; designing defences is an optimisation puzzle.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Health system with body parts
+    patterns: [ mood-ledger-thoughts ]
+  - kind: expression
+    mechanic: Deep official mod support (Steam Workshop, Harmony) plus paid expansions (Royalty, Ideology, Biotech, Anomaly) that add ideologies and colony identities.
+    why_it_works: Players shape what kind of story the game tells - a cannibal cult, a noble court - and mods let the community expand the story space indefinitely.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Workshop and Ideology expansion
+    patterns: [ irreversible-moral-tradeoffs ]
+
+hooks: [ word_of_mouth, early_access_iteration, streamer_friendly ]
+
+success_signals:
+  - signal: Overwhelmingly Positive on Steam with well over 100,000 reviews, sustained long-tail sales for a decade
+    evidence:
+      type: store_page
+      title: RimWorld Steam page
+      url: https://store.steampowered.com/app/294100/
+      needs_verification: true
+  - signal: Kickstarter-funded in 2013 after a one-person prototype; became Ludeon's long-running hit
+    evidence:
+      type: interview
+      title: GameSkinny interview with Tynan Sylvester
+      url: https://www.gameskinny.com/news/bioshock-infinite-dev-talks-about-his-kickstarter-rimworld-in-this-exclusive-interview/
+      needs_verification: true
+
+monetization: Premium (about 35 USD, never discounted heavily) plus several paid expansions that add story systems.
+
+criticisms:
+  - Tedious micromanagement of priorities and work tabs at larger colony sizes.
+  - Storyteller swings can feel unfair (a wipe after many hours).
+  - Simple graphics and UI put off some newcomers.
+  - Expensive total cost with all expansions.
+
+lessons:
+  - Design backwards from the stories players will retell, not just from difficulty.
+  - Indirect control plus visible inner states (a mood ledger) makes characters feel alive.
+  - Sparse presentation can invite players to project meaning (apophenia).
+  - Make systems interact so failures cascade into memorable stories.
+  - Let players pick a pacing director to choose their emotional tone.
+
+status: draft
+contributors: [ atlas-research-agent ]

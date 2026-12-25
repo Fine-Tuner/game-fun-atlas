@@ -1,0 +1,53 @@
+id: earned-automation
+name: Do it by hand, then automate
+ko: 손으로 하다 자동화로
+kinds:
+- submission
+- challenge
+- fantasy
+tier: core
+description: Players perform a task manually first, then build or hire something to do it forever, ideally a visible character doing the chore, so automation feels like a reward and frees attention for the next problem.
+why_transferable: The contrast between labour and delegation is a satisfying progression arc in any production game.
+how_to_apply:
+- Make the manual version tactile but slow.
+- Unlock automation once the player has done the task several times.
+- Show the automated output piling up to celebrate.
+- Map each upgrade to an animated worker doing a specific job.
+- Log where players spend time on non-decisions.
+- Make the player do the chore 20-50 times before the automation unlock.
+pitfalls:
+- Manual stage too long becomes tedious; automation too early removes meaning.
+- Core action may feel pointless; critics may feel manipulated by stat-driven progress.
+- Can inflate playtime metrics and invite AFK bots; may hollow out engagement.
+keywords:
+- do it by hand, then automate
+- visible automation and flow
+- density-of-fun qol
+- manual first then automate
+- game becomes idle
+- visible automation workers
+- visible flow systems
+- density of fun qol
+- stardew valley
+- egg inc
+- 손으로 하다 자동화로
+- 눈에 보이는 자동화
+- 귀찮음 제거 QoL
+related:
+- micro-skill-inside-routine
+- movement-as-currency
+- deliver-the-target
+- familiar-ruleset-as-onboarding
+fits_categories:
+- roguelite
+- survival-sandbox
+- cozy-sim
+- roblox
+- idle-incremental
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: Merged visible automation and flow, density-of-fun qol here because they deliver the same mechanic and feeling.

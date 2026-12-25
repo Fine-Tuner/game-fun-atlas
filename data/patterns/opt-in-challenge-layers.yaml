@@ -1,0 +1,49 @@
+id: opt-in-challenge-layers
+name: Opt-in challenge layers
+ko: 선택형 고난도 층
+kinds:
+- challenge
+- expression
+- submission
+tier: core
+description: Tune the main path for the median player and put harder content in optional collectibles, remixes, scores and bragging-only items, so relaxed players finish and experts find their own goals in the same ruleset.
+why_transferable: Lets one game serve casual and expert players without a global difficulty menu.
+how_to_apply:
+- Place optional collectibles behind harder detours.
+- Unlock remixed hard versions of levels via hidden items.
+- Add a no-death meta collectible for the top tier.
+- Make the score visible but never punishing.
+- Put it behind harder optional routes.
+- Keep optional rewards non-power so experts feel pride and casuals do not feel excluded.
+pitfalls:
+- If optional rewards affect power, players feel forced to grind them.
+- Hiding most content in optional layers means many players never see it.
+keywords:
+- opt-in challenge layers
+- optional score and pressure layer
+- worthless bragging collectible
+- opt in challenge layers
+- optional boss gauntlet
+- optional score layer
+- pressure only in optional mode
+- exclusive finisher reward
+- cuphead
+- celeste
+- 선택형 고난도 층
+- 원하는 사람만 점수와 압박
+- 자랑만 되는 수집품
+related:
+- timer-as-reward-currency
+- offense-funds-healing
+- diegetic-minimal-ui
+- slot-budget-loadout
+fits_categories:
+- action-platformer
+- cozy-sim
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: Merged optional score and pressure layer, worthless bragging collectible here as the reviewers suggested.

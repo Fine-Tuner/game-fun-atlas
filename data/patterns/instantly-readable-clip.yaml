@@ -1,0 +1,52 @@
+id: instantly-readable-clip
+name: Instantly readable moment
+ko: 한눈에 읽히는 장면
+kinds:
+- fellowship
+tier: core
+description: Design peak moments and decisions that non-players understand from a few seconds of video (a reveal, a gunshot, shoot-or-not), so streams, chat and conversation spread the game.
+why_transferable: Short-form video is the main discovery channel for small games.
+how_to_apply:
+- Identify the game's single most dramatic beat and make it visually clear.
+- Add before/after framing (hidden vs found, click vs bang).
+- Make failure spectacular and legible (big falls.
+- Ask of each feature whether a viewer would comment on it in a clip.
+- Make the key decision binary or with few options.
+- Screams) so viewers enjoy it.
+pitfalls:
+- Optimising for viewers can make the game more fun to watch than to play.
+- Clip-friendly moments can overshadow quieter core play.
+- 'Ethics: Controversy can invite IP or ratings trouble; stay on the meme side of the line.'
+keywords:
+- instantly readable moment
+- instantly readable clip
+- designed for conversation
+- backseat-friendly decisions
+- spectacular failure
+- meme legible premise
+- backseat able decisions
+- backseat friendly stakes
+- lethal company
+- palworld
+- 한눈에 읽히는 장면
+- 몇 초 만에 읽히는 클립
+- 이야깃거리가 되게 설계
+- 시청자가 훈수 두기 좋은 결정
+related:
+- dead-chat-commentary
+- losable-physical-progress
+- licensed-betrayal
+- host-tunable-ruleset
+fits_categories:
+- coop-social
+- action-platformer
+- roblox
+- survival-sandbox
+- narrative-puzzle
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 2
+  market: 5
+debate_note: Transfer scored it 2 against market's 5; kept as core because it is a broadly reusable foundation; merged designed for conversation, backseat-friendly decisions here because they deliver the same mechanic and feeling.

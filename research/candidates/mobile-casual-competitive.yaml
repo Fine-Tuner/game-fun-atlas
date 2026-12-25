@@ -1,0 +1,510 @@
+- slug: input-never-waits
+  name: Input never waits
+  kinds: [sensation]
+  description: The player can act again before the previous action's animation finishes (e.g. matching while cascades fall), and every animation is as short as possible.
+  how_to_apply:
+    - Allow new input during resolution of previous effects wherever rules permit.
+    - Cut every animation to the shortest length that still reads; profile time-to-next-input.
+    - Remove loading screens between retries and level transitions.
+  pitfalls:
+    - Concurrent actions can waste a move on a piece already being resolved; handle edge cases.
+    - Too-short animations lose readability and juice.
+  fits_genres: [puzzle, match-3, action, card-games]
+  source_games: [royal-match]
+  why_transferable: Responsiveness is felt in any genre; players experience it as "this game is smooth" even without naming it.
+  implementation_cost: medium
+
+- slug: frictionless-retry
+  name: Frictionless retry
+  kinds: [challenge, submission]
+  description: Failure leads back into play in one tap and under a few seconds, with no loading or menus in between.
+  how_to_apply:
+    - Put the retry button where the thumb already is on the fail screen.
+    - Preload the next attempt during the fail animation.
+    - Show one number (best score, moves short) on the fail screen to fuel the retry.
+  pitfalls:
+    - Burying retry behind ads or upsells every time kills the loop.
+  fits_genres: [puzzle, runner, platformer, roguelite, arcade]
+  source_games: [royal-match, subway-surfers, block-blast]
+  why_transferable: The cost of failure is mostly time; minimising it keeps players in flow regardless of genre.
+  implementation_cost: low
+
+- slug: generous-power-ups
+  name: Generous power-ups
+  kinds: [sensation, fantasy]
+  description: Power-ups are bigger and more frequent than strictly necessary, so the player regularly experiences screen-clearing moments.
+  how_to_apply:
+    - Give special pieces slightly larger effects than the genre norm.
+    - Let power-ups combine for multiplicative effects.
+    - Seed a few power-ups at level start as a streak reward.
+  pitfalls:
+    - Difficulty must be retuned around generosity or levels become trivial.
+  fits_genres: [puzzle, action, shooter]
+  source_games: [royal-match, candy-crush-saga]
+  why_transferable: Feeling powerful often matters more than precise difficulty; generosity buys goodwill that offsets monetization pressure.
+  implementation_cost: low
+
+- slug: smart-assist-targeting
+  name: Smart assist targeting
+  kinds: [sensation]
+  description: Automatic effects choose the most useful target and retarget if the original disappears, so player resources are never wasted.
+  how_to_apply:
+    - Recompute targets at the moment of impact, not at launch.
+    - Prioritise objectives the player is trying to clear.
+    - Auto-shuffle dead boards instead of consuming a player resource.
+  pitfalls:
+    - Over-assist removes the sense of agency if it plays the game for you.
+  fits_genres: [puzzle, shooter, action, strategy]
+  source_games: [royal-match, brawl-stars]
+  why_transferable: Removing "wasted" outcomes reduces frustration without reducing challenge in any genre with automated effects.
+  implementation_cost: medium
+
+- slug: near-miss-tuning
+  name: Near-miss tuning
+  kinds: [challenge]
+  description: Content is tuned so that most failures are visibly close to success (one or two moves short, a few points from best).
+  how_to_apply:
+    - Track the distribution of how close failed attempts get and tune toward near-misses.
+    - Show exactly how close the player was on the fail screen.
+    - Pair with a fair retry, not only a paid continue.
+  pitfalls:
+    - Tied to paid continues, it reads as manipulative once noticed.
+    - Too many near-misses in a row feel rigged.
+  fits_genres: [puzzle, arcade, runner, roguelite]
+  source_games: [royal-match, block-blast, candy-crush-saga]
+  why_transferable: The "so close" feeling is one of the strongest retry motivators in any skill or luck game.
+  implementation_cost: medium
+
+- slug: labelled-difficulty-spike
+  name: Labelled difficulty spike
+  kinds: [challenge]
+  description: Hard content is flagged in advance (Hard / Super Hard badges), so failing it feels expected and beating it feels like an achievement.
+  how_to_apply:
+    - Mark spikes visually before the attempt.
+    - Increase rewards for labelled levels.
+    - Follow a spike with an easier level.
+  pitfalls:
+    - Labelling too many levels dilutes the signal.
+  fits_genres: [puzzle, platformer, action, rhythm]
+  source_games: [royal-match]
+  why_transferable: Expectation management changes how failure feels without changing the content.
+  implementation_cost: low
+
+- slug: hard-then-easy-rhythm
+  name: Hard-then-easy rhythm
+  kinds: [challenge, submission]
+  description: Difficulty alternates in a sawtooth, with a hard level usually followed by an easy one, rather than rising monotonically.
+  how_to_apply:
+    - Plan difficulty per level as a wave, not a line.
+    - Place bonus or relaxed levels after spikes (e.g. every ~10 levels).
+    - Use live data to keep the waves where intended.
+  pitfalls:
+    - Predictable patterns can be gamed (save boosters for known hard levels), which is mostly fine.
+  fits_genres: [puzzle, campaign-based, level-based]
+  source_games: [candy-crush-saga, royal-match]
+  why_transferable: Tension needs release; sawtooth pacing sustains long campaigns in any level-based game.
+  implementation_cost: low
+
+- slug: complexity-staircase
+  name: Complexity staircase
+  kinds: [challenge, discovery]
+  description: New mechanics are introduced one at a time in order of complexity and then remixed with established ones.
+  how_to_apply:
+    - Order obstacles by cognitive load and introduce one per stretch of levels.
+    - Teach each new mechanic in a forgiving level before combining it.
+    - Only add a new mechanic when existing ones can no longer support the levels you want.
+  pitfalls:
+    - Adding mechanics on a schedule rather than by need creates bloat.
+  fits_genres: [puzzle, platformer, tactics, any level-based]
+  source_games: [candy-crush-saga]
+  why_transferable: It is the general shape of good teaching and keeps very long content runways learnable.
+  implementation_cost: medium
+
+- slug: prune-the-least-fun-levels
+  name: Prune the least fun levels
+  kinds: [challenge]
+  description: Continuously measure engagement per level (time to abandon, attempts) separately from difficulty and rewrite the worst ones.
+  how_to_apply:
+    - Instrument attempts, abandons and time per level.
+    - Rank levels by a fun metric and fix the bottom N each cycle.
+    - Keep long levels short when they are hard.
+  pitfalls:
+    - Optimising only for conversion favours brutal levels that churn players.
+  fits_genres: [puzzle, live-service, level-based]
+  source_games: [candy-crush-saga]
+  why_transferable: Any game with lots of content has weak spots; removing them raises retention cheaply.
+  implementation_cost: medium
+
+- slug: streak-at-risk
+  name: Streak at risk
+  kinds: [challenge]
+  description: Consecutive wins build a visible bonus (free power-ups, multipliers) that is lost on a failure or quit.
+  how_to_apply:
+    - Show streak tiers and the next-attempt bonus clearly.
+    - Preview what will be lost when the player tries to quit after a fail.
+    - Cap the streak so it doesn't snowball.
+  pitfalls:
+    - Strong loss aversion can feel coercive, especially when paired with paid continues.
+  fits_genres: [puzzle, arcade, pvp, roguelite]
+  source_games: [royal-match]
+  why_transferable: Turning isolated attempts into a run with stakes raises tension in any repeated-attempt game.
+  implementation_cost: low
+
+- slug: reactive-mascot-face
+  name: Reactive mascot face
+  kinds: [fantasy, narrative]
+  description: A character visibly reacts to the game state (panics as moves run out, cheers on big combos) without any text.
+  how_to_apply:
+    - Place a character face near the key resource counter.
+    - Map 3-5 expressions to state thresholds.
+    - Use exaggerated, humorous animation.
+  pitfalls:
+    - Repetitive reactions become wallpaper; add variety.
+  fits_genres: [puzzle, casual, any]
+  source_games: [royal-match]
+  why_transferable: Faces convey stakes universally and cheaply, adding emotion to abstract systems.
+  implementation_cost: low
+
+- slug: story-as-currency-sink
+  name: Story as currency sink
+  kinds: [narrative]
+  description: The main soft currency has one emotional purpose (unlocking the next story scene or restoration step), and the next beat is highlighted at session start.
+  how_to_apply:
+    - Give the core currency a single sink tied to story progress.
+    - End scenes on cliffhangers.
+    - Show the next beat's cost on session open.
+  pitfalls:
+    - Weak writing makes the sink feel like a chore.
+    - Linear stories run out; plan content pipelines.
+  fits_genres: [merge, puzzle, idle, sim]
+  source_games: [gossip-harbor]
+  why_transferable: Curiosity gaps motivate grinding in any genre and remove decision fatigue around spending.
+  implementation_cost: medium
+
+- slug: core-loop-feeds-every-event
+  name: Core loop feeds every event
+  kinds: [submission, fellowship]
+  description: Every live event is progressed by the same core action, so one session advances several goals at once.
+  how_to_apply:
+    - Make event currencies drop from the normal core action.
+    - Run several events in parallel with staggered deadlines.
+    - Display event progress on the main screen.
+  pitfalls:
+    - Too many overlapping events create UI noise and pressure.
+  fits_genres: [puzzle, merge, pvp, live-service]
+  source_games: [royal-match, gossip-harbor, monopoly-go]
+  why_transferable: Avoids content fragmentation; any live game can layer goals without new mechanics.
+  implementation_cost: medium
+
+- slug: reward-flow-chaining
+  name: Reward flow chaining
+  kinds: [challenge, submission]
+  description: Rewards from one event are resources for the next, so finishing anything always seeds another near-complete goal.
+  how_to_apply:
+    - Pay out one event's prizes in the currency of the next event.
+    - Give a head start at the beginning of new events.
+    - Keep most events short (1-2 days).
+  pitfalls:
+    - Endless chaining can feel like a treadmill with no resting point.
+  fits_genres: [casual, live-service, idle]
+  source_games: [monopoly-go]
+  why_transferable: Eliminates natural stopping points in any event-driven game.
+  implementation_cost: medium
+
+- slug: player-set-bet-multiplier
+  name: Player-set bet multiplier
+  kinds: [sensation, challenge]
+  description: The player chooses how much of a resource to stake on a random action, multiplying both cost and payout.
+  how_to_apply:
+    - Let multiplier tiers unlock with progression.
+    - Show upcoming high-value spaces so timing the bet becomes a decision.
+    - Cap extreme multipliers for new players.
+  pitfalls:
+    - Strongly gambling-like when tied to purchasable resources; ethical and regulatory risk.
+  fits_genres: [board, casual, roguelite, idle]
+  source_games: [monopoly-go]
+  why_transferable: Turns passive randomness into an active risk decision in any chance-based loop.
+  implementation_cost: low
+
+- slug: co-op-partner-event
+  name: Co-op partner event
+  kinds: [fellowship]
+  description: Small groups of friends contribute to shared goals, and each player's progress visibly helps the others.
+  how_to_apply:
+    - Let players pick a few partners and show each person's contribution.
+    - Use a shared grand prize that needs everyone.
+    - Fill missing partners with active strangers.
+  pitfalls:
+    - Free-riders and inactive partners cause frustration; allow replacements.
+  fits_genres: [casual, live-service, mmo, puzzle]
+  source_games: [monopoly-go]
+  why_transferable: Obligation to friends is a strong, genre-agnostic retention and spending driver.
+  implementation_cost: medium
+
+- slug: tradeable-collection-album
+  name: Tradeable collection album
+  kinds: [discovery, fellowship]
+  description: A seasonal sticker or card album where duplicates can be traded with friends, with rare items in limited trade windows.
+  how_to_apply:
+    - Make some items too rare to complete alone.
+    - Allow limited daily trades of duplicates.
+    - Give set-completion rewards and a season deadline.
+  pitfalls:
+    - Trading invites scams unless the exchange is built in.
+    - Deadline pressure can drive players away.
+  fits_genres: [casual, card, collection, live-service]
+  source_games: [monopoly-go]
+  why_transferable: Converts solo collecting into social interaction and makes duplicates valuable in any collection game.
+  implementation_cost: medium
+
+- slug: no-timer-placement-puzzle
+  name: No-timer placement puzzle
+  kinds: [challenge, submission]
+  description: Take a known real-time puzzle and remove the clock so the only skill is spatial planning with a small lookahead.
+  how_to_apply:
+    - Give a small set of pieces (e.g. 3) to place in any order.
+    - End the run only when nothing fits.
+    - Keep the board small enough that every placement matters.
+  pitfalls:
+    - Without escalation, long runs can drag; use adaptive piece generation.
+  fits_genres: [puzzle, casual]
+  source_games: [block-blast]
+  why_transferable: Removing the main stressor of a familiar format opens it to a much broader audience.
+  implementation_cost: low
+
+- slug: adaptive-piece-generator
+  name: Adaptive piece generator
+  kinds: [challenge]
+  description: Random inputs are generated by rules that read the board state and recent play to create waves of tension and rescue.
+  how_to_apply:
+    - Define target pacing curves (tight, relief) and bias generation toward them.
+    - Simulate with bots before live tests.
+    - Keep bias subtle and avoid impossible streaks.
+  pitfalls:
+    - If detected, players feel the game is rigged.
+  fits_genres: [puzzle, roguelite, card, arcade]
+  source_games: [block-blast]
+  why_transferable: Any game with random draws can shape the experience without visible difficulty settings.
+  implementation_cost: medium
+
+- slug: shared-resource-clock
+  name: Shared resource clock
+  kinds: [challenge]
+  description: Both sides regenerate the same resource at the same rate, so advantage comes only from efficient trades.
+  how_to_apply:
+    - Use a single visible regenerating resource with a cap.
+    - Give every action a cost and clear counters.
+    - Accelerate regen in a final phase for a climax.
+  pitfalls:
+    - Few viable cost curves can collapse the meta into a few decks.
+  fits_genres: [pvp, strategy, card, tower-defense]
+  source_games: [clash-royale]
+  why_transferable: Makes skill legible and fair in any real-time competitive game.
+  implementation_cost: medium
+
+- slug: compressed-match-arc
+  name: Compressed match arc
+  kinds: [challenge, sensation]
+  description: Matches last 2-3 minutes with a fixed timer and an escalating final phase or sudden death.
+  how_to_apply:
+    - Start action within seconds; remove setup phases.
+    - Show a timer and change rules in the last phase (double resource, shrinking zone).
+    - Provide a decisive instant-win condition.
+  pitfalls:
+    - Very short matches limit strategic depth if not paired with deck or loadout choices.
+  fits_genres: [pvp, shooter, strategy, party]
+  source_games: [clash-royale, brawl-stars]
+  why_transferable: Fits mobile sessions and guarantees a climax in every match.
+  implementation_cost: low
+
+- slug: tiny-deck-big-identity
+  name: Tiny deck, big identity
+  kinds: [expression]
+  description: Loadouts are very small (e.g. 8 cards), so each slot is a weighty choice and a player's style is instantly readable.
+  how_to_apply:
+    - Limit loadout to 4-8 slots.
+    - Ensure each card has distinct roles and counters.
+    - Name archetypes so the community can discuss them.
+  pitfalls:
+    - Small decks magnify balance problems.
+  fits_genres: [card, pvp, roguelite, rpg]
+  source_games: [clash-royale]
+  why_transferable: Small loadouts are easier to learn and make identity legible in any build-based game.
+  implementation_cost: low
+
+- slug: reciprocal-donation
+  name: Reciprocal donation
+  kinds: [fellowship]
+  description: Group members request resources on a timer and donors are rewarded for giving.
+  how_to_apply:
+    - Let players post a request on a cooldown.
+    - Reward donors with currency or XP.
+    - Show who gave what.
+  pitfalls:
+    - Without rewards for donors, generosity fades.
+  fits_genres: [pvp, strategy, mmo, casual]
+  source_games: [clash-royale, whiteout-survival]
+  why_transferable: Builds daily reciprocal social ties in any group-based game.
+  implementation_cost: low
+
+- slug: tap-to-help-timers
+  name: Tap-to-help timers
+  kinds: [fellowship]
+  description: Group members can shorten each other's build timers with a single tap.
+  how_to_apply:
+    - Each help reduces a timer by a small fixed amount or percentage.
+    - Cap helps per timer.
+    - Offer a "help all" button.
+  pitfalls:
+    - Becomes mindless if it is the only social act.
+  fits_genres: [strategy, city-builder, idle]
+  source_games: [whiteout-survival]
+  why_transferable: The cheapest possible cooperative action still creates belonging.
+  implementation_cost: low
+
+- slug: auto-aim-with-manual-ceiling
+  name: Auto-aim with a manual ceiling
+  kinds: [challenge]
+  description: A tap auto-aims for beginners, while dragging to aim manually rewards prediction and gives experts an edge.
+  how_to_apply:
+    - Offer tap-to-fire at nearest target and drag-to-aim on the same button.
+    - Make skill shots non-targeted so manual aim beats auto at range.
+  pitfalls:
+    - If auto-aim is too strong, skill expression disappears.
+  fits_genres: [shooter, moba, action]
+  source_games: [brawl-stars]
+  why_transferable: Lets mixed-skill audiences share one control scheme.
+  implementation_cost: low
+
+- slug: variable-reward-on-win
+  name: Variable reward on win
+  kinds: [discovery]
+  description: Winning drops a random-rarity reward that reveals itself with escalating presentation.
+  how_to_apply:
+    - Give a reward drop on a fixed number of wins.
+    - Show rarity escalation during the reveal.
+    - Combine with a deterministic track for fairness.
+  pitfalls:
+    - Purely random progression for key unlocks feels unfair; Supercell found pure linear progression less exciting, so balance both.
+  fits_genres: [pvp, roguelite, rpg]
+  source_games: [brawl-stars]
+  why_transferable: Variable rewards on success sustain anticipation across any repeated activity.
+  implementation_cost: low
+
+- slug: rotating-mode-schedule
+  name: Rotating mode schedule
+  kinds: [discovery]
+  description: Modes and maps rotate on a visible timetable over a single roster or ruleset.
+  how_to_apply:
+    - Build modes that favour different roles.
+    - Rotate on a schedule visible in the lobby.
+    - Use limited modes to test new ideas.
+  pitfalls:
+    - Splitting the population can hurt matchmaking.
+  fits_genres: [pvp, shooter, party]
+  source_games: [brawl-stars]
+  why_transferable: Multiplies content from the same assets in any session-based game.
+  implementation_cost: medium
+
+- slug: bait-and-switch-onboarding
+  name: Bait-and-switch onboarding
+  kinds: [discovery]
+  description: Open with an accessible, emotionally clear sub-game and reveal the complex core genre only after the player is invested.
+  how_to_apply:
+    - Start with a simple, themed loop (survival builder).
+    - Show the locked advanced feature button from the start.
+    - Unlock complex systems over the first hours.
+  pitfalls:
+    - If the opening misrepresents the game too much, players churn when the switch happens.
+  fits_genres: [strategy, 4x, rpg, sim]
+  source_games: [whiteout-survival]
+  why_transferable: Lets a complex game reach audiences that would never start it directly.
+  implementation_cost: medium
+
+- slug: warmth-survival-framing
+  name: Warmth survival framing
+  kinds: [fantasy]
+  description: Frame a resource-management loop as keeping people alive against a hostile environment (cold, storms) with gentle, mostly cosmetic consequences.
+  how_to_apply:
+    - Give a central, visible life-support structure (furnace).
+    - Telegraph environmental threats in advance.
+    - Keep punishment recoverable.
+  pitfalls:
+    - If threats are clearly toothless, tension disappears.
+  fits_genres: [city-builder, survival, idle]
+  source_games: [whiteout-survival]
+  why_transferable: Clear emotional stakes make any resource loop meaningful.
+  implementation_cost: low
+
+- slug: real-world-as-board
+  name: Real world as the board
+  kinds: [discovery, fantasy]
+  description: Use the player's real location, landmarks and movement as the map and input.
+  how_to_apply:
+    - Seed points of interest from crowdsourced real landmarks.
+    - Reward distance walked with delayed surprises (eggs).
+    - Add co-located co-op events.
+  pitfalls:
+    - Safety, privacy and rural accessibility issues.
+  fits_genres: [location-based, fitness, collection]
+  source_games: [pokemon-go]
+  why_transferable: Turning routines into play applies to fitness, education and travel apps.
+  implementation_cost: high
+
+- slug: scheduled-community-ritual
+  name: Scheduled community ritual
+  kinds: [fellowship]
+  description: A recurring short window (e.g. 3 hours monthly) with boosted rewards that brings players together at the same time.
+  how_to_apply:
+    - Fix a predictable cadence and time.
+    - Give exclusive, time-limited rewards.
+    - Make the shared experience visible (crowds, global counters).
+  pitfalls:
+    - Excludes players in unsuitable time zones or schedules.
+  fits_genres: [mmo, location-based, live-service]
+  source_games: [pokemon-go]
+  why_transferable: Synchronised appointments create social proof and habit in any online game.
+  implementation_cost: low
+
+- slug: rotating-setting-same-rules
+  name: Rotating setting, same rules
+  kinds: [discovery]
+  description: Refresh visuals, theme and collectibles regularly while keeping the core rules untouched.
+  how_to_apply:
+    - Reskin environments on a fixed cadence (every few weeks).
+    - Add themed characters and collectibles per setting.
+    - Never change controls or core rules.
+  pitfalls:
+    - Novelty fades if only colours change; add one themed collectible.
+  fits_genres: [runner, arcade, casual]
+  source_games: [subway-surfers]
+  why_transferable: Cheap freshness for any game whose core is already right.
+  implementation_cost: low
+
+- slug: one-gesture-one-action
+  name: One gesture, one action
+  kinds: [sensation]
+  description: Each swipe direction maps to exactly one action, making controls learnable in seconds.
+  how_to_apply:
+    - Limit to 4 gestures mapped to clear verbs.
+    - Make gestures forgiving in timing and length.
+  pitfalls:
+    - Low ceiling unless speed or combinations add skill.
+  fits_genres: [runner, arcade, casual]
+  source_games: [subway-surfers]
+  why_transferable: Universal accessibility for touch-based games.
+  implementation_cost: low
+
+- slug: familiar-ip-zero-onboarding
+  name: Familiar IP, zero onboarding
+  kinds: [fantasy]
+  description: Use a universally known game or brand (Monopoly, Tetris, Pokémon) so players already understand the rules.
+  how_to_apply:
+    - Choose a format whose core rules are common knowledge.
+    - Change only one thing that makes it mobile-friendly.
+  pitfalls:
+    - Licensing cost; or copying too closely without adding value.
+  fits_genres: [casual, puzzle, board]
+  source_games: [monopoly-go, block-blast, pokemon-go]
+  why_transferable: Recognition lowers onboarding and ad costs in any genre.
+  implementation_cost: low

@@ -1,0 +1,125 @@
+id: kingdom-two-crowns
+title: Kingdom Two Crowns
+ko_title: 킹덤 투 크라운
+year: 2018
+developer: Noio, Coatsink (publisher Raw Fury)
+category: strategy-tactics
+genres: [ side-scrolling-strategy, base-defense, roguelite, co-op ]
+platforms: [ pc, switch, ps4, xbox-one, mobile ]
+links:
+  steam: https://store.steampowered.com/app/701160/
+  wikipedia: https://en.wikipedia.org/wiki/Kingdom_Two_Crowns
+summary: A wordless side-scrolling kingdom builder where your only verb is dropping physical coins from a pouch as a monarch on horseback - hiring, building and arming subjects by day, then watching them hold the walls against the Greed at night.
+unique_hook: The entire economy and interface is one physical coin pouch and one "drop coin" button on a 1D strip of land - no menus, no numbers, no text tutorial - so strategy is learned purely by experimenting with where you drop gold.
+audience: Players who like strategy but dislike menus, couch co-op pairs, and fans of moody pixel art who enjoy slow, atmospheric discovery.
+first_minutes: You ride in with a handful of coins and no instructions. Glowing coin markers appear over a campfire and vagrants; dropping coins hires a villager, then you find a hammer stall and an archer stall. The first night the Greed come out of the woods and your two archers barely hold; you learn the rules by survival.
+
+core_loop:
+  - Ride left and right along a 1D kingdom collecting coins from archers' hunting, farms and chests
+  - Drop coins at markers to recruit vagrants, buy tools that assign jobs, and build walls and towers
+  - Expand outwards by day while managing the shrinking safe zone at night
+  - Defend against Greed waves at night; lost coins, tools and walls are the punishment
+  - Unlock mounts, hermits and statues with gems; repair the boat
+  - Sail to the next of five islands with a chosen crew, eventually destroying Greed portals
+  - Losing the crown passes rule to an heir; partial progress persists
+
+fun_factors:
+  - kind: discovery
+    mechanic: No text tutorial and almost no UI - only a coin pouch, glowing coin slots over interactable objects, and a ghost guide on the first island; what each building or shrine does is learned by paying and seeing.
+    why_it_works: Every purchase is a small experiment with a visible outcome, so the player's mental model is self-built, which makes knowledge feel earned and owned. The mystery of unexplained shrines and hermits creates a steady curiosity gap.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Kingdom Two Crowns and the practical intersection of pixel art and roguelike design (Game Developer)
+        url: https://gamedeveloper.com/design/-i-kingdom-two-crowns-i-and-the-practical-intersection-of-pixel-art-and-roguelike-design
+        needs_verification: false
+        note: Money is a pouch in the corner; UI sizing was constrained by pixel art.
+      - type: observation
+        title: Coin markers appear over interactable objects; no written instructions
+    patterns: [ invisible-tutorial, one-verb-interface ]
+  - kind: sensation
+    mechanic: Coins are physical 1:1 objects - they fill the pouch, drop one by one onto markers with a clink, and overflow coins spill into the water and are lost.
+    why_it_works: Spending feels tactile and weighty because you watch each coin leave. The overflow rule creates loss aversion that pushes players to spend rather than hoard.
+    confidence: high
+    evidence:
+      - type: article
+        title: Kingdom Two Crowns and the practical intersection of pixel art and roguelike design (Game Developer)
+        url: https://gamedeveloper.com/design/-i-kingdom-two-crowns-i-and-the-practical-intersection-of-pixel-art-and-roguelike-design
+        needs_verification: false
+        note: Van den Berg describes coins as physical entities; overflow coins spill into the water.
+    patterns: [ one-verb-interface ]
+  - kind: fantasy
+    mechanic: Indirect control - you never command subjects directly; you only fund jobs (bow, hammer, scythe) and they act autonomously, defending walls at night.
+    why_it_works: You feel like a monarch rather than a general - your power is patronage. Watching your archers hold the wall you paid for creates pride and anxious spectatorship.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Kingdom Two Crowns (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Kingdom_Two_Crowns
+        needs_verification: false
+        note: Villagers stay idle until given equipment for a job; reviewers note lack of direct control as a frustration.
+    patterns: [ command-not-control, watch-the-machine-run ]
+  - kind: challenge
+    mechanic: Day/night cycle with Greed attacks from both sides at night; Greed steal coins, tools and finally the crown; unprotected villagers revert to vagrants.
+    why_it_works: Night is a recurring exam on your daytime investments; tension rises at dusk and releases at dawn, a reliable rhythm that makes each day's plan matter.
+    patterns: [ daily-cycle-pacing, tension-calm-alternation ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Kingdom Two Crowns (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Kingdom_Two_Crowns
+        needs_verification: false
+  - kind: fellowship
+    mechanic: Two-player split-screen (and online) co-op; players share coins by throwing them and lose only when both crowns are taken.
+    why_it_works: Dividing labour (one defends, one explores) and handing gold to a partner creates lightweight cooperation that suits mixed-skill couples.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Kingdom Two Crowns (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Kingdom_Two_Crowns
+        needs_verification: false
+    patterns: []
+  - kind: challenge
+    mechanic: Losing the crown passes to an heir who inherits a partly decayed realm; the sequel shifted focus toward protecting what you built.
+    why_it_works: Partial persistence softens roguelike loss so players keep investing; decay rather than wipe means failure stings without erasing hours of work.
+    patterns: [ meta-unlocks, death-advances-story ]
+    confidence: high
+    evidence:
+      - type: article
+        title: Kingdom Two Crowns and the practical intersection of pixel art and roguelike design (Game Developer)
+        url: https://gamedeveloper.com/design/-i-kingdom-two-crowns-i-and-the-practical-intersection-of-pixel-art-and-roguelike-design
+        needs_verification: false
+        note: Players keep most progress after losing the crown, a decay system inspired by Infinity Blade.
+
+hooks: [ co_op, free_updates, word_of_mouth ]
+
+success_signals:
+  - signal: Over 300,000 players within six months; Kingdom franchise over four million copies by 2019
+    evidence:
+      type: wiki
+      title: Kingdom Two Crowns (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_Two_Crowns
+      needs_verification: false
+  - signal: Long tail of free and paid content (Challenge Islands, Dead Lands, Norse Lands, Call of Olympus) through 2026
+    evidence:
+      type: wiki
+      title: Kingdom Two Crowns (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_Two_Crowns
+      needs_verification: false
+
+monetization: Premium (about $20) with paid campaign DLC (Norse Lands, Call of Olympus) alongside free crossover and challenge updates.
+
+criticisms:
+  - Slow pace and long rides back and forth; rebuilding after a bad night is tedious.
+  - Lack of direct control over villagers frustrates players who want to fix problems.
+  - Opaque mechanics push many players to wikis, undermining the wordless design.
+  - Co-op can reduce the stress central to the experience.
+
+lessons:
+  - One physical verb (drop a coin) can carry a whole strategy game if every object answers it visibly.
+  - Make currency tangible and cap it so players spend instead of hoard.
+  - Use a day/night rhythm as build-then-test pacing.
+  - On failure, decay progress instead of wiping it.
+
+status: draft
+contributors: [ atlas-research-agent ]

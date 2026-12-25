@@ -1,0 +1,33 @@
+id: shared-resource-clock
+name: Shared resource clock
+ko: 같은 속도로 차는 자원
+kinds:
+- challenge
+tier: situational
+description: 'Both sides regenerate the same resource at the same rate, so advantage comes only from efficient trades. For example, in Clash Royale: elixir economy. Both players regenerate the same elixir.'
+why_transferable: Makes skill legible and fair in any real-time competitive game.
+how_to_apply:
+- Use a single visible regenerating resource with a cap.
+- Give every action a cost and clear counters.
+- Accelerate regen in a final phase for a climax.
+pitfalls:
+- Few viable cost curves can collapse the meta into a few decks.
+- New players may not understand resource trading and lose to cheap counters.
+keywords:
+- shared resource clock
+- cost counter trade
+- clash royale
+- 같은 속도로 차는 자원
+related:
+- known-odds-hidden-order
+- visible-ladder-map
+- compressed-match-arc
+- pooled-co-op-goal
+fits_categories:
+- mobile-casual-competitive
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 3

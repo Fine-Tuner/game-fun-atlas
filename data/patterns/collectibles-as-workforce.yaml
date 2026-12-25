@@ -1,0 +1,42 @@
+id: collectibles-as-workforce
+name: Collectibles as workforce
+ko: 수집한 것이 일꾼
+kinds:
+- fantasy
+- submission
+- expression
+tier: signature
+description: Collected creatures, characters or cards have practical uses (staffing your base, boosting a run when bonded), so every catch matters beyond the album.
+why_transferable: Doubling the value of collection items deepens any collection loop and adds an idle layer.
+how_to_apply:
+- Give each collectible 1-3 job aptitudes with levels.
+- Let them operate stations autonomously when assigned.
+- Add needs (food, rest, mood) to create light management.
+- Let collected units appear as tiles or helpers in the run.
+- Give each collectible a visible job animation so work becomes personality.
+pitfalls:
+- Worker AI pathing bugs break the fantasy quickly.
+- Ethical/dark framing can alienate some players.
+- 'Ethics: Ties gacha pulls to run power; strong pay pressure.'
+keywords:
+- collectibles as workforce
+- collection as build deck
+- palworld
+- umamusume pretty derby
+- 수집한 것이 일꾼
+- 수집이 곧 빌드 덱
+related:
+- push-your-luck-training
+- legacy-from-past-runs
+- movement-as-currency
+- familiar-ruleset-as-onboarding
+fits_categories:
+- survival-sandbox
+- mobile-rpg-idle
+cost: medium
+scores:
+  producer: 2
+  psychology: 3
+  transfer: 4
+  market: 4
+debate_note: Producer scored it 2 against transfer's 5; kept as signature because it is a memorable hook a small team can build at small scale; merged collection as build deck here because they deliver the same mechanic and feeling.

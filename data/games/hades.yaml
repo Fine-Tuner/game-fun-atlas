@@ -1,0 +1,142 @@
+id: hades
+title: Hades
+ko_title: 하데스
+year: 2018
+developer: Supergiant Games
+genres: [ roguelite, action, hack-and-slash, narrative ]
+category: roguelite
+platforms: [ pc, console, mobile ]
+links:
+  steam: https://store.steampowered.com/app/1145360/
+  wikipedia: https://en.wikipedia.org/wiki/Hades_(video_game)
+summary: A narrative roguelite where every death sends Zagreus home to a hub full of voiced characters who react to that exact run, so failure advances the story while god-themed Boons make each escape attempt a new build.
+unique_hook: Death is the story's delivery mechanism. Thousands of reactive, voiced lines are served by context (who killed you, what you carried, how far you got), so dying is something players look forward to instead of dread.
+audience: Action players and story fans, including people who normally avoid roguelikes; God Mode and the Mirror make it accessible while the Pact of Punishment serves experts.
+first_minutes: >-
+  The opening run drops you straight into fast, readable combat with a sword; within a few rooms a god appears in a flash of colour and voice, offering a choice of 3 Boons that visibly change your attacks. You will probably die in Tartarus, and instead of a game-over screen you walk back into the House of Hades where your father mocks you, Hypnos comments on how you died, and new NPCs offer conversations and upgrades. The first death already feels like a reward.
+
+core_loop:
+  - Fight through a room of enemies with attack, special, cast and dash
+  - Pick the next door by the reward symbol shown on it (Boon, Darkness, gems, coin, Daedalus Hammer, Centaur Heart)
+  - Choose 1 of 3 Boons from an Olympian, combining with earlier picks (and Duo Boons from two gods)
+  - Beat the biome boss and push deeper through Tartarus, Asphodel, Elysium and the Temple of Styx
+  - Die (or escape) and return to the House of Hades; talk, give Nectar, advance subplots
+  - Spend Darkness, Keys, Gems and Nectar on the Mirror of Night, weapons, keepsakes and house renovations
+  - After first escape, raise Heat via the Pact of Punishment for harder runs and bounty rewards
+
+fun_factors:
+  - kind: narrative
+    mechanic: >-
+      On every death the player returns to the hub, where characters deliver new lines selected by priority and conditions (cause of death, boss reached, weapon used, story flags). About ten hours of voiced dialogue across many event chains; Nectar and Ambrosia gifts unlock relationship scenes.
+    why_it_works: >-
+      It reframes loss: the player's time is never wasted because each failure pays out story. Feeling 'seen' by the game (specific, reactive lines) creates attachment and curiosity about the next conversation, a narrative variable reward.
+    patterns: [ relationship-meter-events, one-more-run, death-advances-story, reactive-dialogue-priority-queue ]
+    confidence: high
+    evidence:
+      - type: interview
+        title: Game Developer – How Supergiant weaves narrative rewards into Hades' cycle of perpetual death
+        url: https://gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death
+        needs_verification: false
+        note: Kasavin on reducing death frustration and conditional, weighted narrative events.
+      - type: article
+        title: Vice – How Hades made a genre known for being impossibly hard accessible
+        url: https://www.vice.com/en/article/how-hades-made-a-genre-known-for-being-impossibly-hard-accessible
+        needs_verification: false
+        note: Team wanted the moment of death to be something players almost look forward to.
+  - kind: expression
+    mechanic: >-
+      Each Olympian god has a themed Boon set (Zeus chain lightning, Poseidon knockback, Aphrodite Weak) that slots into attack, special, cast, dash or call; Duo Boons require prerequisites from two gods; the door shows which god is next so builds can be steered.
+    why_it_works: >-
+      Gods are characters, so a build is also a cast of personalities; prerequisite Duo Boons create goals mid-run ('I need one more Ares pick'), and visible door rewards give agency over randomness.
+    patterns: [ pick-one-of-few, hidden-combo-discovery, route-choice-map, themed-power-sources ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Hades (Wikipedia) – Boons offer a choice of three god-themed boosts
+        url: https://en.wikipedia.org/wiki/Hades_(video_game)
+        needs_verification: false
+  - kind: sensation
+    mechanic: >-
+      Fast isometric combat with an always-available dash, short hit-stop, bold telegraphs, a cast that lodges in enemies and must be picked back up, and six Infernal Arms each with four Aspects.
+    why_it_works: >-
+      Responsive, readable action makes the moment-to-moment loop satisfying on its own; dying feels like your fault, not the camera's. Weapon aspects give mastery depth without new content.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Hades (Wikipedia) – reception praising gameplay
+        url: https://en.wikipedia.org/wiki/Hades_(video_game)
+        needs_verification: false
+    patterns: [ juicy-core-verb ]
+  - kind: challenge
+    mechanic: >-
+      Accessibility and expert tracks run in parallel. God Mode gives stacking damage resistance on each death (starting around 20%, rising toward a cap); the Pact of Punishment lets players add Heat modifiers one by one for weapon-specific bounties.
+    why_it_works: >-
+      Story-curious players can always reach the ending, so the narrative hook is never gated by skill, while experts self-select their difficulty à la carte, which keeps the same content fresh for hundreds of hours.
+    patterns: [ incremental-difficulty-ladder, visible-assist-options ]
+    confidence: high
+    evidence:
+      - type: article
+        title: Vice – How Hades made a genre known for being impossibly hard accessible
+        url: https://www.vice.com/en/article/how-hades-made-a-genre-known-for-being-impossibly-hard-accessible
+        needs_verification: false
+        note: God Mode adds a little more damage resistance every time you die.
+      - type: wiki
+        title: Hades (Wikipedia) – Pact of Punishment
+        url: https://en.wikipedia.org/wiki/Hades_(video_game)
+        needs_verification: false
+  - kind: discovery
+    mechanic: >-
+      Persistent progression with several currencies: Darkness for Mirror of Night talents (each swappable with an alternate), Chthonic Keys for weapons, Gems for house renovations, Nectar for keepsakes that also guarantee a god's Boon.
+    why_it_works: >-
+      Every run yields something to spend, so losing still moves several meters; keepsakes double as build tools and as tokens of relationships.
+    patterns: [ meta-unlocks, relationship-meter-events ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Hub upgrade systems visible after the first death
+        needs_verification: true
+  - kind: fantasy
+    mechanic: >-
+      You play the son of Hades trying to escape home, with Olympian relatives cheering you on; myth retold as a warm family drama with lavish portraits and full voice acting.
+    why_it_works: >-
+      The escape fantasy justifies repetition in-fiction (you are literally trying again), and a likeable, flawed family turns persistence into an emotional goal.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: GDC Podcast ep. 16 – Roguelikes and narrative design with Greg Kasavin
+        url: https://gdconf.com/news/roguelikes-and-narrative-design-hades-creative-director-greg-kasavin-gdc-podcast-ep-16
+        needs_verification: true
+    patterns: [ death-advances-story ]
+
+hooks: [ early_access_iteration, word_of_mouth, streamer_friendly ]
+
+success_signals:
+  - signal: Sold 700,000 copies in early access and passed 1 million within three days of the September 2020 full release
+    evidence:
+      type: wiki
+      title: Hades (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Hades_(video_game)
+      needs_verification: false
+  - signal: Game of the Year at BAFTA, D.I.C.E. and GDC Awards; first video game to win a Hugo Award; Metacritic 93
+    evidence:
+      type: wiki
+      title: Hades (Wikipedia) – awards
+      url: https://en.wikipedia.org/wiki/Hades_(video_game)
+      needs_verification: false
+
+monetization: Premium one-time purchase (~$25); no post-launch content or microtransactions, and Supergiant deliberately avoided daily-login style engagement systems.
+
+criticisms:
+  - Once the main story beats are exhausted, late-game runs at high Heat can feel like grinding the same four biomes.
+  - The hub economy has many currencies whose purposes are hard to track for new players.
+  - Bosses repeat with only light variation (Extreme Measures), so the fixed biome order becomes predictable.
+
+lessons:
+  - Make failure pay out something the player values (story, relationships), not only stats.
+  - React specifically to what just happened; context-aware lines make players feel seen and want to see more.
+  - Pair an accessibility track with an opt-in expert track so one content set serves both.
+  - Tie power sources to characters so build choices also carry emotional meaning.
+  - Use fiction to justify repetition rather than hiding it.
+
+status: draft
+contributors: [ atlas-research-agent ]

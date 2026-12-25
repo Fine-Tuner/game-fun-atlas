@@ -1,0 +1,121 @@
+id: spiritfarer
+title: Spiritfarer
+ko_title: 스피릿페어러
+category: cozy-sim
+year: 2020
+developer: Thunder Lotus Games
+genres: [ management-sim, platformer, narrative, cozy ]
+platforms: [ pc, switch, playstation, xbox, stadia ]
+links:
+  steam: https://store.steampowered.com/app/972660/
+summary: A "cozy management game about dying". As Charon's successor you build a boat home for spirits, cook their favorite meals and hug them, then must personally guide each one to the Everdoor; the caretaking loop creates the bond that the goodbye pays off.
+unique_hook: The resource and crafting loop is the means of building attachment. Every building, meal and hug is done for a specific character you will eventually be required to let go, so a management sim becomes a structured grieving process.
+audience: Narrative and cozy players, people interested in emotional or death-positive themes, couples via the co-op cat; players who dislike combat.
+first_minutes: Stella meets Charon, who hands her the role of Spiritfarer, then a small boat and the first spirit, Gwen, a deer. Within minutes you build Gwen a house on deck, hug her and receive her first request, and sailing to a nearby island shows the explore-gather-build rhythm. The music and hand-drawn animation set a warm but bittersweet tone.
+
+core_loop:
+  - Sail the map to islands; platform through them to gather wood, ore, seeds and find new spirits
+  - On the boat, run workstations (garden, kitchen, loom, sawmill, smithy) and catch gathering events like lightning storms, jellyfish or bird flocks
+  - Build each spirit a personal house and feed them favorite dishes; hug them to lift mood
+  - Complete each spirit's quest chain about their unresolved past
+  - When a spirit is ready, sail to the Everdoor and say goodbye; their memory becomes a constellation and an item
+  - Expand and upgrade the boat to reach new areas and abilities
+
+fun_factors:
+  - kind: narrative
+    mechanic: Each of about a dozen spirits (animal forms, each linked to a flower) has a written personality, needs, likes, dislikes and an unfinished story; they are based on research with end-of-life caregivers and the team's own losses.
+    why_it_works: Specific, flawed characters with real-feeling regrets create strong attachment. Since the player learns their story through service rather than exposition, the bond feels personal.
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Game Developer: Inside the thoughtful design of Thunder Lotus' Spiritfarer"
+        url: https://www.gamedeveloper.com/disciplines/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-
+        needs_verification: false
+        note: Spirits built from real stories; research with end-of-life patients and caregivers.
+    patterns: [ care-builds-attachment ]
+  - kind: narrative
+    mechanic: Progression requires guiding spirits through the Everdoor; the farewell is a dedicated sequence with their memories and leaves a constellation in the sky; their house stays on the boat as a memorial.
+    why_it_works: The goodbye is unavoidable and player-initiated, so the player actively performs letting go. Many hours of care become the emotional investment that pays off, which is why players report crying.
+    confidence: high
+    evidence:
+      - type: article
+        title: "VICE: Spiritfarer, a game of hugging and letting go"
+        url: https://www.vice.com/en/article/spiritfarer-a-game-of-hugging-and-letting-go-is-perfect-for-right-now/
+        needs_verification: false
+      - type: interview
+        title: "Game Developer: Everdoor bridge design"
+        url: https://www.gamedeveloper.com/disciplines/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-
+        needs_verification: false
+    patterns: [ care-builds-attachment ]
+  - kind: sensation
+    mechanic: A dedicated hug button with unique animations per spirit that raises mood.
+    why_it_works: Physical affection as a mechanic makes caring a tactile act, not a menu choice. The team made the hug central because it reinforced the caring mechanics.
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Game Developer: the hug became central to development"
+        url: https://www.gamedeveloper.com/disciplines/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-
+        needs_verification: false
+    patterns: [ care-builds-attachment ]
+  - kind: expression
+    mechanic: The boat is a free-form grid where you place and stack buildings and spirit houses; upgrades enlarge it.
+    why_it_works: The boat becomes a home and a scrapbook of everyone you cared for, giving a spatial record of progress and a place players are proud of.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "VICE: the ship becomes a memorial to the spirits"
+        url: https://www.vice.com/en/article/spiritfarer-a-game-of-hugging-and-letting-go-is-perfect-for-right-now/
+        needs_verification: false
+    patterns: [ environmental-lore-fragments ]
+  - kind: submission
+    mechanic: No combat, no death and no failure; work is gardening, cooking, weaving and gathering minigames (catching lightning in a bottle, jellyfish, birds).
+    why_it_works: A gentle, meditative rhythm creates space to reflect between emotional scenes. The developers wanted to replace twitch challenge with meditative work done for loved ones.
+    patterns: [ tension-calm-alternation ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: PlayStation Blog - Spiritfarer, a cozy management game about dying
+        url: https://blog.playstation.com/2019/06/09/spiritfarer-a-cozy-management-game-about-dying-comes-to-ps4-next-year/
+        needs_verification: true
+  - kind: fellowship
+    mechanic: Local co-op where a second player controls Daffodil the cat with the same abilities.
+    why_it_works: Low-skill drop-in co-op lets partners or children share an emotional story without needing equal skill.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Daffodil local co-op
+    patterns: [ activity-as-social-excuse ]
+
+hooks: [ word_of_mouth, free_updates, co_op ]
+
+success_signals:
+  - signal: Over 1 million copies sold by December 2021, with free content updates and the Farewell Edition
+    evidence:
+      type: article
+      title: "Game Developer press release: A fond farewell - Spiritfarer sells 1 million units"
+      url: https://www.gamedeveloper.com/press-release/a-fond-farewell-spiritfarer-sells-1-million-units-farewell-edition-is-out-today
+      needs_verification: true
+  - signal: Road to the IGF featured title; widely acclaimed for its handling of death
+    evidence:
+      type: interview
+      title: "Game Developer: Road to the IGF interview"
+      url: https://www.gamedeveloper.com/disciplines/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-
+      needs_verification: false
+
+monetization: Premium (about $30) with three free content updates and a day-one Game Pass release.
+
+criticisms:
+  - The middle 30-40 hours drag with fetch quests and resource grinding.
+  - Some gathering minigames are tiresome and repeat too often.
+  - Backtracking across the map and slow sailing pad the run time.
+  - Late-game spirits can feel rushed compared to early ones.
+
+lessons:
+  - Use routine care tasks to build attachment before an emotional payoff.
+  - Make the player perform the emotional act (letting go) instead of watching it.
+  - Turn affection into a direct verb.
+  - Leave a persistent memorial of what was lost so progress has emotional weight.
+  - Watch length, because management padding can dilute a narrative game.
+
+status: draft
+contributors: [ atlas-research-agent ]

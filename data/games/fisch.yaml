@@ -1,0 +1,109 @@
+id: fisch
+title: Fisch
+ko_title: 피쉬
+category: roblox
+year: 2024
+developer: WoozyNate (ownership passed to DoBig Studios Nov 2024, returned to the creator Aug 2025)
+genres: [ fishing, collecting, exploration, simulator ]
+platforms: [ roblox, pc, mobile, console ]
+links:
+  devforum: https://devforum.roblox.com/t/new-roblox-fishing-game-fisch/3183374
+summary: An open-world fishing game with a skill-based cast and reel minigame, an ever-growing bestiary across islands, and fish with hundreds of thousands of mutation and size variations; positioned as a less grindy alternative to Roblox simulators.
+unique_hook: A real skill minigame (timed cast and a reel bar you must keep over a darting fish) inside a Roblox collecting sim, so every rare catch feels earned, not just rolled.
+audience: Roblox players 10-16 who like exploring and collecting, plus older players who enjoy skill and lore; also chill players who fish with friends.
+first_minutes: You start at a harbour town with a basic rod. Hold to charge a cast, wait for a bite, then a reel bar appears and you keep a slider on a moving fish icon. Your first catch shows size, weight and maybe a mutation, then you sell it, buy a better rod and see a boat and other islands calling on the horizon.
+
+core_loop:
+  - Charge and time a cast; wait for a bite
+  - Play the reel minigame (keep the catch bar over the moving fish) to land it
+  - Log the fish in the bestiary with size, weight, mutation and rarity
+  - Sell or appraise catches for money; buy rods, bait and boats
+  - Travel to new islands and biomes with new fish, puzzles and lore
+  - Enchant rods and chase event bosses and limited fish in weekly updates
+
+fun_factors:
+  - kind: challenge
+    mechanic: Cast power bar plus a reel minigame where a player-controlled bar must stay over a fish icon that darts faster for rarer fish; rods change bar size and control.
+    why_it_works: Skill makes rarity feel earned and gives a mastery curve; upgrading rods visibly makes the minigame easier, so gear feels meaningful. It was the explicit middle ground between grindy fishing sims and pure skill.
+    confidence: medium
+    evidence:
+      - type: article
+        title: New Roblox Fishing Game Fisch (DevForum post by WoozyNate, 5 Oct 2024)
+        url: https://devforum.roblox.com/t/new-roblox-fishing-game-fisch/3183374
+        needs_verification: false
+        note: States the aim of a middle ground for players tired of grindy, repetitive fishing and simulator games.
+      - type: article
+        title: Fish It! reels in 270K players (RoWatcher)
+        url: https://rowatcher.com/news/fish-it-reels-in-270k-players-inside-roblox-s-most-addictive-casual-game-of-2026
+        needs_verification: false
+        note: Contrasts Fisch's skill-based minigames with Fish It's luck-based play.
+    patterns: [ micro-skill-inside-routine ]
+  - kind: discovery
+    mechanic: An ever-expanding bestiary; some fish have over 400,000 possible variations from size, weight and mutation.
+    why_it_works: A checklist plus near-infinite variation means every catch might be unique; completionists and luck-chasers both have goals, and rare variants are screenshot material.
+    patterns: [ collection-checklist, variant-and-mutation-collection ]
+    confidence: high
+    evidence:
+      - type: article
+        title: New Roblox Fishing Game Fisch (DevForum)
+        url: https://devforum.roblox.com/t/new-roblox-fishing-game-fisch/3183374
+        needs_verification: false
+  - kind: discovery
+    mechanic: Open world of islands and biomes reached by boat, with hidden areas, puzzles and lore; update names (e.g. Mariana, Astral, Skycrest) add new regions.
+    why_it_works: Exploration gives a reason to travel beyond the best grinding spot and gives updates a place to live, creating 'new map' excitement every few weeks.
+    confidence: low
+    evidence:
+      - type: data
+        title: Fisch update titles on RoWatcher game tracker
+        url: https://rowatcher.com/games/5750914919
+        needs_verification: true
+    patterns: [ rotating-setting-same-rules ]
+  - kind: fellowship
+    mechanic: Shared servers where players fish side by side and limited event bosses or rare spawns appear for everyone.
+    why_it_works: Fishing is a low-attention activity, so players chat while they play; shared rare spawns create crowd moments.
+    confidence: low
+    evidence:
+      - type: article
+        title: The Simulation Takeover (RoWatcher)
+        url: https://rowatcher.com/news/the-simulation-takeover-why-casual-sims-rule-roblox-in-2026
+        needs_verification: false
+        note: Notes players can chat while fishing or gardening as a key sim factor.
+    patterns: [ world-jackpot-event ]
+
+hooks: [ free_updates, word_of_mouth, streamer_friendly ]
+
+success_signals:
+  - signal: Peaked at 500,000+ concurrent players in late 2024, then about 150,000 daily.
+    evidence:
+      type: article
+      title: Is Fisch dying? (Ginx)
+      url: https://www.ginx.tv/en/fisch-dead-game
+      needs_verification: true
+  - signal: About 4 billion lifetime visits; estimated US$3-6m monthly (third-party estimate).
+    evidence:
+      type: data
+      title: The 10 highest-earning Roblox games in 2026 (RoWatcher)
+      url: https://rowatcher.com/news/the-10-highest-earning-roblox-games-in-2026-and-what-they-mean-for-the-platform
+      needs_verification: false
+  - signal: After acquisition by DoBig (Nov 2024), harsher monetization and limited-stock sales caused a player drop; the game returned to its creator in Aug 2025 and recovered with quality-of-life updates.
+    evidence:
+      type: article
+      title: Is Do Big still developing Fisch? (Roonby)
+      url: https://roonby.com/2026/02/13/is-do-big-still-developing-fisch-here-are-the-facts-so-far/
+      needs_verification: true
+
+monetization: Free to play with game passes, Robux rods and cosmetics, and limited-stock paid items. The DoBig period showed the danger; a limited item whose stock was raised after selling out angered players and helped push some to the simpler competitor Fish It!. After the creator returned, intrusive monetization was reduced.
+
+criticisms:
+  - Monetization changes under the acquiring studio (limited stock raised after selling out) broke trust.
+  - Some players found the reel minigame tedious when grinding large numbers of fish.
+  - A simpler, luck-based clone (Fish It!) overtook it with younger players, showing a skill barrier can cap reach.
+
+lessons:
+  - A light skill check inside a collection game makes rare rewards feel earned.
+  - Combinatorial variants (size, weight, mutation) let a modest species list feel endless.
+  - Fake scarcity (raising limited stock) destroys trust faster than any content can rebuild it.
+  - If your core needs skill, expect a low-skill competitor to take the youngest audience; consider an auto mode.
+
+status: draft
+contributors: [ atlas-research-agent ]

@@ -1,0 +1,42 @@
+id: desktop-strip-ui
+name: Desktop companion strip
+ko: 바탕화면 띠 게임
+kinds:
+- submission
+tier: signature
+description: The game lives in a thin always-on-top bar on a screen edge and can count the player's normal computer activity as play, so it progresses in peripheral vision while they work.
+why_transferable: Captures hours of screen time in contexts where games normally cannot run.
+how_to_apply:
+- Design for a one-row layout readable at a glance.
+- Offer horizontal and vertical modes and zoom.
+- Keep inputs rare and progress visible.
+- Count global inputs (respecting privacy - counts only, no content).
+pitfalls:
+- Distracting animations annoy workers.
+- Small laptops lack space.
+- 'Ethics: Global key logging raises privacy concerns; state clearly no keys are recorded.'
+keywords:
+- desktop companion strip
+- desktop strip ui
+- ambient input as play
+- peripheral play
+- desktop companion
+- bongo cat
+- rustys retirement
+- 바탕화면 띠 게임
+- 화면 가장자리 띠 UI
+- 평소 입력이 곧 플레이
+related:
+- familiar-ruleset-as-onboarding
+- show-the-odds
+- reactive-dialogue-priority-queue
+- player-trading-economy
+fits_categories:
+- idle-incremental
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 4
+  market: 4
+debate_note: Merged ambient input as play here because they deliver the same mechanic and feeling.

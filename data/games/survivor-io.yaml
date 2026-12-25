@@ -1,0 +1,115 @@
+id: survivor-io
+title: Survivor!.io
+ko_title: 탕탕특공대
+category: mobile-rpg-idle
+year: 2022
+developer: Habby
+genres: [ roguelite, bullet-heaven, hybrid-casual ]
+platforms: [ android, ios ]
+links:
+  app_store: https://apps.apple.com/app/survivor-io/id1528941310
+summary: Habby's mobile take on Vampire Survivors — 15-minute zombie runs with auto-firing weapons, boss arenas every few minutes and weapon evolutions, sitting on top of Archero's chapter, gear and energy meta.
+unique_hook: Locked boss arenas that interrupt the open horde — a ring closes around you, the screen clears, and you must kill a telegraphed boss to continue, turning a timer-survival genre into a run with chapters and climaxes.
+audience: Mass-market mobile players; strongest in Taiwan, China and Korea (over 75% of revenue) rather than the US.
+first_minutes: A cartoon soldier in a city of zombies in business suits; you only move, and a kunai fires by itself. Within 30 seconds you level up and pick from 3 skills (drones, brick, soccer ball, force field). By minute 5 a warning appears, a cage closes and a boss arrives. Crates drop meat, a magnet or a screen-clearing bomb.
+
+core_loop:
+  - Move with one thumb; weapons fire automatically
+  - Collect EXP gems, level up, pick 1 of 3 active or passive skills (6 active and 6 passive slots)
+  - Smash crates for healing, magnet or bomb; open boss chests for multi-upgrades
+  - Pair a maxed weapon with its matching passive to evolve it
+  - Survive waves and boss arenas until the 15-minute timer or die
+  - Spend gold and designs on gear and talents; claim chapter chests, daily quests, passive income; use energy for the next run
+
+fun_factors:
+  - kind: fantasy
+    mechanic: Power rises every level until the screen fills with damage numbers and the kill counter spins; playful weapons (bricks, soccer balls) keep tone light.
+    why_it_works: The fragile start makes the late-run storm feel earned; it is a 15-minute power fantasy on a phone.
+    patterns: [ power-fantasy-escalation ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "PocketGamer.biz (AppQuantum): How innovation and iteration has transformed Survivor.io"
+        url: http://www.pocketgamer.biz/how-innovation-and-iteration-has-transformed-survivorio/
+        needs_verification: false
+  - kind: challenge
+    mechanic: Bosses spawn in confined arenas you cannot leave, after the screen is cleared, with warnings beforehand; a boss every 5 minutes in a 15-minute run.
+    why_it_works: Breaks the run into readable acts with peaks, so players stop watching the timer and anticipate the next climax; a clear test checks whether the build works.
+    patterns: [ telegraphed-intent, arena-lock-boss-beat ]
+    confidence: high
+    evidence:
+      - type: article
+        title: PocketGamer.biz — boss and flow design refinements over Vampire Survivors
+        url: http://www.pocketgamer.biz/how-innovation-and-iteration-has-transformed-survivorio/
+        needs_verification: false
+      - type: article
+        title: Naavik — rounds up to 15 minutes, boss every 5 minutes
+        url: https://naavik.co/deep-dives/survivorio-archeros-footsteps/
+        needs_verification: false
+  - kind: discovery
+    mechanic: Weapon evolutions from maxed weapon plus a specific passive, opened from a boss chest.
+    why_it_works: Recipes create a mid-run goal and the moment of evolution is a big visual payoff; finding a combo feels like discovery.
+    patterns: [ hidden-combo-discovery, pick-one-of-few ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Evolution recipes shown in the in-game skill codex
+  - kind: submission
+    mechanic: Move-only control with auto-aim; run fits a short break.
+    why_it_works: Very low input load makes it relaxing while still allowing positional skill.
+    patterns: [ low-input-high-output ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Naavik — one-finger control, auto-aim
+        url: https://naavik.co/deep-dives/survivorio-archeros-footsteps/
+        needs_verification: false
+  - kind: challenge
+    mechanic: Retention scaffolding around the run — stage-completion chests, weekday-specific dailies, passive income, mail gifts, ad-watched daily chests.
+    why_it_works: Habby's stated bet is that habit leads to first purchase; something always waits in the lobby, so even a failed run pays out.
+    patterns: [ meta-unlocks, daily-cycle-pacing ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: PocketGamer.biz — retention tools
+        url: http://www.pocketgamer.biz/how-innovation-and-iteration-has-transformed-survivorio/
+        needs_verification: false
+
+hooks: [ short_session, free_updates ]
+
+success_signals:
+  - signal: Nearly US$9M IAP and 8M downloads within about a month of the 2022 Android launch
+    evidence:
+      type: data
+      title: PocketGamer.biz (AppQuantum)
+      url: http://www.pocketgamer.biz/how-innovation-and-iteration-has-transformed-survivorio/
+      needs_verification: false
+  - signal: Passed Archero's revenue peaks in about two months; revenue curve about 3x as steep
+    evidence:
+      type: data
+      title: Naavik deep dive
+      url: https://naavik.co/deep-dives/survivorio-archeros-footsteps/
+      needs_verification: false
+  - signal: Still about US$5M per month three years after launch
+    evidence:
+      type: article
+      title: Global Games Forum
+      url: https://www.globalgamesforum.com/news/how-survivor.io-continues-to-pull-in-5-million-a-month-three-years-later
+      needs_verification: true
+
+monetization: Habby recipe — energy per run, gear with rarities upgraded by designs, chests, hard-currency revives, paid level passes and chapter-completion offers. Early packs give a fast power spike, which is where most conversion happens.
+
+criticisms:
+  - Progress measured by survival time is less legible than Archero's room count.
+  - Trials mode gives max power early, leaving little room for later growth (Naavik).
+  - Later spending gives little visible gain; one hero and one gear set is enough; grows into a heavy IAP ARPG.
+  - Core loop closely copied from Vampire Survivors.
+
+lessons:
+  - Break an open-ended survival timer into acts with locked boss arenas to create peaks.
+  - Port a proven PC loop to mobile by removing controls, not adding them.
+  - Fill the lobby with small rewards so a failed run still feels productive.
+  - Make power progress legible (rooms, chapters) rather than only time survived.
+
+status: draft
+contributors: [ atlas-research-agent ]

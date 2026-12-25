@@ -1,0 +1,42 @@
+id: losable-physical-progress
+name: Losable physical progress
+ko: 잃을 수 있는 위치 진행
+kinds:
+- challenge
+- narrative
+- sensation
+tier: signature
+description: Progress is position in a single continuous world with no checkpoints, controlled with an unusual but fully deterministic input, so a mistake can cost minutes but is always the player's own.
+why_transferable: Extreme stakes create unforgettable moments and spectator drama in any game that can afford a small audience.
+how_to_apply:
+- Build one continuous vertical or horizontal course.
+- Use deterministic controls so all loss is attributable.
+- Make falls spectacular and legible to viewers.
+- Choose one physical control scheme with no randomness.
+pitfalls:
+- Without deterministic controls, it becomes rage bait and mass quitting.
+- Narrow audience; best for short, premium or streaming-focused games.
+- Frustration for casual players - keep a casual mode.
+keywords:
+- losable physical progress
+- awkward but deterministic controls
+- no checkpoint continuous world
+- tower of hell
+- getting over it
+- 잃을 수 있는 위치 진행
+- 어색하지만 정직한 조작
+related:
+- shared-clock-race
+- instantly-readable-clip
+- random-section-assembly
+- opt-in-challenge-layers
+fits_categories:
+- action-platformer
+- roblox
+cost: medium
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 3
+  market: 4
+debate_note: Merged awkward but deterministic controls here because they deliver the same mechanic and feeling.

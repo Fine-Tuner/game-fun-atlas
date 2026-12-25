@@ -1,0 +1,82 @@
+id: plus-1-speed-keyboard-escape
+title: +1 Speed Keyboard Escape
+category: roblox
+year: 2026
+developer: SecretVerse Studio
+genres: [ obby, simulator, incremental ]
+platforms: [ roblox, pc, mobile ]
+summary: A 2026 breakout that fuses an obby with a number-go-up simulator - every step on a giant keyboard key adds +1 speed, so you literally get faster as you play, then rebirth for multipliers; it hit a 7M+ concurrent peak.
+unique_hook: Movement itself is the currency - each step permanently raises your run speed, so progress is felt in your thumbs, not just seen in a number.
+audience: Younger Roblox players (roughly 7-13) on mobile who like obbies and simulators; viewers of "+1 every second" trend videos.
+first_minutes: You spawn on a world of candy-coloured keyboard keys; each step ticks your speed up and you visibly accelerate. Within a minute you reach a jump you cannot clear yet, learn to stand on a treadmill or grab a wins pad, and within ten minutes you rebirth for a multiplier and run past what stopped you.
+core_loop:
+  - Run across keyboard-key stages; each key stepped on gives +1 speed
+  - Use the higher speed to clear longer gaps and reach new stages
+  - Grab wins pads on stages you can clear; idle on treadmills for passive speed
+  - Spend wins on trails and auras that multiply gains
+  - Rebirth to reset speed for a permanent multiplier and push further
+fun_factors:
+  - kind: sensation
+    mechanic: +1 speed per key step, so the avatar visibly and permanently accelerates.
+    why_it_works: Embodied progress - the reward changes how the game feels, not just a stat; accelerating is inherently thrilling and absurd (great for clips).
+    patterns: [ juicy-core-verb, movement-as-currency ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "+1 Speed Keyboard Escape: how to level up fast (All Things How)"
+        url: https://allthings.how/1-speed-keyboard-escape-how-to-level-up-fast-roblox/
+        needs_verification: false
+  - kind: challenge
+    mechanic: Gaps and stages gated by current speed; falling returns you to the start of the stretch.
+    why_it_works: Simulator numbers have a concrete obby purpose - you can see the wall your speed will soon break, a near-term goal every minute.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "+1 Speed Keyboard Escape (All Things How)"
+        url: https://allthings.how/1-speed-keyboard-escape-how-to-level-up-fast-roblox/
+        needs_verification: false
+    patterns: [ movement-as-currency ]
+  - kind: submission
+    mechanic: Treadmills give passive multipliers while idle (Free 1x up to Admin 100x); trails and auras stack multiplicatively; rebirths reset for permanent multipliers.
+    why_it_works: Idle-friendly for short attention; stacking multipliers produce the number-go-up dopamine of incrementals.
+    patterns: [ low-input-high-output, prestige-reset ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "+1 Speed Keyboard Escape (All Things How)"
+        url: https://allthings.how/1-speed-keyboard-escape-how-to-level-up-fast-roblox/
+        needs_verification: false
+  - kind: fellowship
+    mechanic: Personalized social codes generated in the official Discord (expire after 15 minutes) instead of public codes.
+    why_it_works: Funnels players into the community and makes codes feel personal and urgent.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "+1 Speed Keyboard Escape (All Things How)"
+        url: https://allthings.how/1-speed-keyboard-escape-how-to-level-up-fast-roblox/
+        needs_verification: false
+    patterns: []
+hooks: [ short_session, word_of_mouth ]
+success_signals:
+  - signal: 7M+ peak concurrent players and #10 by total playtime on Roblox in 2026, named a 2026 breakout by Roblox Replay
+    evidence:
+      type: data
+      title: Roblox 2026 Replay stats (Beebom)
+      url: https://beebom.com/roblox-2026-replay-stats-revealed/
+      needs_verification: false
+  - signal: Spawned many near-identical clones (e.g. other "+1 speed escape" games), a sign of a platform trend
+    evidence:
+      type: article
+      title: Codes guides warning about lookalike games
+      needs_verification: true
+monetization: Free-to-play. Paid treadmill tiers and multiplier boosts (top treadmill tiers appear to be Robux-gated), trails/auras and speed packs. Paying multiplies the idle rate, which is the classic simulator model.
+criticisms:
+  - Shallow, trend-chasing design; easily cloned.
+  - Paid multipliers dominate progression.
+  - Likely short lifespan compared with depth-driven hits.
+lessons:
+  - Make the reward change the feel of play (speed, size, reach) rather than only a counter.
+  - Give simulator stats a visible physical gate so numbers have purpose.
+  - Trend-fusion (obby + simulator) can explode on Roblox but needs depth to last.
+status: draft
+contributors: [ atlas-research-agent ]

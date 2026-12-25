@@ -1,0 +1,44 @@
+id: movement-as-currency
+name: Movement as currency
+ko: 움직임이 곧 보상
+kinds:
+- sensation
+- challenge
+- submission
+tier: situational
+description: The reward directly changes how the avatar moves (speed, jump, size), and that same stat is the key to the next area, so progress is felt in the hands and opens the map at once.
+why_transferable: Embodied progression feels better than numbers in any action game.
+how_to_apply:
+- Grant +1 speed/jump per action.
+- Gate areas by that stat.
+- Add rebirth multipliers.
+- Tie area gates to a stat threshold shown on the gate.
+pitfalls:
+- Physics breaks at extreme values.
+- Shallow long-term.
+keywords:
+- movement as currency
+- upgrade is the key
+- traversal milestone mounts
+- stat gated obby
+- steal an egg
+- palworld
+- fish it
+- 움직임이 곧 보상
+- 보상이 곧 이동 능력
+- 업그레이드가 곧 열쇠
+related:
+- variant-and-mutation-collection
+- show-the-odds
+- low-input-high-output
+- stealable-income-engine
+fits_categories:
+- survival-sandbox
+- roblox
+cost: low
+scores:
+  producer: 5
+  psychology: 3
+  transfer: 3
+  market: 4
+debate_note: Merged upgrade is the key here because they deliver the same mechanic and feeling.

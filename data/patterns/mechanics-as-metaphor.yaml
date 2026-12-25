@@ -1,0 +1,45 @@
+id: mechanics-as-metaphor
+name: Mechanics as metaphor
+ko: 규칙으로 감정 전하기
+kinds:
+- narrative
+tier: signature
+description: Use a rule of the core mechanic to make the player feel what the story is about, up to making the compulsive loop itself the story's subject.
+why_transferable: Ludonarrative alignment works in any genre with clear rules.
+how_to_apply:
+- Identify the emotion of a story beat (discomfort, compromise).
+- Modify the mechanic in that level to create matching friction.
+- Do not explain; let the player notice.
+- Identify what the core loop asks of the player psychologically.
+- Pick one rule and break it once at the emotional peak; do not explain.
+pitfalls:
+- Friction that feels like a bug reads as bad design, not story.
+- Metaphors that are too heavy-handed feel preachy.
+keywords:
+- mechanics as metaphor
+- mechanic as complicity
+- mechanic friction as emotion
+- mechanic as theme
+- player complicity
+- celeste
+- hotline miami
+- universal paperclips
+- 규칙으로 감정 전하기
+- 플레이어를 공범으로 만드는 기믹
+related:
+- instant-restart
+- one-hit-choreography
+- interlocking-abilities
+- visible-assist-options
+fits_categories:
+- coop-social
+- cozy-sim
+- action-platformer
+- idle-incremental
+cost: low
+scores:
+  producer: 3
+  psychology: 5
+  transfer: 5
+  market: 3
+debate_note: Merged mechanic as complicity here because they deliver the same mechanic and feeling.

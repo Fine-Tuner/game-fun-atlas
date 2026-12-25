@@ -1,0 +1,438 @@
+- slug: knowledge-as-progression
+  name: Knowledge as progression
+  kinds: [discovery]
+  description: Remove upgrades, keys and collectibles so the only thing that changes between attempts is what the player knows; everything is reachable from the start if you understand how.
+  how_to_apply:
+    - List every gate in your game and replace item or stat gates with information gates (a timing, a hidden path, a code, a rule).
+    - Make the world fully reachable from the start, but physically or temporally hard without knowing the trick.
+    - Carry only a knowledge record across deaths or loops.
+    - Playtest by asking players to explain why they could suddenly progress; if the answer is "I had the item", remove it.
+  pitfalls:
+    - Players without a clear question wander aimlessly; seed specific curiosities early.
+    - One-time experience; zero replay value once known, and extremely spoiler-sensitive.
+  fits_genres: [exploration, mystery, metroidvania, time-loop, immersive-sim]
+  source_games: [outer-wilds, the-exit-8, return-of-the-obra-dinn]
+  why_transferable: Insight is the most personal reward a game can give, and it costs no content to grant; any game with secrets can shift some gates from items to understanding.
+  implementation_cost: medium
+
+- slug: clockwork-world-schedule
+  name: Clockwork world schedule
+  kinds: [discovery]
+  description: The world runs on a fixed, repeating timetable of events regardless of the player, so learning when and where things happen becomes the puzzle.
+  how_to_apply:
+    - Define a short loop (e.g. 20 minutes) with deterministic events at fixed times.
+    - Make several events visible from far away so players can notice and plan to be there.
+    - Let some locations only be reachable at certain moments.
+  pitfalls:
+    - Waiting for an event is boring; give a skip or a fast-travel-to-time option.
+    - Heavy authoring and testing cost for physics-based events.
+  fits_genres: [time-loop, adventure, immersive-sim, mystery]
+  source_games: [outer-wilds]
+  why_transferable: Predictability creates mastery and makes repetition feel like investigation rather than grind.
+  implementation_cost: high
+
+- slug: question-mark-knowledge-map
+  name: Question-mark knowledge map
+  kinds: [discovery]
+  description: A journal that shows what the player has seen (photos) and what they have only heard about (question marks), linked as a graph, without ever naming a destination.
+  how_to_apply:
+    - Log every clue automatically as a node, linking it to the mystery it relates to.
+    - Show unknown-but-referenced things as visible blanks or question marks.
+    - Never add objective markers; the blanks are the nudge.
+  pitfalls:
+    - Too explicit a map becomes a checklist and kills self-direction.
+    - Too vague and players get lost; tune by playtest.
+  fits_genres: [mystery, exploration, detective, open-world]
+  source_games: [outer-wilds, return-of-the-obra-dinn, disco-elysium]
+  why_transferable: Visualising the curiosity gap drives exploration in any game with lore or secrets while preserving the player's sense of agency.
+  implementation_cost: medium
+
+- slug: anomaly-as-hook
+  name: Anomaly as hook
+  kinds: [discovery]
+  description: Provoke curiosity with specific oddities against a known background; a distant visible object, repeated mentions of a place, a pattern with one exception, contradictory records.
+  how_to_apply:
+    - First teach the normal (a home area the player knows well).
+    - Place one exception in a series (three screens, only one has a disc).
+    - Plant a contradiction between two sources and let the player resolve it.
+    - Make important places visible on the horizon before they are reachable.
+  pitfalls:
+    - Anomalies before the baseline is learned do not register; the crash-into-village test in Outer Wilds failed for this reason.
+    - Red herrings that lead nowhere breed distrust.
+  fits_genres: [exploration, mystery, horror, adventure]
+  source_games: [outer-wilds, the-exit-8]
+  why_transferable: A nameable question is a stronger motivator than a waypoint in any genre.
+  implementation_cost: low
+
+- slug: learn-the-baseline
+  name: Learn the baseline, spot the anomaly
+  kinds: [challenge, discovery]
+  description: Repeat a single space until the player knows it intimately, then test them on whether anything has changed.
+  how_to_apply:
+    - Build one compact, detailed, realistic space with many small elements.
+    - Repeat it with variations ranging from blatant to subtle.
+    - Use a single binary judgement (changed or not) as input.
+  pitfalls:
+    - Ultra-subtle changes feel unfair when they reset progress.
+    - Content runs out fast; short game length.
+  fits_genres: [horror, puzzle, walking-sim, observation]
+  source_games: [the-exit-8]
+  why_transferable: Cheap to build (one environment, many variants) and turns the player's memory into the main mechanic.
+  implementation_cost: low
+
+- slug: streak-reset-tension
+  name: Streak counter with full reset
+  kinds: [challenge]
+  description: Progress is a visible streak counter (0 to N) and any single mistake resets it to zero.
+  how_to_apply:
+    - Show the counter prominently in the world (an exit sign number).
+    - Keep each step short so a reset costs minutes, not hours.
+    - Keep N small (around 8).
+  pitfalls:
+    - Long steps or opaque failure reasons make resets rage-inducing.
+  fits_genres: [puzzle, horror, arcade, rhythm]
+  source_games: [the-exit-8]
+  why_transferable: Loss aversion grows with every correct step, producing rising tension with no extra content.
+  implementation_cost: low
+
+- slug: batch-verification
+  name: Batch verification of answers
+  kinds: [challenge]
+  description: Only confirm the player's answers when several are correct at once (e.g. three), never individually, so guessing cannot brute-force the puzzle.
+  how_to_apply:
+    - Let players enter tentative answers freely.
+    - Confirm in groups of three; reduce to two near the end to avoid a final guessing wall.
+    - Make the confirmation moment loud and celebratory.
+  pitfalls:
+    - If some answers rely on very thin evidence, players get stuck guessing combinations.
+  fits_genres: [deduction, mystery, quiz, logic-puzzle]
+  source_games: [return-of-the-obra-dinn]
+  why_transferable: Any game with answer entry (codes, identification, deduction boards) can raise the value of reasoning by coarsening feedback.
+  implementation_cost: low
+
+- slug: frozen-moment-investigation
+  name: Frozen moment investigation
+  kinds: [discovery, narrative]
+  description: Present key story beats as explorable frozen 3D tableaux with a few seconds of audio; the player walks inside the moment to gather clues.
+  how_to_apply:
+    - Stage each moment densely with incidental details and bystanders.
+    - Pair it with a short audio clip that sets context but does not explain.
+    - Allow revisiting old moments later with new knowledge.
+  pitfalls:
+    - Expensive if each tableau needs bespoke posing; limit count.
+  fits_genres: [detective, mystery, horror, narrative-adventure]
+  source_games: [return-of-the-obra-dinn]
+  why_transferable: Replaces cutscenes with active observation, turning story delivery into gameplay.
+  implementation_cost: medium
+
+- slug: rules-as-objects
+  name: Rules as manipulable objects
+  kinds: [discovery, challenge]
+  description: The rules of the game exist as objects inside the level that the player can move, break or recombine, with immediate effect.
+  how_to_apply:
+    - Represent rules in a tiny grammar (noun IS property).
+    - Rebuild the rule set every time a rule object moves and show the result instantly.
+    - Resolve conflicts with clear precedence (NOT overrides).
+    - Design levels backward from surprising rule interactions.
+  pitfalls:
+    - Combinatorial explosion of edge cases (stacked words) is costly.
+    - Ambiguous word semantics make puzzles feel arbitrary.
+  fits_genres: [puzzle, sandbox, programming-game]
+  source_games: [baba-is-you]
+  why_transferable: Letting players edit the rules produces a strong transgressive "I can do that?" thrill and can be scoped to a few rule objects in other genres.
+  implementation_cost: medium
+
+- slug: one-insight-per-puzzle
+  name: One insight per puzzle
+  kinds: [challenge]
+  description: Each puzzle is built around exactly one surprising idea; once seen, the solution is short.
+  how_to_apply:
+    - Write down the single insight before building a level.
+    - Strip everything that does not support or hide that insight.
+    - Cut levels whose intended solution cannot be enforced or needs much scaffolding.
+  pitfalls:
+    - Without variety in insight types, puzzles feel samey.
+  fits_genres: [puzzle, platformer, escape-room]
+  source_games: [baba-is-you, portal-2]
+  why_transferable: Crisp aha moments make players feel smart; applies to any challenge design, including boss mechanics.
+  implementation_cost: low
+
+- slug: exploit-becomes-variant-level
+  name: Exploit becomes variant level
+  kinds: [discovery, challenge]
+  description: When playtesters find an unintended solution, keep the level and add a near-identical sibling that blocks the trick.
+  how_to_apply:
+    - Log every unintended solution in playtests.
+    - Ship the original, then a variant with a minimal change that disables the shortcut.
+    - Place the variant soon after so the player notices the twin.
+  pitfalls:
+    - Too many variants feel like padding.
+  fits_genres: [puzzle, strategy, speedrun-friendly-games]
+  source_games: [baba-is-you]
+  why_transferable: Converts QA findings into content and rewards player cleverness rather than punishing it.
+  implementation_cost: low
+
+- slug: parallel-puzzle-gating
+  name: Parallel puzzle gating with soft-gated extras
+  kinds: [challenge]
+  description: Offer several unsolved puzzles at once and mark the hardest as optional extras, so stuck players can switch problems.
+  how_to_apply:
+    - Open a hub of 5-10 puzzles where only a subset is needed to progress.
+    - Label the hardest as "Extra" and avoid numbering that implies linear order.
+    - Provide unlimited undo/restart.
+  pitfalls:
+    - Numbered levels imply an order and trap players on hard ones.
+  fits_genres: [puzzle, metroidvania, open-world]
+  source_games: [baba-is-you]
+  why_transferable: Being stuck is the main churn point in puzzle content; parallel options keep momentum.
+  implementation_cost: low
+
+- slug: mechanics-as-moral-pressure
+  name: Mechanics as moral pressure
+  kinds: [narrative]
+  description: Tie moral choices to a resource the player needs (wage, time, family upkeep) so being kind has a mechanical cost.
+  how_to_apply:
+    - Pay the player per unit of efficient work (piece-rate).
+    - Make dependents consume that income daily on a clear end-of-day screen.
+    - Insert pleas and exceptions directly into the work queue.
+  pitfalls:
+    - If the economy is too generous, choices are free; too harsh, players stop caring and optimise.
+  fits_genres: [simulation, management, survival, narrative]
+  source_games: [papers-please]
+  why_transferable: Systemic morality is felt more strongly than dialogue choices and works in any resource game.
+  implementation_cost: low
+
+- slug: daily-rule-bulletin
+  name: Daily rule bulletin
+  kinds: [challenge]
+  description: Each new day adds one rule or document type to a task the player has already automated.
+  how_to_apply:
+    - Start with one trivial rule.
+    - Deliver new rules in a dedicated in-world document at day start.
+    - Never change rules on days with a major story interruption, so the bulletin is not ignored.
+  pitfalls:
+    - Late stacking becomes busywork; prune or automate old rules.
+  fits_genres: [simulation, puzzle, job-sim, cozy-management]
+  source_games: [papers-please]
+  why_transferable: Keeps players at the edge of competence with minimal new content per day.
+  implementation_cost: low
+
+- slug: tactile-desk-ui
+  name: Tactile desk UI
+  kinds: [sensation, challenge]
+  description: Documents and tools are physical objects on a desk to drag, overlap and stamp, with an inspect mode to link two mismatched fields.
+  how_to_apply:
+    - Make each item draggable with weight and limited desk space.
+    - Use a click-two-fields mechanic to formally flag a discrepancy.
+    - Add satisfying stamp and paper sounds.
+  pitfalls:
+    - Small screens and controllers struggle with crowded desks.
+  fits_genres: [simulation, detective, puzzle, job-sim]
+  source_games: [papers-please]
+  why_transferable: Physical manipulation makes paperwork-style tasks satisfying in any investigation or management game.
+  implementation_cost: medium
+
+- slug: skills-as-inner-voices
+  name: Skills as inner voices
+  kinds: [narrative, expression]
+  description: Each stat or skill speaks as a distinct character in dialogue, interjecting based on its level, so the build shapes the protagonist's personality.
+  how_to_apply:
+    - Give each skill a name, tone and agenda.
+    - Run passive checks on dialogue lines so high skills interject automatically.
+    - Let skills be wrong or manipulative sometimes.
+  pitfalls:
+    - Writing volume explodes; scope to a few voices for small teams.
+  fits_genres: [rpg, narrative-adventure, visual-novel]
+  source_games: [disco-elysium]
+  why_transferable: Makes progression legible and characterful; even a few talking stats add personality to any dialogue game.
+  implementation_cost: high
+
+- slug: failure-is-content
+  name: Failure is content
+  kinds: [narrative]
+  description: Visible-odds checks where failure produces fully written, often funnier or more revealing outcomes instead of a dead end.
+  how_to_apply:
+    - Show odds before choosing.
+    - Write a distinct, interesting failure branch for each important check.
+    - Avoid hard locks; failure redirects rather than blocks.
+  pitfalls:
+    - Doubles writing cost per check.
+  fits_genres: [rpg, narrative, tabletop-style, roguelite-events]
+  source_games: [disco-elysium]
+  why_transferable: Removes save-scumming incentive and encourages bold play in any game with probabilistic checks.
+  implementation_cost: medium
+
+- slug: beliefs-as-equipment
+  name: Beliefs as equipment
+  kinds: [expression]
+  description: Ideas or opinions the player encounters can be slotted and "researched" over time, granting perks and drawbacks that express who the character is.
+  how_to_apply:
+    - Unlock thoughts from conversations.
+    - Limit slots and require time to internalise.
+    - Pair each with flavour text and a stat trade-off.
+  pitfalls:
+    - Complex system; ZA/UM reportedly found it nearly unmanageable.
+  fits_genres: [rpg, narrative, roguelite]
+  source_games: [disco-elysium]
+  why_transferable: Gives identity mechanical weight and delayed payoff in any game with builds.
+  implementation_cost: medium
+
+- slug: non-violent-resolution-puzzle
+  name: Non-violent resolution as a puzzle
+  kinds: [narrative, challenge]
+  description: Every enemy can be resolved without killing by figuring out the right social actions, with killing remaining possible and remembered.
+  how_to_apply:
+    - Give each enemy 2-4 ACT options and a hidden mood state leading to a spare.
+    - Reward non-violence with story, not stats.
+    - Make the route consequences visible at the ending.
+  pitfalls:
+    - Pure trial-and-error ACT choices become tedious; telegraph hints in flavour text.
+  fits_genres: [rpg, adventure, action]
+  source_games: [undertale]
+  why_transferable: Adds a moral and social dimension to combat systems, turning every enemy into a character.
+  implementation_cost: medium
+
+- slug: attack-as-characterisation
+  name: Attack patterns as characterisation
+  kinds: [challenge, narrative]
+  description: Each enemy's attack pattern visually expresses its personality, and patterns combine when enemies attack together.
+  how_to_apply:
+    - Build short (a few seconds) dodge patterns per enemy themed to its personality.
+    - Let multi-enemy encounters merge patterns.
+    - Rarely repeat encounters.
+  pitfalls:
+    - Pattern authoring per enemy is costly.
+  fits_genres: [rpg, bullet-hell, action, boss-rush]
+  source_games: [undertale]
+  why_transferable: Every fight becomes storytelling; works in any action game with authored enemies.
+  implementation_cost: medium
+
+- slug: game-remembers-reloads
+  name: The game remembers reloads
+  kinds: [narrative, discovery]
+  description: Certain characters remember actions from previous saves or resets and comment on them.
+  how_to_apply:
+    - Store a small persistent flag file separate from save slots.
+    - Use it sparingly for a few powerful callbacks.
+  pitfalls:
+    - Overuse dilutes the eeriness; players may feel punished for experimenting.
+  fits_genres: [rpg, narrative, horror, roguelite]
+  source_games: [undertale, doki-doki-literature-club]
+  why_transferable: Breaks the safe-reload assumption, making choices feel real in any branching game.
+  implementation_cost: low
+
+- slug: genre-disguise-bait-and-switch
+  name: Genre disguise bait-and-switch
+  kinds: [narrative, discovery]
+  description: Present as a familiar, cosy genre long enough to build attachment, then reveal the real genre.
+  how_to_apply:
+    - Commit fully to the surface genre's tropes and art.
+    - Seed small wrong details before the turn.
+    - Turn hard at the moment of highest attachment.
+  pitfalls:
+    - Slow opening loses players who do not enjoy the surface genre; after the twist there may be little left.
+  fits_genres: [visual-novel, horror, puzzle, narrative]
+  source_games: [doki-doki-literature-club, inscryption]
+  why_transferable: Twists that subvert genre create shock and viral word of mouth.
+  implementation_cost: low
+
+- slug: game-files-as-play-space
+  name: Game files as play space
+  kinds: [discovery]
+  description: Extend the game beyond its window; the player must edit or delete real (or simulated) files, or the game addresses their real environment.
+  how_to_apply:
+    - Use a virtual desktop on consoles and platforms that forbid file access.
+    - Make the file action a single, unforgettable story beat.
+  pitfalls:
+    - Platform restrictions and player distrust; never actually harm the system.
+  fits_genres: [meta-horror, puzzle, narrative]
+  source_games: [doki-doki-literature-club, inscryption]
+  why_transferable: Transgressing the screen boundary makes the player complicit and is memorable in any meta-narrative.
+  implementation_cost: low
+
+- slug: escape-room-meta-progression
+  name: Escape-room meta progression
+  kinds: [discovery]
+  description: Wrap a repeatable loop (card runs) in a physical room the player can explore between attempts, solving puzzles for permanent items and a way out.
+  how_to_apply:
+    - Make the hub a first-person room with interactable objects.
+    - Gate puzzle solutions partly on things learned during runs.
+    - Make the final escape change the game.
+  pitfalls:
+    - Once solved, the room no longer motivates further runs.
+  fits_genres: [roguelite, deckbuilder, puzzle]
+  source_games: [inscryption]
+  why_transferable: Gives roguelite persistence a mystery-flavoured form instead of plain stat upgrades.
+  implementation_cost: medium
+
+- slug: death-leaves-artifact
+  name: Death leaves an artifact
+  kinds: [expression]
+  description: When the player loses, they author a persistent artifact (a card, a ghost, a note) built from their run that appears in future runs.
+  how_to_apply:
+    - On death, let players combine traits from their current build into one item.
+    - Feed it into the future loot pool.
+  pitfalls:
+    - Can trivialise difficulty if too strong.
+  fits_genres: [roguelite, deckbuilder, action]
+  source_games: [inscryption]
+  why_transferable: Turns losses into authorship and softens the sting of failure in any run-based game.
+  implementation_cost: low
+
+- slug: talking-game-pieces
+  name: Talking game pieces
+  kinds: [narrative]
+  description: Cards, tools or UI elements have voices and opinions, advising or warning the player.
+  how_to_apply:
+    - Pick 2-4 pieces to give personalities.
+    - Let them comment on the player's choices and foreshadow.
+  pitfalls:
+    - Chattiness during tense play is annoying.
+  fits_genres: [deckbuilder, puzzle, strategy]
+  source_games: [inscryption, portal-2]
+  why_transferable: Cheap characterisation layered onto mechanics.
+  implementation_cost: low
+
+- slug: genre-shift-reveal
+  name: Genre shift reveal
+  kinds: [discovery]
+  description: The game changes genre or presentation between acts, re-framing everything that came before.
+  how_to_apply:
+    - Keep a shared core mechanic across shifts.
+    - Foreshadow the shift with diegetic hints.
+  pitfalls:
+    - Later acts are compared to the opening; quality must hold.
+  fits_genres: [narrative, deckbuilder, adventure]
+  source_games: [inscryption, doki-doki-literature-club]
+  why_transferable: Renews novelty and generates "you must play it" word of mouth.
+  implementation_cost: high
+
+- slug: mandatory-two-player-puzzle
+  name: Mandatory two-player puzzle
+  kinds: [fellowship, challenge]
+  description: Co-op puzzles that cannot be solved by one player, with precise non-verbal communication tools (pings, countdowns, gestures).
+  how_to_apply:
+    - Verify each puzzle requires both players' tools simultaneously.
+    - Add a world ping that shows exactly where a partner should act.
+    - Add a shared countdown for synchronised actions.
+  pitfalls:
+    - One player dominating; awkward with strangers.
+  fits_genres: [puzzle, platformer, co-op-adventure]
+  source_games: [portal-2]
+  why_transferable: Interdependence makes communication the fun and reduces hint-seeking.
+  implementation_cost: medium
+
+- slug: extend-existing-verb
+  name: Extend the existing verb
+  kinds: [discovery]
+  description: Add new complexity by changing how the world responds to the core verb (gels on surfaces) rather than adding new buttons.
+  how_to_apply:
+    - List what your core verb interacts with.
+    - Add elements that modify those interactions.
+    - Introduce each alone, then combine.
+  pitfalls:
+    - Motion sickness or readability issues when altering physics.
+  fits_genres: [puzzle, platformer, action]
+  source_games: [portal-2, baba-is-you]
+  why_transferable: Keeps controls simple while depth grows, which suits any game.
+  implementation_cost: low

@@ -1,0 +1,34 @@
+id: build-gated-event-options
+name: Build-gated event options
+ko: 빌드가 여는 이벤트 선택지
+kinds:
+- discovery
+- narrative
+tier: situational
+description: 'Narrative events show special choices only if the player carries a specific unit, item or system. For example, in FTL: Faster Than Light: text events with conditional blue options that only appear if you carry a specific crew species, system or weapon.'
+why_transferable: Rewards past build choices outside combat and seeds curiosity about other builds.
+how_to_apply:
+- Tag event options with requirements; highlight them in a distinct colour.
+- Make the special option clearly better or more interesting.
+- Show locked options greyed out with their requirement so players learn what to seek.
+pitfalls:
+- Content cost grows quickly with many conditions.
+- Players feel punished for builds that lack special options.
+keywords:
+- build-gated event options
+- build gated event options
+- ftl faster than light
+- 빌드가 여는 이벤트 선택지
+related:
+- power-budget-allocation
+- command-not-control
+- ai-storyteller-director
+- advancing-doom-front
+fits_categories:
+- strategy-tactics
+cost: medium
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 4
+  market: 3

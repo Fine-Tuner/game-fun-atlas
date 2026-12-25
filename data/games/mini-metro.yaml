@@ -1,0 +1,113 @@
+id: mini-metro
+title: Mini Metro
+ko_title: 미니 메트로
+year: 2014
+developer: Dinosaur Polo Club
+category: strategy-tactics
+genres: [ puzzle-strategy, transit-sim, minimalist, management ]
+platforms: [ pc, mobile, switch, ps4 ]
+links:
+  steam: https://store.steampowered.com/app/287980/
+  wikipedia: https://en.wikipedia.org/wiki/Mini_Metro_(video_game)
+summary: A minimalist subway-map puzzle where you draw colored lines between shape-coded stations in a growing city, redraw them live as demand shifts, and survive as long as possible before one station overcrowds.
+unique_hook: The game is a living transit diagram - the interface, the art and the rules are the same thing (a Beck-style metro map), and you can rip up and redraw any line at any moment while the trains keep running.
+audience: Casual and puzzle players, commuters, design lovers; anyone wanting a calm-looking but quietly stressful 10-20 minute session.
+first_minutes: Three stations (circle, triangle, square) appear; you drag a line between them and a train starts moving passengers immediately. Within a minute a new station pops up, then a river; within five minutes passengers pile up and you are re-routing lines and waiting for the next weekly upgrade.
+
+core_loop:
+  - New stations of different shapes spawn as the city grows; passengers appear as small shapes wanting any station of that shape
+  - Draw, extend and redraw lines by dragging; place trains and carriages; cross rivers with limited tunnels or bridges
+  - Watch passenger buildup and overcrowding timers on stations
+  - Each week, choose one of two upgrades (new line, carriage, interchange, extra tunnel)
+  - Survive until one station stays overcrowded too long; score is passengers delivered
+  - Retry or try another of 30+ real cities, daily challenges and harder modes
+
+fun_factors:
+  - kind: submission
+    mechanic: Clean flat visuals in the style of real metro maps, no menus or hidden stats, and procedural audio by Disasterpeace where each station and train contributes notes to an evolving minimalist score.
+    why_it_works: The calm aesthetic lowers the threat of a management game so it feels like doodling; the music grows out of your own network, so the act of building is literally composing. Players enter a flow state where the stress of overcrowding is wrapped in a soothing surface.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Mini Metro (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Mini_Metro_(video_game)
+        needs_verification: false
+        note: Procedural audio generates sound from player actions and network shape; IGF Excellence in Audio.
+      - type: interview
+        title: Peter Curry interviews on minimalism (search summary)
+        needs_verification: true
+        note: Curry says in a game this minimal, graphic design is game design; the network should be readable at a glance with no submenus.
+    patterns: [ juicy-core-verb, distinctive-constrained-art-style ]
+  - kind: challenge
+    mechanic: Limited line, train and tunnel supply; stations hold about six passengers before an overcrowding timer starts; game over when the timer completes.
+    why_it_works: Scarcity makes every line a trade-off and the visible timer creates rising tension with clear cause. Losing is always a specific station you saw coming, so players immediately want to retry with a better layout.
+    patterns: [ one-more-run, advancing-doom-front, scarce-connectors ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Mini Metro (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Mini_Metro_(video_game)
+        needs_verification: false
+        note: Stations hold six before overcrowding; game ends if a station stays overcrowded too long.
+  - kind: expression
+    mechanic: Lines can be redrawn at any time by dragging endpoints or segments; trains finish their journey then follow the new route.
+    why_it_works: Unlimited non-destructive editing invites constant tinkering and turns mistakes into fixable drafts, giving a strong sense of agency and authorship over "my network".
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Dragging a line segment reroutes it without cost
+    patterns: [ free-revision ]
+  - kind: challenge
+    mechanic: Weekly upgrade - each in-game week the player picks one of two random assets (line, carriage, interchange, tunnel/bridge).
+    why_it_works: A regular, small strategic decision paces the session and offers relief exactly when pressure peaks; the two-option choice is quick but meaningful.
+    patterns: [ pick-one-of-few ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Mini Metro (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Mini_Metro_(video_game)
+        needs_verification: false
+        note: Each week players receive new rolling stock and assets.
+  - kind: discovery
+    mechanic: 30+ real-world city maps (London, Paris, New York with historic variants) with distinct rivers and geography; rare unique shapes (star, diamond, cross) appear late.
+    why_it_works: Real cities add recognisable fantasy ("I'm designing the Tube") and each map's geography forces new patterns, extending variety cheaply.
+    patterns: [ collection-checklist, familiar-ruleset-as-onboarding ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Mini Metro (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Mini_Metro_(video_game)
+        needs_verification: false
+        note: 34 city maps as of 2023; historic alternate maps for London, Paris, New York.
+
+hooks: [ low_price, short_session, word_of_mouth, early_access_iteration, free_updates ]
+
+success_signals:
+  - signal: Sold over 1 million copies by 2018 and reportedly 5-7 million later
+    evidence:
+      type: article
+      title: Mini Metro surpasses 1 million sold (Game Developer) and NZGDA studio page
+      url: https://www.gamedeveloper.com/console/-i-mini-metro-i-surpasses-1-million-sold
+      needs_verification: true
+  - signal: IGF 2016 Excellence in Audio winner, BAFTA Debut Game nominee; began as a Ludum Dare 26 entry ranked first in Innovation
+    evidence:
+      type: wiki
+      title: Mini Metro (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Mini_Metro_(video_game)
+      needs_verification: false
+
+monetization: Premium (about $10 PC, a few dollars on mobile) with free city updates; a premium mobile title that still sold comparably to PC.
+
+criticisms:
+  - Can become repetitive; each session plays similarly once core strategies are learned.
+  - End state feels inevitable - you always eventually lose in normal mode, which some find unsatisfying.
+  - Limited depth in transit simulation for players expecting a fuller management game.
+
+lessons:
+  - When the visuals are the rules, readability becomes the main design tool - no menus, everything visible.
+  - Let players edit their structure freely while the simulation runs; low-cost undo invites experimentation.
+  - Generate audio from the player's own actions to make building feel like creating.
+  - Use a regular small choice (pick 1 of 2 each week) as both pacing and relief.
+
+status: draft
+contributors: [ atlas-research-agent ]

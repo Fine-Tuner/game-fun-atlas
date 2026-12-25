@@ -1,0 +1,121 @@
+id: ball-x-pit
+title: Ball x Pit
+ko_title: 볼 x 핏
+year: 2025
+developer: Kenny Sun
+genres: [ roguelite, brick-breaker, bullet-heaven, base-building ]
+category: roguelite
+platforms: [ pc, console ]
+links:
+  steam: https://store.steampowered.com/app/2062430/
+summary: A brick-breaker meets survivors-like where you fire ricocheting balls at descending enemy hordes, fuse balls into new types mid-run, and between runs rebuild a city whose buildings gradually automate the game into an idle loop.
+unique_hook: Breakout-style ricochet physics as the attack verb, with ball fusion (combine two balls into a new one) during runs and a base-building layer whose buildings automate play, so 'the more you play, the less you play'.
+audience: Survivors-like and incremental/idle fans who enjoy numbers going up; players who liked Vampire Survivors and Balatro.
+first_minutes: >-
+  You aim and fire a ball upward into a pit where enemies march down like bricks; it ricochets between walls and foes, hitting many times per throw. Level-ups add new ball types (fire, poison, bleed) and you soon see two maxed balls fuse into something new. After a run you return to New Ballbylon and place buildings, harvesting resources by bouncing balls around the base. The two layers (action and city) are both shown within the first session.
+
+core_loop:
+  - Aim and fire balls into the pit; they ricochet off walls and enemies while you move to dodge
+  - Collect XP and level up; pick new balls or passives from random offers
+  - Fuse or evolve balls into new types for stronger effects
+  - Defeat the region boss or die; return to New Ballbylon
+  - Harvest resources by bouncing balls across the base and construct buildings (70+) that grant bonuses, characters and automation
+  - Unlock new characters with unique firing rules and new regions; repeat
+
+fun_factors:
+  - kind: sensation
+    mechanic: >-
+      Each ball bounces off walls and enemies many times per throw, so one shot produces a cascade of hits; area-of-effect ball types (burn, poison, explosion) chain across the horde.
+    why_it_works: >-
+      Physics-driven chains create a 'one input, many hits' cascade with satisfying, unpredictable rhythm, a fresh feel for the auto-attack genre.
+    patterns: [ low-input-high-output, juicy-core-verb ]
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Steam store page – brick-breaking, ricocheting balls
+        url: https://store.steampowered.com/app/2062430/
+        needs_verification: false
+  - kind: discovery
+    mechanic: >-
+      60+ randomized balls can be equipped and combined via Ball Fusion into hundreds of outcomes.
+    why_it_works: >-
+      Fusion is a recipe hunt like Vampire Survivors evolutions; uncovering a new combination is a curiosity reward and drives experimentation.
+    patterns: [ hidden-combo-discovery, pick-one-of-few ]
+    confidence: high
+    evidence:
+      - type: store_page
+        title: Steam store page – Ball Fusion with 60+ balls
+        url: https://store.steampowered.com/app/2062430/
+        needs_verification: false
+  - kind: submission
+    mechanic: >-
+      Base-building layer with 70+ buildings that grant bonuses and can automate resource gathering; some characters even pick upgrades for you (the Cogitator). Designer intent is to start as one game and slowly become an idle game.
+    why_it_works: >-
+      Stat growth and automation give a constant sense of progress even when skill plateaus; the designer frames it as pretending you get better by getting better stats, which appeals to incremental-game satisfaction.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Kotaku – Ball x Pit interview and review
+        url: https://kotaku.com/ball-x-pit-vampire-survivors-balatro-roguelike-2000642155
+        needs_verification: false
+      - type: interview
+        title: Gamefile – Ball x Pit interview
+        url: https://www.gamefile.news/p/ball-x-pit-x-interview
+        needs_verification: false
+    patterns: [ earned-automation, meta-unlocks ]
+  - kind: expression
+    mechanic: >-
+      Recruitable characters each change the firing rule (e.g. the Flagellant's balls must bounce off his body before re-firing; the Cogitator auto-picks upgrades); later updates add more.
+    why_it_works: >-
+      Rule-changing characters make the same pool of balls feel new and give players a playstyle identity.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Gamefile – Ball x Pit interview (Cogitator, Flagellant)
+        url: https://www.gamefile.news/p/ball-x-pit-x-interview
+        needs_verification: false
+    patterns: [ character-as-ruleset ]
+  - kind: challenge
+    mechanic: >-
+      Positioning and aim still matter (angle shots, dodge attacks), but the skill curve plateaus early by design; progress is driven by unlocks and stats across regions with unique hazards and bosses.
+    why_it_works: >-
+      Low skill ceiling keeps it relaxing and accessible while meta-progress maintains a clear sense of advancing.
+    patterns: [ meta-unlocks, one-more-run ]
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Kotaku – skill plateaus quickly (Kenny Sun)
+        url: https://kotaku.com/ball-x-pit-vampire-survivors-balatro-roguelike-2000642155
+        needs_verification: false
+
+hooks: [ low_price, short_session, word_of_mouth, streamer_friendly, free_updates ]
+
+success_signals:
+  - signal: 100,000 copies sold in 24 hours, 300,000 in five days and 400,000 in the first week; later reported above 1 million
+    evidence:
+      type: data
+      title: AppMagic – How Devolver's Ball x Pit bounced to $10M on Steam
+      url: https://appmagic.rocks/blog/BallxPit-10M-Steam
+      needs_verification: false
+  - signal: Overwhelmingly Positive on Steam (95% of 16,000+ English reviews), Metacritic 84
+    evidence:
+      type: store_page
+      title: Steam store page
+      url: https://store.steampowered.com/app/2062430/
+      needs_verification: false
+
+monetization: Premium (~$15) published by Devolver Digital, with free content updates planned.
+
+criticisms:
+  - Some critics feel wins are mostly predetermined by an invisible stat progression curve, leaving them feeling manipulated.
+  - Skill ceiling is low; outcomes depend more on unlocks than on play.
+  - The idle/automation drift can make the action feel optional.
+
+lessons:
+  - A familiar physics toy (Breakout ricochet) can freshen a crowded genre's attack verb.
+  - Fusion recipes give an auto-combat game a discovery layer at low content cost.
+  - Be deliberate about how much progress comes from stats versus skill; players notice when it is all stats.
+  - A meta-layer that gradually automates play can reward long-term players, but may hollow out the core.
+
+status: draft
+contributors: [ atlas-research-agent ]

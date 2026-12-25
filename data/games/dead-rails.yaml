@@ -1,0 +1,104 @@
+id: dead-rails
+title: Dead Rails
+ko_title: 데드 레일즈
+category: roblox
+year: 2025
+developer: RCM Games
+genres: [ survival, co-op, horror, western ]
+platforms: [ roblox, pc, mobile, console ]
+summary: A co-op Wild West zombie run where your base is a moving steam train - scavenge fuel, loot towns and hold off the undead at night on an 80 km ride; a familiar moving-base formula in a fresh skin that Roblox's own socials pushed into a 2025 breakout.
+unique_hook: The base is a train you must keep fuelled and moving - every stop to loot is a choice between greed and time, and the journey itself is the progress bar.
+audience: Roblox players around 9-15 in friend groups; fans of survival and "a dusty trip"-style vehicle games; YouTube viewers of Flamingo, KreekCraft and similar creators.
+first_minutes: You and up to five friends board a train in the desert, pick a starting class, shovel coal into the furnace and start rolling. Soon the first town appears - you hop off to grab guns, bandages and valuables while zombies stumble in - then night falls and you are shooting from the train roof. The distance counter makes the goal obvious.
+core_loop:
+  - Fuel the train with coal and anything burnable to keep moving
+  - Stop at towns, forts and landmarks to loot weapons, ammo, healing and sellable valuables
+  - Defend the train at night from zombie hordes, wolves and outlaws
+  - Sell loot for bonds and upgrade the train or kit
+  - Reach the end of the line (or die), earn bonds, unlock classes for the next run
+fun_factors:
+  - kind: challenge
+    mechanic: Train fuel burns constantly; leaving the train to loot risks it running dry or zombies boarding while you are away.
+    why_it_works: A constant push-your-luck dial - greed versus safety - that every friend in the squad argues about; tension without complex rules.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Dead Rails and the Hit Makers Formula (GameAnalytics)"
+        url: https://gameanalytics.com/blog/dead-rails-and-the-hit-makers-formula
+        needs_verification: false
+        note: Describes defend-the-train core and compares to Build A Boat and a dusty trip.
+    patterns: [ shared-fragile-base, greed-vs-tempo ]
+  - kind: fantasy
+    mechanic: 1899 Wild West setting with revolvers, shotguns, vampires and undead; train-mounted turrets.
+    why_it_works: A rare setting on Roblox wrapped around a familiar loop - "most advanced yet acceptable" - so it looks new in a thumbnail but plays instantly.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Dead Rails and the Hit Makers Formula (GameAnalytics)"
+        url: https://gameanalytics.com/blog/dead-rails-and-the-hit-makers-formula
+        needs_verification: false
+    patterns: [ familiar-ruleset-as-onboarding ]
+  - kind: fellowship
+    mechanic: Squads split jobs - driver/stoker, looters, defenders on the roof.
+    why_it_works: Natural role division without a class system; one shared vehicle keeps the group physically together and talking.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Co-op role split as played
+    patterns: [ shared-fragile-base, friend-squad-roles ]
+  - kind: discovery
+    mechanic: Procedural landmarks along the line (towns, forts, a castle, a lab) with unique loot and bosses.
+    why_it_works: The "what is at the next stop?" curiosity pulls the run forward; rare landmarks become rumours and video topics.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Landmarks along the route
+        note: Landmark list from community knowledge, not verified.
+    patterns: [ shared-fragile-base ]
+  - kind: expression
+    mechanic: Bonds earned per run unlock classes with different starting kits and perks.
+    why_it_works: Meta-progression gives losing runs a payout and gives friend groups complementary roles.
+    patterns: [ meta-unlocks ]
+    confidence: low
+    evidence:
+      - type: observation
+        title: Class unlocks
+        note: Needs verification against current build.
+hooks: [ co_op, streamer_friendly, word_of_mouth ]
+success_signals:
+  - signal: Featured on Roblox's official TikTok (499K+ likes), Instagram and X in late February 2025, then hit the front page within days
+    evidence:
+      type: article
+      title: "Dead Rails and the Hit Makers Formula (GameAnalytics)"
+      url: https://gameanalytics.com/blog/dead-rails-and-the-hit-makers-formula
+      needs_verification: false
+  - signal: Concurrency rose from hundreds to over 200K, with reports of 600K+ on a peak weekend; a Flamingo video reached 2M+ views
+    evidence:
+      type: article
+      title: "Dead Rails and the Hit Makers Formula (GameAnalytics)"
+      url: https://gameanalytics.com/blog/dead-rails-and-the-hit-makers-formula
+      needs_verification: false
+  - signal: Named by the 99 Nights in the Forest team as an inspiration, showing its influence on the 2025 co-op survival wave
+    evidence:
+      type: interview
+      title: "Creator Spotlight: The Story Behind 99 Nights in the Forest (DevForum)"
+      url: https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940
+      needs_verification: false
+  - signal: Decline after the breakout - trackers show steep drops by late 2025/2026, a typical Roblox hit curve
+    evidence:
+      type: data
+      title: RoWatcher "Is Dead Rails Dying?" tracker
+      url: https://rowatcher.com/games/7018190066/dead-rails/dying
+      needs_verification: true
+monetization: Free-to-play. Robux buys classes, bonds and convenience items; GameAnalytics reports revenue in the millions of dollars per month at its peak but gives no breakdown. Paid classes speed up runs rather than changing the train loop.
+criticisms:
+  - Content runs out quickly once the route is known; player counts fell sharply after the peak.
+  - Alpha-quality bugs and balance at launch.
+  - Success leaned heavily on Roblox's own promotion and creators, not long-term depth.
+lessons:
+  - A moving base creates push-your-luck decisions for free.
+  - Pair a proven loop with an under-used setting for "new but familiar".
+  - Distribution (platform features, creators) can matter more than polish - prepare a clip-friendly hook before launch.
+  - Plan post-breakout content early; Roblox hits decay fast without it.
+status: draft
+contributors: [ atlas-research-agent ]

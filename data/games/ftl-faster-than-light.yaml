@@ -1,0 +1,123 @@
+id: ftl-faster-than-light
+title: "FTL: Faster Than Light"
+ko_title: FTL
+year: 2012
+developer: Subset Games
+category: strategy-tactics
+genres: [ roguelite, real-time-with-pause, ship-management, strategy ]
+platforms: [ pc, ipad ]
+links:
+  steam: https://store.steampowered.com/app/212680/
+  wikipedia: https://en.wikipedia.org/wiki/FTL:_Faster_Than_Light
+summary: A roguelike where you are the starship captain, not the pilot - you split reactor power, send crew to put out fires and repair breaches, and pause real-time battles to give orders while a rebel fleet chases you across eight sectors.
+unique_hook: You command the ship as a set of rooms and systems from a cutaway view - combat is about which systems get power and which crew run where, so the Star Trek captain's "divert power to shields" fantasy is literally the core input.
+audience: PC strategy and sci-fi players who like hard, short roguelike runs (about 1-2 hours) and emergent disaster stories.
+first_minutes: The first beacon gives a text event and an easy fight; you learn to pause, click a weapon, target an enemy room, and watch shields drop. Within minutes a fire or hull breach forces you to move crew between rooms, and you realise the ship itself is the character you are keeping alive.
+
+core_loop:
+  - Jump to a beacon on the sector map, spending fuel while the rebel fleet advances behind you
+  - Resolve a text event (often a choice, with blue options unlocked by specific crew, systems or gear)
+  - Fight in pausable real time - assign reactor power, target enemy rooms, manage crew for fires, breaches and boarders
+  - Collect scrap, fuel, missiles, drones, crew and equipment; shop at stores
+  - Upgrade reactor and systems between fights, deciding between defence and offence
+  - Reach the exit beacon before the fleet catches you; repeat for eight sectors and fight the multi-phase flagship
+  - Die or win, unlock new ships and layouts via quests and achievements
+
+fun_factors:
+  - kind: fantasy
+    mechanic: Cutaway ship view with rooms (shields, engines, weapons, oxygen, medbay, piloting); reactor power is a limited pool of bars dragged between systems; combat can be paused at any time to issue orders.
+    why_it_works: The designers wanted players to feel like a captain giving orders, not a soldier. Pause plus power bars converts frantic sci-fi battle into a sequence of command decisions, which delivers the captain fantasy to people without twitch skill.
+    confidence: high
+    evidence:
+      - type: article
+        title: "FTW: The making of Faster Than Light (PocketGamer.biz)"
+        url: https://www.pocketgamer.biz/feature/58956/ftw-the-making-of-faster-than-light/
+        needs_verification: false
+        note: Core appeal is commanding a starship; earlier ship games cast the player as a foot soldier. Power management and crew movement replaced cut systems like food, morale and mutiny.
+      - type: wiki
+        title: "FTL: Faster Than Light (Wikipedia)"
+        url: https://en.wikipedia.org/wiki/FTL:_Faster_Than_Light
+        needs_verification: false
+        note: Real-time combat that can be paused; team wanted players to feel like a captain giving orders.
+    patterns: [ command-not-control, power-budget-allocation ]
+  - kind: narrative
+    mechanic: Cascading ship damage - hits cause fires that spread, hull breaches that vent oxygen, injured crew, disabled systems; boarders move room to room.
+    why_it_works: Failure arrives as a chain of small, legible disasters rather than a single number dropping, so every run produces a retellable story ("the fire took out medbay, then oxygen..."). Players remember their ships like characters.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Fire, breach and boarding systems interact during combat
+    patterns: [ ai-storyteller-director ]
+  - kind: challenge
+    mechanic: Rebel fleet advances one step per jump across a sector of about 20 beacons; fuel is consumed per jump.
+    why_it_works: A visible advancing threat makes every detour a priced decision - explore for scrap or run for the exit. It creates constant gentle time pressure without a real-time clock and prevents grinding.
+    patterns: [ route-choice-map, advancing-doom-front ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: "FTL: Faster Than Light (Wikipedia)"
+        url: https://en.wikipedia.org/wiki/FTL:_Faster_Than_Light
+        needs_verification: false
+        note: Eight sectors of about twenty beacons; jumps consume fuel and let the rebels advance.
+  - kind: discovery
+    mechanic: Text events with conditional blue options that only appear if you carry a specific crew species, system or weapon.
+    why_it_works: Blue options reward past build choices with a special payoff and plant a curiosity gap ("what would that option have done with a Rock crew?"), giving event text replay value and making crew composition matter outside combat.
+    patterns: [ hidden-combo-discovery, build-gated-event-options ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Blue event options depend on crew species or installed equipment
+  - kind: challenge
+    mechanic: Deliberately hard normal difficulty, permadeath, and a three-phase flagship boss in the final sector.
+    why_it_works: The team chose a low win rate as a throwback to hard games; a rare win carries weight and fuels word of mouth, and short runs keep losses from feeling like wasted evenings.
+    patterns: [ one-more-run, death-advances-story ]
+    confidence: high
+    evidence:
+      - type: article
+        title: "FTW: The making of Faster Than Light (PocketGamer.biz)"
+        url: https://www.pocketgamer.biz/feature/58956/ftw-the-making-of-faster-than-light/
+        needs_verification: false
+        note: Designed as a reaction to hand-holding modern games; normal is hard even for experienced players.
+  - kind: expression
+    mechanic: Ship unlocks with alternate layouts (A/B/C) earned through ship-specific quests and achievements; eight crew species with distinct traits.
+    why_it_works: Each ship forces a different strategy (boarding, drones, ion, cloaking), so unlocks change how you play rather than raising power, sustaining replay.
+    patterns: [ meta-unlocks ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: "FTL: Faster Than Light (Wikipedia)"
+        url: https://en.wikipedia.org/wiki/FTL:_Faster_Than_Light
+        needs_verification: false
+        note: Eight crew species; additional ships unlocked through objectives.
+
+hooks: [ low_price, word_of_mouth, streamer_friendly, free_updates, genre_revival ]
+
+success_signals:
+  - signal: Kickstarter raised over $200,000 against a $10,000 goal (about 10,000 backers)
+    evidence:
+      type: postmortem
+      title: Designing Without a Pitch - an FTL postmortem (Game Developer)
+      url: https://www.gamedeveloper.com/design/designing-without-a-pitch---an-em-ftl-em-postmortem
+      needs_verification: false
+  - signal: IGF Excellence in Design and Audience Award, GDC Best Debut 2013, Metacritic 84 (PC) / 88 (iPad)
+    evidence:
+      type: wiki
+      title: "FTL: Faster Than Light (Wikipedia)"
+      url: https://en.wikipedia.org/wiki/FTL:_Faster_Than_Light
+      needs_verification: false
+
+monetization: Premium (about $10), no microtransactions; the Advanced Edition was a free update for existing owners.
+
+criticisms:
+  - Very high and swingy difficulty - early sectors can doom a run through bad shop or event RNG.
+  - Unlocking some ships is hard because the required quests depend on random events (developers acknowledged this).
+  - Late game can converge on a few dominant strategies (e.g. shields plus beam weapons).
+
+lessons:
+  - Pick one feeling (here, being the captain) and cut every system that does not serve it.
+  - Pause-able real time lets non-twitch players enjoy hectic scenes as a series of decisions.
+  - A visible advancing threat makes exploration a priced choice without a stopwatch.
+  - Let past build choices unlock special options in narrative events.
+
+status: draft
+contributors: [ atlas-research-agent ]

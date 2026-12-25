@@ -1,0 +1,51 @@
+id: free-revision
+name: Free revision, no scarcity
+ko: 부담 없는 고치기
+kinds:
+- expression
+- submission
+- challenge
+tier: core
+description: Dismantling returns full resources and optional modes remove failure and limits, so players experiment and redesign without fear.
+why_transferable: Lowering the cost of mistakes invites creativity in any builder.
+how_to_apply:
+- Refund 100% on deconstruction.
+- Make dismantle fast and mass-selectable.
+- Allow drag edits; agents finish their current task and follow new routes.
+- Make building free and reversible.
+- Keep scarcity on the number of lines, not edits.
+pitfalls:
+- Removes some cost-of-mistake tension.
+- Makes some challenge trivial if editing is too powerful.
+keywords:
+- free revision, no scarcity
+- free revision and undo
+- no-scarcity sandbox
+- free refund rebuild
+- non destructive editing
+- no scarcity sandbox
+- threat free building zone
+- mini metro
+- gossip harbor
+- satisfactory
+- 부담 없는 고치기
+- 공짜로 고치고 되돌리기
+- 결핍 없는 샌드박스
+related:
+- distinctive-constrained-art-style
+- story-as-currency-sink
+- scarce-connectors
+- rules-as-objects
+fits_categories:
+- survival-sandbox
+- narrative-puzzle
+- strategy-tactics
+- mobile-casual-competitive
+- idle-incremental
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 3
+debate_note: Merged no-scarcity sandbox here because they deliver the same mechanic and feeling.

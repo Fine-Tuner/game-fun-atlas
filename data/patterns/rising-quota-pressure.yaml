@@ -1,0 +1,37 @@
+id: rising-quota-pressure
+name: Rising quota with a short deadline
+ko: 짧은 마감의 오르는 할당량
+kinds:
+- challenge
+tier: signature
+description: 'A single shared number (profit or views) must be reached every few days; it rises each cycle and failure ends the run. For example, in Content Warning: three-day view quota, one dive per day, one upload per recording, oxygen timer underground.'
+why_transferable: A clear shared target gives emergent chaos a spine and creates natural run arcs in any genre.
+how_to_apply:
+- Show the quota and days left permanently.
+- Use 3-day cycles so each run has a beginning, a middle and a desperate last day.
+- Let players choose riskier locations or behaviour to catch up.
+- Display the quota and days left on every screen; raise it by a fixed percentage.
+pitfalls:
+- If the quota scales faster than player power, runs feel doomed; if slower, tension vanishes.
+- Fixed run endings can feel abrupt to groups who want to keep playing.
+keywords:
+- rising quota with a short deadline
+- rising quota pressure
+- limited attempts per cycle
+- lethal company
+- repo
+- content warning
+- 짧은 마감의 오르는 할당량
+related:
+- proximity-voice-as-mechanic
+- footage-as-loot
+- clumsy-body-comedy
+- extract-or-lose-it
+fits_categories:
+- coop-social
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 4
+  market: 5

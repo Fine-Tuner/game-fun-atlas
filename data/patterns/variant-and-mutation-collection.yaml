@@ -1,0 +1,39 @@
+id: variant-and-mutation-collection
+name: Variant and mutation collection
+ko: 변종·돌연변이 수집
+kinds:
+- discovery
+tier: signature
+description: Collectibles can randomly gain visible mutations (glowing, frozen, giant) that multiply their value, layered on a predictable base loop. A moderate base list multiplied by size, weight, colour and mutation so each catch can be unique (Fisch claims 400,000+ variations per some fish).
+why_transferable: Adds jackpot excitement without making the core loop feel like gambling you can lose.
+how_to_apply:
+- Keep the base item yield predictable.
+- Add 2-5 mutation types with clear visuals and stacking multipliers.
+- Tie some mutations to conditions (weather, night, incubator) players can partly plan around.
+- Use shader tints and scale for mutations so each needs no new sprite.
+pitfalls:
+- Too many invisible multipliers confuse young players.
+- Mutation duplication bugs can wreck a trading economy.
+- Variants that are not visible feel meaningless.
+keywords:
+- variant and mutation collection
+- mutation multiplier
+- combinatorial variant collection
+- grow a garden
+- steal an egg
+- fish it
+- 변종·돌연변이 수집
+related:
+- world-jackpot-event
+- movement-as-currency
+- micro-skill-inside-routine
+- collection-checklist
+fits_categories:
+- mobile-casual-competitive
+- roblox
+cost: low
+scores:
+  producer: 5
+  psychology: 3
+  transfer: 4
+  market: 5

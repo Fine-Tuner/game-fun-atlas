@@ -1,0 +1,33 @@
+id: story-as-currency-sink
+name: Story as currency sink
+ko: 이야기가 화폐의 쓸모
+kinds:
+- narrative
+tier: situational
+description: 'The main soft currency has one emotional purpose (unlocking the next story scene or restoration step), and the next beat is highlighted at session start. For example, in Gossip Harbor: Merge & Story: coins have almost one purpose, advancing a linear drama (mystery, romance, family conflict) and restoring the restaurant.'
+why_transferable: Curiosity gaps motivate grinding in any genre and remove decision fatigue around spending.
+how_to_apply:
+- Give the core currency a single sink tied to story progress.
+- End scenes on cliffhangers.
+- Show the next beat's cost on session open.
+pitfalls:
+- Weak writing makes the sink feel like a chore.
+- Linear stories run out; plan content pipelines.
+keywords:
+- story as currency sink
+- single purpose soft currency
+- gossip harbor
+- 이야기가 화폐의 쓸모
+related:
+- duplicate-merge-ladder
+- free-revision
+- offline-progress-return-gift
+- rotating-setting-same-rules
+fits_categories:
+- mobile-casual-competitive
+cost: medium
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 3
+  market: 4

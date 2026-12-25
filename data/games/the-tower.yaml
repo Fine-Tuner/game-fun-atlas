@@ -1,0 +1,99 @@
+id: the-tower
+title: The Tower - Idle Tower Defense
+ko_title: 더 타워 - 방치형 타워 디펜스
+category: idle-incremental
+year: 2021
+developer: Tech Tree Games
+genres: [ idle, tower-defense, incremental, roguelite ]
+platforms: [ ios, android ]
+links:
+  ios: https://apps.apple.com/app/1575590830
+summary: One tower at the centre of the screen, endless waves from the edges. Short-term cash upgrades inside each run, permanent coin upgrades and real-time lab research between runs, plus live tournaments, make a deep optimization game out of an auto-battling circle.
+unique_hook: Strips tower defense down to a single immovable tower so all strategy moves into the upgrade economy (in-run cash vs. permanent coins vs. hours-long labs), turning TD into a pure build-optimization incremental with competitive brackets.
+audience: Mobile players who like optimization and theorycrafting, idle fans who want a strategy veneer; heavy Reddit/Discord community (about 64k subreddit members).
+first_minutes: A glowing tower auto-fires at squares crawling in from the edges. Cash from kills buys damage, attack speed and health right there in the run; within a few minutes the tower dies, coins convert into permanent workshop upgrades, and the next run immediately goes further - an instant demonstration of the meta loop.
+core_loop:
+  - Start a run - the tower auto-attacks waves of enemies from the screen edges
+  - Spend in-run cash on attack, defense and utility upgrades that reset when the run ends
+  - Pick perks at milestones and trigger ultimate weapons (e.g. Death Wave, Chain Lightning, Golden Tower)
+  - Run ends at tower death; earned coins buy permanent workshop upgrades
+  - Start real-time lab research (hours to days) and collect cards and modules
+  - Climb tiers with harder enemy scaling and compete in live tournaments for power stones and gems
+fun_factors:
+  - kind: challenge
+    mechanic: Three nested economies - in-run cash (temporary), coins for permanent workshop stats, and labs that take real hours or days; costs grow exponentially so priority choices matter.
+    why_it_works: Every session has a short goal (beat last wave count) and a long goal (finish a lab, afford a workshop level). The player constantly theorycrafts the best allocation, which feels like mastery even though combat is automatic.
+    patterns: [ meta-unlocks, prestige-reset ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: DataEye/Baijing analysis of The Tower (2025)
+        url: https://www.baijing.cn/article/54549
+        needs_verification: false
+        note: Describes in-run temporary upgrades, permanent workshop and lab meta-progression, fast early pacing and exponential later costs.
+  - kind: sensation
+    mechanic: Visible stat growth - the tower survives visibly longer, wave counters climb into the thousands, and ultimate weapons fill the screen with effects.
+    why_it_works: Minimal art keeps the screen readable while the number of enemies and effects scales up, giving a quiet power fantasy; the wave number is a single clean score to beat.
+    patterns: [ power-fantasy-escalation, single-number-to-beat ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: DataEye/Baijing analysis - visible growth in stats and wave count drives sense of progress
+        url: https://www.baijing.cn/article/54549
+        needs_verification: false
+  - kind: fellowship
+    mechanic: Live tournaments in brackets of players reward power stones (for ultimate weapons) and gems; runs can be paused to enter.
+    why_it_works: Adds social comparison and scheduled stakes to an otherwise solitary idle game, and gates key power behind participation so players return on tournament days.
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: App Store listing - live tournaments for ultimate weapons
+        url: https://apps.apple.com/app/1575590830
+        needs_verification: false
+    patterns: [ single-number-to-beat ]
+  - kind: expression
+    mechanic: Builds vary by chosen ultimate weapons, cards, modules and perks (with perk presets and bans), supporting distinct strategies like eco/farming vs. tournament pushing.
+    why_it_works: Different setups for different goals give identity and constant community debate about optimal builds, which sustains engagement for years.
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: App Store release notes - cards, modules, perk presets, ban perks
+        url: https://apps.apple.com/app/1575590830
+        needs_verification: false
+    patterns: [ slot-budget-loadout ]
+  - kind: submission
+    mechanic: Runs keep going when the player is away; long farming runs can run for hours, with labs ticking in real time.
+    why_it_works: Lets players set up a run and leave, then return to big results - casual-friendly despite the strategy layer.
+    confidence: medium
+    evidence:
+      - type: article
+        title: DataEye/Baijing analysis - progress continues while away
+        url: https://www.baijing.cn/article/54549
+        needs_verification: false
+    patterns: [ offline-progress-return-gift ]
+hooks: [ word_of_mouth, free_updates ]
+success_signals:
+  - signal: Estimated cumulative revenue over $65M and about 10M downloads; daily revenue passed $200K at end of 2024, with a 4-person core team
+    evidence:
+      type: article
+      title: DataEye/Baijing analysis
+      url: https://www.baijing.cn/article/54549
+      needs_verification: false
+  - signal: Q1 2025 US Android weekly revenue peaked around $184K (Sensor Tower top idlers report)
+    evidence:
+      type: data
+      title: Sensor Tower Q1 2025 Android top idler games US
+      url: https://sensortower.com/blog/2025-q1-android-top-5-idler%20games-revenue-us-602ae7fb241bc16eb874f8e1
+      needs_verification: true
+monetization: Free-to-play with gem packs (up to $99.99), stone packs, starter/milestone packs, ad removal, event boosts and rewarded ads; gems speed up labs and buy cards/modules. Revenue grew mainly from a loyal base rather than heavy paid UA; ad creatives are often developer talking-head videos.
+criticisms:
+  - Exponential late-game costs and lab timers make progress slow; gems and paid packs speed it up, which players call pay-to-progress.
+  - Tournament brackets advantage spenders.
+  - Simple visuals and automatic combat feel like watching rather than playing to some.
+lessons:
+  - Remove the spatial layer of a genre and move strategy into the economy; one fixed defender keeps it readable.
+  - Run three currencies at three time scales (seconds, sessions, days) so there is always a near and far goal.
+  - Scheduled competitive events give an idle game a calendar and social stakes.
+  - Developer-face ad creatives and an active community can replace big UA budgets.
+status: draft
+contributors: [ atlas-research-agent ]

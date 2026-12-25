@@ -1,0 +1,1522 @@
+- id: pick-one-of-few
+  score: 5
+  verdict: keep
+  reason: A modal with three buttons and a weighted pool is a day of work and delivers build identity immediately; scales down to 10 upgrades without losing the feeling.
+  improve: Ship with 12-15 upgrades that each change a verb or number visibly; add reroll only after playtests show dead offers.
+- id: drafted-toolset
+  score: 3
+  verdict: keep
+  reason: Cheap to bolt onto an existing pick-one system, but only feels good once the catalogue is big enough that missing a piece matters.
+  improve: Prototype with 8 buildings, 3 guaranteed; if runs feel samey, the catalogue is too small rather than the draft too lenient.
+- id: power-with-a-drawback
+  score: 5
+  verdict: keep
+  reason: 'Pure design-time cost: one card text with an upside and a downside creates memorable gambles with zero extra art.'
+  improve: Make the downside alter a verb (no healing, faster enemies) rather than a stat; small teams can balance verbs faster than curves.
+- id: flawless-bonus-offer
+  score: 4
+  verdict: keep
+  reason: A no-damage flag and one extra reward screen is trivial to implement and adds a self-chosen skill goal to every boss.
+  improve: Announce the condition on the boss intro card so it reads as a dare, not a hidden test.
+- id: mystery-consumable-gamble
+  score: 4
+  verdict: keep
+  reason: Random effects from a small table are cheap and generate shared stories, especially in co-op.
+  improve: Keep the table to 6-10 effects with at least two that are funny rather than lethal.
+- id: character-as-ruleset
+  score: 4
+  verdict: keep
+  reason: One rule tweak per character multiplies replay value of existing items with no new content; very high fun per dev-hour once the item pool exists.
+  improve: Ship 3 characters at MVP, each breaking one assumption the item pool relies on.
+- id: perk-and-drawback-roles
+  score: 3
+  verdict: merge_into:character-as-ruleset
+  reason: Same mechanic as character-as-ruleset applied to co-op; separate entry adds little for builders.
+- id: character-roster-as-product
+  score: 1
+  verdict: drop
+  reason: Requires voice, kits, skins and per-hero balance across a large roster; antithetical to a 1-3 person two-week cycle.
+- id: one-more-run
+  score: 5
+  verdict: keep
+  reason: Short sessions plus a hook at game over is the single best retention lever a tiny game can afford.
+  improve: Put the next unlock or near-miss stat on the game-over screen with a restart button that takes under 2 seconds.
+- id: micro-wave-structure
+  score: 5
+  verdict: keep
+  reason: Short timed waves self-pace difficulty and need only a spawner and a timer; ideal for jam-scale survivors games.
+  improve: Start at 20 s waves and grow; tune with spawn count alone before adding enemy types.
+- id: meta-unlocks
+  score: 4
+  verdict: keep
+  reason: Cheap persistence layer that makes even tiny games feel bigger, but needs enough unlockable content to not be a stat grind.
+  improve: For an MVP unlock new items/characters, not +% stats; 10 unlocks is enough for launch.
+- id: achievement-gated-unlocks
+  score: 4
+  verdict: keep
+  reason: Challenge conditions reuse existing content and give self-set goals for almost no dev time.
+  improve: Write each condition to teach a playstyle the player hasn't tried.
+- id: escape-room-meta-progression
+  score: 2
+  verdict: keep
+  reason: Requires bespoke hand-authored puzzles around the loop; strong in Inscryption but expensive per minute of play.
+- id: slot-budget-loadout
+  score: 4
+  verdict: keep
+  reason: A point budget over existing perks is a cheap way to turn content into a puzzle.
+  improve: Start with 3 slots and 8 perks; expand slots as a reward.
+- id: gear-defined-class
+  score: 3
+  verdict: keep
+  reason: Works but needs multiple movesets per gear, which is animation-heavy for small teams.
+- id: legacy-from-past-runs
+  score: 4
+  verdict: keep
+  reason: Saving one artifact from a run is little code and creates personal stories cheaply.
+  improve: Store a ghost or a named card with the player's run stats; show it in the next run's first room.
+- id: death-advances-story
+  score: 2
+  verdict: keep
+  reason: The feeling depends on large amounts of written, voiced reactive lines; scales down poorly.
+  improve: At MVP, one line per death type from a single character keeps a sliver of the effect.
+- id: diegetic-restart
+  score: 4
+  verdict: keep
+  reason: A fiction reframe costs only writing and turns failure into flavour.
+  improve: Write the restart line once per run milestone, not per death, to limit writing cost.
+- id: reactive-dialogue-priority-queue
+  score: 3
+  verdict: keep
+  reason: The selector is simple code but the pattern only shines with hundreds of lines.
+  improve: Use tag-based conditions and a 'not seen yet' flag; start with 30 lines covering the top 5 events.
+- id: watch-the-machine-run
+  score: 5
+  verdict: keep
+  reason: Sequential scoring animation is a few tweens and turns any number into drama; huge feel for little effort.
+  improve: Accelerate the ticks and raise pitch per step; cap total animation at about 2 s with a skip.
+- id: hidden-outcome-reveal
+  score: 3
+  verdict: merge_into:watch-the-machine-run
+  reason: Withholding a preview is the setup half of the same reveal moment; better as a note under watch-the-machine-run.
+- id: multiplicative-scoring-engine
+  score: 5
+  verdict: keep
+  reason: Chips x mult is a two-variable formula that creates exponential build discovery with tiny content.
+  improve: Keep both numbers on screen at all times so players see which side an upgrade feeds.
+- id: familiar-ruleset-as-onboarding
+  score: 5
+  verdict: keep
+  reason: Skipping the tutorial by borrowing known rules saves days of onboarding work.
+  improve: Pick a ruleset a 10-year-old knows; spend the saved time on the twist.
+- id: familiar-loop-fresh-setting
+  score: 5
+  verdict: keep
+  reason: Reskinning a proven loop is the fastest route to a playable, marketable game.
+  improve: Change the setting and one rule only; resist adding a second twist before the first is fun.
+- id: idle-remake-of-beloved-game
+  score: 2
+  verdict: keep
+  reason: Needs a beloved IP the team owns; otherwise legally and content-wise out of reach.
+- id: ride-a-living-meme
+  score: 3
+  verdict: keep
+  reason: Cheap and fast to ship, but meme windows close quickly and the fun is borrowed.
+  improve: Only viable if you can ship within 1-2 weeks of the meme peaking.
+- id: forgiving-input
+  score: 5
+  verdict: keep
+  reason: Coyote time and buffering are a few lines and make any action game feel competent.
+  improve: Add coyote time (~100 ms) and jump buffer (~100 ms) on day one, before tuning level difficulty.
+- id: assisted-aim-with-manual-ceiling
+  score: 4
+  verdict: keep
+  reason: Auto-target logic is small and widens the audience instantly, especially on mobile.
+  improve: Default to nearest-target auto-aim; add drag aim as an optional mastery layer.
+- id: input-never-waits
+  score: 4
+  verdict: keep
+  reason: Mostly a discipline of short animations and input queuing; cheap if adopted early, painful to retrofit.
+  improve: Set an animation budget (e.g. 150 ms) at the start and allow input during cascades.
+- id: greed-vs-tempo
+  score: 5
+  verdict: keep
+  reason: Time-scaled enemies plus optional rewards create constant decisions with no new content.
+  improve: Show the scaling clock visibly so detours feel like a deliberate bet.
+- id: risk-tiered-exploration
+  score: 3
+  verdict: keep
+  reason: Labelling danger is cheap, but needs map space and reward variety to matter.
+- id: extract-or-lose-it
+  score: 5
+  verdict: keep
+  reason: An exit zone and a loss-on-death rule create intense tension from very little content.
+  improve: Make the bank-vs-continue choice happen at least twice per run.
+- id: corpse-run-recovery
+  score: 4
+  verdict: keep
+  reason: Drop-and-reclaim is a small system that adds stakes to any death without new assets.
+- id: hidden-combo-discovery
+  score: 3
+  verdict: keep
+  reason: Works, but the feeling depends on enough combinations to discover; small pools get solved in an hour.
+  improve: Hide 5-10 combos among 30 items and make each visually distinctive when triggered.
+- id: capstone-fusion
+  score: 4
+  verdict: keep
+  reason: One fusion table on top of existing items gives a late-run goal cheaply.
+  improve: Show a silhouette hint of the fusion once both parts are owned.
+- id: duplicate-merge-ladder
+  score: 4
+  verdict: keep
+  reason: Merge 3-or-4-into-1 is a trivially implementable loop that feels good with color/scale tiers.
+- id: themed-power-sources
+  score: 3
+  verdict: keep
+  reason: Thematic sources need distinct art and writing per source; fine at 3 sources, expensive beyond.
+- id: cross-character-reactions
+  score: 2
+  verdict: keep
+  reason: Needs a party system and a reaction matrix to balance; heavy for small teams.
+- id: pick-rate-telemetry
+  score: 3
+  verdict: keep
+  reason: Cheap to log, but a production practice rather than fun; useful for live small games only after launch.
+  improve: Log offered/picked to a CSV from day one of public playtests.
+- id: build-in-public
+  score: 3
+  verdict: keep
+  reason: Free marketing for small teams, but it is a business practice rather than a fun element.
+- id: shop-between-waves
+  score: 5
+  verdict: keep
+  reason: 'Waves plus a shop is the canonical small-team roguelite structure: decisions concentrated in a cheap UI.'
+  improve: Add lock and reroll before adding more items.
+- id: interest-on-savings
+  score: 4
+  verdict: keep
+  reason: One formula (+1 per 5 held, capped) adds a spend-vs-save layer to any shop in under an hour, with no assets.
+- id: a-la-carte-difficulty-modifiers
+  score: 4
+  verdict: keep
+  reason: Modifiers are toggles over existing content, extending life almost for free.
+- id: opt-in-challenge-layers
+  score: 3
+  verdict: keep
+  reason: Requires extra hand-made levels or remixes; moderate content cost.
+- id: optional-pressure-layer
+  score: 4
+  verdict: keep
+  reason: A score and leaderboard over a relaxed core costs little and serves two audiences.
+- id: hard-as-identity
+  score: 3
+  verdict: keep
+  reason: Marketing framing more than design; cheap but risky for a small game without polish.
+- id: visible-assist-options
+  score: 4
+  verdict: keep
+  reason: Speed slider and invincibility toggle are a few hours of work and broaden reach.
+- id: invisible-dynamic-difficulty
+  score: 3
+  verdict: keep
+  reason: Easy to implement crudely, hard to tune without telemetry; can feel cheap if noticed.
+- id: sawtooth-difficulty-pacing
+  score: 4
+  verdict: keep
+  reason: Ordering existing levels in a sawtooth costs nothing and improves retention.
+- id: labelled-difficulty-spike
+  score: 4
+  verdict: merge_into:sawtooth-difficulty-pacing
+  reason: A badge on hard levels is a presentation detail of sawtooth pacing.
+- id: incremental-difficulty-ladder
+  score: 5
+  verdict: keep
+  reason: One new modifier per win multiplies replay of a tiny game with near-zero content.
+  improve: Write 10 modifiers that each stack on the previous; that is a full ascension system.
+- id: chapter-mechanic-then-discard
+  score: 1
+  verdict: drop
+  reason: Every chapter is new content by design; the opposite of fun per dev-hour.
+- id: new-toy-every-level
+  score: 2
+  verdict: keep
+  reason: Demands a new unit or tool per level; only works with a large content budget.
+- id: interface-as-progression
+  score: 5
+  verdict: keep
+  reason: Revealing UI panels as you go turns a tiny game into a sequence of surprises at almost no cost.
+  improve: Start with one button; reveal the second panel within 60 seconds.
+- id: one-verb-deep-system
+  score: 4
+  verdict: keep
+  reason: Deepening one verb avoids new controls and art, a strong small-team strategy.
+- id: earned-automation
+  score: 5
+  verdict: keep
+  reason: Manual-then-automated is cheap to build and is the emotional core of idle and factory games.
+  improve: Make the player do the chore 20-50 times before the automation unlock.
+- id: visible-automation
+  score: 4
+  verdict: keep
+  reason: Small animated helpers sell automation; needs some sprite work but scales down well.
+- id: the-game-keeps-getting-bigger
+  score: 2
+  verdict: keep
+  reason: Requires multiple post-ending content layers; content-budget heavy.
+- id: nested-secret-layers
+  score: 1
+  verdict: drop
+  reason: Depends on hand-crafting multiple hidden games; infeasible on a two-week cycle.
+- id: visible-item-stacking
+  score: 3
+  verdict: keep
+  reason: Each item needs a visual on the character; manageable with projectile tints, costly with sprite variants.
+  improve: Use projectile color/size/trail changes rather than character sprites.
+- id: power-fantasy-escalation
+  score: 5
+  verdict: keep
+  reason: Uncapped stacking turns small item pools into spectacle; the core of cheap hits like Vampire Survivors.
+- id: raise-the-world-not-nerf-the-hero
+  score: 2
+  verdict: keep
+  reason: Needs sophisticated enemy AI and animation; heavy for small teams.
+- id: ritualized-reveal
+  score: 4
+  verdict: keep
+  reason: An anticipation animation on reward open is a few tweens and sound effects.
+- id: juicy-reward-feedback
+  score: 5
+  verdict: keep
+  reason: Particles, shake and sounds are the cheapest way to multiply perceived quality.
+  improve: Budget a juice pass in the last 20% of every project.
+- id: juicy-core-verb
+  score: 5
+  verdict: keep
+  reason: Tuning one verb with hitstop and shake is where small-team hours pay the most.
+- id: quiet-tactile-feedback
+  score: 3
+  verdict: keep
+  reason: The effect relies on large foley libraries; a few varied sounds get partway.
+- id: satisfying-visible-cleanup
+  score: 4
+  verdict: keep
+  reason: A mask-erase shader or tile change with a pop sound is cheap and meditative.
+- id: daily-cycle-pacing
+  score: 4
+  verdict: keep
+  reason: A day counter with energy is cheap structure that makes a small sim feel planned.
+- id: shared-daily-seed
+  score: 5
+  verdict: keep
+  reason: A date-seeded RNG gives daily content and community talk for a few lines of code.
+  improve: Seed from UTC date and show a share string at the end.
+- id: real-time-clock-ritual
+  score: 3
+  verdict: keep
+  reason: Easy to code but needs enough daily content to justify returning.
+- id: offline-progress-return-gift
+  score: 4
+  verdict: keep
+  reason: Timestamp diff and a collect popup are trivial and give a strong return hook.
+- id: low-input-high-output
+  score: 5
+  verdict: keep
+  reason: Auto-attack plus movement is the cheapest way to produce spectacle per input.
+- id: move-or-shoot-tension
+  score: 5
+  verdict: keep
+  reason: One control rule creates the whole moment-to-moment game for almost no cost.
+- id: geometric-cost-curve
+  score: 5
+  verdict: keep
+  reason: A 1.15x cost multiplier is the entire idle economy in one line.
+- id: escalating-scale-reveal
+  score: 4
+  verdict: keep
+  reason: Funny tier names cost only writing and icons, high delight per hour.
+- id: prestige-reset
+  score: 4
+  verdict: keep
+  reason: Reset-for-multiplier is a small save-state wipe plus one number, and it roughly doubles the playable life of a tiny idle game.
+  improve: Let the first prestige land at 20-40 minutes so testers actually see it before launch.
+- id: nested-prestige
+  score: 2
+  verdict: merge_into:prestige-reset
+  reason: A second reset layer is an extension of prestige-reset that only matters in long-lived idles.
+- id: nested-currency-loops
+  score: 2
+  verdict: keep
+  reason: Three parallel economies demand heavy balancing; overkill for small games.
+- id: idle-vs-active-build
+  score: 3
+  verdict: keep
+  reason: A cheap tagging of prestige upgrades, but only meaningful once an idle game has both modes tuned, which few small projects reach.
+- id: random-golden-window
+  score: 4
+  verdict: keep
+  reason: A random clickable bonus is minutes to build and rewards attention.
+- id: finite-idle-with-ending
+  score: 5
+  verdict: keep
+  reason: A few-hour incremental with an ending is the ideal shippable small game scope.
+  improve: Design the ending first, then the cost curve backwards from it.
+- id: end-before-stability
+  score: 4
+  verdict: keep
+  reason: Cutting the session before it stabilises saves content and keeps tension.
+- id: ambient-input-as-play
+  score: 4
+  verdict: keep
+  reason: Global input counting is tiny tech and made a viral hit; very high fun per hour.
+- id: desktop-strip-ui
+  score: 4
+  verdict: keep
+  reason: A thin always-on-top window is a cheap differentiator for idle games.
+- id: flavor-text-escalation
+  score: 5
+  verdict: keep
+  reason: A news ticker of jokes adds story and personality with only writing.
+- id: complicit-mechanic
+  score: 3
+  verdict: keep
+  reason: Strong when it lands, but requires a careful thematic idea rather than hours.
+- id: mechanics-as-metaphor
+  score: 3
+  verdict: keep
+  reason: Cheap to build but hard to design; it is an insight not a template.
+- id: tactile-spawn-button
+  score: 4
+  verdict: keep
+  reason: Spawning a little moving creature per tap makes the core input physical cheaply.
+- id: single-fixed-defender
+  score: 5
+  verdict: keep
+  reason: Removing placement cuts pathing and level design, leaving a cheap upgrade-economy game.
+- id: deliver-the-target
+  score: 3
+  verdict: keep
+  reason: Needs a production-chain system first; good but medium cost.
+- id: no-scarcity-sandbox
+  score: 4
+  verdict: keep
+  reason: Removing failure and limits cuts balancing work and keeps the puzzle pure.
+- id: free-revision
+  score: 4
+  verdict: keep
+  reason: Full refunds and undo are cheap and encourage experimentation.
+- id: interlocking-skill-economy
+  score: 2
+  verdict: keep
+  reason: Many interlocking skills means lots of content and balancing.
+- id: pooled-co-op-goal
+  score: 3
+  verdict: keep
+  reason: Needs a backend and active community; fine for live games, overkill for a two-week title.
+- id: small-bracket-competition
+  score: 2
+  verdict: keep
+  reason: Server infrastructure and population needed; not small-team friendly.
+- id: async-ghost-pvp
+  score: 4
+  verdict: keep
+  reason: Storing build snapshots gives PvP feel without netcode; great value.
+  improve: Upload builds to a simple key-value store keyed by round; fall back to bots when empty.
+- id: play-fills-the-purchase
+  score: 2
+  verdict: keep
+  reason: A monetisation pattern, not fun; low relevance for indie premium games.
+- id: toy-as-marketing-funnel
+  score: 3
+  verdict: keep
+  reason: Cheap toy as audience builder is smart for small studios, but it is marketing rather than play.
+- id: show-the-odds
+  score: 4
+  verdict: keep
+  reason: Printing '1 in X' on a roll is free and turns any existing RNG into brag material and trust.
+- id: unfolding-skill-tree-map
+  score: 4
+  verdict: keep
+  reason: A node graph that reveals neighbours is modest UI work and adds exploration to upgrades.
+- id: build-then-watch
+  score: 3
+  verdict: keep
+  reason: Requires a simulation and presentation layer for the watched event; medium cost.
+- id: active-run-as-faucet
+  score: 5
+  verdict: keep
+  reason: Short active runs feeding an upgrade screen is the most efficient small-game loop.
+- id: toy-economics
+  score: 3
+  verdict: keep
+  reason: Simple models are cheap but making them feel plausible needs tuning.
+- id: asymmetric-prices-drive-social-trade
+  score: 2
+  verdict: keep
+  reason: Only pays off with online visits and a social player base; a small team can't seed the trading population.
+- id: achievements-feed-power
+  score: 4
+  verdict: keep
+  reason: Rewarding task completion with multipliers reuses existing systems.
+- id: ai-storyteller-director
+  score: 3
+  verdict: keep
+  reason: A basic tension director is cheap, but the benefit needs many event types.
+- id: failure-as-story
+  score: 3
+  verdict: keep
+  reason: Emergent cascades require several overlapping systems first.
+- id: material-tier-ladder
+  score: 4
+  verdict: keep
+  reason: A tier ladder gives clear progression with recolored assets.
+- id: player-summoned-boss
+  score: 4
+  verdict: keep
+  reason: Summon item gating is cheap and lets players pace their own peaks.
+- id: needs-as-buffs
+  score: 4
+  verdict: keep
+  reason: Flipping penalties to buffs is a design choice with no cost.
+- id: functional-decor
+  score: 3
+  verdict: keep
+  reason: Needs a decoration system and many items; medium content cost.
+- id: collectibles-as-workforce
+  score: 2
+  verdict: keep
+  reason: Requires autonomous worker AI over a collection; large scope.
+- id: density-of-fun-qol
+  score: 3
+  verdict: keep
+  reason: Good principle, but blueprints and copy-paste are expensive features.
+- id: shareable-creations
+  score: 3
+  verdict: keep
+  reason: Export codes are cheap; the value depends on a build system worth sharing.
+- id: depth-as-progression
+  score: 4
+  verdict: keep
+  reason: One spatial axis as progression is a cheap structuring device.
+- id: designed-for-conversation
+  score: 3
+  verdict: merge_into:instantly-readable-clip
+  reason: An evaluation lens rather than a mechanic; overlaps instantly-readable-clip.
+- id: lo-fi-as-feature
+  score: 5
+  verdict: keep
+  reason: Turning low fidelity into charm is the small-team survival strategy.
+- id: distinctive-constrained-art-style
+  score: 5
+  verdict: keep
+  reason: A strict art constraint caps asset cost and makes the game recognisable.
+  improve: Pick the constraint before the first sprite and write it as a one-page rule sheet.
+- id: first-person-scale-awe
+  score: 1
+  verdict: drop
+  reason: Full 3D first-person construction at scale is far outside small-team budgets.
+- id: growth-generates-threat
+  score: 4
+  verdict: keep
+  reason: One coupling rule (expansion raises attack rate) creates expand-vs-defend tension without new content.
+  improve: Expose the coupling as a visible meter so players feel responsible for the next attack.
+- id: threat-targets-what-you-made
+  score: 4
+  verdict: keep
+  reason: Once building exists, letting enemies target structures is a small AI change with large loss-aversion payoff.
+- id: interlocking-survival-meters
+  score: 3
+  verdict: keep
+  reason: Three meters are trivial to code but the cross-effects need long tuning passes before they feel fair.
+  improve: Start with two meters and one cross-effect; add the third only if decisions feel obvious.
+- id: shrinking-max-resource
+  score: 4
+  verdict: keep
+  reason: One bar with a shrinking cap is minimal UI with strong consequences.
+- id: knowledge-as-progression
+  score: 3
+  verdict: keep
+  reason: Cheap on systems but requires a dense, hand-crafted world to learn.
+- id: logistics-restriction-creates-journeys
+  score: 3
+  verdict: keep
+  reason: One restriction is cheap but needs a world large enough for journeys.
+- id: mood-ledger-thoughts
+  score: 3
+  verdict: keep
+  reason: Thought list UI is cheap but needs many thoughts to feel alive.
+- id: stress-and-breaking-point
+  score: 3
+  verdict: keep
+  reason: Second meter is cheap, but afflictions need writing and animation.
+- id: command-not-control
+  score: 3
+  verdict: keep
+  reason: Needs semi-autonomous unit AI and pause/order UI, a medium build that is hard to make readable in a week.
+- id: no-combat-keeps-fear
+  score: 4
+  verdict: keep
+  reason: Removing weapons deletes combat animation and balancing entirely, and the fear it creates comes from atmosphere a small team can do.
+- id: radio-signal-soft-quests
+  score: 3
+  verdict: keep
+  reason: Timed signals are cheap, but they only structure a sandbox that already has a world worth travelling.
+- id: sanity-as-resource
+  score: 3
+  verdict: keep
+  reason: Visual distortion shaders are cheap, spawned creatures add scope.
+- id: scan-fragments-to-unlock
+  score: 3
+  verdict: keep
+  reason: Ties tech to exploration but needs a map with placed fragments.
+- id: self-revealing-bottlenecks
+  score: 3
+  verdict: keep
+  reason: Falls out of a throughput simulation, which is itself a medium-cost system; good when the sim exists, not a starting point.
+- id: easy-surface-deep-optimisation
+  score: 4
+  verdict: keep
+  reason: A design goal that small systemic games can hit without content.
+- id: tactile-crafting-minigames
+  score: 3
+  verdict: keep
+  reason: Each tactile minigame is a separate small build; two or three are affordable, a full set replacing all menus is not.
+- id: micro-skill-inside-routine
+  score: 5
+  verdict: keep
+  reason: A timing bar inside a chore is a few hours of work and keeps grind engaging.
+- id: uniform-editable-world
+  score: 2
+  verdict: keep
+  reason: Voxel or fully editable terrain is tech-heavy (chunking, saving, lighting) before any fun appears.
+- id: scheduled-danger-cycle
+  score: 5
+  verdict: keep
+  reason: A visible day/night timer gives structure to any sandbox for little cost.
+- id: world-state-flip-midgame
+  score: 2
+  verdict: keep
+  reason: Transforming the world means authoring a second set of enemies, ores and biomes; doubles content.
+- id: soft-presentation-of-dark-themes
+  score: 4
+  verdict: keep
+  reason: Tone contrast is a writing and palette choice with zero system cost, and it markets itself in thumbnails.
+- id: low-stakes-cozy
+  score: 4
+  verdict: keep
+  reason: Removing failure cuts balance work; needs care in other feedback to stay engaging.
+- id: activity-as-social-excuse
+  score: 3
+  verdict: keep
+  reason: Simple activity is cheap but multiplayer infrastructure is not.
+- id: social-space-first
+  score: 2
+  verdict: keep
+  reason: A hangout is only fun with people in it; small studios cannot seed a population before the collectible layer exists.
+- id: drop-in-shared-worlds
+  score: 1
+  verdict: drop
+  reason: Persistent servers and drop-in sync are infrastructure-heavy.
+- id: props-not-progression
+  score: 2
+  verdict: keep
+  reason: Giving everything up front requires a large prop set and a multiplayer stage to improvise on.
+- id: care-builds-attachment
+  score: 3
+  verdict: keep
+  reason: Care actions need per-character animation; manageable at small cast.
+- id: checklist-as-guided-tour
+  score: 4
+  verdict: keep
+  reason: One bundle board routes players through existing content cheaply.
+- id: closed-but-changing-space
+  score: 5
+  verdict: keep
+  reason: Reshuffling a small hand-built area is the small-team answer to open worlds.
+- id: gather-then-convert
+  score: 4
+  verdict: keep
+  reason: Two phases sharing a resource double variety with moderate cost.
+- id: tension-calm-alternation
+  score: 4
+  verdict: keep
+  reason: A safe home and a dangerous outside is a cheap structural rhythm that works with one map and one threat.
+  improve: Make the transition visible (light, music) so the rhythm reads without UI.
+- id: light-radius-as-safety
+  score: 4
+  verdict: merge_into:tension-calm-alternation
+  reason: A concrete implementation of tension-calm alternation; better as its how-to.
+- id: instant-agency-inside-slow-clock
+  score: 3
+  verdict: keep
+  reason: Crafting/decorating tools beside timers keep sessions busy, but each tool is its own system, so a small team can afford one at most.
+  improve: Pick a single instant verb (place furniture) and make it work on every time-gated object.
+- id: invest-then-tempt-to-sacrifice
+  score: 4
+  verdict: keep
+  reason: A sacrifice button on loved units costs little and creates drama.
+- id: choose-your-society-doctrine
+  score: 3
+  verdict: keep
+  reason: Each doctrine must change mechanics, so balancing grows with every option; affordable at 4-6 binary choices.
+- id: irreversible-moral-tradeoffs
+  score: 3
+  verdict: keep
+  reason: Permanent laws are cheap code, but they need a society simulation underneath for the moral cost to bite.
+- id: dual-social-fail-state
+  score: 3
+  verdict: keep
+  reason: Second fail meter is cheap but needs a system that feeds it.
+- id: mechanics-as-moral-pressure
+  score: 4
+  verdict: keep
+  reason: Tying kindness to a needed resource (wage, time) is one rule that turns a tiny game into something people discuss.
+- id: last-percent-hunt-with-reveal-tool
+  score: 4
+  verdict: keep
+  reason: A highlight button is trivial and removes completion frustration.
+- id: mandatory-goodbye-payoff
+  score: 2
+  verdict: keep
+  reason: The goodbye only lands after deep character writing and hours of attachment, which small fast projects lack.
+- id: part-by-part-completion-pings
+  score: 4
+  verdict: keep
+  reason: Named parts with pings make long tasks feel progressive; cheap.
+- id: readable-mundane-premise
+  score: 5
+  verdict: keep
+  reason: A mundane job needs no worldbuilding or lore, the art is everyday objects, and it streams well, ideal for 1-2 week projects.
+  improve: Pick a job with a built-in comedic failure (shoplifters, mess) and make that failure visible.
+- id: social-sandbox-toys
+  score: 3
+  verdict: merge_into:activity-as-social-excuse
+  reason: Toys in a shared hangout are a facet of activity-as-social-excuse.
+- id: soft-completion-check
+  score: 4
+  verdict: keep
+  reason: One end-of-level highlight of unfinished items is trivial and gives closure without timers or scores.
+- id: story-through-inventory
+  score: 2
+  verdict: keep
+  reason: The effect relies on hundreds of hand-authored items changing over time; very content-hungry.
+- id: timer-as-reward-currency
+  score: 5
+  verdict: keep
+  reason: Turning remaining time into the reward is elegant and code-light.
+- id: no-timer-placement-puzzle
+  score: 5
+  verdict: keep
+  reason: Block Blast-style puzzles are a week of work with proven appeal.
+- id: graded-performance-targets
+  score: 4
+  verdict: keep
+  reason: Bronze-to-gold thresholds over existing levels add replay value for the cost of recording a few times.
+  improve: Set the hidden top medal by your own best run during playtests.
+- id: friend-comparison
+  score: 3
+  verdict: keep
+  reason: Strong pull, but needs platform friend APIs and enough players to matter; moderate work for a small release.
+- id: single-number-to-beat
+  score: 5
+  verdict: keep
+  reason: One personal best on game over is the cheapest replay motivator.
+- id: burst-heal-on-full-meter
+  score: 4
+  verdict: keep
+  reason: One meter rule turns healing into tension-and-release with no new art.
+- id: offense-funds-healing
+  score: 4
+  verdict: keep
+  reason: A single resource rule forces aggression and removes the need for healing pickups.
+- id: diegetic-minimal-ui
+  score: 4
+  verdict: keep
+  reason: Recolouring the character for a resource state is cheaper than HUD work and reads better in clips.
+- id: community-scale-puzzle
+  score: 1
+  verdict: drop
+  reason: Requires a large audience to exist at all; irrelevant for small new releases.
+- id: near-miss-progress-display
+  score: 4
+  verdict: keep
+  reason: A progress bar with phase markers on the death screen is trivial and turns every loss into a retry reason.
+- id: revive-at-peak-investment
+  score: 3
+  verdict: keep
+  reason: Simple to add but mostly a monetisation hook; for premium indies it is a minor comfort feature.
+- id: narrator-reacts-to-failure
+  score: 3
+  verdict: keep
+  reason: Needs many written or voiced lines to avoid repetition; a text-only narrator scales down partly.
+- id: dual-use-resource
+  score: 4
+  verdict: keep
+  reason: Two uses per pickup doubles decision density with zero new items.
+- id: earned-map
+  score: 3
+  verdict: keep
+  reason: Gating the map only matters in a metroidvania-sized world; on small maps it is just friction.
+- id: enemies-as-platforms
+  score: 3
+  verdict: keep
+  reason: One verb unifying traversal and combat is elegant, but the physics and time-pause tuning take real iteration.
+- id: hide-hp-to-focus-on-tells
+  score: 3
+  verdict: keep
+  reason: Free to omit the bar, but only works if enemy wind-ups are animated clearly, which is the expensive part.
+- id: instant-restart
+  score: 5
+  verdict: keep
+  reason: One-button sub-second restart is cheap and transforms hard games.
+- id: interrupt-as-choice
+  score: 2
+  verdict: keep
+  reason: Making interruption meaningful requires branching dialogue for every conversation; writing-heavy.
+- id: losable-physical-progress
+  score: 4
+  verdict: keep
+  reason: One continuous level with no checkpoints is cheap and viral (Getting Over It).
+- id: multi-use-tools-unexplained
+  score: 2
+  verdict: keep
+  reason: Undocumented second uses only delight in a handcrafted world that reacts to each tool, which is costly.
+- id: music-tied-to-play-state
+  score: 4
+  verdict: keep
+  reason: Cutting music on clear is a trivial switch with big emotional effect.
+- id: procedural-music-from-player-actions
+  score: 3
+  verdict: keep
+  reason: The system is small but needs a skilled sound designer to make generated notes pleasant.
+- id: shortcut-for-replays
+  score: 4
+  verdict: keep
+  reason: A level-design choice that adds replay depth to existing levels with no new content.
+- id: invisible-tutorial
+  score: 4
+  verdict: keep
+  reason: Teaching through the first levels replaces tutorial UI and text, saving time and improving the first minute.
+- id: tutorial-betrayal
+  score: 3
+  verdict: keep
+  reason: Cheap to stage, but a one-shot gimmick that only fits games built around subversion.
+- id: phase-reveal-as-reward
+  score: 1
+  verdict: drop
+  reason: The reward is bespoke animation for each boss phase; Cuphead-level art budget is the whole pattern.
+- id: escape-sequence-climax
+  score: 3
+  verdict: keep
+  reason: One scripted sequence per area is affordable for a single-area game but costly across a campaign.
+- id: player-placed-checkpoints
+  score: 4
+  verdict: keep
+  reason: A hold-to-save that spends a shared resource is a small rule creating meaningful risk choices.
+- id: post-clear-highlight-replay
+  score: 3
+  verdict: keep
+  reason: Input recording and edited playback is moderate tech; strong payoff for action games that already record inputs.
+- id: one-hit-choreography
+  score: 5
+  verdict: keep
+  reason: One-hit kills remove HP balancing and make tight small levels intense.
+- id: timed-deflect-and-slowmo
+  score: 3
+  verdict: keep
+  reason: Needs precise combat feel tuning and projectile systems; medium cost for a satisfying version.
+- id: worthless-bragging-collectible
+  score: 4
+  verdict: keep
+  reason: Optional collectibles placed in existing geometry give experts goals for almost no build time.
+- id: awkward-but-deterministic-controls
+  score: 4
+  verdict: keep
+  reason: One unusual but consistent control scheme can be the entire game (Getting Over It), with tiny content.
+- id: anti-runaway-leash
+  score: 3
+  verdict: keep
+  reason: A simple rule, but it only applies to co-op where the team already pays for netcode.
+- id: blame-yourself-difficulty
+  score: 3
+  verdict: merge_into:forgiving-input
+  reason: A goal served by forgiving-input and readable tells rather than a separate pattern.
+- id: built-in-replay-theatre
+  score: 2
+  verdict: keep
+  reason: Requires recording and synced playback of a multiplayer session, heavy infrastructure.
+- id: alibi-and-argument-phases
+  score: 3
+  verdict: keep
+  reason: The design is simple, but it needs multiplayer, voting and voice, which is a large lift for a small team.
+- id: clumsy-body-comedy
+  score: 4
+  verdict: keep
+  reason: Ragdoll physics is mostly engine-provided and generates comedy free.
+- id: co-carry-physics
+  score: 3
+  verdict: keep
+  reason: Fun per minute is high, but networked physics objects are notoriously painful to sync.
+- id: dead-chat-commentary
+  score: 3
+  verdict: keep
+  reason: Cheap once multiplayer voice exists; the dependency is the cost.
+- id: dramatic-irony-spectators
+  score: 3
+  verdict: keep
+  reason: Arises naturally from hidden-role multiplayer; costs nothing extra but requires that base.
+- id: escalating-consequence-roulette
+  score: 4
+  verdict: keep
+  reason: A six-chamber roll with ritual animation is cheap and dramatic.
+- id: evidence-elimination
+  score: 4
+  verdict: keep
+  reason: An elimination checklist is simple UI and makes deduction tractable; scales to a small culprit list.
+- id: batch-verification
+  score: 4
+  verdict: keep
+  reason: One verification rule keeps deduction puzzles honest at zero cost.
+- id: footage-as-loot
+  score: 2
+  verdict: keep
+  reason: Requires in-game camera recording, framing evaluation and playback; heavy for small teams.
+- id: fragile-loot-value-decay
+  score: 4
+  verdict: keep
+  reason: A price tag that drops on collision is a few lines over existing physics objects and generates comedy.
+- id: friend-pass
+  score: 2
+  verdict: keep
+  reason: A storefront/business feature with platform work; not a fun element to build.
+- id: friends-are-the-content
+  score: 4
+  verdict: keep
+  reason: Explicitly the cheap-content strategy, but needs multiplayer.
+- id: information-as-item
+  score: 4
+  verdict: keep
+  reason: Items that reveal hidden state are cheap and deepen any hidden-information game.
+- id: interlocking-abilities
+  score: 1
+  verdict: drop
+  reason: Requires bespoke co-op puzzles per chapter for two distinct ability sets; huge content cost.
+- id: known-odds-hidden-order
+  score: 5
+  verdict: keep
+  reason: Revealing pool composition turns luck into decisions with one UI line.
+- id: licensed-betrayal
+  score: 3
+  verdict: keep
+  reason: Hidden-role lying is very fun, but needs a multiplayer lobby and voice to work.
+- id: tiny-hidden-role-round
+  score: 3
+  verdict: merge_into:licensed-betrayal
+  reason: Same hidden-role fun at a shorter round length; better as a note under licensed-betrayal.
+- id: mission-control-role
+  score: 3
+  verdict: keep
+  reason: A second asymmetric UI (radar, terminal) is moderate work on top of co-op netcode.
+- id: noise-attracts-threat
+  score: 3
+  verdict: keep
+  reason: Sound-reactive AI is moderate; real mic input adds platform risk and privacy work.
+- id: proximity-voice-as-mechanic
+  score: 3
+  verdict: keep
+  reason: Requires voice infrastructure, which middleware now makes cheaper but still not trivial.
+- id: voice-as-input
+  score: 1
+  verdict: drop
+  reason: Speech recognition integration is heavy, fragile across languages, and hard to make reliable quickly.
+- id: camouflage-and-perceptual-hunt
+  score: 2
+  verdict: keep
+  reason: Paint tools and visibility evaluation are niche and complex to build well.
+- id: parallel-builds-shared-fight
+  score: 2
+  verdict: keep
+  reason: Co-op in a deckbuilder needs netcode plus multi-player balancing; heavy.
+- id: rescue-is-a-mechanic
+  score: 3
+  verdict: keep
+  reason: A cheap rule once co-op exists, but co-op itself is the cost.
+- id: rising-quota-pressure
+  score: 5
+  verdict: keep
+  reason: One rising target number every few days gives an entire run structure with no extra content.
+  improve: Display the quota and days left on every screen; raise it by a fixed percentage.
+- id: ritualized-table-ui
+  score: 4
+  verdict: keep
+  reason: Staging rules at a table with few props is cheap atmosphere.
+- id: three-word-rules
+  score: 5
+  verdict: keep
+  reason: A three-word constraint keeps scope tiny and makes onboarding free; ideal discipline for fast projects.
+- id: sayable-identities
+  score: 4
+  verdict: keep
+  reason: Colour-coded player identities cost nothing and make the game easier to talk about.
+- id: instantly-readable-clip
+  score: 4
+  verdict: keep
+  reason: A design lens that costs nothing and directly helps a small game market itself.
+- id: backseat-friendly-decisions
+  score: 4
+  verdict: keep
+  reason: Binary, readable decisions reduce scope and boost streamability.
+- id: friend-squad-roles
+  score: 3
+  verdict: keep
+  reason: Emerges from co-op systems rather than being built; depends on a multiplayer base.
+- id: shared-fragile-base
+  score: 4
+  verdict: keep
+  reason: One shared breakable object (fire, generator) creates roles and stakes cheaply.
+- id: moving-base
+  score: 3
+  verdict: keep
+  reason: A vehicle base needs world streaming or a long route of content; medium cost.
+- id: coop-with-rivalry-breaks
+  score: 2
+  verdict: keep
+  reason: Requires many separate minigames scattered through content; heavy.
+- id: random-round-elimination
+  score: 1
+  verdict: drop
+  reason: Requires many round types plus large-lobby netcode; studio-scale.
+- id: shared-co-op-economy
+  score: 3
+  verdict: keep
+  reason: Cheap once co-op exists; mild extra social texture.
+- id: host-tunable-ruleset
+  score: 4
+  verdict: keep
+  reason: Exposing core numbers in a lobby menu is trivial and extends a simple game's life.
+- id: asymmetric-1-vs-many
+  score: 2
+  verdict: keep
+  reason: Two balanced games in one, with netcode; heavy balancing load.
+- id: bait-and-switch-onboarding
+  score: 2
+  verdict: keep
+  reason: Needs two games built, one just for onboarding; expensive.
+- id: genre-shift-reveal
+  score: 2
+  verdict: keep
+  reason: Requires two genres' worth of content; doubles scope.
+- id: compressed-match-arc
+  score: 4
+  verdict: keep
+  reason: Short fixed-length matches cut content needs and keep pacing tight.
+- id: core-loop-feeds-every-event
+  score: 2
+  verdict: keep
+  reason: A live-ops event system is heavy infrastructure for a small team.
+- id: one-gesture-one-action
+  score: 5
+  verdict: keep
+  reason: Minimal one-to-one controls cut UI and onboarding to seconds; perfect for mobile MVPs.
+- id: player-set-bet-multiplier
+  score: 4
+  verdict: keep
+  reason: One multiplier selector adds risk control to any random action cheaply.
+- id: radical-rules-shrink
+  score: 4
+  verdict: keep
+  reason: Shrinking an established ruleset reduces scope while keeping familiarity.
+- id: real-world-as-board
+  score: 1
+  verdict: drop
+  reason: Location data, servers and landmark databases are beyond small teams.
+- id: group-help-and-donation
+  score: 2
+  verdict: keep
+  reason: Needs guild infrastructure and a population.
+- id: quick-duels
+  score: 3
+  verdict: keep
+  reason: Seconds-long duels are fun dense, but need netcode and matchmaking.
+- id: input-fair-matchmaking
+  score: 1
+  verdict: drop
+  reason: Only matters with a large matchmaking population; irrelevant for small releases.
+- id: reactive-mascot-face
+  score: 4
+  verdict: keep
+  reason: A handful of expressions tied to game state gives personality cheaply.
+- id: rotating-mode-schedule
+  score: 2
+  verdict: keep
+  reason: Requires many modes to rotate; content-heavy.
+- id: rotating-setting-same-rules
+  score: 3
+  verdict: keep
+  reason: Reskins are moderate content and only matter for live games.
+- id: predictable-update-cadence
+  score: 2
+  verdict: keep
+  reason: Live-ops discipline rather than design; not useful for ship-and-move-on producers.
+- id: update-expands-the-world
+  score: 1
+  verdict: drop
+  reason: A content-budget pattern by definition.
+- id: dev-live-presence
+  score: 2
+  verdict: keep
+  reason: Live-ops on persistent servers; niche for small teams.
+- id: scheduled-community-ritual
+  score: 2
+  verdict: keep
+  reason: Needs an established population to gather.
+- id: crossover-event
+  score: 1
+  verdict: drop
+  reason: Requires partner studios and audiences; not buildable.
+- id: shared-resource-clock
+  score: 4
+  verdict: keep
+  reason: One shared regen rate is simple, fair and creates trade-based strategy.
+- id: story-as-currency-sink
+  score: 3
+  verdict: keep
+  reason: Requires story content per unlock; moderate writing cost.
+- id: streak-at-risk
+  score: 4
+  verdict: keep
+  reason: A streak counter with loss on failure is cheap tension for any level-based game.
+- id: streak-reset-tension
+  score: 4
+  verdict: merge_into:streak-at-risk
+  reason: Same streak-with-loss mechanic; merge for clarity.
+- id: tiny-deck-big-identity
+  score: 4
+  verdict: keep
+  reason: Small loadouts limit how much content is needed while keeping choices weighty.
+- id: tradeable-collection-album
+  score: 2
+  verdict: keep
+  reason: Needs trading backend and friend graph.
+- id: warmth-survival-framing
+  score: 3
+  verdict: keep
+  reason: A framing over existing resource loops; cheap but minor.
+- id: lives-as-session-pacer
+  score: 2
+  verdict: keep
+  reason: A monetisation pacer that reduces fun rather than creating it.
+- id: visible-ladder-map
+  score: 4
+  verdict: keep
+  reason: A path map of levels is cheap progress framing that promises the next reward.
+- id: trackable-hidden-cycle
+  score: 4
+  verdict: keep
+  reason: A fixed-order cycle gives counting depth for free.
+- id: pick-a-team-identity
+  score: 2
+  verdict: keep
+  reason: Needs a population to make factions meaningful.
+- id: always-a-landmark-in-view
+  score: 1
+  verdict: drop
+  reason: Requires a dense open world full of points of interest.
+- id: arena-lock-boss-beat
+  score: 4
+  verdict: keep
+  reason: A closing ring with a boss gives horde runs act structure cheaply.
+- id: timed-boss-wall
+  score: 4
+  verdict: keep
+  reason: A boss countdown every N zones is trivial and gives idle games goals.
+- id: parallel-growth-tracks
+  score: 2
+  verdict: keep
+  reason: Many tracks mean many systems and heavy balancing.
+- id: collection-as-build-deck
+  score: 2
+  verdict: keep
+  reason: Requires a gacha collection to exist first.
+- id: every-roll-pays-something
+  score: 4
+  verdict: keep
+  reason: Converting duds to dust is trivial and removes RNG sting.
+- id: gacha-as-core-verb
+  score: 3
+  verdict: keep
+  reason: Cheap core loop, but fun relies on monetised rarity tuning.
+- id: idle-core-explorable-shell
+  score: 1
+  verdict: drop
+  reason: 'Requires two games'' worth of content: an idle core plus an explorable story world.'
+- id: in-game-messenger-intimacy
+  score: 3
+  verdict: keep
+  reason: The fake phone UI is cheap, but each conversation is written content.
+- id: relationship-meter-events
+  score: 3
+  verdict: keep
+  reason: The meter is cheap; the scenes it unlocks are the content cost.
+- id: glue-protagonist
+  score: 3
+  verdict: keep
+  reason: A writing choice that helps but needs a cast to orbit.
+- id: out-of-turn-ultimate
+  score: 4
+  verdict: keep
+  reason: One rule adds real-time timing to turn-based combat.
+- id: pick-from-others-luck
+  score: 2
+  verdict: keep
+  reason: Needs a large online population to browse.
+- id: push-your-luck-training
+  score: 5
+  verdict: keep
+  reason: A visible failure percentage on each choice is cheap and creates constant tension.
+- id: readable-affinity-colors
+  score: 4
+  verdict: keep
+  reason: Colour coding damage types is cheap and helps casuals.
+- id: seasonal-soft-reset
+  score: 2
+  verdict: keep
+  reason: Live-ops heavy, needs new regions per season.
+- id: shared-action-economy
+  score: 4
+  verdict: keep
+  reason: A team-wide action pool is simple and creates per-turn trade-offs.
+- id: shared-roster-level
+  score: 3
+  verdict: keep
+  reason: Useful only for games with large rosters.
+- id: tiny-first-purchase-big-spike
+  score: 1
+  verdict: drop
+  reason: Pure monetisation; not a fun element.
+- id: timer-gated-free-pull
+  score: 2
+  verdict: keep
+  reason: A monetisation pacer rather than fun.
+- id: upgrade-the-gacha-odds
+  score: 3
+  verdict: keep
+  reason: A cheap meta-upgrade but tied to gacha loops.
+- id: visible-status-in-shared-spaces
+  score: 2
+  verdict: keep
+  reason: Needs shared online spaces and a population.
+- id: status-not-power-monetisation
+  score: 2
+  verdict: keep
+  reason: A business model choice, not fun to build.
+- id: comedy-to-pathos-contrast
+  score: 3
+  verdict: keep
+  reason: Writing craft; cheap in hours but hard to execute.
+- id: real-world-reference-content
+  score: 3
+  verdict: keep
+  reason: Research-heavy content approach.
+- id: anomaly-as-hook
+  score: 4
+  verdict: keep
+  reason: One visible oddity is a cheap curiosity driver.
+- id: attack-as-characterisation
+  score: 3
+  verdict: keep
+  reason: Requires bespoke attack patterns per enemy; moderate.
+- id: beliefs-as-equipment
+  score: 2
+  verdict: keep
+  reason: 'Writing heavy: each belief needs text and effects.'
+- id: clockwork-world-schedule
+  score: 1
+  verdict: drop
+  reason: Requires a full hand-authored simulated world running on a timetable.
+- id: daily-rule-bulletin
+  score: 5
+  verdict: keep
+  reason: One new rule per day over an existing task is a whole game structure built from tiny increments.
+  improve: Write the 10 rules first; each day's build is just one rule plus one document variant.
+- id: exploit-becomes-variant-level
+  score: 4
+  verdict: keep
+  reason: Turns playtest bugs into content for free.
+- id: one-insight-per-puzzle
+  score: 4
+  verdict: keep
+  reason: Design discipline that keeps puzzles short and cheap.
+- id: ruthless-curation
+  score: 4
+  verdict: keep
+  reason: Cutting non-essential content saves time and raises quality.
+- id: failure-is-content
+  score: 2
+  verdict: keep
+  reason: Each failure outcome must be fully written; doubles writing.
+- id: frozen-moment-investigation
+  score: 2
+  verdict: keep
+  reason: Each tableau is a bespoke 3D scene; content-heavy.
+- id: fourth-wall-break
+  score: 3
+  verdict: keep
+  reason: Cheap to do but a one-shot gimmick.
+- id: game-remembers-reloads
+  score: 3
+  verdict: keep
+  reason: Cheap persistence, but each remembered action needs writing.
+- id: learn-the-baseline
+  score: 5
+  verdict: keep
+  reason: One repeated space plus an anomaly list is extremely cheap and proved viral (Exit 8).
+  improve: Build the corridor once; each anomaly is a small prop or shader swap.
+- id: slow-burn-unease
+  score: 3
+  verdict: keep
+  reason: Horror craft that's cheap in assets but needs skilled pacing.
+- id: non-violent-resolution
+  score: 2
+  verdict: keep
+  reason: Per-enemy ACT options and responses are writing-heavy.
+- id: parallel-puzzle-gating
+  score: 4
+  verdict: keep
+  reason: A map structure choice that reduces stuck players with no extra content.
+- id: question-mark-knowledge-map
+  score: 2
+  verdict: keep
+  reason: Requires a rich interconnected world to map.
+- id: rules-as-objects
+  score: 3
+  verdict: keep
+  reason: Brilliant but very hard to design levels for.
+- id: skills-as-inner-voices
+  score: 1
+  verdict: drop
+  reason: 'Massive writing budget: every skill voices lines across all dialogue.'
+- id: tactile-desk-ui
+  score: 4
+  verdict: keep
+  reason: A drag-and-drop desk is modest UI work with strong feel.
+- id: talking-game-pieces
+  score: 4
+  verdict: keep
+  reason: Cheap flavour text that gives personality.
+- id: environmental-lore-fragments
+  score: 3
+  verdict: keep
+  reason: Writing and placing fragments; moderate.
+- id: small-dense-world
+  score: 3
+  verdict: keep
+  reason: A dense authored area; moderate content.
+- id: emotional-cold-open
+  score: 3
+  verdict: keep
+  reason: One scene; affordable but needs strong art and music.
+- id: variant-and-mutation-collection
+  score: 5
+  verdict: keep
+  reason: Multiplying a base list by mutations is maximum variety per asset.
+  improve: Use shader tints and scale for mutations so each needs no new sprite.
+- id: collection-checklist
+  score: 5
+  verdict: keep
+  reason: A grid of blanks is the cheapest long-term goal and works at any content size.
+- id: curiosity-achievements
+  score: 4
+  verdict: keep
+  reason: Cheap delight from rewarding silly actions.
+- id: scarcity-appreciation
+  score: 2
+  verdict: keep
+  reason: Needs a trading economy and population.
+- id: player-trading-economy
+  score: 1
+  verdict: drop
+  reason: Backend, anti-fraud and community heavy.
+- id: public-jackpot-announcement
+  score: 3
+  verdict: keep
+  reason: Needs a server population to announce to.
+- id: shared-loot-conveyor
+  score: 3
+  verdict: keep
+  reason: Needs a server population.
+- id: shared-restock-shop
+  score: 3
+  verdict: keep
+  reason: Needs a shared server; locally it degenerates to a timer shop.
+- id: world-jackpot-event
+  score: 3
+  verdict: keep
+  reason: Server-wide events need persistent servers.
+- id: stealable-income-engine
+  score: 3
+  verdict: keep
+  reason: Needs multiplayer bases; strong but costly.
+- id: title-is-the-pitch
+  score: 5
+  verdict: keep
+  reason: Naming the loop is free marketing and a scope check.
+- id: upgrade-is-the-key
+  score: 4
+  verdict: keep
+  reason: One stat as the key to new areas is cheap progression.
+- id: movement-as-currency
+  score: 5
+  verdict: keep
+  reason: Speed as the reward is trivial to code and immediately felt.
+- id: creation-round-and-vote
+  score: 3
+  verdict: keep
+  reason: Needs multiplayer and a creation tool.
+- id: hero-handoff
+  score: 3
+  verdict: keep
+  reason: Cheap rule, but needs a multiplayer hidden-role base.
+- id: iconic-kid-safe-monster
+  score: 4
+  verdict: keep
+  reason: One monster as mascot focuses art budget on a single asset.
+- id: one-rule-per-monster
+  score: 5
+  verdict: keep
+  reason: Each monster is one telegraph plus one counter; cheap to author and scales by count.
+- id: random-section-assembly
+  score: 5
+  verdict: keep
+  reason: Chunk assembly maximises content per hand-made piece.
+  improve: Build 20 chunks with matching entry/exit; let the run draw 8.
+- id: scripted-peaks-in-procedural-run
+  score: 4
+  verdict: keep
+  reason: A few set pieces in procedural runs give peaks without full authoring.
+- id: shared-clock-race
+  score: 3
+  verdict: keep
+  reason: Needs multiplayer; strong urgency in a shared session.
+- id: discord-gated-codes
+  score: 2
+  verdict: keep
+  reason: Community ops, not fun.
+- id: creator-tools-and-ugc
+  score: 2
+  verdict: keep
+  reason: Editors and moderation are expensive.
+- id: advancing-doom-front
+  score: 5
+  verdict: keep
+  reason: One threat step per player action prices exploration with no real-time clock.
+- id: build-gated-event-options
+  score: 4
+  verdict: keep
+  reason: Conditional event options reuse existing items for surprise.
+- id: counter-property-enemies
+  score: 4
+  verdict: keep
+  reason: Enemy properties force variety from a small roster.
+- id: displacement-over-damage
+  score: 3
+  verdict: keep
+  reason: Requires careful grid tactics design; strong but slow to tune.
+- id: one-verb-interface
+  score: 5
+  verdict: keep
+  reason: Running the whole economy through one action cuts UI to nearly nothing.
+- id: invest-vs-defend-opening
+  score: 4
+  verdict: keep
+  reason: A shared currency for economy and defence creates tempo bets cheaply.
+- id: perfect-information-puzzle-combat
+  score: 3
+  verdict: keep
+  reason: Hard to design levels for, though code is modest.
+- id: telegraphed-intent
+  score: 5
+  verdict: keep
+  reason: Intent icons are cheap and turn combat into planning.
+- id: power-budget-allocation
+  score: 4
+  verdict: keep
+  reason: A drag-between-systems pool is modest UI.
+- id: preview-enemy-roster-before-loadout
+  score: 4
+  verdict: keep
+  reason: Showing enemies before loadout is cheap and makes choices meaningful.
+- id: protect-the-bystanders
+  score: 4
+  verdict: keep
+  reason: A third-party loss condition is a cheap rule change.
+- id: race-two-bars
+  score: 5
+  verdict: keep
+  reason: Two competing bars give a whole game arc from one UI element.
+- id: self-tuned-risk-dial
+  score: 4
+  verdict: keep
+  reason: One player-managed meter sets difficulty moment to moment.
+- id: spatial-inventory-as-build
+  score: 4
+  verdict: keep
+  reason: Grid inventory is moderate work but very satisfying.
+- id: three-path-upgrade-tree
+  score: 3
+  verdict: keep
+  reason: Each path needs its own content; heavier than it looks.
+- id: visible-overload-timer
+  score: 4
+  verdict: keep
+  reason: A filling timer per node is cheap and readable.
+- id: expendable-roster
+  score: 3
+  verdict: keep
+  reason: Roster management systems are moderate.
+- id: positional-skill-requirements
+  score: 3
+  verdict: keep
+  reason: Moderate design work for positional puzzles.
+- id: fixed-turn-survival-clock
+  score: 4
+  verdict: keep
+  reason: Short fixed battles keep scope small.
+- id: single-undo-per-encounter
+  score: 4
+  verdict: keep
+  reason: One undo per battle is a small state snapshot.
+- id: one-time-lane-save
+  score: 4
+  verdict: keep
+  reason: A single emergency clear forgives one mistake cheaply.
+- id: remix-modes-from-same-assets
+  score: 5
+  verdict: keep
+  reason: Remix modes multiply content without new art.
+- id: resource-cost-on-attacks
+  score: 3
+  verdict: keep
+  reason: Niche balancing rule for auto-battlers.
+- id: scarce-connectors
+  score: 4
+  verdict: keep
+  reason: Simple scarcity of connectors drives the core decision.
+- id: tug-of-war-health
+  score: 4
+  verdict: keep
+  reason: A single shared scale simplifies HP into one bar.
+- id: sacrifice-economy
+  score: 4
+  verdict: keep
+  reason: Sacrifice-as-cost is a cheap rule that creates drama.
+- id: social-feed-progress-meter
+  score: 4
+  verdict: keep
+  reason: A fake social feed is cheap presentation.
+- id: ability-gated-run-routes
+  score: 3
+  verdict: keep
+  reason: 'Moderate: needs both abilities and branching runs.'
+- id: route-choice-map
+  score: 4
+  verdict: keep
+  reason: A node map with visible types is about a day of work.

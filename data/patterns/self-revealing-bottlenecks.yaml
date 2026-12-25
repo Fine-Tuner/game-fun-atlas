@@ -1,0 +1,35 @@
+id: self-revealing-bottlenecks
+name: Self-revealing bottlenecks
+ko: 스스로 드러나는 병목
+kinds:
+- challenge
+tier: situational
+description: 'Systems with hard throughput limits visibly back up, so fixing one bottleneck reveals the next and the player always knows the next problem. For example, in Factorio: every product requires a chain of intermediate products with fixed recipe ratios and crafting times.'
+why_transferable: A perpetual and self-generating goal stream is valuable in any management game.
+how_to_apply:
+- Make flows visible (items on belts, queues, idle machines).
+- Give hard caps per connection so scale forces redesign.
+- Provide stats panels for diagnosis.
+pitfalls:
+- Opaque numbers turn puzzles into spreadsheet work.
+- Endless bottleneck chasing can feel like work without milestones.
+keywords:
+- self-revealing bottlenecks
+- self revealing bottlenecks
+- ratio puzzles
+- factorio
+- satisfactory
+- 스스로 드러나는 병목
+related:
+- shareable-creations
+- growth-generates-threat
+- escalating-scale-reveal
+- easy-surface-deep-optimisation
+fits_categories:
+- survival-sandbox
+cost: medium
+scores:
+  producer: 3
+  psychology: 5
+  transfer: 3
+  market: 3

@@ -1,0 +1,51 @@
+id: clumsy-body-comedy
+name: Clumsy body comedy
+ko: 허우적대는 몸 개그
+kinds:
+- sensation
+- fellowship
+tier: signature
+description: Deliberately wobbly bodies and kept lo-fi glitches make failing funny and narrow skill gaps; the game supplies situations and friends supply the comedy.
+why_transferable: Slapstick failure keeps group play light-hearted in any physical game.
+how_to_apply:
+- Use ragdoll on hits and falls; add dive and grab actions.
+- Keep restarts instant so failure stays light.
+- Make falling visually funny (flailing limbs.
+- Identify 'bugs' players love sharing and keep them as features.
+- Prototype by asking whether a situation would be funny with friends.
+- Silly sounds) rather than punishing.
+pitfalls:
+- Imprecise controls frustrate competitive players.
+- Comedy wears off when failure costs too much progress.
+keywords:
+- clumsy body comedy
+- lo-fi and jank as a feature
+- friends are the content (friendslop)
+- failure is funny
+- embrace the jank
+- lo fi for scale
+- friends are the content
+- funny first prototyping
+- lethal company
+- megabonk
+- 허우적대는 몸 개그
+- 엉성함을 매력으로
+- 친구가 곧 콘텐츠
+related:
+- rising-quota-pressure
+- proximity-voice-as-mechanic
+- co-carry-physics
+- extract-or-lose-it
+fits_categories:
+- coop-social
+- narrative-puzzle
+- roguelite
+- survival-sandbox
+- roblox
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 5
+debate_note: Merged lo-fi and jank as a feature, friends are the content (friendslop) here because they deliver the same mechanic and feeling.

@@ -1,0 +1,47 @@
+id: shared-fragile-base
+name: Shared fragile base
+ko: 함께 지키는 연약한 기지
+kinds:
+- fellowship
+- challenge
+- discovery
+tier: signature
+description: The whole team depends on one breakable or fuelled object (fire, generator, a train that is also the moving base), framed as keeping people alive against a hostile world.
+why_transferable: Any co-op game benefits from one shared stake that forces communication.
+how_to_apply:
+- Make the base consume a resource over time.
+- Require someone to stay and maintain it.
+- Let threats target it.
+- Show distance remaining.
+- Give a central, visible life-support structure (furnace).
+pitfalls:
+- One player stuck babysitting is bored - give the keeper something to do.
+- When the base dies everyone loses at once.
+- Which can feel unfair to players far away.
+keywords:
+- shared fragile base
+- moving base
+- warmth survival framing
+- journey as progress bar
+- cosmetic threat stakes
+- 99 nights in the forest
+- whiteout survival
+- dead rails
+- 함께 지키는 연약한 기지
+- 움직이는 기지
+- 온기를 지키는 생존 포장
+related:
+- friend-squad-roles
+- greed-vs-tempo
+- one-rule-per-monster
+- genre-shift-reveal
+fits_categories:
+- roblox
+- mobile-casual-competitive
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 4
+  market: 4
+debate_note: Merged moving base, warmth survival framing here because they deliver the same mechanic and feeling.

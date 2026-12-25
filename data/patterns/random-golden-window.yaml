@@ -1,0 +1,38 @@
+id: random-golden-window
+name: Random golden window
+ko: 랜덤 황금 찬스
+kinds:
+- sensation
+- challenge
+tier: signature
+description: 'A rare, short-lived clickable bonus appears at random intervals on top of a deterministic economy and grants a large temporary multiplier. For example, in Cookie Clicker: golden cookies spawn at random intervals (roughly every 5-15 minutes), stay on screen for only a few seconds, and grant buffs such as Frenzy (x7 production) or Click Frenzy (x777 click power) that can be stacked into combos.'
+why_transferable: Variable reward on top of predictable growth rewards attention without punishing absence.
+how_to_apply:
+- Spawn every few minutes with jitter; keep it on screen only a few seconds.
+- Make buffs stackable so skilled players can chain combos.
+- Give a clear sound and visual cue.
+- Keep misses cheap so players feel delight on catching it, not anxiety about missing it.
+pitfalls:
+- Too frequent and it becomes a chore; too rare and players never learn it exists.
+- Punishing missed windows breeds anxiety rather than delight.
+keywords:
+- random golden window
+- stackable buff combos
+- cookie clicker
+- egg inc
+- steal an egg
+- 랜덤 황금 찬스
+related:
+- geometric-cost-curve
+- prestige-reset
+- escalating-scale-reveal
+- offline-progress-return-gift
+fits_categories:
+- idle-incremental
+- roblox
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3

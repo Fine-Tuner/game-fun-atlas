@@ -1,0 +1,38 @@
+id: expendable-roster
+name: Expendable roster with recovery costs
+ko: 소모되는 용병 명단
+kinds:
+- challenge
+- narrative
+tier: situational
+description: Units die permanently and new recruits arrive regularly, while recovering wounded or stressed units costs time and money, so the roster is a resource to manage rather than a fixed party. Losing a veteran hurts but never ends the campaign.
+why_transferable: Expendable rosters create attachment and hard decisions in any squad game.
+how_to_apply:
+- Supply a steady stream of cheap recruits.
+- Make recovery (healing.
+- Stress relief) cost gold and sit units out.
+- Give veterans clear value so losses sting.
+- Name and characterise every unit.
+pitfalls:
+- If recruits are as good as veterans.
+- Losses mean nothing.
+- Recovery bookkeeping can become tedious.
+keywords:
+- expendable roster with recovery costs
+- expendable roster management
+- recovery costs time and money
+- darkest dungeon
+- 소모되는 용병 명단
+related:
+- displacement-over-damage
+- mood-ledger-thoughts
+- reactive-dialogue-priority-queue
+- death-advances-story
+fits_categories:
+- strategy-tactics
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 3

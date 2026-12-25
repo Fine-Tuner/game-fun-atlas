@@ -1,0 +1,37 @@
+id: sanity-as-resource
+name: Sanity as a resource with its own monsters
+ko: 정신력 자원
+kinds:
+- challenge
+- sensation
+tier: signature
+description: 'A mental-state meter that, when low, visibly distorts the world and spawns creatures that can hurt you. For example, in Don''t Starve Together: three always-visible meters (health, hunger, sanity) that drain at different rates and interact - eating raw monster meat feeds you but hurts sanity.'
+why_transferable: Turns an abstract stat into felt atmosphere and a new risk axis.
+how_to_apply:
+- Drain sanity via darkness, monsters, bad food; restore via rest, flowers, cooking.
+- Escalate visual/audio distortion at thresholds before real danger appears.
+- Make some rewards only reachable at low sanity for risk/reward.
+pitfalls:
+- Visual effects can annoy or cause discomfort; add accessibility options.
+- Low-sanity mechanics that are too punishing make players avoid the content entirely.
+keywords:
+- sanity as a resource with its own monsters
+- sanity as resource
+- dread meter
+- dont starve together
+- phasmophobia
+- 정신력 자원
+related:
+- friend-squad-roles
+- noise-attracts-threat
+- mystery-consumable-gamble
+- interlocking-survival-meters
+fits_categories:
+- coop-social
+- survival-sandbox
+cost: medium
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 4
+  market: 3

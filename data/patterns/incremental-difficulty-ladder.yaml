@@ -1,12 +1,52 @@
 id: incremental-difficulty-ladder
 name: Incremental difficulty ladder
 ko: 단계형 난이도 사다리
-kinds: [challenge]
-description: After a win, unlock the next difficulty level that adds exactly one new modifier.
+kinds:
+- challenge
+- discovery
+- expression
+tier: core
+description: After a win, unlock the next difficulty level that adds exactly one modifier, or let experts pick individual modifiers a la carte with rewards per level.
+why_transferable: Introducing one new element at a time, then combining, is the most reliable way to teach depth in any genre.
 how_to_apply:
-  - Add one rule change per step so players can feel and learn each one.
-  - Show the current ladder level as a badge of mastery.
+- Add one rule change per step so players can feel and learn each one.
+- Show the current ladder level as a badge of mastery.
+- Order obstacles by cognitive load and introduce one per stretch of levels.
+- Create 10-20 independent modifiers with point values.
+- Write 10 modifiers that each stack on the previous; that is a full ascension system.
+- Teach each new mechanic in a forgiving level before combining it.
 pitfalls:
-  - Steps that only inflate numbers feel cheap.
-keywords: [ascension, heat, difficulty levels, new game plus, 승천, 난이도 단계]
-related: [meta-unlocks]
+- Steps that only inflate numbers feel cheap.
+- Adding mechanics on a schedule rather than by need creates bloat.
+keywords:
+- incremental difficulty ladder
+- a-la-carte difficulty modifiers
+- complexity staircase
+- a la carte difficulty modifiers
+- opt in restriction modes
+- plants vs zombies
+- hades
+- hades ii
+- 단계형 난이도 사다리
+- 골라 쌓는 난이도 옵션
+related:
+- route-choice-map
+- visible-assist-options
+- the-game-keeps-getting-bigger
+- telegraphed-intent
+fits_categories:
+- roguelite
+- survival-sandbox
+- action-platformer
+- narrative-puzzle
+- strategy-tactics
+- mobile-casual-competitive
+- idle-incremental
+- roblox
+cost: low
+scores:
+  producer: 5
+  psychology: 5
+  transfer: 3
+  market: 4
+debate_note: Merged a-la-carte difficulty modifiers here because they deliver the same mechanic and feeling.

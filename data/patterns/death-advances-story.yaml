@@ -1,0 +1,49 @@
+id: death-advances-story
+name: Death advances the story
+ko: 죽음이 이야기를 진행시킨다
+kinds:
+- narrative
+- challenge
+tier: signature
+description: Every failed run returns the player to a hub where characters deliver new, context-specific story beats, and death itself is framed in the fiction (time loop, heir, ancestor narrator), so losing moves the story forward instead of resetting it.
+why_transferable: Any game with repeated failure can convert frustration into anticipation by attaching a narrative reward to the retry moment.
+how_to_apply:
+- Build a hub the player always returns to after failure.
+- Write a priority queue of dialogue events with conditions (cause of death, furthest area, items used) and weights.
+- Guarantee at least one fresh line or scene per return for the first many hours.
+- Write a fictional reason for resetting.
+- State the difficulty promise in the first minutes (narration.
+- At MVP, one line per death type from a single character keeps a sliver of the effect.
+pitfalls:
+- Requires a very large volume of writing and voice; repeats break the illusion.
+- Story can run out long before the mechanical endgame.
+keywords:
+- death advances the story
+- diegetic restart
+- hardness as identity
+- death advances story
+- diegetic death and retry
+- low win rate prestige
+- frame failure as theme
+- hades
+- hades ii
+- ftl faster than light
+- 죽음이 이야기를 진행시킨다
+- 세계관 속 재시작
+- 어려움이 정체성
+related:
+- route-choice-map
+- displacement-over-damage
+- visible-assist-options
+- command-not-control
+fits_categories:
+- roguelite
+- action-platformer
+- strategy-tactics
+cost: high
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 4
+debate_note: Producer scored it 2 against psychology's 5; kept as signature because it is a memorable hook a small team can build at small scale; merged diegetic restart, hardness as identity here because they deliver the same mechanic and feeling.

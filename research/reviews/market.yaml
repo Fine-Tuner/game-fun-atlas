@@ -1,0 +1,1518 @@
+- id: pick-one-of-few
+  score: 5
+  verdict: keep
+  reason: Proven retention engine across Vampire Survivors, Balatro, Hades, Archero and Survivor.io; the 3-choice moment is also the most clip-able "chat decides" beat for streamers.
+  improve: Let stream viewers vote the pick (Twitch integration) and log pick rates from day one for balance patches.
+- id: drafted-toolset
+  score: 3
+  verdict: keep
+  reason: Drives replay variety in Against the Storm, but only one commercial source and niche to city-builder roguelites.
+  improve: Guarantee core buildings so reviews do not cite "unwinnable seed" frustration.
+- id: power-with-a-drawback
+  score: 4
+  verdict: keep
+  reason: Cursed items and trade-off relics create memorable "I took the deal" stories that travel in clips and Reddit threads; proven in Isaac, StS, RoR2.
+- id: flawless-bonus-offer
+  score: 3
+  verdict: merge_into:power-with-a-drawback
+  reason: Archero devil deal is a specific instance of a risky offer; little standalone market evidence.
+- id: mystery-consumable-gamble
+  score: 4
+  verdict: keep
+  reason: Unknown consumables in PEAK and Phasmophobia produce the scream/laugh moments that dominate friend-group streaming.
+  improve: Make outcomes visibly dramatic in under 3 seconds so they read as clips.
+- id: character-as-ruleset
+  score: 4
+  verdict: keep
+  reason: Rule-bending characters multiply content cheaply and give each update a headline (Brotato, Ball x Pit, StS2).
+- id: perk-and-drawback-roles
+  score: 3
+  verdict: merge_into:character-as-ruleset
+  reason: Same lever applied to co-op roles; one source (DST) and weak recent evidence.
+- id: character-roster-as-product
+  score: 5
+  verdict: keep
+  reason: 'The backbone of Brawl Stars and Genshin revenue: each new hero is a marketing beat, skin line and meta shake-up.'
+  improve: Monetise skins and access, not raw power; regulators and players punish pay-to-win heroes and opaque hero gacha.
+- id: one-more-run
+  score: 5
+  verdict: keep
+  reason: Short sessions with a hook define the biggest indie hits of 2022-2025 (Vampire Survivors, Balatro, Brotato, Block Blast) and power day-1 retention.
+- id: micro-wave-structure
+  score: 3
+  verdict: merge_into:shop-between-waves
+  reason: Brotato-specific pacing detail that only matters together with the between-wave shop.
+- id: meta-unlocks
+  score: 5
+  verdict: keep
+  reason: Meta progression is the standard retention backbone of roguelites and idlers alike; failed runs still feel worthwhile, cutting churn.
+  improve: Avoid making early runs feel unwinnable without grinding; reviews punish mandatory grind.
+- id: achievement-gated-unlocks
+  score: 4
+  verdict: keep
+  reason: Challenge unlocks generate guides, YouTube content and long-tail engagement (RoR2, Into the Breach) without monetisation pressure.
+- id: escape-room-meta-progression
+  score: 1
+  verdict: drop
+  reason: Inscryption-unique structure; heavy authoring cost and no repeatable commercial pattern.
+- id: slot-budget-loadout
+  score: 4
+  verdict: keep
+  reason: Charm/perk budgets create build-sharing culture (Hollow Knight, The Tower) and theorycraft content.
+- id: gear-defined-class
+  score: 3
+  verdict: keep
+  reason: Solid for Terraria/Silksong but mostly a design-internal choice with modest discovery impact.
+- id: legacy-from-past-runs
+  score: 3
+  verdict: keep
+  reason: Umamusume's parent inheritance drives huge retention, but the pattern is rare and tied to its gacha structure.
+  improve: In gacha contexts, inheritance can deepen pay pressure; keep it skill-earned.
+- id: death-advances-story
+  score: 4
+  verdict: keep
+  reason: Hades proved narrative-on-death converts roguelite skeptics and earns critical word of mouth, but it is expensive to author.
+- id: diegetic-restart
+  score: 3
+  verdict: merge_into:death-advances-story
+  reason: Framing failure in fiction is a presentation layer of the same narrative-retention idea.
+- id: reactive-dialogue-priority-queue
+  score: 3
+  verdict: keep
+  reason: Makes characters feel alive (Hades), feeding word of mouth, but is invisible in marketing and costly in VO.
+- id: watch-the-machine-run
+  score: 5
+  verdict: keep
+  reason: Balatro's escalating score cascade is the single most clipped moment in recent indie history; built-in hype for streamers.
+  improve: Make the final number explode audibly; that frame is your thumbnail.
+- id: hidden-outcome-reveal
+  score: 3
+  verdict: merge_into:watch-the-machine-run
+  reason: Suspense of unrevealed scoring is part of the same cascade reveal.
+- id: multiplicative-scoring-engine
+  score: 4
+  verdict: keep
+  reason: Exponential numbers create "broken build" posts and clips that sell Balatro-likes.
+- id: familiar-ruleset-as-onboarding
+  score: 5
+  verdict: keep
+  reason: 'Poker-in-Balatro, Breakout-in-Ball x Pit, Monopoly brand: known rules slash CPI and store-page bounce; proven repeatedly.'
+- id: familiar-loop-fresh-setting
+  score: 5
+  verdict: keep
+  reason: 'The dominant Roblox and Steam hit formula 2024-2025 (99 Nights, Dead Rails, Schedule I, Palworld): instant readability plus thumbnail novelty.'
+  improve: Test the setting with thumbnail CTR before building content.
+- id: idle-remake-of-beloved-game
+  score: 3
+  verdict: keep
+  reason: MapleStory Idle shows IP nostalgia converts lapsed fans, but requires owned IP.
+- id: ride-a-living-meme
+  score: 4
+  verdict: keep
+  reason: Steal a Brainrot rode Italian Brainrot to Roblox top charts; huge discovery but short shelf life.
+  improve: Plan the content pivot before the meme fades; meme IP rights can be unclear.
+- id: forgiving-input
+  score: 3
+  verdict: keep
+  reason: Essential feel polish (Celeste) that reduces churn but is invisible to discovery.
+- id: assisted-aim-with-manual-ceiling
+  score: 4
+  verdict: keep
+  reason: Key to Brawl Stars mobile accessibility and long-term competitive retention.
+- id: input-never-waits
+  score: 3
+  verdict: keep
+  reason: Royal Match's speed advantage matters for mobile retention, but it is a polish rule rather than a pattern.
+- id: greed-vs-tempo
+  score: 4
+  verdict: keep
+  reason: Time-scaling threat drives tense decision clips in RoR2, Megabonk, 99 Nights and keeps runs short.
+- id: risk-tiered-exploration
+  score: 3
+  verdict: merge_into:greed-vs-tempo
+  reason: Against-the-Storm-specific variant of risk/reward exploration.
+- id: extract-or-lose-it
+  score: 5
+  verdict: keep
+  reason: Extraction loops (Lethal Company, R.E.P.O., Tarkov-likes) are a top Steam co-op trend with built-in drama for streams.
+- id: corpse-run-recovery
+  score: 3
+  verdict: keep
+  reason: Soulslike staple with proven tension, but well-known and adds little discovery value.
+- id: hidden-combo-discovery
+  score: 4
+  verdict: keep
+  reason: Undisclosed synergies feed wikis, Reddit and "secret combo" videos (Balatro, Isaac).
+- id: capstone-fusion
+  score: 4
+  verdict: keep
+  reason: Vampire Survivors evolutions are a known retention hook and discovery chatter generator.
+- id: duplicate-merge-ladder
+  score: 4
+  verdict: keep
+  reason: Adopt Me Neon/Mega and Pet Sim 99 show merge ladders drive collection and trading economies.
+  improve: Watch minors and real-money trading; tie merges to play, not paid duplicates.
+- id: themed-power-sources
+  score: 3
+  verdict: keep
+  reason: Hades gods give marketable flavor, but the pattern is mainly content organisation.
+- id: cross-character-reactions
+  score: 4
+  verdict: keep
+  reason: Genshin's elemental reactions sell team-building and new characters; strong monetisation link.
+  improve: In gacha, synergy can push pull pressure; ensure free units cover core reactions.
+- id: pick-rate-telemetry
+  score: 4
+  verdict: keep
+  reason: Data-driven balance is how Candy Crush and Mega Crit keep players; directly supports live-ops retention.
+- id: build-in-public
+  score: 5
+  verdict: keep
+  reason: Early access plus visible community-driven updates built Hades, Dead Cells, Megabonk word of mouth and wishlist momentum.
+  improve: Ship a public roadmap and credit community ideas in patch notes.
+- id: shop-between-waves
+  score: 4
+  verdict: keep
+  reason: Brotato/Backpack Battles shop phases are a proven compact roguelite loop.
+- id: interest-on-savings
+  score: 3
+  verdict: keep
+  reason: Strong economic decision (Balatro, autobattlers) but small scope.
+- id: a-la-carte-difficulty-modifiers
+  score: 4
+  verdict: keep
+  reason: Heat/Ascension systems extend lifetime for core players and generate challenge-run content.
+- id: opt-in-challenge-layers
+  score: 4
+  verdict: keep
+  reason: Keeps the median accessible while feeding expert streams (Celeste B-sides, Cuphead).
+- id: optional-pressure-layer
+  score: 3
+  verdict: merge_into:opt-in-challenge-layers
+  reason: Same audience-splitting idea for cozy games.
+- id: hard-as-identity
+  score: 3
+  verdict: keep
+  reason: Hardness as marketing works (Darkest Dungeon, Getting Over It) but narrows the funnel.
+- id: visible-assist-options
+  score: 4
+  verdict: keep
+  reason: Accessibility earns press goodwill and platform features; low cost, widens market.
+- id: invisible-dynamic-difficulty
+  score: 3
+  verdict: keep
+  reason: Block Blast style rescue boosts retention, but hidden manipulation draws trust and regulatory scrutiny if tied to spend.
+  improve: Never correlate rescue with spending; disclose if asked.
+- id: sawtooth-difficulty-pacing
+  score: 4
+  verdict: keep
+  reason: Core to Candy Crush/Royal Match level-pacing and monetisation timing at scale.
+  improve: Avoid tuning hard spikes purely to sell boosters; that reads as predatory.
+- id: labelled-difficulty-spike
+  score: 3
+  verdict: merge_into:sawtooth-difficulty-pacing
+  reason: A presentation detail of the sawtooth curve.
+- id: incremental-difficulty-ladder
+  score: 4
+  verdict: keep
+  reason: Ascension ladders and one-mechanic-at-a-time intros are standard across hits and extend lifetime.
+- id: chapter-mechanic-then-discard
+  score: 3
+  verdict: keep
+  reason: It Takes Two won GOTY with it, but it is high cost and hard to repeat.
+- id: new-toy-every-level
+  score: 4
+  verdict: keep
+  reason: PvZ and Dave the Diver show constant novelty sustains reviews and retention.
+- id: interface-as-progression
+  score: 4
+  verdict: keep
+  reason: Unfolding UI is proven in idle hits and mobile games that open systems over days (Whiteout, Legend of Mushroom).
+- id: one-verb-deep-system
+  score: 3
+  verdict: keep
+  reason: Elegant (Portal 2, Baba) but mostly design craft, little direct market impact.
+- id: earned-automation
+  score: 5
+  verdict: keep
+  reason: Manual-then-automated is the spine of Factorio, Schedule I, Supermarket Simulator and Palworld; highly satisfying, retention-proven.
+- id: visible-automation
+  score: 4
+  verdict: keep
+  reason: Seeing robots work makes automation shareable and readable in clips (Rusty's Retirement, Egg Inc).
+- id: the-game-keeps-getting-bigger
+  score: 4
+  verdict: keep
+  reason: Post-credits expansion fuels "it's way bigger than you think" word of mouth (Isaac, Animal Well).
+- id: nested-secret-layers
+  score: 3
+  verdict: keep
+  reason: Drives community ARG buzz (Animal Well, DOORS) but very costly and niche.
+- id: visible-item-stacking
+  score: 4
+  verdict: keep
+  reason: Visible build silhouettes are readable on stream and thumbnails (Isaac, RoR2).
+- id: power-fantasy-escalation
+  score: 5
+  verdict: keep
+  reason: Weak-to-godlike arcs define Vampire-likes and are the most watched part of any run.
+- id: raise-the-world-not-nerf-the-hero
+  score: 2
+  verdict: drop
+  reason: A design philosophy note from one game with no distinct market signal.
+- id: ritualized-reveal
+  score: 4
+  verdict: keep
+  reason: Pack-opening ceremonies drive Pokemon TCG Pocket's success and are endlessly clipped.
+  improve: Ritual reveals on paid random packs fall under loot-box rules in several countries; disclose odds and age-gate.
+- id: juicy-reward-feedback
+  score: 4
+  verdict: keep
+  reason: Universal polish that lifts session feel; ubiquitous in top grossing mobile.
+  improve: Excessive slot-machine style feedback on paid rolls attracts gambling criticism.
+- id: juicy-core-verb
+  score: 4
+  verdict: keep
+  reason: Game feel on the main verb drives reviews ("feels amazing") and clipability.
+- id: quiet-tactile-feedback
+  score: 3
+  verdict: merge_into:juicy-core-verb
+  reason: Same feel lever applied to cozy games.
+- id: satisfying-visible-cleanup
+  score: 5
+  verdict: keep
+  reason: PowerWash and Supermarket Sim satisfaction loops are viral TikTok/ASMR content and broad-audience hits.
+- id: daily-cycle-pacing
+  score: 4
+  verdict: keep
+  reason: Day/energy structures pace sessions in Stardew, Genshin, Animal Crossing.
+  improve: Energy that sells refills tips into pay-to-play pressure.
+- id: shared-daily-seed
+  score: 4
+  verdict: keep
+  reason: Same-map-today (PEAK, Wordle-style) creates shared conversation and social posts.
+- id: real-time-clock-ritual
+  score: 4
+  verdict: keep
+  reason: Animal Crossing's real clock created a daily habit at massive scale.
+- id: offline-progress-return-gift
+  score: 5
+  verdict: keep
+  reason: Universal idle retention hook, proven from Cookie Clicker to Grow a Garden's Roblox chart dominance.
+- id: low-input-high-output
+  score: 5
+  verdict: keep
+  reason: Auto-attack and one-button control power Vampire Survivors, Archero, Survivor.io and Brawl Stars accessibility; key for mobile reach.
+- id: move-or-shoot-tension
+  score: 3
+  verdict: keep
+  reason: Archero's signature, widely cloned, but narrow to one genre.
+- id: geometric-cost-curve
+  score: 3
+  verdict: keep
+  reason: Fundamental idle math, needed but not a differentiator.
+- id: escalating-scale-reveal
+  score: 3
+  verdict: keep
+  reason: Egg Inc tier jokes create curiosity hooks; small but cheap.
+- id: prestige-reset
+  score: 4
+  verdict: keep
+  reason: Proven long-term idle retention and recurring "feel strong again" loop.
+- id: nested-prestige
+  score: 3
+  verdict: merge_into:prestige-reset
+  reason: A deeper version of prestige for hardcore idle fans.
+- id: nested-currency-loops
+  score: 3
+  verdict: keep
+  reason: The Tower layered economies sustain retention but add complexity and monetisation levers.
+- id: idle-vs-active-build
+  score: 2
+  verdict: merge_into:prestige-reset
+  reason: Clicker Heroes niche detail.
+- id: random-golden-window
+  score: 3
+  verdict: keep
+  reason: Golden cookie style bonuses reward attention; ad-reward variants are common in mobile.
+- id: finite-idle-with-ending
+  score: 3
+  verdict: keep
+  reason: Short finished idlers (Nodebuster, Paperclips) earn great reviews and streams at low price points.
+- id: end-before-stability
+  score: 3
+  verdict: keep
+  reason: Against the Storm/Frostpunk use it well, but niche to strategy.
+- id: ambient-input-as-play
+  score: 4
+  verdict: keep
+  reason: Bongo Cat hit top concurrent players on Steam in 2025 via this hook; novel discovery angle.
+  improve: Global key logging raises privacy concerns; state clearly no keys are recorded.
+- id: desktop-strip-ui
+  score: 4
+  verdict: keep
+  reason: Desktop companion games (Rusty's Retirement, Bongo Cat) are a fresh 2024-2025 Steam niche with strong word of mouth.
+- id: flavor-text-escalation
+  score: 3
+  verdict: keep
+  reason: Adds charm and shareable quotes but not a growth driver alone.
+- id: complicit-mechanic
+  score: 2
+  verdict: keep
+  reason: Critically loved but rarely commercially replicable.
+- id: mechanics-as-metaphor
+  score: 3
+  verdict: keep
+  reason: Earns critical acclaim and press (Celeste, Unpacking) but weak commercial lever.
+- id: tactile-spawn-button
+  score: 2
+  verdict: merge_into:juicy-core-verb
+  reason: Egg Inc-specific core-verb feel detail.
+- id: single-fixed-defender
+  score: 3
+  verdict: keep
+  reason: The Tower showed a profitable twist on TD, but it is a single-game structure.
+- id: deliver-the-target
+  score: 3
+  verdict: keep
+  reason: Clear milestone goals help shapez onboarding; niche audience.
+- id: no-scarcity-sandbox
+  score: 3
+  verdict: keep
+  reason: Lowers barrier for factory fans; modest market signal.
+- id: free-revision
+  score: 3
+  verdict: keep
+  reason: Reduces frustration in builders; quality-of-life, not discovery.
+- id: interlocking-skill-economy
+  score: 3
+  verdict: keep
+  reason: Melvor's skill web retains RuneScape fans; niche.
+- id: pooled-co-op-goal
+  score: 4
+  verdict: keep
+  reason: Co-op events in Monopoly GO and Brawl Stars drive social retention without competitive toxicity.
+- id: small-bracket-competition
+  score: 4
+  verdict: keep
+  reason: Tournament brackets drive mobile competitive retention (The Tower, Legend of Mushroom).
+  improve: Brackets that reward spenders need care; separate free brackets where possible.
+- id: async-ghost-pvp
+  score: 4
+  verdict: keep
+  reason: Backpack Battles proved async PvP gives competitive feel without netcode or empty queues.
+- id: play-fills-the-purchase
+  score: 3
+  verdict: keep
+  reason: Piggy-bank offers convert well and feel fair compared with lootboxes.
+  improve: Make the value transparent; avoid pressure timers aimed at minors.
+- id: toy-as-marketing-funnel
+  score: 4
+  verdict: keep
+  reason: Bongo Cat as a wishlist funnel is a fresh, cheap discovery strategy on Steam.
+- id: show-the-odds
+  score: 5
+  verdict: keep
+  reason: Published odds are legally required in China, Korea and on app stores and build trust; "1 in X" brag rarity also fuels clips.
+  improve: Publish exact rates and pity; this is a compliance requirement, not only a feature.
+- id: unfolding-skill-tree-map
+  score: 3
+  verdict: keep
+  reason: Nodebuster-style tree is a satisfying reveal; small scope.
+- id: build-then-watch
+  score: 4
+  verdict: keep
+  reason: Autobattler and Umamusume race-watching are streamer-friendly payoffs.
+- id: active-run-as-faucet
+  score: 3
+  verdict: keep
+  reason: Short active runs feeding upgrades is a common incremental structure.
+- id: toy-economics
+  score: 3
+  verdict: keep
+  reason: Supermarket Simulator price play is part of its appeal; secondary.
+- id: asymmetric-prices-drive-social-trade
+  score: 3
+  verdict: keep
+  reason: Turnip trading went viral during ACNH, but needs a large social base.
+- id: achievements-feed-power
+  score: 3
+  verdict: keep
+  reason: Mission-to-power loops are standard mobile retention.
+- id: ai-storyteller-director
+  score: 4
+  verdict: keep
+  reason: RimWorld's story generation fuels endless YouTube narratives and long tail.
+- id: failure-as-story
+  score: 4
+  verdict: keep
+  reason: Retellable disasters are the content creators make about RimWorld, DST, FTL.
+- id: material-tier-ladder
+  score: 4
+  verdict: keep
+  reason: Clear survival-craft spine proven by Minecraft, Terraria, Valheim.
+- id: player-summoned-boss
+  score: 3
+  verdict: keep
+  reason: Lets players choose difficulty timing; solid, not a growth driver.
+- id: needs-as-buffs
+  score: 3
+  verdict: keep
+  reason: Valheim's positive needs reduced survival friction and helped mass appeal.
+- id: functional-decor
+  score: 3
+  verdict: merge_into:needs-as-buffs
+  reason: Valheim comfort buff; same positive-buff philosophy.
+- id: collectibles-as-workforce
+  score: 4
+  verdict: keep
+  reason: Palworld's working pals were the core of its record launch marketing.
+- id: density-of-fun-qol
+  score: 3
+  verdict: keep
+  reason: Factorio QoL drives reviews but is invisible in discovery.
+- id: shareable-creations
+  score: 5
+  verdict: keep
+  reason: Shareable factories, bases and builds are the UGC engine behind Factorio, Satisfactory and Minecraft's long tails.
+  improve: Add one-click screenshot or blueprint export to make sharing frictionless.
+- id: depth-as-progression
+  score: 3
+  verdict: keep
+  reason: Subnautica's descent structure is strong but a known open-world idea.
+- id: designed-for-conversation
+  score: 5
+  verdict: keep
+  reason: Palworld and Schedule I deliberately chose provocative details that drove memes and press; core discovery lever.
+  improve: Controversy can invite IP or ratings trouble; stay on the meme side of the line.
+- id: lo-fi-as-feature
+  score: 4
+  verdict: keep
+  reason: Jank as charm made Lethal Company, R.E.P.O. and Dress to Impress meme machines.
+- id: distinctive-constrained-art-style
+  score: 4
+  verdict: keep
+  reason: A recognisable style lifts store-page CTR (Cuphead, Obra Dinn).
+- id: first-person-scale-awe
+  score: 3
+  verdict: keep
+  reason: Satisfactory's walk-in factories are trailer gold, but expensive.
+- id: growth-generates-threat
+  score: 3
+  verdict: keep
+  reason: Factorio pollution creates a good trade-off; niche to strategy.
+- id: threat-targets-what-you-made
+  score: 3
+  verdict: keep
+  reason: Loss aversion around bases drives engagement in survival games.
+- id: interlocking-survival-meters
+  score: 3
+  verdict: keep
+  reason: Standard survival design; well-known.
+- id: shrinking-max-resource
+  score: 3
+  verdict: keep
+  reason: PEAK's stamina damage makes failure readable for viewers.
+- id: knowledge-as-progression
+  score: 4
+  verdict: keep
+  reason: Outer Wilds, Obra Dinn and Exit 8 earn intense word of mouth; Exit 8 spawned a streamable genre.
+  improve: Spoilers kill discovery; design so streams do not ruin it or lean into "watch first then play".
+- id: logistics-restriction-creates-journeys
+  score: 1
+  verdict: drop
+  reason: Valheim metal rule is a narrow design detail with little market signal.
+- id: mood-ledger-thoughts
+  score: 3
+  verdict: keep
+  reason: RimWorld thought lists make simulation legible and story-ready; niche to colony sims.
+- id: stress-and-breaking-point
+  score: 3
+  verdict: keep
+  reason: Darkest Dungeon's stress is iconic but costly and genre-bound.
+- id: command-not-control
+  score: 3
+  verdict: keep
+  reason: Indirect control works in FTL/RimWorld; limited mass-market reach.
+- id: no-combat-keeps-fear
+  score: 3
+  verdict: keep
+  reason: Subnautica's non-violence preserved fear and broadened audience, but specialised.
+- id: radio-signal-soft-quests
+  score: 2
+  verdict: drop
+  reason: Subnautica-specific quest delivery with weak market evidence.
+- id: sanity-as-resource
+  score: 3
+  verdict: keep
+  reason: Phasmophobia and DST sanity creates horror moments for streams.
+- id: scan-fragments-to-unlock
+  score: 2
+  verdict: merge_into:knowledge-as-progression
+  reason: Subnautica-only exploration gating; minor.
+- id: self-revealing-bottlenecks
+  score: 3
+  verdict: keep
+  reason: Factory games' flow problem loop; niche.
+- id: easy-surface-deep-optimisation
+  score: 5
+  verdict: keep
+  reason: 'The formula behind Grow a Garden and Factorio: casual success for kids plus deep optimisation for creators, spanning both mass and core audiences.'
+- id: tactile-crafting-minigames
+  score: 4
+  verdict: keep
+  reason: Schedule I's tactile production made it clip-friendly and a 2025 breakout.
+- id: micro-skill-inside-routine
+  score: 4
+  verdict: keep
+  reason: Fishing bars and catch minigames power Fisch, Pokemon GO and Stardew retention.
+- id: uniform-editable-world
+  score: 4
+  verdict: keep
+  reason: Voxel/editable worlds underpin Minecraft and Terraria UGC and streaming.
+- id: scheduled-danger-cycle
+  score: 4
+  verdict: keep
+  reason: Day/night threat cycles give sandbox urgency (Minecraft, 99 Nights).
+- id: world-state-flip-midgame
+  score: 3
+  verdict: keep
+  reason: Terraria hardmode renews content, but heavy to build.
+- id: soft-presentation-of-dark-themes
+  score: 5
+  verdict: keep
+  reason: Cute-plus-dark is a proven marketing hook (Cult of the Lamb, Palworld, Schedule I) that wins thumbnails and press.
+  improve: 'Watch age ratings: cute art attracts minors to drug or violence themes.'
+- id: low-stakes-cozy
+  score: 4
+  verdict: keep
+  reason: Cozy is a top-selling Steam/Roblox category with broad demographics.
+- id: activity-as-social-excuse
+  score: 4
+  verdict: keep
+  reason: Webfishing and Fish It show hangout-activity games spread through friend groups.
+- id: social-space-first
+  score: 5
+  verdict: keep
+  reason: Adopt Me and Brookhaven built Roblox-scale audiences as hangouts first; the platform's biggest proven formula.
+  improve: Hangouts for minors need strong moderation and chat safety.
+- id: drop-in-shared-worlds
+  score: 4
+  verdict: keep
+  reason: Persistent friend servers drive Minecraft, Valheim, Terraria word of mouth, but costly infra.
+- id: props-not-progression
+  score: 4
+  verdict: keep
+  reason: Brookhaven's free props made it a top Roblox experience with cosmetic monetisation.
+- id: care-builds-attachment
+  score: 4
+  verdict: keep
+  reason: Pet care and character attachment drives Adopt Me and Blue Archive spending and retention.
+- id: checklist-as-guided-tour
+  score: 3
+  verdict: keep
+  reason: Museum-style checklists guide players (ACNH, Stardew); solid craft.
+- id: closed-but-changing-space
+  score: 3
+  verdict: keep
+  reason: Cost-efficient content trick from Dave the Diver.
+- id: gather-then-convert
+  score: 4
+  verdict: keep
+  reason: Dave the Diver and Cult of the Lamb hybrid loops sold well and read clearly in trailers.
+- id: tension-calm-alternation
+  score: 4
+  verdict: keep
+  reason: Home-versus-danger loops are core to 99 Nights and Subnautica appeal.
+- id: light-radius-as-safety
+  score: 4
+  verdict: keep
+  reason: 99 Nights' campfire is a readable, thumbnail-able safety mechanic on Roblox.
+- id: instant-agency-inside-slow-clock
+  score: 3
+  verdict: keep
+  reason: Gives time-gated games something to do; supports retention.
+- id: invest-then-tempt-to-sacrifice
+  score: 3
+  verdict: merge_into:irreversible-moral-tradeoffs
+  reason: Moral tension over loved assets; same family as moral trade-offs.
+- id: choose-your-society-doctrine
+  score: 3
+  verdict: keep
+  reason: Doctrine choices give expression; niche.
+- id: irreversible-moral-tradeoffs
+  score: 4
+  verdict: keep
+  reason: Frostpunk law choices generate debate, clips and reviews.
+- id: dual-social-fail-state
+  score: 3
+  verdict: keep
+  reason: Strategy-specific; good design, limited market signal.
+- id: mechanics-as-moral-pressure
+  score: 3
+  verdict: merge_into:irreversible-moral-tradeoffs
+  reason: Papers, Please variant of moral cost tied to resources.
+- id: last-percent-hunt-with-reveal-tool
+  score: 3
+  verdict: keep
+  reason: Reduces completionist churn; small QoL.
+- id: mandatory-goodbye-payoff
+  score: 2
+  verdict: keep
+  reason: Spiritfarer's emotional beat; powerful but niche and non-commercial lever.
+- id: part-by-part-completion-pings
+  score: 4
+  verdict: keep
+  reason: PowerWash's completion pings are a core satisfaction loop and ASMR clip material.
+- id: readable-mundane-premise
+  score: 5
+  verdict: keep
+  reason: Supermarket Simulator, PowerWash and the job-sim wave show mundane premises are top streamer bait and Steam sellers.
+- id: social-sandbox-toys
+  score: 4
+  verdict: keep
+  reason: Webfishing's chalk and instruments created organic clips and community moments.
+- id: soft-completion-check
+  score: 2
+  verdict: merge_into:last-percent-hunt-with-reveal-tool
+  reason: Same closure-without-anxiety helper.
+- id: story-through-inventory
+  score: 3
+  verdict: keep
+  reason: Unpacking won awards and broad press; niche replicability.
+- id: timer-as-reward-currency
+  score: 3
+  verdict: keep
+  reason: Dorfromantik's tile refills; elegant but narrow.
+- id: no-timer-placement-puzzle
+  score: 4
+  verdict: keep
+  reason: Block Blast topped mobile charts 2024-2025 with this calm puzzle format.
+- id: graded-performance-targets
+  score: 4
+  verdict: keep
+  reason: Medal tiers drive speedrun and replay culture (Neon White).
+- id: friend-comparison
+  score: 4
+  verdict: keep
+  reason: Candy Crush friend maps and Neon White leaderboards drive social retention.
+- id: single-number-to-beat
+  score: 4
+  verdict: keep
+  reason: One personal best makes Block Blast and The Tower endlessly repeatable and screenshot-shareable.
+- id: burst-heal-on-full-meter
+  score: 2
+  verdict: merge_into:offense-funds-healing
+  reason: Hollow Knight combat detail.
+- id: offense-funds-healing
+  score: 3
+  verdict: keep
+  reason: Encourages aggressive play; design-internal.
+- id: diegetic-minimal-ui
+  score: 3
+  verdict: keep
+  reason: Clean screens look better in clips; craft-level.
+- id: community-scale-puzzle
+  score: 3
+  verdict: keep
+  reason: Animal Well's collective puzzles generated press, but very risky and rare.
+- id: near-miss-progress-display
+  score: 4
+  verdict: keep
+  reason: Near-miss framing is core to match-3 retention and monetisation.
+  improve: Near-miss tuning to sell boosters is a dark pattern under EU consumer guidance.
+- id: revive-at-peak-investment
+  score: 4
+  verdict: keep
+  reason: Revive offers are top ad and IAP converters in Archero, Block Blast, Royal Match.
+  improve: Keep revive prices fair and avoid targeting vulnerable players.
+- id: narrator-reacts-to-failure
+  score: 3
+  verdict: keep
+  reason: Narration adds charm and quotable lines (Getting Over It, Darkest Dungeon).
+- id: dual-use-resource
+  score: 3
+  verdict: keep
+  reason: Neon White card discard is elegant; single source.
+- id: earned-map
+  score: 2
+  verdict: drop
+  reason: Hollow Knight-specific friction; frustrates mass audiences.
+- id: enemies-as-platforms
+  score: 2
+  verdict: drop
+  reason: Ori-specific traversal idea with little market relevance.
+- id: hide-hp-to-focus-on-tells
+  score: 2
+  verdict: drop
+  reason: Cuphead detail with no clear commercial impact.
+- id: instant-restart
+  score: 5
+  verdict: keep
+  reason: Sub-second retries power Celeste, Hotline Miami, Block Blast and Subway Surfers session length; proven across platforms.
+- id: interrupt-as-choice
+  score: 2
+  verdict: drop
+  reason: Katana Zero dialogue trick; niche.
+- id: losable-physical-progress
+  score: 4
+  verdict: keep
+  reason: Getting Over It and Tower of Hell rage moments are streaming gold.
+- id: multi-use-tools-unexplained
+  score: 3
+  verdict: merge_into:hidden-combo-discovery
+  reason: Undocumented tool uses are the same discovery chatter driver.
+- id: music-tied-to-play-state
+  score: 3
+  verdict: keep
+  reason: Strong mood craft; limited market lever.
+- id: procedural-music-from-player-actions
+  score: 2
+  verdict: drop
+  reason: Mini Metro detail with weak commercial signal.
+- id: shortcut-for-replays
+  score: 3
+  verdict: keep
+  reason: Speedrun discovery content (Neon White) extends life.
+- id: invisible-tutorial
+  score: 4
+  verdict: keep
+  reason: Low-text onboarding improves D1 retention globally and avoids localisation cost.
+- id: tutorial-betrayal
+  score: 2
+  verdict: merge_into:genre-shift-reveal
+  reason: Undertale subversion; same surprise family.
+- id: phase-reveal-as-reward
+  score: 3
+  verdict: keep
+  reason: Boss spectacle sells trailers (Cuphead) but is costly.
+- id: escape-sequence-climax
+  score: 2
+  verdict: drop
+  reason: Ori set piece, expensive, single source.
+- id: player-placed-checkpoints
+  score: 2
+  verdict: drop
+  reason: Ori save mechanic; niche.
+- id: post-clear-highlight-replay
+  score: 4
+  verdict: keep
+  reason: Auto highlight replays are perfect share/clip material; underused in commercial games.
+  improve: Add one-click export to short-form video.
+- id: one-hit-choreography
+  score: 3
+  verdict: keep
+  reason: Hotline Miami/Katana Zero tension; narrow genre.
+- id: timed-deflect-and-slowmo
+  score: 2
+  verdict: drop
+  reason: Katana Zero combat specific.
+- id: worthless-bragging-collectible
+  score: 3
+  verdict: keep
+  reason: Strawberries and Golden Ridge style flexes feed community status cheaply.
+- id: awkward-but-deterministic-controls
+  score: 3
+  verdict: keep
+  reason: Rage games (Getting Over It, QWOP-likes) are streamer favourites but a small niche.
+- id: anti-runaway-leash
+  score: 2
+  verdict: drop
+  reason: PEAK detail; weak evidence.
+- id: blame-yourself-difficulty
+  score: 3
+  verdict: keep
+  reason: Fall Guys tuning principle; generic.
+- id: built-in-replay-theatre
+  score: 4
+  verdict: keep
+  reason: Content Warning's in-game rewatch was a viral 2024 launch hook and generates exportable clips.
+- id: alibi-and-argument-phases
+  score: 5
+  verdict: keep
+  reason: Among Us showed the act-then-argue loop is the most streamable social structure; still copied across Roblox.
+- id: clumsy-body-comedy
+  score: 5
+  verdict: keep
+  reason: Ragdoll comedy (Fall Guys, PEAK, R.E.P.O.) is a reliable viral engine on streams and TikTok.
+- id: co-carry-physics
+  score: 4
+  verdict: keep
+  reason: R.E.P.O. carry chaos drove its 2025 viral launch.
+- id: dead-chat-commentary
+  score: 4
+  verdict: keep
+  reason: Dead players chatting keeps groups engaged and creates stream commentary.
+- id: dramatic-irony-spectators
+  score: 4
+  verdict: keep
+  reason: Spectator knowledge makes social games entertaining for stream viewers.
+- id: escalating-consequence-roulette
+  score: 4
+  verdict: keep
+  reason: Liar's Bar and Buckshot Roulette went viral via revolver tension.
+  improve: Gun/gambling iconography affects ratings and store visibility for younger audiences.
+- id: evidence-elimination
+  score: 4
+  verdict: keep
+  reason: Phasmophobia's evidence journal makes co-op deduction legible and repeatable.
+- id: batch-verification
+  score: 2
+  verdict: drop
+  reason: Obra Dinn anti-guessing trick; narrow.
+- id: footage-as-loot
+  score: 4
+  verdict: keep
+  reason: Content Warning turns players into creators; meta-viral by design.
+- id: fragile-loot-value-decay
+  score: 4
+  verdict: merge_into:co-carry-physics
+  reason: R.E.P.O. value decay is the scoring half of co-carry comedy.
+- id: friend-pass
+  score: 5
+  verdict: keep
+  reason: It Takes Two's friend pass and Content Warning's free week drove group adoption; zero-friction word of mouth.
+- id: friends-are-the-content
+  score: 5
+  verdict: keep
+  reason: Cheap friend-slop co-op (PEAK, Lethal Company, R.E.P.O.) is the defining Steam hit pattern of 2023-2025.
+- id: information-as-item
+  score: 3
+  verdict: keep
+  reason: Buckshot items add tension; single source.
+- id: interlocking-abilities
+  score: 4
+  verdict: keep
+  reason: It Takes Two and Portal 2 co-op are commercially proven, if costly.
+- id: known-odds-hidden-order
+  score: 4
+  verdict: keep
+  reason: Buckshot Roulette's shell reveal makes probability tense and readable on stream.
+- id: licensed-betrayal
+  score: 5
+  verdict: keep
+  reason: Permission to lie to friends drives Among Us, Liar's Bar and Roblox hidden-role hits; peak streamer content.
+- id: tiny-hidden-role-round
+  score: 5
+  verdict: keep
+  reason: Murder Mystery 2 and Forsaken prove 3-minute role rounds are a long-lived Roblox staple kids learn instantly.
+- id: mission-control-role
+  score: 4
+  verdict: keep
+  reason: Asymmetric helper roles (Lethal Company) create comedic radio moments on streams.
+- id: noise-attracts-threat
+  score: 4
+  verdict: keep
+  reason: Voice-reactive monsters make screaming funny content (Phasmophobia, R.E.P.O.).
+- id: proximity-voice-as-mechanic
+  score: 5
+  verdict: keep
+  reason: Proximity chat is the signature of 2023-2025 co-op hits and the source of most viral clips.
+  improve: Voice features with minors need age verification and moderation on Roblox and consoles.
+- id: voice-as-input
+  score: 3
+  verdict: merge_into:noise-attracts-threat
+  reason: Phasmophobia speech recognition; costly, same voice-reactive family.
+- id: camouflage-and-perceptual-hunt
+  score: 4
+  verdict: keep
+  reason: MECCHA CHAMELEON's painting-hide created a fresh 2025 streamable hide-and-seek.
+- id: parallel-builds-shared-fight
+  score: 3
+  verdict: keep
+  reason: Co-op roguelites (StS2, RoR2) need it; moderately proven.
+- id: rescue-is-a-mechanic
+  score: 4
+  verdict: keep
+  reason: Grab-a-hand rescues produce heartwarming and funny clips in PEAK and It Takes Two.
+- id: rising-quota-pressure
+  score: 5
+  verdict: keep
+  reason: The quota loop of Lethal Company, Content Warning and R.E.P.O. is a proven friend-group retention structure.
+- id: ritualized-table-ui
+  score: 3
+  verdict: merge_into:escalating-consequence-roulette
+  reason: Table staging is presentation of the roulette games.
+- id: three-word-rules
+  score: 4
+  verdict: keep
+  reason: Instantly explainable rules underpin Fall Guys and Exit 8 virality.
+- id: sayable-identities
+  score: 4
+  verdict: keep
+  reason: '"Red is sus" proved sayable identity creates memes.'
+- id: instantly-readable-clip
+  score: 5
+  verdict: keep
+  reason: Design for 5-second legible moments is the core discovery lever on TikTok, Shorts and Twitch for every recent viral hit.
+- id: backseat-friendly-decisions
+  score: 4
+  verdict: keep
+  reason: Simple shouted-at decisions make games ideal for chat interaction.
+- id: friend-squad-roles
+  score: 4
+  verdict: keep
+  reason: Emergent squad jobs in 99 Nights, Dead Rails, Schedule I sustain friend-group retention.
+- id: shared-fragile-base
+  score: 4
+  verdict: keep
+  reason: Shared fire/train in 99 Nights and Dead Rails produced Roblox mega-hits.
+- id: moving-base
+  score: 3
+  verdict: merge_into:shared-fragile-base
+  reason: Dead Rails train is a variant of the shared base.
+- id: coop-with-rivalry-breaks
+  score: 3
+  verdict: keep
+  reason: It Takes Two minigames are memorable but costly.
+- id: random-round-elimination
+  score: 4
+  verdict: keep
+  reason: Fall Guys show format launched huge, with clear stream drama, but needs scale.
+- id: shared-co-op-economy
+  score: 3
+  verdict: keep
+  reason: Shared wallets add negotiation; modest evidence.
+- id: host-tunable-ruleset
+  score: 4
+  verdict: keep
+  reason: Custom lobbies extend Among Us lifetime and streamer variety.
+- id: asymmetric-1-vs-many
+  score: 5
+  verdict: keep
+  reason: 'Forsaken, MM2, Dead by Daylight: 1-vs-many is a durable Roblox and Steam hit format with spectator appeal.'
+- id: bait-and-switch-onboarding
+  score: 3
+  verdict: keep
+  reason: Whiteout's misleading-ad style lowers CPI but invites ASA and store complaints.
+  improve: Misleading ads have drawn UK ASA rulings; keep the sub-game genuinely in the product.
+- id: genre-shift-reveal
+  score: 3
+  verdict: keep
+  reason: DDLC and Inscryption earned huge word of mouth, but rarely repeatable.
+- id: compressed-match-arc
+  score: 5
+  verdict: keep
+  reason: 2-3 minute matches are central to Brawl Stars and Clash Royale mobile success.
+- id: core-loop-feeds-every-event
+  score: 4
+  verdict: keep
+  reason: Monopoly GO and Royal Match live-ops stack events on one loop for efficient retention.
+  improve: Avoid overlapping FOMO timers that pressure spending.
+- id: one-gesture-one-action
+  score: 4
+  verdict: keep
+  reason: Subway Surfers' swipe controls made it one of the most downloaded games ever.
+- id: player-set-bet-multiplier
+  score: 2
+  verdict: keep
+  reason: Monopoly GO dice multipliers drive revenue but are gambling-like and a regulatory risk.
+  improve: Avoid with minors; multiplying stakes on random rolls resembles gambling under Belgian/Dutch scrutiny.
+- id: radical-rules-shrink
+  score: 4
+  verdict: keep
+  reason: Pokemon TCG Pocket's simplified rules unlocked a mass mobile audience.
+- id: real-world-as-board
+  score: 3
+  verdict: keep
+  reason: Pokemon GO is huge, but location games are costly and safety-risky.
+- id: group-help-and-donation
+  score: 4
+  verdict: keep
+  reason: Clan donations drive guild retention in Clash Royale and Whiteout.
+- id: quick-duels
+  score: 4
+  verdict: keep
+  reason: RIVALS' fast duels built a top Roblox shooter.
+- id: input-fair-matchmaking
+  score: 3
+  verdict: keep
+  reason: Cross-platform fairness supports retention; infrastructure-level.
+- id: reactive-mascot-face
+  score: 3
+  verdict: keep
+  reason: Royal Match's King Robert reactions add charm in ads.
+- id: rotating-mode-schedule
+  score: 4
+  verdict: keep
+  reason: Mode rotation keeps Brawl Stars fresh cheaply.
+- id: rotating-setting-same-rules
+  score: 4
+  verdict: keep
+  reason: Subway Surfers World Tour shows reskins drive cheap live-ops returns.
+- id: predictable-update-cadence
+  score: 5
+  verdict: keep
+  reason: Fixed weekly drops (Grow a Garden, Pet Sim 99) are the Roblox live-ops standard that spikes CCU on schedule.
+- id: update-expands-the-world
+  score: 4
+  verdict: keep
+  reason: Big region updates bring lapsed players back (Blox Fruits, Terraria).
+- id: dev-live-presence
+  score: 5
+  verdict: keep
+  reason: Grow a Garden's admin-abuse events pulled record Roblox concurrents and endless clips.
+- id: scheduled-community-ritual
+  score: 4
+  verdict: keep
+  reason: Pokemon GO Community Day is a proven monthly re-engagement ritual.
+- id: crossover-event
+  score: 4
+  verdict: keep
+  reason: Grow a Garden vs Steal a Brainrot crossovers drove cross-audience discovery.
+- id: shared-resource-clock
+  score: 3
+  verdict: keep
+  reason: Clash Royale elixir is classic; genre-specific.
+- id: story-as-currency-sink
+  score: 4
+  verdict: keep
+  reason: Narrative restoration sinks (Gossip Harbor, Homescapes) drive mobile merge/match retention.
+- id: streak-at-risk
+  score: 4
+  verdict: keep
+  reason: Royal Match streaks lift retention strongly.
+  improve: Loss-aversion streaks can be manipulative; avoid paid streak saves for minors.
+- id: streak-reset-tension
+  score: 3
+  verdict: keep
+  reason: Exit 8 streak creates tension; small pattern.
+- id: tiny-deck-big-identity
+  score: 4
+  verdict: keep
+  reason: Clash Royale's 8-card deck made decks shareable and meta readable.
+- id: tradeable-collection-album
+  score: 4
+  verdict: keep
+  reason: Monopoly GO sticker albums drive social trading groups and retention.
+  improve: Album completion with paid packs is close to loot boxes; disclose odds.
+- id: warmth-survival-framing
+  score: 3
+  verdict: keep
+  reason: Whiteout Survival's framing helped grossing; mainly theme.
+- id: lives-as-session-pacer
+  score: 3
+  verdict: keep
+  reason: Candy Crush lives are proven but increasingly seen as dated friction.
+- id: visible-ladder-map
+  score: 4
+  verdict: keep
+  reason: Saga maps and trophy roads are proven mobile progression visuals.
+- id: trackable-hidden-cycle
+  score: 2
+  verdict: drop
+  reason: Clash Royale expert detail, minimal market effect.
+- id: pick-a-team-identity
+  score: 3
+  verdict: keep
+  reason: Pokemon GO teams build belonging; needs scale.
+- id: always-a-landmark-in-view
+  score: 3
+  verdict: keep
+  reason: Open-world design rule; costly and generic.
+- id: arena-lock-boss-beat
+  score: 3
+  verdict: keep
+  reason: Survivor.io boss rings structure runs; specific.
+- id: timed-boss-wall
+  score: 3
+  verdict: keep
+  reason: Idle boss walls are monetisation gates; standard.
+  improve: Walls tuned to force purchases draw criticism.
+- id: parallel-growth-tracks
+  score: 3
+  verdict: keep
+  reason: Legend of Mushroom-style verticals boost spend depth but are overwhelming.
+  improve: Many paid verticals is a whale-oriented design; keep a free path.
+- id: collection-as-build-deck
+  score: 3
+  verdict: keep
+  reason: Umamusume support cards drive gacha revenue.
+  improve: Ties gacha pulls to run power; strong pay pressure.
+- id: every-roll-pays-something
+  score: 4
+  verdict: keep
+  reason: Dud-to-progress conversion softens gacha disappointment and is consumer-friendlier.
+- id: gacha-as-core-verb
+  score: 2
+  verdict: keep
+  reason: Legend of Mushroom grosses heavily, but making gambling-like rolls the core verb is the highest regulatory and ethical risk in the library.
+  improve: Restrict for minors; publish odds; avoid paid currency for rolls in loot-box-regulated markets.
+- id: idle-core-explorable-shell
+  score: 3
+  verdict: keep
+  reason: AFK Journey's shell broadened idle appeal; costly.
+- id: in-game-messenger-intimacy
+  score: 3
+  verdict: keep
+  reason: Blue Archive MomoTalk deepens attachment; genre-specific.
+- id: relationship-meter-events
+  score: 4
+  verdict: keep
+  reason: Affinity scenes drive retention in Stardew, Hades, gacha.
+- id: glue-protagonist
+  score: 3
+  verdict: keep
+  reason: Narrative framing tool; minor market lever.
+- id: out-of-turn-ultimate
+  score: 1
+  verdict: drop
+  reason: 'Honkai: Star Rail combat detail.'
+- id: pick-from-others-luck
+  score: 3
+  verdict: keep
+  reason: Wonder Pick creates social luck sharing; tied to paid packs.
+- id: push-your-luck-training
+  score: 3
+  verdict: keep
+  reason: Umamusume training risk is engaging; narrow.
+- id: readable-affinity-colors
+  score: 3
+  verdict: keep
+  reason: Casual-friendly readability; craft.
+- id: seasonal-soft-reset
+  score: 4
+  verdict: keep
+  reason: AFK Journey seasons re-engage players and reset competition.
+- id: shared-action-economy
+  score: 2
+  verdict: drop
+  reason: HSR skill points; narrow.
+- id: shared-roster-level
+  score: 3
+  verdict: keep
+  reason: Reduces grind for new units, friendly to gacha players.
+- id: tiny-first-purchase-big-spike
+  score: 3
+  verdict: keep
+  reason: $1 starter packs are highly effective conversion.
+  improve: Can target impulse purchases; keep honest value.
+- id: timer-gated-free-pull
+  score: 3
+  verdict: keep
+  reason: Free pulls drive daily return in Pokemon TCG Pocket.
+- id: upgrade-the-gacha-odds
+  score: 1
+  verdict: merge_into:gacha-as-core-verb
+  reason: Buying better luck deepens gambling-like pressure.
+- id: visible-status-in-shared-spaces
+  score: 5
+  verdict: keep
+  reason: Public flexing of pets, gear and plots drives Roblox spending and aspiration in Pet Sim 99, Grow a Garden and Steal a Brainrot.
+- id: status-not-power-monetisation
+  score: 5
+  verdict: keep
+  reason: Cosmetic-only monetisation is the ethical gold standard and proven in RIVALS, Brookhaven and Dress to Impress.
+- id: comedy-to-pathos-contrast
+  score: 3
+  verdict: keep
+  reason: Undertale/Blue Archive tone shifts earn word of mouth; writing-dependent.
+- id: real-world-reference-content
+  score: 3
+  verdict: keep
+  reason: Umamusume's real horses widened appeal; licensing heavy.
+- id: anomaly-as-hook
+  score: 4
+  verdict: keep
+  reason: Exit 8 anomaly spotting spawned a streamable mini-genre in 2024.
+- id: attack-as-characterisation
+  score: 2
+  verdict: drop
+  reason: Undertale craft detail.
+- id: beliefs-as-equipment
+  score: 2
+  verdict: drop
+  reason: Disco Elysium specific.
+- id: clockwork-world-schedule
+  score: 2
+  verdict: drop
+  reason: Outer Wilds unique and costly.
+- id: daily-rule-bulletin
+  score: 3
+  verdict: keep
+  reason: Papers, Please escalation; narrow.
+- id: exploit-becomes-variant-level
+  score: 1
+  verdict: drop
+  reason: Baba Is You dev practice; not player-facing market value.
+- id: one-insight-per-puzzle
+  score: 3
+  verdict: keep
+  reason: Puzzle design principle; niche.
+- id: ruthless-curation
+  score: 1
+  verdict: drop
+  reason: Process advice, not a player-facing pattern.
+- id: failure-is-content
+  score: 3
+  verdict: keep
+  reason: Disco Elysium failure writing earns acclaim; costly.
+- id: frozen-moment-investigation
+  score: 1
+  verdict: drop
+  reason: Obra Dinn specific.
+- id: fourth-wall-break
+  score: 3
+  verdict: keep
+  reason: DDLC/Inscryption meta moments go viral; hard to repeat.
+  improve: DDLC's content warnings show the need for clear disclaimers on mental-health themes.
+- id: game-remembers-reloads
+  score: 3
+  verdict: merge_into:fourth-wall-break
+  reason: Same meta-awareness family.
+- id: learn-the-baseline
+  score: 4
+  verdict: merge_into:anomaly-as-hook
+  reason: Exit 8 baseline and anomaly hook are one pattern.
+- id: slow-burn-unease
+  score: 3
+  verdict: keep
+  reason: Analog horror-style unease fits streamer horror trend.
+- id: non-violent-resolution
+  score: 3
+  verdict: keep
+  reason: Undertale's mercy is iconic; costly to author.
+- id: parallel-puzzle-gating
+  score: 3
+  verdict: keep
+  reason: Reduces puzzle churn; niche.
+- id: question-mark-knowledge-map
+  score: 2
+  verdict: merge_into:knowledge-as-progression
+  reason: Journal tool for knowledge games.
+- id: rules-as-objects
+  score: 2
+  verdict: drop
+  reason: Baba Is You unique.
+- id: skills-as-inner-voices
+  score: 2
+  verdict: drop
+  reason: Disco Elysium unique and costly.
+- id: tactile-desk-ui
+  score: 3
+  verdict: keep
+  reason: Desk-sim UIs are clip-friendly; niche.
+- id: talking-game-pieces
+  score: 3
+  verdict: keep
+  reason: Talking cards add personality and quotes.
+- id: environmental-lore-fragments
+  score: 3
+  verdict: keep
+  reason: Fuels lore YouTube for Hollow Knight; slow burn.
+- id: small-dense-world
+  score: 3
+  verdict: keep
+  reason: Cost-efficient world design; moderate.
+- id: emotional-cold-open
+  score: 2
+  verdict: drop
+  reason: Ori prologue; standard storytelling, weak market lever.
+- id: variant-and-mutation-collection
+  score: 5
+  verdict: keep
+  reason: Mutations multiply value in Grow a Garden, Fisch and Fish It; the core collection hook of Roblox's 2025 top charts.
+- id: collection-checklist
+  score: 4
+  verdict: keep
+  reason: Universal completion driver from Pokedex to Adopt Me.
+- id: curiosity-achievements
+  score: 3
+  verdict: keep
+  reason: Cheap delight, small effect.
+- id: scarcity-appreciation
+  score: 4
+  verdict: keep
+  reason: Retired items drive Adopt Me and MM2 trading economies and FOMO return.
+  improve: FOMO plus real-money trading markets can expose minors to scams; enforce trade safety.
+- id: player-trading-economy
+  score: 4
+  verdict: keep
+  reason: Trading made Adopt Me, Pet Sim 99 and Grow a Garden social economies, but brings scam and RMT risk.
+  improve: Add trade confirmation, value display and anti-scam safeguards for minors.
+- id: public-jackpot-announcement
+  score: 4
+  verdict: keep
+  reason: Server-wide rare drop broadcasts make luck social and drive aspiration on Roblox.
+- id: shared-loot-conveyor
+  score: 4
+  verdict: keep
+  reason: Steal a Brainrot's conveyor was the centre of its viral loop.
+- id: shared-restock-shop
+  score: 5
+  verdict: keep
+  reason: Grow a Garden's 5-minute shared restock created synchronized FOMO and community chatter; huge Roblox proof.
+  improve: Paid restock skips risk pay pressure; keep restock earned.
+- id: world-jackpot-event
+  score: 4
+  verdict: keep
+  reason: Server-wide weather events spike concurrency in Grow a Garden and Fisch.
+- id: stealable-income-engine
+  score: 5
+  verdict: keep
+  reason: Steal a Brainrot and Steal an Egg's theft loop drove record Roblox CCU and endless clips.
+- id: title-is-the-pitch
+  score: 5
+  verdict: keep
+  reason: Verb-noun titles (Grow a Garden, Steal a Brainrot) dominate Roblox discovery; essentially free CTR.
+- id: upgrade-is-the-key
+  score: 4
+  verdict: keep
+  reason: Simulator speed-gates are a proven Roblox loop.
+- id: movement-as-currency
+  score: 4
+  verdict: keep
+  reason: +1 Speed games show felt progression is highly clip-able.
+- id: creation-round-and-vote
+  score: 5
+  verdict: keep
+  reason: Dress to Impress's create-and-vote rounds made it a 2024 Roblox and TikTok phenomenon.
+- id: hero-handoff
+  score: 3
+  verdict: keep
+  reason: MM2 gun drop creates comebacks; small.
+- id: iconic-kid-safe-monster
+  score: 5
+  verdict: keep
+  reason: The Deer, Figure and Seek became merch-ready memes; a cheap, proven Roblox discovery driver.
+- id: one-rule-per-monster
+  score: 4
+  verdict: keep
+  reason: DOORS-style entity rules make horror learnable and teachable in videos.
+- id: random-section-assembly
+  score: 4
+  verdict: keep
+  reason: Tower of Hell and DOORS keep replay fresh with cheap chunks and UGC.
+- id: scripted-peaks-in-procedural-run
+  score: 3
+  verdict: keep
+  reason: DOORS Seek chase is iconic; moderate cost.
+- id: shared-clock-race
+  score: 3
+  verdict: keep
+  reason: Tower of Hell timer creates urgency; narrow.
+- id: discord-gated-codes
+  score: 3
+  verdict: keep
+  reason: Drives community joins but can feel coercive; Discord age limits matter.
+  improve: Discord requires users to be 13+; avoid excluding or pressuring younger Roblox players.
+- id: creator-tools-and-ugc
+  score: 5
+  verdict: keep
+  reason: Workshops and editors extend Minecraft, BTD6 and Isaac lifetimes for years and fuel creator content.
+- id: advancing-doom-front
+  score: 3
+  verdict: keep
+  reason: FTL rebel fleet pacing; strategy niche.
+- id: build-gated-event-options
+  score: 3
+  verdict: keep
+  reason: Rewards builds with story; narrow.
+- id: counter-property-enemies
+  score: 3
+  verdict: keep
+  reason: TD staple; genre-bound.
+- id: displacement-over-damage
+  score: 3
+  verdict: keep
+  reason: Into the Breach signature; niche.
+- id: one-verb-interface
+  score: 3
+  verdict: keep
+  reason: Kingdom's coin verb is elegant; niche.
+- id: invest-vs-defend-opening
+  score: 3
+  verdict: keep
+  reason: PvZ sunflower trade-off; genre-specific.
+- id: perfect-information-puzzle-combat
+  score: 3
+  verdict: keep
+  reason: Into the Breach acclaim; narrow audience.
+- id: telegraphed-intent
+  score: 4
+  verdict: keep
+  reason: Intent display across StS, Into the Breach, HSR makes decisions readable for viewers.
+- id: power-budget-allocation
+  score: 1
+  verdict: drop
+  reason: FTL power bars; narrow.
+- id: preview-enemy-roster-before-loadout
+  score: 3
+  verdict: merge_into:telegraphed-intent
+  reason: Pre-level enemy preview is telegraphing at loadout time.
+- id: protect-the-bystanders
+  score: 3
+  verdict: keep
+  reason: Into the Breach framing; niche.
+- id: race-two-bars
+  score: 3
+  verdict: keep
+  reason: Against the Storm dual bars; readable but niche.
+- id: self-tuned-risk-dial
+  score: 3
+  verdict: keep
+  reason: Torchlight dial lets players set risk; moderate.
+- id: spatial-inventory-as-build
+  score: 4
+  verdict: keep
+  reason: Backpack Battles inventory builds are a recent Steam hit and highly screenshot-able.
+- id: three-path-upgrade-tree
+  score: 4
+  verdict: keep
+  reason: BTD6's tower paths support its long-running premium success.
+- id: visible-overload-timer
+  score: 2
+  verdict: drop
+  reason: Mini Metro detail.
+- id: expendable-roster
+  score: 3
+  verdict: keep
+  reason: Darkest Dungeon permadeath roster; niche.
+- id: positional-skill-requirements
+  score: 1
+  verdict: drop
+  reason: Darkest Dungeon detail.
+- id: fixed-turn-survival-clock
+  score: 2
+  verdict: drop
+  reason: Into the Breach detail.
+- id: single-undo-per-encounter
+  score: 3
+  verdict: keep
+  reason: Mistake forgiveness reduces frustration; small.
+- id: one-time-lane-save
+  score: 2
+  verdict: drop
+  reason: PvZ detail.
+- id: remix-modes-from-same-assets
+  score: 3
+  verdict: keep
+  reason: PvZ minigames extend content cheaply.
+- id: resource-cost-on-attacks
+  score: 2
+  verdict: drop
+  reason: Backpack Battles detail.
+- id: scarce-connectors
+  score: 3
+  verdict: keep
+  reason: Mini Metro core scarcity; niche.
+- id: tug-of-war-health
+  score: 1
+  verdict: drop
+  reason: Inscryption detail.
+- id: sacrifice-economy
+  score: 2
+  verdict: drop
+  reason: Inscryption detail.
+- id: social-feed-progress-meter
+  score: 3
+  verdict: keep
+  reason: Fame-feed framing; light.
+- id: ability-gated-run-routes
+  score: 3
+  verdict: keep
+  reason: Dead Cells runes; moderate.
+- id: route-choice-map
+  score: 5
+  verdict: keep
+  reason: Branching node maps are standard in StS, Hades and FTL and give viewers readable planning moments; proven across top roguelites.

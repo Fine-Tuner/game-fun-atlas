@@ -1,0 +1,45 @@
+id: care-builds-attachment
+name: Care builds attachment
+ko: 돌봄이 애착을 만든다
+kinds:
+- narrative
+- sensation
+- submission
+tier: signature
+description: Routine care tasks (cooking favourites, building homes, hugging) for specific characters build attachment, and a required, ceremonial goodbye turns that attachment into the game's strongest moment.
+why_transferable: Investment through action creates stronger bonds than exposition in any genre.
+how_to_apply:
+- Give each character specific needs and preferences.
+- Make the player's resource loop serve those needs.
+- Reveal backstory as needs are met.
+- Make the goodbye a player-initiated action needed to progress.
+pitfalls:
+- Care tasks that become grind dilute attachment.
+- If spammable for big rewards, it becomes mechanical.
+- Becomes a chore if mandatory and unvarying.
+keywords:
+- care builds attachment
+- mandatory goodbye payoff
+- affection as verb
+- memorial remnant
+- stardew valley
+- blue archive
+- spiritfarer
+- 돌봄이 애착을 만든다
+- 반드시 겪는 작별
+related:
+- activity-as-social-excuse
+- relationship-meter-events
+- tension-calm-alternation
+- daily-cycle-pacing
+fits_categories:
+- cozy-sim
+- mobile-rpg-idle
+- roblox
+cost: medium
+scores:
+  producer: 3
+  psychology: 5
+  transfer: 4
+  market: 3
+debate_note: Mandatory goodbye was a niche signature; merged as the payoff step of care because it only works after attachment is built.

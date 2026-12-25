@@ -1,0 +1,115 @@
+id: animal-well
+title: Animal Well
+ko_title: 애니멀 웰
+year: 2024
+developer: Shared Memory (Billy Basso); publisher Bigmode
+category: action-platformer
+genres: [ metroidvania, puzzle-platformer, exploration, secrets ]
+platforms: [ pc, switch, playstation, xbox ]
+links:
+  steam: https://store.steampowered.com/app/813230/
+  wikipedia: https://en.wikipedia.org/wiki/Animal_Well
+summary: A combat-free pixel metroidvania where you explore a dark well with toys (frisbee, bubble wand, slinky) whose uses are never explained, and the credits are only the first of several nested layers of secrets.
+unique_hook: Multiple games superimposed on one map - a normal metroidvania on top, then an egg hunt, then a bunny/ARG layer so deep that one puzzle required at least 50 players to combine partial solutions.
+audience: Puzzle-minded explorers, secret hunters, Fez/Tunic fans, and online communities that enjoy collective puzzle solving; not players who want combat.
+first_minutes: You emerge as a small blob from a flower in a dark, beautifully lit room with no text and no stated goal. You cannot attack; animals are threats you avoid. A firecracker scares a creature away, a telephone saves your game, and within minutes a puzzle with a light and switch teaches that the world itself is the tutorial. Curiosity, not instructions, is the drive.
+
+core_loop:
+  - Explore interconnected single-screen rooms with careful platforming
+  - Avoid or manipulate animals and ghosts with toys rather than weapons
+  - Find a new tool and experiment to discover its non-obvious uses
+  - Use new uses to reopen earlier rooms and reach hidden areas
+  - Collect eggs and other secrets beyond the main goal
+  - Finish the first layer (about 5-8 hours), then descend into the egg, bunny and community puzzle layers
+
+fun_factors:
+  - kind: discovery
+    mechanic: "Layered secrets: layer 1 ends with the credits after the main bosses; layer 2 hides dozens of eggs; layer 3 involves hidden bunnies and ARG elements including a puzzle that required combining partial solutions from at least 50 players; layer 4 rewards repeat playthroughs and speedrunning. Basso describes it as multiple games superimposed on each other."
+    why_it_works: Each layer reframes the familiar map as unexplored, so finishing is not ending; the realisation that the game is deeper than you thought produces an intense curiosity gap and a sense of belonging to an in-group of discoverers.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Animal Well - Wikipedia (gameplay)
+        url: https://en.wikipedia.org/wiki/Animal_Well
+        needs_verification: false
+      - type: article
+        title: "The making of Animal Well - Time Extension"
+        url: https://www.timeextension.com/features/best-of-2024-the-making-of-animal-well-2024s-most-unique-metroidvania
+        needs_verification: true
+        note: Search snippets quote Basso describing the game as multiple superimposed games; page blocked to fetch.
+    patterns: [ the-game-keeps-getting-bigger ]
+  - kind: discovery
+    mechanic: Tools are toys (frisbee you can ride, bubble wand that makes platforms, slinky, yo-yo, firecrackers, matches that banish ghosts) with several unexplained, emergent uses rather than single-purpose lock-and-key abilities.
+    why_it_works: Because the game never tells you everything a tool can do, finding a second use feels like your own invention - an aha moment that a key-and-door ability cannot deliver - and it rewards experimentation across the whole map.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Animal Well - Wikipedia (gameplay)
+        url: https://en.wikipedia.org/wiki/Animal_Well
+        needs_verification: false
+        note: Toys like slinky, frisbee and bubble wand with non-obvious uses.
+    patterns: [ hidden-combo-discovery ]
+  - kind: fellowship
+    mechanic: The deepest secrets cannot realistically be solved alone; players across the world must pool clues, and the publisher Bigmode's community amplified the hunt.
+    why_it_works: Shared mystery turns a single-player game into a community event, generating discussion threads and videos that market the game; contributing a clue confers status.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Animal Well - Wikipedia
+        url: https://en.wikipedia.org/wiki/Animal_Well
+        needs_verification: false
+    patterns: []
+  - kind: sensation
+    mechanic: A custom C++ engine renders tiny pixel art with dynamic lighting, fluid simulation, reflections and particles; animals are expressive and often unsettling (a giant chasing dog, a ghost cat).
+    why_it_works: The atmosphere makes a small, combat-free world feel dangerous and mysterious, so avoidance and chase sequences create tension without combat systems.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Animal Well - Wikipedia (development)
+        url: https://en.wikipedia.org/wiki/Animal_Well
+        needs_verification: false
+        note: Built from scratch in C++ over about seven years.
+    patterns: [ no-combat-keeps-fear ]
+  - kind: challenge
+    mechanic: Each room is built around a few things to teach the player, and Basso cut at least 500 encounters to keep 256; puzzles rely on physics and creature behaviour rather than combat.
+    why_it_works: Dense curation means nearly every room has a reason to exist, which trains players to believe every odd detail is meaningful - fuel for secret hunting.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Animal Well has 256 encounters but cut at least 500 - GamesRadar
+        url: https://gamesradar.com/games/platformer/solo-dev-behind-breakout-metroidvania-hit-animal-well-says-his-game-has-256-encounters-but-he-had-to-cut-at-least-500-of-them-during-development
+        needs_verification: true
+    patterns: [ small-dense-world ]
+
+hooks: [ word_of_mouth, streamer_friendly ]
+
+success_signals:
+  - signal: About 650,000 copies sold across PC, PS5 and Switch by August 2024 (developer estimate)
+    evidence:
+      type: wiki
+      title: Animal Well - Wikipedia
+      url: https://en.wikipedia.org/wiki/Animal_Well
+      needs_verification: false
+  - signal: Won D.I.C.E. Outstanding Achievement in Game Direction; nominated at The Game Awards 2024, GDCA, BAFTA; Metacritic 88-90, OpenCritic 98% recommend
+    evidence:
+      type: wiki
+      title: Animal Well - Wikipedia
+      url: https://en.wikipedia.org/wiki/Animal_Well
+      needs_verification: false
+
+monetization: Premium at about US$25, no microtransactions; publisher Bigmode's YouTube-driven audience provided launch reach.
+
+criticisms:
+  - Backtracking after death can be laborious, and platforming is not very challenging.
+  - The map is hard to use and annotate (PC Gamer).
+  - The last section of the first layer felt stale to some (Game Informer); music is sparse.
+  - The deepest secrets require external community effort, which excludes solo players.
+
+lessons:
+  - Hide a second and third game under the first; the moment players realise the credits are not the end creates huge word of mouth.
+  - Give tools multiple undocumented uses; self-discovered uses feel like inventions.
+  - Design a few secrets that need many players - it turns a single-player game into a community event.
+  - Cut ruthlessly so every room earns its place and players trust that details matter.
+
+status: draft
+contributors: [ atlas-research-agent ]

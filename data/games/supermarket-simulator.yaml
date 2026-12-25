@@ -1,0 +1,125 @@
+id: supermarket-simulator
+title: Supermarket Simulator
+ko_title: 슈퍼마켓 시뮬레이터
+category: cozy-sim
+year: 2024
+developer: Nokta Games
+genres: [ job-sim, management-sim, first-person ]
+platforms: [ pc, xbox, mobile ]
+links:
+  steam: https://store.steampowered.com/app/2670630/
+summary: A first-person corner-shop sim where you physically do every job (order stock, open boxes, shelve items, scan, count change), then slowly automate it with staff and expansions; mundane tasks feel tactile and a store visibly grows.
+unique_hook: It makes the most mundane retail actions, such as scanning a barcode, typing a card amount or counting out cash change, into hands-on first-person minigames, then gives you a business to grow around them.
+audience: Broad Steam audience including casual and younger players; viewers of Twitch and YouTube let's plays; players who like routine, tidiness and watching numbers go up.
+first_minutes: You start in an empty small shop with a computer. You order a few boxes of one product, carry them in, open them and place items one by one, set a price, flip the sign to Open, and within minutes the first customer arrives at the till. Scanning items and handing back change makes the first sale feel earned, and the end-of-day summary shows profit.
+
+core_loop:
+  - Open the store; customers arrive and take items from shelves
+  - Run the checkout by scanning items, then for cash count change from the drawer or for card type the amount on the terminal
+  - Watch shelves empty; order stock on the in-store computer, carry delivered boxes in and shelve them by hand
+  - Set prices against a moving market price, balancing profit and customer complaints
+  - Close the store; review the day's earnings and gain store XP
+  - Buy product licenses, shelves and store expansions; hire cashiers and restockers to automate tasks
+  - Customise the interior and handle later systems such as shoplifters, cleaning and online orders
+
+fun_factors:
+  - kind: submission
+    mechanic: First-person physical tasks with no fail pressure. Each item is placed individually on shelves, and every sale is scanned and paid by hand.
+    why_it_works: Simple, repetitive, readable actions are almost meditative. Players feel productive with no ambiguity about what to do, and the real-world familiarity means zero learning cost.
+    patterns: [ satisfying-visible-cleanup ]
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Supermarket Simulator Steam page (stocking, checkout with cash and card)
+        url: https://store.steampowered.com/app/2670630/
+        needs_verification: false
+      - type: article
+        title: "Zen, supermarkets and the art of simulator games (Substack essay)"
+        url: https://adammirkowski.substack.com/p/zen-supermarkets-and-the-art-of-simulator
+        needs_verification: false
+        note: Argues for clear, relatable, measurable goals and a calm routine as the appeal.
+  - kind: challenge
+    mechanic: Cash payments require counting out exact change from bills and coins; card payments require typing the right amount; mistakes lose money.
+    why_it_works: A tiny skill test inside routine work keeps attention up and gives micro-mastery. Speed becomes a personal goal as queues grow.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Checkout cash drawer and card terminal minigames
+    patterns: [ micro-skill-inside-routine ]
+  - kind: fantasy
+    mechanic: Profits buy product licenses (new categories), more shelves and fridges, store expansions and decor; staff can be hired to take over checkout and restocking.
+    why_it_works: The player first does every job, then pays to delegate it, so automation feels earned and the store's visible growth reflects the player's effort. This is the small-business-owner fantasy in a clear before-and-after.
+    patterns: [ low-input-high-output, earned-automation ]
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Steam page (expansion, staff, interior upgrades)
+        url: https://store.steampowered.com/app/2670630/
+        needs_verification: false
+      - type: article
+        title: "Game World Observer: Supermarket Simulator viral success"
+        url: https://gameworldobserver.com/2024/03/05/supermarket-simulator-viral-success-40k-ccu-turkish-devs
+        needs_verification: false
+  - kind: challenge
+    mechanic: A real-time market where buy prices fluctuate, so players buy when prices dip and set sale prices that balance satisfaction and profit.
+    why_it_works: A light optimisation layer gives min-maxers something to chew on and makes each restocking trip a small decision.
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Steam page (real-time market pricing)
+        url: https://store.steampowered.com/app/2670630/
+        needs_verification: false
+    patterns: [ toy-economics ]
+  - kind: fellowship
+    mechanic: Streamable comedy from customers and shoplifters, plus a later co-op mode for up to 4 players sharing stocking, checkout, deliveries and pricing.
+    why_it_works: Instantly understandable situations are funny to watch, so streamers drove discovery (over 4.2 million Twitch hours watched early on). Co-op turns the job into a shared shift with natural role splitting.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Game World Observer: streamers and YouTubers drove growth"
+        url: https://gameworldobserver.com/2024/03/05/supermarket-simulator-viral-success-40k-ccu-turkish-devs
+        needs_verification: false
+      - type: store_page
+        title: Steam page (co-op for up to four friends)
+        url: https://store.steampowered.com/app/2670630/
+        needs_verification: false
+    patterns: [ three-word-rules ]
+
+hooks: [ low_price, streamer_friendly, early_access_iteration, word_of_mouth, co_op ]
+
+success_signals:
+  - signal: Peaked at 38,056 concurrent players on Steam in March 2024, above every PlayWay job sim
+    evidence:
+      type: article
+      title: "Game World Observer: Supermarket Simulator peaks near 40k CCU"
+      url: https://gameworldobserver.com/2024/03/05/supermarket-simulator-viral-success-40k-ccu-turkish-devs
+      needs_verification: false
+  - signal: Over 65,000 Very Positive reviews during Early Access; 1.0 released June 2025
+    evidence:
+      type: store_page
+      title: Steam page and press coverage of 1.0 launch
+      url: https://store.steampowered.com/app/2670630/
+      needs_verification: true
+  - signal: Reported to have passed 3 million sales during Early Access; SteamSpy estimates 2-5 million owners
+    evidence:
+      type: data
+      title: SteamSpy Nokta Games page and Turkish press reports
+      url: https://steamspy.com/dev/Nokta+Games
+      needs_verification: true
+
+monetization: Low-price premium ($12.99) on PC with an Early Access discount; mobile versions in the genre are ad-monetised.
+
+criticisms:
+  - Becomes grindy and repetitive in the mid game; manual restocking is tedious before staff are affordable.
+  - Customer AI and pathing are clumsy, and checkout queues can feel unfair.
+  - Thin long-term goals; once the store is maxed there is little left.
+  - Spawned many low-quality clones, which dilutes the format.
+
+lessons:
+  - Familiar real-world tasks need no tutorial; making them tactile turns them into play.
+  - Let the player do every job by hand before offering automation, so delegation feels like a reward.
+  - Hide a tiny skill test (counting change) inside a routine to keep attention up.
+  - A readable, funny-to-watch premise at a low price spreads through streamers.
+
+status: draft
+contributors: [ atlas-research-agent ]

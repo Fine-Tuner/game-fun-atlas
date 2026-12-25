@@ -1,0 +1,133 @@
+id: portal-2
+title: Portal 2
+ko_title: 포탈 2
+category: narrative-puzzle
+year: 2011
+developer: Valve
+genres: [ puzzle, first-person, co-op ]
+platforms: [ pc, console ]
+links:
+  steam: https://store.steampowered.com/app/620/
+  wikipedia: https://en.wikipedia.org/wiki/Portal_2
+summary: First-person physics puzzles built around a two-portal gun, layered with gels, light bridges and lasers, held together by sharp comedic characters and a separate co-op campaign that cannot be solved alone.
+unique_hook: One tool, two holes, and a whole campaign of spatial insight; plus a co-op campaign where every single puzzle requires both players.
+audience: Broad; puzzle fans, FPS players looking for something gentler, couples and friends seeking a co-op puzzle night.
+first_minutes: You wake in a fake motel room that turns out to be a decayed test facility. Wheatley, a chatty robot, crashes your room through the ruined facility; you get a single-portal gun and solve gentle chambers in rubble while GLaDOS is accidentally revived and begins rebuilding the facility around you in real time.
+
+core_loop:
+  - Enter a test chamber and read the space (portal-able white surfaces, exits, hazards)
+  - Experiment with portal placement, momentum, cubes and new elements
+  - Find the insight and execute the solution
+  - Hear character dialogue between chambers; story escalates
+  - New element introduced in isolation, then combined with earlier ones
+  - Co-op; two players coordinate with pings, timers and gestures to solve two-person chambers
+
+fun_factors:
+  - kind: discovery
+    mechanic: Portal gun with two linked portals placeable on specific white surfaces; momentum is preserved through portals ("speedy thing goes in, speedy thing comes out").
+    why_it_works: A tiny rule set with deep spatial consequences produces "think with portals" insight moments; the player constantly feels clever because the solution is a new way of seeing the room.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Portal 2 (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Portal_2
+        needs_verification: false
+    patterns: [ one-verb-deep-system ]
+  - kind: discovery
+    mechanic: Gels (blue repulsion bounce, orange propulsion speed, white conversion makes surfaces portal-able) painted by flowing liquid; only one gel per surface, water cleans.
+    why_it_works: Gels extend portal placement naturally instead of adding buttons, letting players modify the level's physical rules. Valve kept Portal's simplicity by making surface changes an extension of the existing verb.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Synthesizing Portal 2 (Game Developer)
+        url: https://gamedeveloper.com/design/synthesizing-i-portal-2-i-
+        needs_verification: false
+      - type: wiki
+        title: Portal 2 (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Portal_2
+        needs_verification: false
+        note: A third, wall-walking gel was cut for motion sickness and replaced with conversion gel.
+    patterns: [ one-verb-deep-system ]
+  - kind: fellowship
+    mechanic: Co-op campaign of about six hours with two robots (Atlas and P-Body), each with a portal gun; every puzzle requires two players; ping tags, countdown timers and gestures for non-verbal communication.
+    why_it_works: Forcing interdependence makes communication the puzzle; players verbalise their thinking and push through instead of looking up answers. Pinging solves the frustration of describing locations.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Synthesizing Portal 2 (Game Developer)
+        url: https://gamedeveloper.com/design/synthesizing-i-portal-2-i-
+        needs_verification: false
+        note: Co-op puzzles must require two players; environment tagging added after testers wasted time describing locations.
+    patterns: [ interlocking-abilities ]
+  - kind: narrative
+    mechanic: Characters delivered through voice between and during chambers; GLaDOS's passive-aggressive narration, Wheatley (Stephen Merchant) as the bumbling ally who betrays you, Cave Johnson (J.K. Simmons) recordings revealing Aperture's history.
+    why_it_works: Comedy rewards completion of every chamber with a joke; characters give the abstract tests a dramatic arc, and the betrayal recontextualises the whole facility. Valve learned players do not want to listen while actively thinking, so lines cluster around solving.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Portal 2 (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Portal_2
+        needs_verification: false
+      - type: article
+        title: The importance of playtesting; what Portal 2 could have been (Engadget)
+        url: https://www.engadget.com/2012-03-08-the-importance-of-playtesting-what-portal-2-could-have-been.html
+        needs_verification: true
+    patterns: [ reactive-dialogue-priority-queue ]
+  - kind: challenge
+    mechanic: Heavy playtesting; chambers solved in unintended ways were reworked or removed, and elements are introduced alone before combinations.
+    why_it_works: A smooth, almost invisible tutorial curve keeps players in flow; failure always feels like a missing idea rather than an unfair design.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Portal 2 (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Portal_2
+        needs_verification: false
+    patterns: [ incremental-difficulty-ladder ]
+  - kind: expression
+    mechanic: Perpetual Testing Initiative; free level editor with Steam Workshop sharing (May 2012), including co-op levels.
+    why_it_works: Turns players into designers, extending the game's life; over 150,000 maps within a month.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Portal 2 (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Portal_2
+        needs_verification: false
+    patterns: [ shareable-creations ]
+
+hooks: [ co_op, free_updates, word_of_mouth ]
+
+success_signals:
+  - signal: Metacritic 95/100
+    evidence:
+      type: wiki
+      title: Portal 2 (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Portal_2
+      needs_verification: false
+  - signal: Over 4 million copies by May 2012 per Valve (possibly excluding Steam)
+    evidence:
+      type: article
+      title: Portal 2 has sold over 4M copies (Game Developer)
+      url: https://gamedeveloper.com/business/-em-portal-2-em-has-sold-over-4m-copies
+      needs_verification: true
+  - signal: 35,000 community maps within days of the editor launch; over 150,000 within a month
+    evidence:
+      type: wiki
+      title: Portal 2 (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Portal_2
+      needs_verification: false
+
+monetization: Premium purchase; free DLC and level editor.
+
+criticisms:
+  - Some felt it easier than the original, with puzzles often clearly signposted by limited portal surfaces.
+  - Co-op requires a reliable partner; online pairing with strangers is awkward.
+  - Story-light co-op campaign compared to single player.
+
+lessons:
+  - Extend your core verb instead of adding new buttons.
+  - Introduce each new element in isolation, then combine it with known ones.
+  - In co-op puzzles, make it impossible to solve alone and give players a precise way to point.
+  - Deliver comedy as a reward around the puzzle, not during the thinking.
+
+status: draft
+contributors: [ atlas-research-agent ]

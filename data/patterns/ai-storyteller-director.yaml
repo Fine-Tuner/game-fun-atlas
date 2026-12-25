@@ -1,0 +1,42 @@
+id: ai-storyteller-director
+name: AI storyteller director
+ko: AI 이야기꾼 감독
+kinds:
+- narrative
+tier: signature
+description: An event director chooses and paces incidents into dramatic arcs (rising tension, crisis, recovery), and systems are built so collapses cascade into retellable stories, making losing entertaining.
+why_transferable: Pacing for drama rather than difficulty improves any systemic game.
+how_to_apply:
+- Track time since last event and player strength.
+- Schedule escalating waves with recovery breaks.
+- Offer 2-3 director personalities (steady, relaxed, chaotic).
+- Let incidents interact and chain.
+- Expose the director as a character (named storyteller) so players attribute drama to it.
+pitfalls:
+- Random disasters can feel unfair; telegraph and allow recovery.
+- Players may feel the director is cheating against them if escalation ignores their actions.
+keywords:
+- ai storyteller director
+- failure as story
+- drama pacing over difficulty
+- cascading incident chains
+- dont starve together
+- ftl faster than light
+- rimworld
+- AI 이야기꾼 감독
+- 실패가 이야기가 된다
+related:
+- command-not-control
+- power-budget-allocation
+- build-gated-event-options
+- sanity-as-resource
+fits_categories:
+- survival-sandbox
+- strategy-tactics
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 5
+  market: 4
+debate_note: Merged failure as story here because they deliver the same mechanic and feeling.

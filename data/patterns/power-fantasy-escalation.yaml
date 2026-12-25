@@ -1,14 +1,56 @@
 id: power-fantasy-escalation
 name: Power fantasy escalation
 ko: 파워 판타지 상승 곡선
-kinds: [fantasy, sensation]
-description: Start the session weak and end it overwhelmingly strong, with player power outgrowing the threat in the final stretch.
+kinds:
+- fantasy
+- sensation
+- discovery
+tier: core
+description: Start the session weak and end it overwhelmingly strong, with every item visibly changing the character or projectiles so power is seen, not read. When the hero is very capable, grow enemy sophistication instead of nerfing the hero.
+why_transferable: Ending a session overpowered is a universal reward that works in any action or build game.
 how_to_apply:
-  - Make the first minutes feel fragile so later power is noticeable.
-  - Let player power scale super-linearly in the last third while enemy count (not difficulty) keeps rising.
-  - Make the power visible on screen (area coverage, effects), not only in numbers.
+- Make the first minutes feel fragile so later power is noticeable.
+- Let player power scale super-linearly in the last third while enemy count (not difficulty) keeps rising.
+- Make the power visible on screen (area coverage, effects), not only in numbers.
+- Give each item a visual layer on the avatar or its attacks.
+- Give basic enemies multi-move patterns, feints and pursuit.
+- Use projectile color/size/trail changes rather than character sprites.
 pitfalls:
-  - Escalating difficulty at the same rate as power cancels out the fantasy.
-  - Visual noise can hide threats and make deaths feel unfair.
-keywords: [power, overpowered, snowball, horde, 성장, 쾌감, 무쌍]
-related: [juicy-reward-feedback, pick-one-of-few]
+- Escalating difficulty at the same rate as power cancels out the fantasy.
+- Visual noise can hide threats and make deaths feel unfair.
+- Visual noise and balance blowouts.
+keywords:
+- power fantasy escalation
+- visible item stacking
+- raise the world, not nerf the hero
+- unlimited stacking
+- visible build on avatar
+- raise the world not nerf the hero
+- capable protagonist fantasy
+- balatro
+- vampire survivors
+- bloons td 6
+- 파워 판타지 상승 곡선
+- 아이템이 몸에 보이는 빌드
+- 영웅을 깎지 말고 세계를 올려라
+related:
+- hidden-combo-discovery
+- one-more-run
+- collection-checklist
+- multiplicative-scoring-engine
+fits_categories:
+- roguelite
+- survival-sandbox
+- strategy-tactics
+- mobile-rpg-idle
+- mobile-casual-competitive
+- idle-incremental
+- roblox
+- action-platformer
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: Merged visible item stacking, raise the world, not nerf the hero here because they deliver the same mechanic and feeling.

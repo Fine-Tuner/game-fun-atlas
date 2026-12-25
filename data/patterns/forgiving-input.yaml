@@ -1,0 +1,53 @@
+id: forgiving-input
+name: Forgiving input
+ko: 너그러운 입력 판정
+kinds:
+- challenge
+- sensation
+tier: core
+description: Silently widen timing and positioning windows (coyote time, jump buffering, corner correction, generous hitboxes) and accept inputs during animations, so the game does what the player meant and failure feels like their own fault rather than the controls'.
+why_transferable: Every real-time input game suffers from human timing variance; fudging in the player's favor raises perceived fairness at almost no content cost.
+how_to_apply:
+- Allow a jump for ~5-6 frames after leaving a ledge (coyote time).
+- Buffer jump/attack presses made ~4-6 frames before they become legal and fire them on the first legal frame.
+- Nudge the player around corners they clip by a few pixels on jumps and dashes.
+- Allow new input during resolution of previous effects wherever rules permit.
+- Make hazards readable and consistent; avoid hidden or random insta-kills.
+- Add coyote time (~100 ms) and jump buffer (~100 ms) on day one, before tuning level difficulty.
+pitfalls:
+- Too much forgiveness makes movement feel floaty or unreadable to experts.
+- Inconsistent windows across moves break muscle memory.
+- Telling players about it removes the credit they give themselves; keep it invisible.
+keywords:
+- forgiving input
+- invisible input forgiveness
+- input never waits
+- blame-yourself difficulty
+- forgiving input tolerance
+- client authoritative feel
+- blame yourself difficulty
+- 99 nights in the forest
+- royal match
+- dead cells
+- 너그러운 입력 판정
+- 보이지 않는 입력 관용
+- 입력은 절대 기다리지 않는다
+- 내 탓이라 느끼는 난이도
+related:
+- streak-at-risk
+- instant-restart
+- greed-vs-tempo
+- visible-assist-options
+fits_categories:
+- roguelite
+- action-platformer
+- mobile-casual-competitive
+- roblox
+- coop-social
+cost: low
+scores:
+  producer: 4
+  psychology: 5
+  transfer: 3
+  market: 3
+debate_note: Merged input never waits, blame-yourself difficulty here as the reviewers suggested.

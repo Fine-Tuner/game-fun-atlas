@@ -1,0 +1,42 @@
+id: advancing-doom-front
+name: Advancing doom front
+ko: 행동마다 다가오는 파멸
+kinds:
+- challenge
+tier: situational
+description: A visible threat advances one step per player action, or a doom bar or overload timer fills alongside the goal bar, pricing every move without a hidden clock.
+why_transferable: Converts free exploration into risk/reward decisions in any map-based game.
+how_to_apply:
+- Show the front on the map and its advance per move.
+- Put rewards off the main path so detours are tempting.
+- Let some actions slow or push back the front at a cost.
+- Put both bars side by side at the top of the screen.
+- Show capacity and a radial timer on each node.
+pitfalls:
+- If too fast, players never explore; if too slow, it is ignored.
+- Players may feel rushed and skip content.
+keywords:
+- advancing doom front
+- race two bars
+- visible overload timer
+- personified timer
+- ftl faster than light
+- against the storm
+- mini metro
+- 행동마다 다가오는 파멸
+- 두 막대 경주
+- 보이는 과부하 타이머
+related:
+- scarce-connectors
+- power-budget-allocation
+- build-gated-event-options
+- route-choice-map
+fits_categories:
+- strategy-tactics
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Merged race two bars, visible overload timer here because they deliver the same mechanic and feeling.

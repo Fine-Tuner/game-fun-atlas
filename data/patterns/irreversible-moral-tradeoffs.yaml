@@ -1,0 +1,54 @@
+id: irreversible-moral-tradeoffs
+name: Laws with a moral price
+ko: 도덕적 대가가 있는 법과 선택
+kinds:
+- narrative
+- challenge
+- fantasy
+tier: signature
+description: Let players set the rules their society lives by (doctrines, laws) and offer policies that solve practical problems at a moral cost, permanent once signed. A second fail state (hope, discontent) and resource needs tied to kindness make ruthlessness self-limiting.
+why_transferable: The incremental slide creates self-authored drama in any management game.
+how_to_apply:
+- Tie each law to a concrete crisis (food, sick, labour).
+- Make laws permanent with a cooldown between signings.
+- Branch laws toward extremes that unlock stronger tools.
+- Let players name and level up characters or items.
+- Offer doctrine unlocks as binary choices with mechanical effects on both sides.
+- Keep a viable kind path so cruelty is a choice, not optimal play.
+pitfalls:
+- Once numbers are known, dilemmas become optimisation.
+- Irreversibility can feel punishing without warning.
+keywords:
+- laws with a moral price
+- irreversible moral trade-off laws
+- invest, then tempt to sacrifice
+- choose your society's doctrine
+- dual social fail state
+- mechanics as moral pressure
+- irreversible moral tradeoff laws
+- incremental moral slide
+- invest then tempt to sacrifice
+- tempting cruelty
+- 도덕적 대가가 있는 법과 선택
+- 되돌릴 수 없는 도덕적 거래
+- 아끼는 것을 바치라는 유혹
+- 사회 교리 고르기
+- 자원과 민심 이중 실패 조건
+- 생계가 걸린 도덕적 압박
+related:
+- mood-ledger-thoughts
+- finite-idle-with-ending
+- daily-rule-bulletin
+- tactile-desk-ui
+fits_categories:
+- strategy-tactics
+- cozy-sim
+- survival-sandbox
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Market merged moral-pressure clusters into it; doctrine choice also joined because writing your society's rules and paying a moral price for them are one decision space.

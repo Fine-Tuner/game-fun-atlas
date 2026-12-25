@@ -1,0 +1,109 @@
+id: doki-doki-literature-club
+title: Doki Doki Literature Club!
+ko_title: 두근두근 문예부!
+category: narrative-puzzle
+year: 2017
+developer: Team Salvato
+genres: [ visual-novel, psychological-horror, meta ]
+platforms: [ pc, console, mobile ]
+links:
+  steam: https://store.steampowered.com/app/698780/
+  wikipedia: https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club!
+summary: A free, pastel school-club dating visual novel that slowly corrupts into psychological horror, breaking the fourth wall by speaking to the player and requiring them to manipulate the game's own files.
+unique_hook: The genre disguise. Hours of cute dating-sim tropes are the setup, and the horror comes from the game itself becoming aware of you, down to its character files on your computer.
+audience: Visual-novel and anime fans, horror fans curious about meta games, and viewers who first encountered it through streamers' reactions.
+first_minutes: A cheerful childhood friend drags you into the literature club where three more cute members greet you with cupcakes. The poem-writing minigame lets you pick words to woo a girl. The only hint of what is coming is a content warning at launch and small oddities; the first few minutes deliberately feel like a generic dating sim.
+
+core_loop:
+  - Read slice-of-life club scenes with four characters
+  - Write a poem by choosing 20 words; each girl likes different word styles
+  - Share poems; the girl whose words you chose reacts and her route advances
+  - Notice small glitches and disturbing details as the story progresses
+  - Story breaks, the game restarts corrupted, characters address the player
+  - Manipulate actual game files (delete a character file) to progress toward the ending
+
+fun_factors:
+  - kind: narrative
+    mechanic: Genre disguise; a pink, cheerful anime visual novel with stock archetypes (childhood friend, tsundere, shy bookworm, club president) and a dating minigame, before a sudden tragic turn.
+    why_it_works: Salvato built the cute surface on purpose to make players care about the characters before turning dark. Expectations subverted after investment create shock and grief that a horror game's normal warnings would blunt.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Doki Doki Literature Club's horror was born from a love-hate relationship with anime (Kotaku)
+        url: https://kotaku.com/doki-doki-literature-clubs-horror-was-born-from-a-love-1819724999
+        needs_verification: false
+    patterns: [ genre-shift-reveal ]
+  - kind: discovery
+    mechanic: Fourth-wall breaks; the game deletes characters, corrupts its own text and UI, a character addresses the player by their computer username, and the player must delete a character file in the game directory to continue.
+    why_it_works: Extends the play space beyond the window into the player's own computer, which feels transgressive and uncanny. The player's real-world action becomes part of the story, making them complicit.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Doki Doki Literature Club! (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club!
+        needs_verification: false
+        note: Player must alter game files, later deletes Monika's character file; Plus! replaced real files with a virtual desktop.
+    patterns: [ fourth-wall-break ]
+  - kind: expression
+    mechanic: Poem minigame; choose words from sets, each girl prefers different word styles and reacts to the poem.
+    why_it_works: A simple, readable affection mechanic lets players signal preference and feel ownership of a route, and later the minigame itself becomes a vector for corruption.
+    patterns: [ relationship-meter-events ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Doki Doki Literature Club! (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club!
+        needs_verification: false
+  - kind: narrative
+    mechanic: Horror through unease rather than jump scares; characters show inner lives only in glimpses, and mental-health themes (depression, self-harm) are treated seriously.
+    why_it_works: Discomfort lingers longer than shock. Glimpses of characters' hidden struggles trigger a protective instinct, so losing them feels personal.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Doki Doki Literature Club's horror was born from a love-hate relationship with anime (Kotaku)
+        url: https://kotaku.com/doki-doki-literature-clubs-horror-was-born-from-a-love-1819724999
+        needs_verification: false
+    patterns: [ slow-burn-unease ]
+  - kind: fellowship
+    mechanic: Free download plus pay-what-you-want; spread largely through Twitch and YouTube reaction videos, with secrets hidden in files encouraging community digging.
+    why_it_works: The twist is a shareable shock, ideal for reaction content; free price removes friction for curious viewers.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Doki Doki Literature Club's horror was born from a love-hate relationship with anime (Kotaku)
+        url: https://kotaku.com/doki-doki-literature-clubs-horror-was-born-from-a-love-1819724999
+        needs_verification: false
+        note: Grew into a cult hit through Twitch and YouTube; developed in secret over two years.
+    patterns: [ genre-shift-reveal ]
+
+hooks: [ low_price, streamer_friendly, word_of_mouth ]
+
+success_signals:
+  - signal: Over 1 million downloads in three months and over 2 million about a month later
+    evidence:
+      type: wiki
+      title: Doki Doki Literature Club! (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club!
+      needs_verification: false
+  - signal: IGN Best of 2017 People's Choice awards (Best PC Game, Adventure, Story, Most Innovative); SXSW 2018 Matthew Crump Cultural Innovation Award
+    evidence:
+      type: wiki
+      title: Doki Doki Literature Club! (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club!
+      needs_verification: false
+
+monetization: Free with optional pay-what-you-want fan pack; later a premium Plus! edition with side stories.
+
+criticisms:
+  - Long stretches of tedious slice-of-life conversation before the twist.
+  - Critics argued it risks fetishising real mental-health issues; content raised age-rating debates.
+  - Little to do after the central twist is known; Plus! criticised for changing too little.
+
+lessons:
+  - Invest players in a familiar genre before subverting it; the twist's power equals the attachment you built.
+  - The player's own system (files, username) is a potent stage when used sparingly.
+  - Unease beats jump scares for lasting impact.
+  - A shareable twist plus zero price is a distribution engine.
+
+status: draft
+contributors: [ atlas-research-agent ]

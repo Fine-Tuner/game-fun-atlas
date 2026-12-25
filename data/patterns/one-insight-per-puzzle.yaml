@@ -1,0 +1,39 @@
+id: one-insight-per-puzzle
+name: One insight per puzzle
+ko: 퍼즐 하나에 깨달음 하나
+kinds:
+- challenge
+- discovery
+tier: situational
+description: Each puzzle is built around exactly one surprising idea; when testers find an unintended shortcut, keep the level and add a sibling that blocks it.
+why_transferable: Crisp aha moments make players feel smart; applies to any challenge design, including boss mechanics.
+how_to_apply:
+- Write down the single insight before building a level.
+- Strip everything that does not support or hide that insight.
+- Cut levels whose intended solution cannot be enforced or needs much scaffolding.
+- Log every unintended solution in playtests.
+pitfalls:
+- Without variety in insight types, puzzles feel samey.
+- Players who miss the insight have no partial progress.
+keywords:
+- one insight per puzzle
+- exploit becomes variant level
+- design backward from trick
+- portal 2
+- baba is you
+- 퍼즐 하나에 깨달음 하나
+- 꼼수가 새 레벨이 된다
+related:
+- one-verb-deep-system
+- rules-as-objects
+- parallel-puzzle-gating
+- interlocking-abilities
+fits_categories:
+- narrative-puzzle
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 2
+debate_note: Merged exploit becomes variant level here as the reviewers suggested.

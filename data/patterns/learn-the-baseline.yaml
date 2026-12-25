@@ -1,0 +1,37 @@
+id: learn-the-baseline
+name: Learn the baseline, spot the anomaly
+ko: 익숙한 공간에서 이상 찾기
+kinds:
+- challenge
+- discovery
+tier: signature
+description: 'Repeat a single space until the player knows it intimately, then test them on whether anything has changed. For example, in The Exit 8: anomalies range from blatant (flooding, a smiling salaryman) to tiny (a poster detail, a door handle) in a hallway modelled on real Japanese passages with a wide-angle lens and camera shake.'
+why_transferable: Cheap to build (one environment, many variants) and turns the player's memory into the main mechanic.
+how_to_apply:
+- Build one compact, detailed, realistic space with many small elements.
+- Repeat it with variations ranging from blatant to subtle.
+- Use a single binary judgement (changed or not) as input.
+- Build the corridor once; each anomaly is a small prop or shader swap.
+pitfalls:
+- Ultra-subtle changes feel unfair when they reset progress.
+- Content runs out fast; short game length.
+keywords:
+- learn the baseline, spot the anomaly
+- learn the baseline
+- anomaly spotting in familiar space
+- the exit 8
+- 익숙한 공간에서 이상 찾기
+related:
+- streak-reset-tension
+- slow-burn-unease
+- anomaly-as-hook
+- knowledge-as-progression
+fits_categories:
+- narrative-puzzle
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 5
+  market: 4
+debate_note: Market wanted to merge it into anomaly-as-hook; kept as signature because it is a memorable hook a small team can build at small scale.

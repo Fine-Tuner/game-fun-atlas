@@ -1,14 +1,51 @@
 id: pick-one-of-few
 name: Pick one of a few
 ko: 3지선다 선택
-kinds: [expression, challenge]
-description: Offer a small random set (usually 3) of upgrades and let the player take one — or skip.
+kinds:
+- expression
+- challenge
+tier: core
+description: Offer a small random set (usually 3) of upgrades, boons or blueprints after a beat of play and let the player take one, or skip. Drafting from a catalogue the player never fully owns (Against the Storm buildings) makes each run demand improvisation.
+why_transferable: A small, curated choice after a beat of play gives agency and build identity in any game with upgrades, from deckbuilders to city builders.
 how_to_apply:
-  - Show 2–4 options; more options slow decisions and dilute identity.
-  - Mix options that synergize with the current build and ones that pivot it.
-  - Consider an explicit skip or reroll so restraint is a strategy.
+- Show 2–4 options; more options slow decisions and dilute identity.
+- Mix options that synergize with the current build and ones that pivot it.
+- Consider an explicit skip or reroll so restraint is a strategy.
+- Split the catalogue into a starting core plus draftable blueprints.
+- Ship with 12-15 upgrades that each change a verb or number visibly; add reroll only after playtests show dead offers.
+- Prototype with 8 buildings, 3 guaranteed; if runs feel samey, the catalogue is too small rather than the draft too lenient.
 pitfalls:
-  - Options that are strictly better/worse make the choice fake.
-  - Too much randomness without rerolls makes builds feel out of the player's control.
-keywords: [draft, upgrade choice, level up, card reward, build, 선택지, 빌드, 레벨업]
-related: [hidden-combo-discovery, meta-unlocks]
+- Options that are strictly better/worse make the choice fake.
+- Too much randomness without rerolls makes builds feel out of the player's control.
+- Forced choices can feel bad if all options are weak for the build.
+keywords:
+- pick one of a few
+- drafted toolset
+- pick one of few
+- act start boon offer
+- drafted building set
+- restricted toolset improvisation
+- hades
+- balatro
+- vampire survivors
+- 3지선다 선택
+- 드래프트로 받는 도구 세트
+related:
+- one-more-run
+- meta-unlocks
+- hidden-combo-discovery
+- shop-between-waves
+fits_categories:
+- roguelite
+- survival-sandbox
+- cozy-sim
+- strategy-tactics
+- mobile-rpg-idle
+- mobile-casual-competitive
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 4
+debate_note: Transfer rated drafted-toolset 5 while the rebuttal merged it; folded in here as the catalogue-draft variant.

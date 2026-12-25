@@ -1,0 +1,39 @@
+id: invisible-tutorial
+name: Invisible tutorial
+ko: 보이지 않는 튜토리얼
+kinds:
+- challenge
+tier: core
+description: 'Teach by doing in a safe space, spread mechanics across many levels, keep text to about eight words and show tips only when a player errs. For example, in Plants vs. Zombies: hidden tutorial - the first level teaches plants shoot right and zombies walk left by doing.'
+why_transferable: Onboarding quality decides mass-market reach in every genre.
+how_to_apply:
+- First level offers one action and one enemy.
+- Introduce one mechanic per level.
+- Use arrows and blinking cues; non-blocking messages.
+- Trigger hints only on detected mistakes.
+pitfalls:
+- Too slow a drip bores experienced players.
+- Some players need explicit text; offer an optional help screen.
+keywords:
+- invisible tutorial
+- adaptive hints
+- plants vs zombies
+- dont starve together
+- kingdom two crowns
+- 보이지 않는 튜토리얼
+related:
+- tension-calm-alternation
+- soft-presentation-of-dark-themes
+- knowledge-as-progression
+- single-undo-per-encounter
+fits_categories:
+- survival-sandbox
+- action-platformer
+- strategy-tactics
+cost: low
+scores:
+  producer: 4
+  psychology: 5
+  transfer: 2
+  market: 4
+debate_note: Transfer scored it 2 against psychology's 5; kept as core because it is a broadly reusable foundation.

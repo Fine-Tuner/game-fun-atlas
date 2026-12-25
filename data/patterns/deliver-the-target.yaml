@@ -1,0 +1,34 @@
+id: deliver-the-target
+name: Deliver the target goal
+ko: 목표물 분해해서 납품
+kinds:
+- challenge
+tier: situational
+description: 'Each milestone requests a specific composite item the player must decompose into a production pipeline. For example, in shapez 2: each milestone asks for a specific composite shape, so the player must design a pipeline of cutters, rotators, stackers and painters to produce it.'
+why_transferable: Clear target, open solution is a universal puzzle structure.
+how_to_apply:
+- Define items as compositions of simple operations.
+- Each goal introduces or combines one new operation.
+- Late-game, randomize targets to test flexible designs.
+pitfalls:
+- Opaque targets frustrate; show a clear preview.
+- Late targets that need huge factories can stall casual players.
+keywords:
+- deliver the target goal
+- deliver the shape goal
+- decompose the target
+- shapez 2
+- 목표물 분해해서 납품
+related:
+- free-revision
+- watch-the-machine-run
+- interface-as-progression
+- shareable-creations
+fits_categories:
+- idle-incremental
+cost: medium
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 4
+  market: 3

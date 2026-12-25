@@ -1,0 +1,1522 @@
+- id: pick-one-of-few
+  score: 4
+  verdict: keep
+  reason: Now a roguelite staple, but it transfers cleanly into city builders, cozy sims and even narrative games as a pacing beat.
+  improve: Outside roguelites, tie the 3 options to the fiction (three visitors, three letters) so the convention reads as a story moment.
+- id: drafted-toolset
+  score: 5
+  verdict: keep
+  reason: 'Exactly the kind of genre graft this lens wants: roguelite drafting injected into a builder makes every settlement a new improvisation puzzle.'
+  improve: Try it in any genre with a fixed catalogue (recipes, spells, rooms) - the catalogue you withhold defines the run's identity.
+- id: power-with-a-drawback
+  score: 4
+  verdict: keep
+  reason: Cursed boons work in any build system and generate stories, though the pattern is well known.
+  improve: Make the drawback change a verb (cannot heal, cannot stop moving) rather than a number, or it reads as a stat tax.
+- id: flawless-bonus-offer
+  score: 2
+  verdict: merge_into:power-with-a-drawback
+  reason: An Archero-specific chapter-script detail; the transferable part (skill-gated tempting offer) is covered by power-with-a-drawback.
+- id: mystery-consumable-gamble
+  score: 4
+  verdict: keep
+  reason: Dare-items translate to any co-op game and are a cheap source of group stories.
+  improve: Make the outcome public and loud; the transfer value is the social dare, not the item.
+- id: character-as-ruleset
+  score: 4
+  verdict: keep
+  reason: Rule-twisting characters re-skin a whole content pool in any build game; Ball x Pit shows it crossing into brick-breakers.
+  improve: Write each character as one sentence that inverts an existing item's value; if no item flips, the character is just stats.
+- id: perk-and-drawback-roles
+  score: 3
+  verdict: keep
+  reason: Co-op interdependence through asymmetric perks transfers, but it overlaps character-as-ruleset and friend-squad-roles.
+  improve: Design each drawback so only a teammate's perk covers it, otherwise it duplicates character-as-ruleset.
+- id: character-roster-as-product
+  score: 2
+  verdict: keep
+  reason: A business model for hero games, not a fun hook; transfer value is mostly monetisation.
+- id: one-more-run
+  score: 2
+  verdict: keep
+  reason: A generic outcome of good session design rather than a pattern you can graft; every short-session genre already aims for it.
+  improve: Reframe as a concrete technique (end-screen shows next unlock) or it adds nothing to a new design.
+- id: micro-wave-structure
+  score: 2
+  verdict: merge_into:shop-between-waves
+  reason: Brotato's wave length tuning is a parameter of the shop-between-waves loop, not a distinct hook.
+- id: meta-unlocks
+  score: 2
+  verdict: keep
+  reason: Ubiquitous roguelite convention; useful but never the memorable part of a new game.
+  improve: Only interesting when the unlock changes the world (see escape-room-meta-progression), not the stats.
+- id: achievement-gated-unlocks
+  score: 3
+  verdict: keep
+  reason: Turning a content list into stated challenges transfers to any roster game, but is familiar.
+  improve: Make each challenge a tutorial for the thing it unlocks.
+- id: escape-room-meta-progression
+  score: 5
+  verdict: keep
+  reason: Wrapping a run loop in an explorable puzzle room is a striking genre mash-up and a hook any repeatable loop could borrow.
+  improve: Pick a hub fiction where the room itself is the mystery; the loop should feed clues to the room, not just currency.
+- id: slot-budget-loadout
+  score: 3
+  verdict: keep
+  reason: Charm-notch budgets transfer to any build system but are a familiar RPG convention.
+- id: gear-defined-class
+  score: 3
+  verdict: keep
+  reason: Useful for action RPGs; outside that genre it is mostly an equipment convention.
+- id: legacy-from-past-runs
+  score: 5
+  verdict: keep
+  reason: Authoring an artifact from your own failed run is a memorable hook that turns loss into creation in any run-based game.
+  improve: Let the legacy carry the player's name or face so it feels authored, and cap power so it stays sentimental.
+- id: death-advances-story
+  score: 5
+  verdict: keep
+  reason: Hades proved narrative-on-failure is a hook; it transfers to puzzle, sports or management games with retries.
+  improve: Write the first 20 returns before anything else; the pattern dies the moment a return has nothing new.
+- id: diegetic-restart
+  score: 4
+  verdict: keep
+  reason: Fiction for retries works anywhere and can be the premise of a whole game (time loop, simulation).
+  improve: Choose the premise first, then let one tangible thing carry over to prove continuity.
+- id: reactive-dialogue-priority-queue
+  score: 4
+  verdict: keep
+  reason: An implementation technique more than a hook, but it transfers to any genre with NPCs and makes worlds feel attentive.
+  improve: Start with death/failure-cause tags; they give the highest perceived awareness per line written.
+- id: watch-the-machine-run
+  score: 5
+  verdict: keep
+  reason: Sequential, escalating resolution of a combo is the dramatic hook of Balatro and transfers to factories, spells, cooking or sports.
+  improve: Order the resolution so the biggest multiplier lands last and always add a fast-forward.
+- id: hidden-outcome-reveal
+  score: 3
+  verdict: merge_into:watch-the-machine-run
+  reason: Withholding the score preview is one half of the same resolution-as-drama idea.
+- id: multiplicative-scoring-engine
+  score: 4
+  verdict: keep
+  reason: Base x mult with rare xmult transfers to any build game and produces shareable spikes.
+  improve: Make position matter so the engine is also a spatial puzzle.
+- id: familiar-ruleset-as-onboarding
+  score: 5
+  verdict: keep
+  reason: 'Building on poker hands or Breakout is a proven hook-generator: the familiar base frees all novelty for the twist layer.'
+  improve: List real-world games your audience already knows and ask which one becomes strange when combined with your core verb.
+- id: familiar-loop-fresh-setting
+  score: 3
+  verdict: keep
+  reason: A marketing heuristic for platform hits; transferable, but the hook is the setting rather than a mechanic.
+  improve: Insist on one mechanic the new setting changes, otherwise it is a reskin.
+- id: idle-remake-of-beloved-game
+  score: 2
+  verdict: keep
+  reason: IP-dependent and narrow; transfer requires an existing nostalgic property.
+- id: ride-a-living-meme
+  score: 2
+  verdict: keep
+  reason: A marketing tactic with short shelf life, not a design pattern.
+- id: forgiving-input
+  score: 3
+  verdict: keep
+  reason: Invisible forgiveness transfers to every real-time game but is craft hygiene, never a hook.
+- id: assisted-aim-with-manual-ceiling
+  score: 3
+  verdict: keep
+  reason: Useful one-button design for mixed-skill audiences; a control convention rather than a hook.
+- id: input-never-waits
+  score: 3
+  verdict: keep
+  reason: Responsiveness matters everywhere but is polish, not a distinct pattern.
+- id: greed-vs-tempo
+  score: 4
+  verdict: keep
+  reason: Push-your-luck against a rising clock transfers widely and is cheap to build.
+  improve: Make the clock diegetic (tide, storm, guards) so the gamble has a face.
+- id: risk-tiered-exploration
+  score: 3
+  verdict: merge_into:greed-vs-tempo
+  reason: Labelled danger pockets are a specific UI for the same greed-versus-safety choice.
+- id: extract-or-lose-it
+  score: 5
+  verdict: keep
+  reason: Extraction has already jumped from shooters to horror co-op, roguelites and Roblox; it can be the central tension of almost any loot game.
+  improve: Make the trip home the scariest part (weight, noise) and keep losses partial for casual audiences.
+- id: corpse-run-recovery
+  score: 3
+  verdict: keep
+  reason: Soulslike convention; transfers to any currency game but feels derivative when used as a hook.
+- id: hidden-combo-discovery
+  score: 4
+  verdict: keep
+  reason: Undocumented combos generate community sharing in cooking, crafting, cards and spells alike.
+  improve: Seed per-save variation so wikis cannot flatten the discovery.
+- id: capstone-fusion
+  score: 3
+  verdict: merge_into:hidden-combo-discovery
+  reason: Evolutions are a special case of undocumented combos at max level.
+- id: duplicate-merge-ladder
+  score: 3
+  verdict: keep
+  reason: Duplicate-to-tier merges transfer to collection games but are a common F2P convention.
+- id: themed-power-sources
+  score: 4
+  verdict: keep
+  reason: Personified upgrade pools (gods, factions) give any build game memorable identity and duo targets.
+- id: cross-character-reactions
+  score: 4
+  verdict: keep
+  reason: Elemental combos between party members transfer to tactics, co-op and card games.
+  improve: Start with 3 elements and 3 reactions; readability beats breadth.
+- id: pick-rate-telemetry
+  score: 2
+  verdict: drop
+  reason: A balancing process, not a player-facing fun element; no hook value.
+- id: build-in-public
+  score: 1
+  verdict: drop
+  reason: Studio marketing practice; does not belong in a library of game-design fun patterns.
+- id: shop-between-waves
+  score: 3
+  verdict: keep
+  reason: Separating reflex and planning phases transfers, but the wave-shop is a well-worn auto-battler/survivor convention.
+- id: interest-on-savings
+  score: 4
+  verdict: keep
+  reason: One rule that adds a whole tempo layer to any round-based economy.
+  improve: Show projected interest at the moment of a tempting purchase.
+- id: a-la-carte-difficulty-modifiers
+  score: 4
+  verdict: keep
+  reason: Heat/ascension menus transfer to any repeatable content and extend expert life cheaply.
+- id: opt-in-challenge-layers
+  score: 3
+  verdict: keep
+  reason: Layered optional difficulty is good practice but a familiar platformer convention.
+- id: optional-pressure-layer
+  score: 3
+  verdict: keep
+  reason: Lets cozy games add score chasers; useful but not a hook.
+- id: hard-as-identity
+  score: 2
+  verdict: keep
+  reason: A positioning/marketing stance, not a mechanic that transfers.
+- id: visible-assist-options
+  score: 3
+  verdict: keep
+  reason: Valuable accessibility practice that transfers everywhere, but it is not a fun hook.
+- id: invisible-dynamic-difficulty
+  score: 3
+  verdict: keep
+  reason: Board-aware generation transfers to any random-draw game, but should stay invisible and never be the pitch.
+- id: sawtooth-difficulty-pacing
+  score: 2
+  verdict: keep
+  reason: A level-design pacing convention in puzzle mobile games; little hook potential.
+- id: labelled-difficulty-spike
+  score: 2
+  verdict: merge_into:sawtooth-difficulty-pacing
+  reason: Labelling spikes is a presentation detail of sawtooth pacing.
+- id: incremental-difficulty-ladder
+  score: 3
+  verdict: keep
+  reason: Teach-one-then-combine is universal design advice; transfers but is a convention, not a hook.
+- id: chapter-mechanic-then-discard
+  score: 4
+  verdict: keep
+  reason: It Takes Two's one-mechanic-per-chapter is a strong structure for any linear game and can be the identity of a game.
+  improve: Pick mechanics that riff on the chapter's setting so novelty also tells the story.
+- id: new-toy-every-level
+  score: 3
+  verdict: keep
+  reason: Steady unlock cadence is common campaign design; transfers but rarely memorable alone.
+- id: interface-as-progression
+  score: 5
+  verdict: keep
+  reason: A UI that grows with the player (Paperclips, A Dark Room) is a curiosity hook that works in any genre, including narrative and puzzle.
+  improve: The first reveal must come within a minute and later reveals must reframe what the game is.
+- id: one-verb-deep-system
+  score: 4
+  verdict: keep
+  reason: Deepening the world's response to one verb transfers to any genre and keeps controls simple.
+- id: earned-automation
+  score: 4
+  verdict: keep
+  reason: Manual-then-automated arcs work from farming to factories to combat and are a satisfying spine.
+- id: visible-automation
+  score: 3
+  verdict: keep
+  reason: Animated workers make rates readable; a strong presentation choice but not a distinct mechanic.
+- id: the-game-keeps-getting-bigger
+  score: 4
+  verdict: keep
+  reason: Post-ending reveals create word of mouth in any content-driven genre.
+- id: nested-secret-layers
+  score: 4
+  verdict: keep
+  reason: Hidden second and third games are a memorable hook for exploration and puzzle games.
+- id: visible-item-stacking
+  score: 3
+  verdict: keep
+  reason: Visible build accumulation transfers to action games but is mostly an art commitment.
+- id: power-fantasy-escalation
+  score: 3
+  verdict: keep
+  reason: Survivor-like escalation is a genre convention; transferable but rarely distinctive now.
+- id: raise-the-world-not-nerf-the-hero
+  score: 2
+  verdict: keep
+  reason: Sequel design advice for action games, little transfer outside that.
+- id: ritualized-reveal
+  score: 3
+  verdict: keep
+  reason: Ceremony around reward opening is widespread; works anywhere but carries gacha baggage.
+- id: juicy-reward-feedback
+  score: 2
+  verdict: keep
+  reason: Generic juice that every genre should have; not a hook and not distinct.
+- id: juicy-core-verb
+  score: 3
+  verdict: keep
+  reason: Tuning the main verb transfers to all action games but is craft, not a hook.
+- id: quiet-tactile-feedback
+  score: 3
+  verdict: keep
+  reason: Material-specific foley elevates any repeated verb; a craft pattern rather than a hook.
+- id: satisfying-visible-cleanup
+  score: 4
+  verdict: keep
+  reason: Visible before/after transformation can carry an entire game (PowerWash) and transfers to any chore-like verb.
+  improve: Look for a verb in another genre (dungeon looting, gardening) that could leave a visible trace per unit.
+- id: daily-cycle-pacing
+  score: 3
+  verdict: keep
+  reason: Day chunks with summaries are a sim convention; transferable but expected.
+- id: shared-daily-seed
+  score: 4
+  verdict: keep
+  reason: Daily shared seeds transfer to any procedural game and create common conversation.
+- id: real-time-clock-ritual
+  score: 3
+  verdict: keep
+  reason: Real-calendar worlds create habit but are a known cozy/mobile convention.
+- id: offline-progress-return-gift
+  score: 3
+  verdict: keep
+  reason: Common idle/mobile mechanic; transfers but rarely the memorable hook.
+- id: low-input-high-output
+  score: 3
+  verdict: keep
+  reason: Broad design goal for casual action; transferable but not distinctive.
+- id: move-or-shoot-tension
+  score: 4
+  verdict: keep
+  reason: A single binary control with built-in risk works in many one-thumb genres beyond Archero.
+- id: geometric-cost-curve
+  score: 2
+  verdict: keep
+  reason: Idle-game economy math; useful tuning knowledge, no hook value.
+- id: escalating-scale-reveal
+  score: 4
+  verdict: keep
+  reason: Joke tiers that escalate absurdly turn numbers into curiosity in any progression game.
+- id: prestige-reset
+  score: 3
+  verdict: keep
+  reason: Prestige transfers to roguelites and sims but is a well-known idle convention.
+- id: nested-prestige
+  score: 2
+  verdict: merge_into:prestige-reset
+  reason: Multiple reset layers are an extension of prestige, not a distinct pattern.
+- id: nested-currency-loops
+  score: 2
+  verdict: keep
+  reason: An idle/mobile economy structure; little hook value.
+- id: idle-vs-active-build
+  score: 2
+  verdict: keep
+  reason: Niche to clicker design.
+- id: random-golden-window
+  score: 4
+  verdict: keep
+  reason: A rare, short attention reward over a predictable economy transfers to any background-running game.
+- id: finite-idle-with-ending
+  score: 3
+  verdict: keep
+  reason: Finite incremental arcs are a good positioning choice, transferable to short games generally.
+- id: end-before-stability
+  score: 4
+  verdict: keep
+  reason: Ending scenarios at the tense middle-game fixes a plateau that afflicts every sandbox.
+- id: ambient-input-as-play
+  score: 4
+  verdict: keep
+  reason: Counting normal computer activity as play is a genuinely novel hook that could wrap many idle fantasies.
+- id: desktop-strip-ui
+  score: 4
+  verdict: keep
+  reason: A placement innovation that opens any slow genre (farming, aquarium, defence) to work-time play.
+- id: flavor-text-escalation
+  score: 4
+  verdict: keep
+  reason: Cheap ticker text that slowly turns dark makes numbers mean something in any growth game.
+- id: complicit-mechanic
+  score: 4
+  verdict: keep
+  reason: Making the loop's compulsion the theme is powerful and portable, though closely related to mechanics-as-metaphor.
+- id: mechanics-as-metaphor
+  score: 5
+  verdict: keep
+  reason: Rules that make players feel the character's emotion are a top-tier transferable hook in any genre with clear rules.
+  improve: Pick one rule and break it once at the emotional peak; do not explain.
+- id: tactile-spawn-button
+  score: 3
+  verdict: keep
+  reason: Replacing a counter with a spawned creature is good feel advice, narrow in scope.
+- id: single-fixed-defender
+  score: 4
+  verdict: keep
+  reason: Subtracting tower defence's placement layer is an instructive genre-subtraction move that can seed new hybrids.
+- id: deliver-the-target
+  score: 4
+  verdict: keep
+  reason: Clear composite target, open solution transfers to cooking, crafting and puzzle games.
+- id: no-scarcity-sandbox
+  score: 2
+  verdict: keep
+  reason: Removing pressure is a mode option more than a hook.
+- id: free-revision
+  score: 3
+  verdict: keep
+  reason: Full refunds encourage experimentation in any builder; a convention, not a hook.
+- id: interlocking-skill-economy
+  score: 2
+  verdict: keep
+  reason: Melvor-specific supply chain; a common RPG crafting structure.
+- id: pooled-co-op-goal
+  score: 3
+  verdict: keep
+  reason: Pooled contracts add social obligation to solo loops; common live-ops feature.
+- id: small-bracket-competition
+  score: 2
+  verdict: keep
+  reason: Live-ops tournament structure; low hook value.
+- id: async-ghost-pvp
+  score: 4
+  verdict: keep
+  reason: Fighting recorded snapshots brings PvP to any build game without netcode and suits small teams.
+- id: play-fills-the-purchase
+  score: 1
+  verdict: drop
+  reason: A monetisation trick with no fun-pattern transfer value.
+- id: toy-as-marketing-funnel
+  score: 1
+  verdict: drop
+  reason: A marketing tactic, not a game-design pattern.
+- id: show-the-odds
+  score: 2
+  verdict: keep
+  reason: Transparency practice; good ethics, little hook value.
+- id: unfolding-skill-tree-map
+  score: 3
+  verdict: keep
+  reason: Turning the tree into a fogged map adds exploration to upgrades; transferable but modest.
+- id: build-then-watch
+  score: 4
+  verdict: keep
+  reason: Decide, then watch a commentated simulation is a strong hook for sports, auto-battlers and management.
+- id: active-run-as-faucet
+  score: 3
+  verdict: keep
+  reason: Short action runs feeding an upgrade screen; common hybrid structure.
+- id: toy-economics
+  score: 4
+  verdict: keep
+  reason: A small reactive market adds a learnable toy to any shop or tycoon.
+- id: asymmetric-prices-drive-social-trade
+  score: 4
+  verdict: keep
+  reason: Per-player price differences create reasons to visit and talk in any multiplayer economy.
+- id: achievements-feed-power
+  score: 2
+  verdict: keep
+  reason: Common live-ops task loop; low distinctiveness.
+- id: ai-storyteller-director
+  score: 5
+  verdict: keep
+  reason: A drama director pacing incidents can be grafted onto survival, management, party or horror games and become their identity.
+  improve: Expose the director as a character (named storyteller) so players attribute drama to it.
+- id: failure-as-story
+  score: 4
+  verdict: keep
+  reason: Designing collapses to be retellable transfers to any systemic game.
+- id: material-tier-ladder
+  score: 2
+  verdict: keep
+  reason: Sandbox progression convention (wood to diamond); expected rather than memorable.
+- id: player-summoned-boss
+  score: 4
+  verdict: keep
+  reason: Letting players choose when to commit to a big fight transfers to many genres and creates group events.
+- id: needs-as-buffs
+  score: 4
+  verdict: keep
+  reason: Flipping upkeep from penalty to buff is a reusable design inversion for any maintenance system.
+- id: functional-decor
+  score: 3
+  verdict: keep
+  reason: Decor with mechanical comfort value transfers to base-builders and cozy sims.
+- id: collectibles-as-workforce
+  score: 5
+  verdict: keep
+  reason: Making collected creatures staff your base merged monster-collecting with factory games; any collection can become labour.
+  improve: Give each collectible a visible job animation so work becomes personality.
+- id: density-of-fun-qol
+  score: 2
+  verdict: keep
+  reason: A development principle rather than a pattern; universally applicable but not a hook.
+- id: shareable-creations
+  score: 3
+  verdict: keep
+  reason: Shareable output is good for builders; mostly a feature, not a hook.
+- id: depth-as-progression
+  score: 4
+  verdict: keep
+  reason: One spatial axis as progress is portable to exploration, horror and even idle games.
+- id: designed-for-conversation
+  score: 2
+  verdict: keep
+  reason: A marketing heuristic; not a mechanic.
+- id: lo-fi-as-feature
+  score: 2
+  verdict: keep
+  reason: Production stance; no transferable mechanic.
+- id: distinctive-constrained-art-style
+  score: 3
+  verdict: keep
+  reason: Art direction advice; important for standing out but not a game-design hook.
+- id: first-person-scale-awe
+  score: 3
+  verdict: keep
+  reason: Perspective swap can refresh a genre, but the pattern is a camera choice.
+- id: growth-generates-threat
+  score: 5
+  verdict: keep
+  reason: Expansion that summons its own pressure (pollution, wealth) gives any growth game a self-regulating antagonist and a memorable core tension.
+  improve: Make the threat metric visible on the map so players connect cause and effect.
+- id: threat-targets-what-you-made
+  score: 4
+  verdict: keep
+  reason: Threatening player-made things is a cheap stake that transfers to any creative game.
+- id: interlocking-survival-meters
+  score: 3
+  verdict: keep
+  reason: Survival-genre convention; transferable but expected.
+- id: shrinking-max-resource
+  score: 4
+  verdict: keep
+  reason: Afflictions eating a single bar is a readable tension gauge for any endurance game.
+- id: knowledge-as-progression
+  score: 5
+  verdict: keep
+  reason: Information-only gates are a hook that has defined several standout games and can be grafted onto any genre with secrets.
+  improve: Audit each gate and ask whether a fact could replace the item.
+- id: logistics-restriction-creates-journeys
+  score: 4
+  verdict: keep
+  reason: One travel restriction turns logistics into adventure in any open world.
+- id: mood-ledger-thoughts
+  score: 4
+  verdict: keep
+  reason: Named +/- thoughts make simulated minds legible in any sim; also usable as a UI hook.
+- id: stress-and-breaking-point
+  score: 5
+  verdict: keep
+  reason: A will-to-fight meter with afflictions and rare virtues is a distinct, story-generating hook beyond dungeon crawlers.
+  improve: Keep virtue rare and dramatic; it is the memorable moment.
+- id: command-not-control
+  score: 3
+  verdict: keep
+  reason: Leader-role control is a genre stance (RTS, colony sims); transferable but broad.
+- id: no-combat-keeps-fear
+  score: 4
+  verdict: keep
+  reason: Denying the obvious verb preserves tension and transfers to exploration and horror hybrids.
+- id: radio-signal-soft-quests
+  score: 3
+  verdict: keep
+  reason: Diegetic quest signals are nice structure but a familiar substitute for a quest log.
+- id: sanity-as-resource
+  score: 4
+  verdict: keep
+  reason: A mental meter that distorts the world adds atmosphere and risk to many genres.
+- id: scan-fragments-to-unlock
+  score: 2
+  verdict: keep
+  reason: A Subnautica-specific unlock flavour; close to a collection checklist.
+- id: self-revealing-bottlenecks
+  score: 3
+  verdict: keep
+  reason: Visible throughput limits are factory-genre native; transfer needs physical flows.
+- id: easy-surface-deep-optimisation
+  score: 2
+  verdict: keep
+  reason: Low floor/high ceiling is general advice, not a pattern.
+- id: tactile-crafting-minigames
+  score: 3
+  verdict: keep
+  reason: Hands-on production steps transfer but risk tedium; modest hook value.
+- id: micro-skill-inside-routine
+  score: 3
+  verdict: keep
+  reason: Fishing-bar style skill checks are common; useful but conventional.
+- id: uniform-editable-world
+  score: 3
+  verdict: keep
+  reason: Genre-defining for voxel sandboxes; transfer means adopting a whole engine paradigm.
+- id: scheduled-danger-cycle
+  score: 3
+  verdict: keep
+  reason: Day/night danger rhythm is a survival convention.
+- id: world-state-flip-midgame
+  score: 4
+  verdict: keep
+  reason: Transforming the known world at a milestone reuses content and renews curiosity in many genres.
+- id: soft-presentation-of-dark-themes
+  score: 4
+  verdict: keep
+  reason: Cute-dark contrast is a reliable hook generator across genres.
+- id: low-stakes-cozy
+  score: 2
+  verdict: keep
+  reason: A genre definition, not a transferable mechanic.
+- id: activity-as-social-excuse
+  score: 4
+  verdict: keep
+  reason: A low-attention shared activity as hangout glue can be grafted onto any multiplayer game.
+- id: social-space-first
+  score: 3
+  verdict: keep
+  reason: Platform strategy for social games; limited mechanical transfer.
+- id: drop-in-shared-worlds
+  score: 2
+  verdict: keep
+  reason: Hosting infrastructure convention for survival sandboxes.
+- id: props-not-progression
+  score: 3
+  verdict: keep
+  reason: Removing gates for role-play stages is a bold stance, but narrow in audience.
+- id: care-builds-attachment
+  score: 4
+  verdict: keep
+  reason: Attachment through care tasks transfers to any character-driven genre.
+- id: checklist-as-guided-tour
+  score: 4
+  verdict: keep
+  reason: A collection goal that routes players through every system is a clever structure for any open game.
+- id: closed-but-changing-space
+  score: 3
+  verdict: keep
+  reason: A reusable small-team production trick, not a hook.
+- id: gather-then-convert
+  score: 5
+  verdict: keep
+  reason: Two genres feeding each other's resources is the core of genre-mixing (Dave the Diver, Cult of the Lamb) and the most direct recipe for an original hybrid.
+  improve: Make each phase's failure still produce something for the other, so neither feels like a tax.
+- id: tension-calm-alternation
+  score: 4
+  verdict: keep
+  reason: Cozy base vs. hostile outside amplifies both moods and widens horror or survival audiences.
+- id: light-radius-as-safety
+  score: 4
+  verdict: keep
+  reason: A feedable safe circle makes progress spatial and transfers to any day/night game.
+- id: instant-agency-inside-slow-clock
+  score: 3
+  verdict: keep
+  reason: Fills dead time in timer games; a useful principle rather than a hook.
+- id: invest-then-tempt-to-sacrifice
+  score: 5
+  verdict: keep
+  reason: Making beloved things the most valuable to destroy is a memorable moral hook that fits management, card or pet games.
+  improve: Keep a viable kind path so cruelty is a choice, not optimal play.
+- id: choose-your-society-doctrine
+  score: 4
+  verdict: keep
+  reason: Authoring a society's rules gives expression to any colony or management game.
+- id: irreversible-moral-tradeoffs
+  score: 4
+  verdict: keep
+  reason: Permanent laws that slide you into extremes transfer to any management game.
+- id: dual-social-fail-state
+  score: 4
+  verdict: keep
+  reason: A morale fail state opposite the resource one stops pure optimisation in many genres.
+- id: mechanics-as-moral-pressure
+  score: 5
+  verdict: keep
+  reason: Tying kindness to a needed resource (Papers, Please) makes morality systemic and fits almost any job-sim or resource game.
+  improve: Put the plea inside the work queue so it interrupts efficiency.
+- id: last-percent-hunt-with-reveal-tool
+  score: 2
+  verdict: keep
+  reason: A completionist QoL detail.
+- id: mandatory-goodbye-payoff
+  score: 4
+  verdict: keep
+  reason: Player-initiated farewell is a strong emotional hook for collection and companion games.
+- id: part-by-part-completion-pings
+  score: 3
+  verdict: keep
+  reason: Micro-closure is good feel advice for long tasks.
+- id: readable-mundane-premise
+  score: 3
+  verdict: keep
+  reason: Streamability heuristic; partly marketing.
+- id: social-sandbox-toys
+  score: 3
+  verdict: keep
+  reason: Social toys help hangout games; modest hook.
+- id: soft-completion-check
+  score: 2
+  verdict: keep
+  reason: A cozy-game end-check detail.
+- id: story-through-inventory
+  score: 5
+  verdict: keep
+  reason: Telling a life through objects is a distinctive narrative hook usable in shops, puzzle, cleaning or survival games.
+  improve: Apply 'no item, no trait' and reuse objects across chapters to show change.
+- id: timer-as-reward-currency
+  score: 4
+  verdict: keep
+  reason: Skill-replenished timers give calm games tension without punishment.
+- id: no-timer-placement-puzzle
+  score: 3
+  verdict: keep
+  reason: Removing the clock from a known puzzle is a useful subtraction move but narrow.
+- id: graded-performance-targets
+  score: 3
+  verdict: keep
+  reason: Medals and dev times are common level-based structure.
+- id: friend-comparison
+  score: 2
+  verdict: keep
+  reason: Social leaderboard convention.
+- id: single-number-to-beat
+  score: 2
+  verdict: keep
+  reason: Arcade convention.
+- id: burst-heal-on-full-meter
+  score: 2
+  verdict: keep
+  reason: A combat tuning detail for action games.
+- id: offense-funds-healing
+  score: 4
+  verdict: keep
+  reason: Coupling healing to offence removes turtling in any HP-based combat and is easy to graft.
+- id: diegetic-minimal-ui
+  score: 3
+  verdict: keep
+  reason: UI craft; useful everywhere, not a hook.
+- id: community-scale-puzzle
+  score: 4
+  verdict: keep
+  reason: Splitting a solution across players turns a single-player game into a community event.
+- id: near-miss-progress-display
+  score: 3
+  verdict: keep
+  reason: Retry motivation via near-misses; widespread, partly manipulative.
+- id: revive-at-peak-investment
+  score: 2
+  verdict: keep
+  reason: A monetisation moment more than a fun pattern.
+- id: narrator-reacts-to-failure
+  score: 4
+  verdict: keep
+  reason: A reactive narrator adds personality and meaning to failure in many genres.
+- id: dual-use-resource
+  score: 5
+  verdict: keep
+  reason: One item with two incompatible uses (Neon White's shoot-or-discard) doubles decisions and can anchor a new game's identity.
+  improve: Make the two uses belong to different pillars (combat vs. movement) so each spend is a real sacrifice.
+- id: earned-map
+  score: 3
+  verdict: keep
+  reason: Finding the map as reward is a metroidvania convention.
+- id: enemies-as-platforms
+  score: 4
+  verdict: keep
+  reason: Turning threats into traversal tools gives any action game a reversal hook.
+- id: hide-hp-to-focus-on-tells
+  score: 3
+  verdict: keep
+  reason: Combat UI choice; transfers but modest.
+- id: instant-restart
+  score: 3
+  verdict: keep
+  reason: Essential for short-challenge games and broadly applicable, but it is an expected convention, not a hook.
+- id: interrupt-as-choice
+  score: 4
+  verdict: keep
+  reason: Turning dialogue skipping into a character choice is a fresh hook any dialogue game can adopt.
+- id: losable-physical-progress
+  score: 3
+  verdict: keep
+  reason: Brutal no-checkpoint stakes produce streamer drama but suit a narrow audience.
+- id: multi-use-tools-unexplained
+  score: 4
+  verdict: keep
+  reason: Toys with undocumented secondary uses create invention moments across genres.
+- id: music-tied-to-play-state
+  score: 3
+  verdict: keep
+  reason: Adaptive music is good practice rather than a distinct hook.
+- id: procedural-music-from-player-actions
+  score: 4
+  verdict: keep
+  reason: A built structure that composes the soundtrack could become the hook of a builder, rhythm or puzzle hybrid.
+- id: shortcut-for-replays
+  score: 3
+  verdict: keep
+  reason: Level-design technique for replayable levels.
+- id: invisible-tutorial
+  score: 2
+  verdict: keep
+  reason: Onboarding best practice that every genre should follow; not a hook.
+- id: tutorial-betrayal
+  score: 4
+  verdict: keep
+  reason: An early rule-break sets tone and invites word of mouth in any narrative game.
+- id: phase-reveal-as-reward
+  score: 3
+  verdict: keep
+  reason: Spectacle-driven boss phases; mostly art budget.
+- id: escape-sequence-climax
+  score: 3
+  verdict: keep
+  reason: A familiar set-piece convention for area finales.
+- id: player-placed-checkpoints
+  score: 4
+  verdict: keep
+  reason: Saving as a resource spend is a portable risk-reward twist.
+- id: post-clear-highlight-replay
+  score: 5
+  verdict: keep
+  reason: Replaying the player as a flawless expert is a cheap power fantasy and share hook that fits any short-attempt game.
+  improve: Record the clean run automatically and offer a one-tap clip export.
+- id: one-hit-choreography
+  score: 3
+  verdict: keep
+  reason: Symmetric one-hit lethality is a known action design; transfers but conventional.
+- id: timed-deflect-and-slowmo
+  score: 3
+  verdict: keep
+  reason: Parry plus bullet-time is an action-genre staple.
+- id: worthless-bragging-collectible
+  score: 3
+  verdict: keep
+  reason: Separating challenge from power is good practice; not distinctive.
+- id: awkward-but-deterministic-controls
+  score: 4
+  verdict: keep
+  reason: A strange but honest control can define a viral skill game in any setting.
+- id: anti-runaway-leash
+  score: 4
+  verdict: keep
+  reason: A diegetic leash for group cohesion is a clean co-op solution usable across genres.
+- id: blame-yourself-difficulty
+  score: 2
+  verdict: keep
+  reason: A universal design principle (fair failure) rather than a pattern; overlaps forgiving-input and telegraphed-intent.
+- id: built-in-replay-theatre
+  score: 5
+  verdict: keep
+  reason: Rewatching the session's highlights together in-game is a memorable social ending that any co-op game could borrow.
+  improve: Cap the reel at a minute and add audience reactions or a score overlay.
+- id: alibi-and-argument-phases
+  score: 5
+  verdict: keep
+  reason: Separating doing from arguing made Among Us; the structure can wrap cooking, building or heist games.
+  improve: Make tasks spatial so positions become alibis.
+- id: clumsy-body-comedy
+  score: 3
+  verdict: keep
+  reason: Ragdoll slapstick is a known party-game ingredient.
+- id: co-carry-physics
+  score: 4
+  verdict: keep
+  reason: Shared heavy objects force talk and slapstick in any co-op game.
+- id: dead-chat-commentary
+  score: 4
+  verdict: keep
+  reason: Turning elimination into a commentary booth retains players in any multiplayer game.
+- id: dramatic-irony-spectators
+  score: 3
+  verdict: merge_into:dead-chat-commentary
+  reason: 'Same idea as dead chat: eliminated players see truth and react.'
+- id: escalating-consequence-roulette
+  score: 4
+  verdict: keep
+  reason: Ritualised escalating punishment can be bolted onto any familiar social game.
+- id: evidence-elimination
+  score: 4
+  verdict: keep
+  reason: A clean deduction grid gives purpose to exploration in horror, mystery or even cooking games.
+- id: batch-verification
+  score: 5
+  verdict: keep
+  reason: Confirming answers only in batches is an elegant, portable rule that raises reasoning value in any deduction design.
+  improve: Use it for any identification task (suspects, ingredients, constellations).
+- id: footage-as-loot
+  score: 5
+  verdict: keep
+  reason: Inverting the goal so players seek danger for content is a memorable hook that could refresh any threat-based genre.
+  improve: Score shots on proximity and framing so players invent risky plans.
+- id: fragile-loot-value-decay
+  score: 4
+  verdict: keep
+  reason: Visible value decay on collision creates care and comedy in any carrying game.
+- id: friend-pass
+  score: 1
+  verdict: drop
+  reason: A business/licensing tactic, not a fun pattern.
+- id: friends-are-the-content
+  score: 2
+  verdict: keep
+  reason: A production philosophy for co-op games, not a specific mechanic.
+- id: information-as-item
+  score: 4
+  verdict: keep
+  reason: Consumables that reveal hidden state transfer to any hidden-information game.
+- id: interlocking-abilities
+  score: 4
+  verdict: keep
+  reason: Paired abilities enforce co-op communication; transfers, but expensive.
+- id: known-odds-hidden-order
+  score: 5
+  verdict: keep
+  reason: Revealing pool composition but not order turns luck into probability decisions in any random system; Buckshot Roulette built a game on it.
+  improve: Pair with peek/skip items so the counting has tools.
+- id: licensed-betrayal
+  score: 4
+  verdict: keep
+  reason: Permission to lie inside a safe frame transfers to any group game.
+- id: tiny-hidden-role-round
+  score: 3
+  verdict: merge_into:licensed-betrayal
+  reason: A short-round instance of hidden-role betrayal.
+- id: mission-control-role
+  score: 4
+  verdict: keep
+  reason: An asymmetric safe-base guide role adds radio-drama to any co-op game.
+- id: noise-attracts-threat
+  score: 4
+  verdict: keep
+  reason: Real voice volume feeding enemy perception is embodied and portable to stealth or horror hybrids.
+- id: proximity-voice-as-mechanic
+  score: 4
+  verdict: keep
+  reason: Position-dependent communication creates tension in any co-op game where splitting up is possible.
+- id: voice-as-input
+  score: 4
+  verdict: keep
+  reason: Speaking to the world is uncanny and memorable; can be a signature hook used sparingly.
+- id: camouflage-and-perceptual-hunt
+  score: 5
+  verdict: keep
+  reason: Painting yourself to blend in turns defence into craft; a fresh hook for stealth, drawing or party games.
+- id: parallel-builds-shared-fight
+  score: 3
+  verdict: keep
+  reason: Standard pattern when a build game adds co-op.
+- id: rescue-is-a-mechanic
+  score: 4
+  verdict: keep
+  reason: Mandatory physical help creates last-second saves in any co-op game.
+- id: rising-quota-pressure
+  score: 4
+  verdict: keep
+  reason: A rising shared quota gives emergent chaos a spine across genres.
+- id: ritualized-table-ui
+  score: 4
+  verdict: keep
+  reason: Staging rules as props at a table makes cheap rule sets watchable; portable to card or board hybrids.
+- id: three-word-rules
+  score: 2
+  verdict: keep
+  reason: A pitch heuristic for party games.
+- id: sayable-identities
+  score: 3
+  verdict: keep
+  reason: Small but smart social-game detail.
+- id: instantly-readable-clip
+  score: 2
+  verdict: keep
+  reason: Marketing/streamability heuristic, not a mechanic.
+- id: backseat-friendly-decisions
+  score: 3
+  verdict: keep
+  reason: Streamer-oriented decision design; partly marketing.
+- id: friend-squad-roles
+  score: 3
+  verdict: keep
+  reason: Emergent role splits are good co-op design; overlaps shared-fragile-base.
+- id: shared-fragile-base
+  score: 4
+  verdict: keep
+  reason: One shared breakable object forces communication and roles in any co-op game.
+- id: moving-base
+  score: 5
+  verdict: keep
+  reason: A base that travels a route turns the journey into the progress bar; can wrap survival, roguelite, trading or tower defence.
+  improve: Let fuel burn while stopped so every stop is a gamble.
+- id: coop-with-rivalry-breaks
+  score: 3
+  verdict: keep
+  reason: Nice garnish for co-op games, not a core hook.
+- id: random-round-elimination
+  score: 3
+  verdict: keep
+  reason: Fall Guys show format; party-genre specific.
+- id: shared-co-op-economy
+  score: 3
+  verdict: keep
+  reason: Shared wallets create negotiation; modest hook.
+- id: host-tunable-ruleset
+  score: 3
+  verdict: keep
+  reason: Lobby sliders extend party games; a feature, not a hook.
+- id: asymmetric-1-vs-many
+  score: 3
+  verdict: keep
+  reason: Established genre format (Dead by Daylight-like); transfers but conventional.
+- id: bait-and-switch-onboarding
+  score: 2
+  verdict: keep
+  reason: A mobile acquisition tactic with trust risks.
+- id: genre-shift-reveal
+  score: 5
+  verdict: keep
+  reason: A genre disguise and reveal is pure genre-mixing as narrative hook and creates massive word of mouth.
+  improve: Seed wrong details early so the turn feels earned, and make the post-reveal game hold up on its own.
+- id: compressed-match-arc
+  score: 2
+  verdict: keep
+  reason: Mobile competitive pacing convention.
+- id: core-loop-feeds-every-event
+  score: 2
+  verdict: keep
+  reason: Live-ops structure; no hook value.
+- id: one-gesture-one-action
+  score: 2
+  verdict: keep
+  reason: Touch control convention.
+- id: player-set-bet-multiplier
+  score: 3
+  verdict: keep
+  reason: Bet sizing adds a risk decision but carries gambling baggage.
+- id: radical-rules-shrink
+  score: 3
+  verdict: keep
+  reason: Compressing a known ruleset for mobile; useful adaptation technique.
+- id: real-world-as-board
+  score: 4
+  verdict: keep
+  reason: Location-as-map is a distinct hook that transfers to fitness, education or puzzle games.
+- id: group-help-and-donation
+  score: 2
+  verdict: keep
+  reason: Clan donation convention.
+- id: quick-duels
+  score: 2
+  verdict: keep
+  reason: Competitive session convention.
+- id: input-fair-matchmaking
+  score: 1
+  verdict: drop
+  reason: Infrastructure/matchmaking policy, not a fun element.
+- id: reactive-mascot-face
+  score: 4
+  verdict: keep
+  reason: A face that reacts to state adds emotion to abstract systems cheaply in any genre.
+- id: rotating-mode-schedule
+  score: 2
+  verdict: keep
+  reason: Live-ops convention.
+- id: rotating-setting-same-rules
+  score: 2
+  verdict: keep
+  reason: Reskin cadence; live-ops convention.
+- id: predictable-update-cadence
+  score: 1
+  verdict: drop
+  reason: Release operations, not game design.
+- id: update-expands-the-world
+  score: 2
+  verdict: keep
+  reason: Live-ops content strategy.
+- id: dev-live-presence
+  score: 2
+  verdict: keep
+  reason: Community event tactic; not a mechanic.
+- id: scheduled-community-ritual
+  score: 2
+  verdict: keep
+  reason: Live-ops appointment convention.
+- id: crossover-event
+  score: 1
+  verdict: drop
+  reason: Marketing partnership, not a design pattern.
+- id: shared-resource-clock
+  score: 3
+  verdict: keep
+  reason: Symmetric regen resource is competitive-genre core; transfers but known.
+- id: story-as-currency-sink
+  score: 3
+  verdict: keep
+  reason: Story-as-sink motivates grind in casual games; modest.
+- id: streak-at-risk
+  score: 3
+  verdict: keep
+  reason: Mobile retention streak; transferable but carries coercive baggage.
+- id: streak-reset-tension
+  score: 4
+  verdict: keep
+  reason: A small counter that fully resets on one mistake builds tension with almost no content; portable to many short-form games.
+- id: tiny-deck-big-identity
+  score: 3
+  verdict: keep
+  reason: Small loadouts make identity legible; known pattern.
+- id: tradeable-collection-album
+  score: 3
+  verdict: keep
+  reason: Sticker albums with trades; live-ops collection convention.
+- id: warmth-survival-framing
+  score: 3
+  verdict: keep
+  reason: Framing advice for resource loops; transferable but thin.
+- id: lives-as-session-pacer
+  score: 1
+  verdict: drop
+  reason: Monetisation pacing gate; negative transfer value for new games.
+- id: visible-ladder-map
+  score: 2
+  verdict: keep
+  reason: Saga map / trophy road convention.
+- id: trackable-hidden-cycle
+  score: 3
+  verdict: keep
+  reason: Expert card-counting layer; niche but portable to ability-rotation games.
+- id: pick-a-team-identity
+  score: 3
+  verdict: keep
+  reason: Faction choice for belonging; known in large-population games.
+- id: always-a-landmark-in-view
+  score: 3
+  verdict: keep
+  reason: Open-world layout rule; good practice, not a hook.
+- id: arena-lock-boss-beat
+  score: 2
+  verdict: keep
+  reason: Survivor-like structure detail.
+- id: timed-boss-wall
+  score: 2
+  verdict: keep
+  reason: Idle-game gating convention.
+- id: parallel-growth-tracks
+  score: 1
+  verdict: drop
+  reason: A mobile monetisation structure (many paid verticals) with no fun transfer.
+- id: collection-as-build-deck
+  score: 3
+  verdict: keep
+  reason: Linking collection to runs is useful; specific to gacha-run hybrids.
+- id: every-roll-pays-something
+  score: 2
+  verdict: keep
+  reason: Gacha consolation mechanic.
+- id: gacha-as-core-verb
+  score: 2
+  verdict: keep
+  reason: Slot-machine core loop; transfer value is mostly monetisation.
+- id: idle-core-explorable-shell
+  score: 3
+  verdict: keep
+  reason: Wrapping idle in exploration is a hybrid idea, but specific to idle RPGs.
+- id: in-game-messenger-intimacy
+  score: 4
+  verdict: keep
+  reason: A fake phone with texts from characters transfers to any character-driven genre and feels present daily.
+- id: relationship-meter-events
+  score: 2
+  verdict: keep
+  reason: A dating-sim/RPG convention present everywhere.
+- id: glue-protagonist
+  score: 2
+  verdict: keep
+  reason: A narrative framing convention.
+- id: out-of-turn-ultimate
+  score: 4
+  verdict: keep
+  reason: One real-time interrupt inside turn order is a clean graft for any turn-based system.
+- id: pick-from-others-luck
+  score: 3
+  verdict: keep
+  reason: Social luck-sharing; interesting but tied to gacha.
+- id: push-your-luck-training
+  score: 4
+  verdict: keep
+  reason: Visible failure % rising with fatigue transfers to sports, crafting and management sims.
+- id: readable-affinity-colors
+  score: 2
+  verdict: keep
+  reason: Type-chart UI convention.
+- id: seasonal-soft-reset
+  score: 2
+  verdict: keep
+  reason: Live-ops season convention.
+- id: shared-action-economy
+  score: 4
+  verdict: keep
+  reason: A team-wide generate/spend pool adds decisions to any party combat with little complexity.
+- id: shared-roster-level
+  score: 3
+  verdict: keep
+  reason: Removes experimentation cost in collection games; narrow.
+- id: tiny-first-purchase-big-spike
+  score: 1
+  verdict: drop
+  reason: Monetisation conversion tactic, not a fun pattern.
+- id: timer-gated-free-pull
+  score: 1
+  verdict: drop
+  reason: Retention/monetisation timer with no design transfer value.
+- id: upgrade-the-gacha-odds
+  score: 3
+  verdict: keep
+  reason: Upgrading the generator rather than output is a neat idea beyond gacha (loot tables, fishing).
+- id: visible-status-in-shared-spaces
+  score: 3
+  verdict: keep
+  reason: Public display of progress; known MMO/Roblox convention.
+- id: status-not-power-monetisation
+  score: 2
+  verdict: keep
+  reason: Monetisation policy.
+- id: comedy-to-pathos-contrast
+  score: 4
+  verdict: keep
+  reason: Planned tone whiplash amplifies emotion in any story-driven genre.
+- id: real-world-reference-content
+  score: 3
+  verdict: keep
+  reason: Real-domain anchors give familiarity; partly a theme choice.
+- id: anomaly-as-hook
+  score: 4
+  verdict: keep
+  reason: A nameable oddity against a learned baseline motivates exploration in any genre.
+- id: attack-as-characterisation
+  score: 5
+  verdict: keep
+  reason: Attack patterns that express personality turn fights into storytelling; a hook that crosses bullet-hell with RPG and could cross anything.
+  improve: Write each enemy's personality first, then derive its pattern.
+- id: beliefs-as-equipment
+  score: 5
+  verdict: keep
+  reason: Slotting ideas as gear with delayed payoff is an original, portable hook for any build or narrative game.
+- id: clockwork-world-schedule
+  score: 5
+  verdict: keep
+  reason: A world running on a fixed timetable makes repetition into investigation; can wrap heist, mystery or social games.
+  improve: Make key events visible from afar so players can plan to be there.
+- id: daily-rule-bulletin
+  score: 5
+  verdict: keep
+  reason: Adding one rule per day to an automated task keeps players at the edge of competence and fits any job, cooking or inspection game.
+- id: exploit-becomes-variant-level
+  score: 2
+  verdict: keep
+  reason: A production/QA technique for puzzle games.
+- id: one-insight-per-puzzle
+  score: 3
+  verdict: keep
+  reason: Puzzle-design principle; transferable but not a hook.
+- id: ruthless-curation
+  score: 2
+  verdict: keep
+  reason: Production discipline rather than a pattern.
+- id: failure-is-content
+  score: 4
+  verdict: keep
+  reason: Writing interesting failures removes save-scumming in any game with checks.
+- id: frozen-moment-investigation
+  score: 5
+  verdict: keep
+  reason: Walking inside frozen tableaux to gather clues replaces cutscenes with play and could anchor a new mystery hybrid.
+- id: fourth-wall-break
+  score: 4
+  verdict: keep
+  reason: Stepping outside the window is memorable but spoils quickly; best as a one-time beat.
+- id: game-remembers-reloads
+  score: 4
+  verdict: keep
+  reason: Breaking the safe-reload assumption makes choices feel real in any branching game.
+- id: learn-the-baseline
+  score: 5
+  verdict: keep
+  reason: Memorise one space then spot changes; a cheap, original hook (Exit 8) that can transfer to shops, offices or space stations.
+- id: slow-burn-unease
+  score: 3
+  verdict: keep
+  reason: Horror tone advice; overlaps anomaly-as-hook.
+- id: non-violent-resolution
+  score: 5
+  verdict: keep
+  reason: Every enemy resolvable socially turns combat into characterisation; a hook that reframes any combat game.
+- id: parallel-puzzle-gating
+  score: 2
+  verdict: keep
+  reason: Puzzle-hub structure advice.
+- id: question-mark-knowledge-map
+  score: 4
+  verdict: keep
+  reason: A rumour graph of known and unknown visualises curiosity for any lore or mystery game.
+- id: rules-as-objects
+  score: 5
+  verdict: keep
+  reason: Rules as pushable blocks is one of the most transferable 'I can do that?' hooks; scoped versions fit platformers, tactics or card games.
+  improve: Limit to 3-5 rule objects in a non-puzzle genre so it stays readable.
+- id: skills-as-inner-voices
+  score: 5
+  verdict: keep
+  reason: Stats that speak as characters make a build into a personality; portable to any dialogue-heavy game.
+- id: tactile-desk-ui
+  score: 4
+  verdict: keep
+  reason: Physical documents to drag and cross-check make paperwork playable in any investigation or management game.
+- id: talking-game-pieces
+  score: 4
+  verdict: keep
+  reason: Giving cards or tools voices is cheap characterisation layered onto mechanics.
+- id: environmental-lore-fragments
+  score: 2
+  verdict: keep
+  reason: Found-lore convention across exploration games.
+- id: small-dense-world
+  score: 3
+  verdict: keep
+  reason: Density over size is good small-team advice, not a hook.
+- id: emotional-cold-open
+  score: 2
+  verdict: keep
+  reason: A narrative craft convention.
+- id: variant-and-mutation-collection
+  score: 4
+  verdict: keep
+  reason: Visible mutations multiplying value add jackpots to any collection loop.
+- id: collection-checklist
+  score: 2
+  verdict: keep
+  reason: Generic completionist convention; the example description is also off-topic.
+- id: curiosity-achievements
+  score: 3
+  verdict: keep
+  reason: Rewarding pokes at mundane objects is a small delight, not a hook.
+- id: scarcity-appreciation
+  score: 2
+  verdict: keep
+  reason: Economy/FOMO tactic with trust risks.
+- id: player-trading-economy
+  score: 3
+  verdict: keep
+  reason: Trading is powerful but infrastructure-heavy and genre-common.
+- id: public-jackpot-announcement
+  score: 3
+  verdict: keep
+  reason: Broadcasting rare luck; common in MMOs and gacha.
+- id: shared-loot-conveyor
+  score: 4
+  verdict: keep
+  reason: A shared visible belt of random loot creates races and talk in any multiplayer space.
+- id: shared-restock-shop
+  score: 3
+  verdict: keep
+  reason: Shared restock timer; close cousin of shared-loot-conveyor.
+- id: world-jackpot-event
+  score: 3
+  verdict: keep
+  reason: Server-wide random events; MMO convention.
+- id: stealable-income-engine
+  score: 5
+  verdict: keep
+  reason: Income that others can physically carry away turns idle into active tension; a hook that can infect tycoon, farming or pet games.
+  improve: Protect newcomers and cap losses so theft stays dramatic, not demoralising.
+- id: title-is-the-pitch
+  score: 2
+  verdict: keep
+  reason: Naming/marketing heuristic.
+- id: upgrade-is-the-key
+  score: 2
+  verdict: keep
+  reason: Simulator stat-gate convention.
+- id: movement-as-currency
+  score: 4
+  verdict: keep
+  reason: Rewards that change how the avatar moves make progress felt in any action game.
+- id: creation-round-and-vote
+  score: 4
+  verdict: keep
+  reason: Timed theme creation plus peer vote turns any sandbox into a party game.
+- id: hero-handoff
+  score: 4
+  verdict: keep
+  reason: A dropped hero item anyone can grab keeps every player invested; portable to many round-based games.
+- id: iconic-kid-safe-monster
+  score: 3
+  verdict: keep
+  reason: Mascot design advice; art direction more than mechanic.
+- id: one-rule-per-monster
+  score: 4
+  verdict: keep
+  reason: One tell, one counter per threat makes danger learnable in any action or horror game.
+- id: random-section-assembly
+  score: 3
+  verdict: keep
+  reason: Hand-made chunk shuffling is a known production technique.
+- id: scripted-peaks-in-procedural-run
+  score: 3
+  verdict: keep
+  reason: Fixed set pieces in procedural runs; known technique.
+- id: shared-clock-race
+  score: 4
+  verdict: keep
+  reason: The winner speeding up everyone's timer creates late-round panic in any race format.
+- id: discord-gated-codes
+  score: 1
+  verdict: drop
+  reason: Community-funnel marketing tactic, not game design.
+- id: creator-tools-and-ugc
+  score: 3
+  verdict: keep
+  reason: UGC extends life but is a platform feature, not a hook.
+- id: advancing-doom-front
+  score: 4
+  verdict: keep
+  reason: A threat advancing per action prices exploration in any map-based game.
+- id: build-gated-event-options
+  score: 4
+  verdict: keep
+  reason: Special options unlocked by your build reward past choices in any event system.
+- id: counter-property-enemies
+  score: 2
+  verdict: keep
+  reason: Tower-defence/RPG resistance convention.
+- id: displacement-over-damage
+  score: 5
+  verdict: keep
+  reason: Push/pull tools that turn enemies against each other make positioning the whole game; portable to action, puzzle or party games.
+- id: one-verb-interface
+  score: 4
+  verdict: keep
+  reason: Running an entire economy through one physical action is a bold simplification usable in many genres.
+- id: invest-vs-defend-opening
+  score: 3
+  verdict: keep
+  reason: Economy-vs-defence tempo is a strategy-genre staple.
+- id: perfect-information-puzzle-combat
+  score: 4
+  verdict: keep
+  reason: Fully telegraphed deterministic turns create fair puzzles; overlaps telegraphed-intent but is a sharper version.
+- id: telegraphed-intent
+  score: 4
+  verdict: keep
+  reason: Showing next actions turns luck into planning across combat systems; widely adopted.
+- id: power-budget-allocation
+  score: 4
+  verdict: keep
+  reason: A live power pool across systems is a tactile trade-off for any multi-ability game.
+- id: preview-enemy-roster-before-loadout
+  score: 2
+  verdict: merge_into:telegraphed-intent
+  reason: A pre-battle variant of telegraphing intent.
+- id: protect-the-bystanders
+  score: 5
+  verdict: keep
+  reason: Making third parties the health bar flips risk behaviour; a memorable hook usable in action, tactics or co-op games.
+- id: race-two-bars
+  score: 4
+  verdict: keep
+  reason: A goal bar racing a doom bar gives open-ended genres a finish line.
+- id: self-tuned-risk-dial
+  score: 4
+  verdict: keep
+  reason: A player-managed safety resource with loot upside lets players set difficulty moment to moment.
+- id: spatial-inventory-as-build
+  score: 5
+  verdict: keep
+  reason: Shapes and adjacency as the build is a distinct hook that has spread across auto-battlers, survival and roguelites.
+  improve: Use adjacency rules a player can read at a glance (stars/arrows).
+- id: three-path-upgrade-tree
+  score: 3
+  verdict: keep
+  reason: BTD6-specific upgrade structure; deepens units but conventional.
+- id: visible-overload-timer
+  score: 3
+  verdict: keep
+  reason: Legible loss cause; useful for management games.
+- id: expendable-roster
+  score: 3
+  verdict: keep
+  reason: Permadeath rosters are a tactics-genre convention.
+- id: positional-skill-requirements
+  score: 3
+  verdict: keep
+  reason: Rank-based skills add depth to party combat; specific to that genre.
+- id: fixed-turn-survival-clock
+  score: 4
+  verdict: keep
+  reason: Fixed-length survive goals keep tactics tight; portable to many turn-based designs.
+- id: single-undo-per-encounter
+  score: 3
+  verdict: keep
+  reason: Useful forgiveness rule for deterministic tactics.
+- id: one-time-lane-save
+  score: 3
+  verdict: keep
+  reason: A single emergency clear per lane; nice but narrow.
+- id: remix-modes-from-same-assets
+  score: 3
+  verdict: keep
+  reason: Cheap content multiplication; a production tactic.
+- id: resource-cost-on-attacks
+  score: 2
+  verdict: keep
+  reason: Auto-battler balance rule.
+- id: scarce-connectors
+  score: 3
+  verdict: keep
+  reason: Scarcity of links creates tension in network games; narrow.
+- id: tug-of-war-health
+  score: 4
+  verdict: keep
+  reason: One shared scale instead of two HP bars is a simple, portable duel twist.
+- id: sacrifice-economy
+  score: 4
+  verdict: keep
+  reason: Paying with your own units is a memorable resource twist for card or summoning games.
+- id: social-feed-progress-meter
+  score: 3
+  verdict: keep
+  reason: Diegetic fame meter; nice framing.
+- id: ability-gated-run-routes
+  score: 2
+  verdict: keep
+  reason: Metroidvania-roguelite convention.
+- id: route-choice-map
+  score: 3
+  verdict: keep
+  reason: Branching node map is now a roguelite staple; transfers but conventional.

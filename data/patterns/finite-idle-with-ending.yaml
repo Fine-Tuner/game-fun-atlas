@@ -1,0 +1,45 @@
+id: finite-idle-with-ending
+name: Finite incremental with an ending
+ko: 끝이 있는 방치형
+kinds:
+- narrative
+- submission
+- challenge
+tier: signature
+description: A short incremental arc (a few hours) that ends with a definitive finale, ideally before the economy becomes self-sustaining, keeping play in the tense middle game.
+why_transferable: Completed games are recommended; finite arcs fit players who fear endless time sinks.
+how_to_apply:
+- Plan the full curve to a fixed end (3-10 hours).
+- Make the final act reframe or reverse the loop.
+- Price as an impulse buy.
+- Set win conditions reachable around when stability would set in (1-2 hours).
+- Design the ending first, then the cost curve backwards from it.
+pitfalls:
+- Ending too abrupt or too padded.
+- Low replay value; needs volume of sales, not retention.
+keywords:
+- finite incremental with an ending
+- end before stability
+- finite idle with ending
+- no padding pacing
+- known climax countdown
+- against the storm
+- nodebuster
+- universal paperclips
+- 끝이 있는 방치형
+- 안정되기 전에 끝내기
+related:
+- irreversible-moral-tradeoffs
+- interface-as-progression
+- toy-economics
+- advancing-doom-front
+fits_categories:
+- idle-incremental
+- strategy-tactics
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 3
+  market: 3
+debate_note: Merged end before stability here because they deliver the same mechanic and feeling.

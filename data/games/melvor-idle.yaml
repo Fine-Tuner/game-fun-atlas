@@ -1,0 +1,100 @@
+id: melvor-idle
+title: Melvor Idle
+ko_title: 멜버 아이들
+category: idle-incremental
+year: 2019
+developer: Games by Malcs (Brendan Malcolm)
+genres: [ idle, rpg, incremental ]
+platforms: [ web, pc, ios, android ]
+links:
+  steam: https://store.steampowered.com/app/1267910/Melvor_Idle/
+summary: RuneScape's skilling and combat distilled into an idle web/mobile game. Pick one action, let it run (even offline), watch XP bars, mastery levels and the bank fill, and slowly complete a huge checklist of skills, items, monsters and dungeons.
+unique_hook: Takes the most grind-heavy parts of an MMO (20+ skills, item crafting chains, monster drops) and makes them idle and offline, preserving the MMO's long-term goals and interlocking economy without the clicking.
+audience: RuneScape/OSRS players and lapsed MMO fans with little time, completionists, mobile and second-monitor players.
+first_minutes: You pick Woodcutting, click a tree and XP ticks up with a progress bar. Logs go to the bank; Firemaking burns them, Cooking needs that fire, and Fishing provides food for Combat. Within minutes the interlocking skill web is visible, and a level-up toast lands every minute or two early on.
+core_loop:
+  - Choose one active skill action (e.g. cut oak logs) and let it run, including offline
+  - Gain skill XP, item mastery XP and resources in the bank
+  - Feed outputs into other skills (logs to firemaking/fletching, ore to smithing, food to combat)
+  - Fight monsters, slayer tasks and dungeons with gear crafted or looted; auto-eat keeps you alive
+  - Unlock higher-tier items, pets, mastery pool bonuses and completion log percentages
+  - Long-term, pursue 99s, 100% completion, expansions, and challenge modes (e.g. Hardcore, Ancient Relics)
+fun_factors:
+  - kind: challenge
+    mechanic: 20+ skills (8 combat, 15 non-combat) with interlocking supply chains - one skill's output is another's input.
+    why_it_works: Planning the chain (which skill to train while away) gives meaningful decisions despite automatic actions. It recreates the MMO pleasure of self-sufficiency and long goals in a low-commitment form.
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Steam store page - 8 combat and 15 non-combat skills, offline progression
+        url: https://store.steampowered.com/app/1267910/Melvor_Idle/
+        needs_verification: false
+      - type: article
+        title: Jagex press release (2021) - distils RuneScape skills and combat into casual play
+        url: https://www.jagex.com/news/jagex-announces-partnership-to-publish-melvor-idle
+        needs_verification: false
+    patterns: [ gather-then-convert ]
+  - kind: fantasy
+    mechanic: RuneScape-style setting, skills and item tiers (bronze to dragon-like progressions) made idle; in 2026 the sequel became an official RuneScape spinoff.
+    why_it_works: Nostalgia for a beloved MMO plus "I can play it at work" lowers the barrier for lapsed players; familiar systems mean no tutorial is needed for the core audience.
+    confidence: high
+    evidence:
+      - type: article
+        title: Jagex press release (2021)
+        url: https://www.jagex.com/news/jagex-announces-partnership-to-publish-melvor-idle
+        needs_verification: false
+    patterns: [ familiar-ruleset-as-onboarding ]
+  - kind: submission
+    mechanic: Offline progression for the selected action; cloud saves across web, Steam and mobile.
+    why_it_works: Players start a long task before bed or work and return to full banks and level-ups; progress in absence feels like a gift and makes the game a permanent companion.
+    confidence: high
+    evidence:
+      - type: store_page
+        title: Steam store page - offline progression and cross-platform cloud saves
+        url: https://store.steampowered.com/app/1267910/Melvor_Idle/
+        needs_verification: false
+    patterns: [ offline-progress-return-gift ]
+  - kind: discovery
+    mechanic: Completion log tracking skills, items, monsters, pets and mastery percentages; rare pets drop from skilling.
+    why_it_works: A giant visible checklist with rare surprises turns long-term grind into steady completion; rare pets give variable-reward spikes inside predictable skilling.
+    patterns: [ collection-checklist ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Completion log and pets observed in play
+        needs_verification: true
+  - kind: challenge
+    mechanic: No prestige - progress is permanent; difficulty comes from optional modes like Hardcore (permadeath) and restricted modes, plus paid expansions adding new tiers.
+    why_it_works: Players who dislike losing progress get a pure accumulation game, while challenge modes give veterans a reason to restart by choice.
+    confidence: medium
+    evidence:
+      - type: article
+        title: PC Gamer (2021) - Melvor uses zero prestige mechanics
+        url: https://www.pcgamer.com/jagex-to-publish-runescape-inspired-idle-game-melvor-idle
+        needs_verification: false
+    patterns: [ incremental-difficulty-ladder ]
+hooks: [ low_price, word_of_mouth, early_access_iteration, free_updates ]
+success_signals:
+  - signal: 600,000+ downloads and over 1 million unique players across platforms by October 2021; later reported 1M+ units sold
+    evidence:
+      type: article
+      title: Jagex press release (2021)
+      url: https://www.jagex.com/news/jagex-announces-partnership-to-publish-melvor-idle
+      needs_verification: false
+  - signal: Very Positive on Steam (92% of about 8,700 English reviews); Jagex Partners publishing deal; sequel Melvor Idle 2 published by Jagex as an official RuneScape adventure (2026)
+    evidence:
+      type: store_page
+      title: Steam store page
+      url: https://store.steampowered.com/app/1267910/Melvor_Idle/
+      needs_verification: false
+monetization: Premium (about $10 on Steam; free-to-try on mobile with a one-time unlock) plus paid expansions (Throne of the Herald, Atlas of Discovery, Into the Abyss). No microtransactions in the core loop.
+criticisms:
+  - Only one action at a time can feel restrictive and slow.
+  - Late game becomes long waits; expansions add grind tiers rather than new ideas.
+  - Recent reviews dipped (Mostly Positive) around later expansion content.
+lessons:
+  - Idle-ify the grindiest parts of a beloved genre and keep its long-term goals intact.
+  - Interlocking production chains give decisions even when actions are automatic.
+  - Offer optional hard modes instead of mandatory resets for players who hate losing progress.
+status: draft
+contributors: [ atlas-research-agent ]

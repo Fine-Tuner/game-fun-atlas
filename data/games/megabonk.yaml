@@ -1,0 +1,117 @@
+id: megabonk
+title: Megabonk
+ko_title: 메가봉크
+year: 2025
+developer: vedinad (Dani)
+genres: [ roguelite, bullet-heaven, auto-shooter, 3d ]
+category: roguelite
+platforms: [ pc ]
+links:
+  steam: https://store.steampowered.com/app/3405340/
+summary: A solo-made 3D survivors-like with lo-fi meme visuals where you auto-attack hordes on procedurally generated maps, hunt chests and shrines, and race a ten-minute timer to find and summon the boss.
+unique_hook: Moves the Vampire Survivors loop into 3D third-person maps with verticality and exploration—chests, shrines, shops and secrets scattered across the map—under a hard timer to locate and spawn the boss before ghosts arrive.
+audience: Survivors-like fans, Steam Deck players and meme/streamer audiences looking for cheap, chaotic, short sessions.
+first_minutes: >-
+  You pick a silly character, drop into a low-poly 3D map, and weapons fire automatically at the swarm. XP gems pull you around, the first level-up offers random weapons and tomes, and chests and glowing shrines on hills invite you to explore. A ten-minute timer makes it clear you also need to find the boss portal. Hundreds of enemies render smoothly thanks to the lo-fi art, so the power ramp is visible within minutes.
+
+core_loop:
+  - Move through a 3D procedurally generated map while weapons auto-attack swarms
+  - Collect XP and gold; level up and pick random weapon or tome upgrades
+  - Explore for chests, shrines (buffs for standing still), shops, optional bosses and secrets
+  - Find and spawn the stage boss before the ten-minute timer brings ghosts
+  - Complete in-game quests (240 total) to unlock characters, weapons and items
+
+fun_factors:
+  - kind: discovery
+    mechanic: >-
+      3D procedurally generated maps scattered with chests, totems, shrines, shopkeepers, optional bosses and secrets; the player must also locate the boss within ten minutes.
+    why_it_works: >-
+      Exploration adds a second goal beyond surviving, so movement decisions are about routing and greed (detour for a chest or head for the boss), which keeps a familiar loop fresh.
+    confidence: high
+    evidence:
+      - type: review_analysis
+        title: PC Gamer – Megabonk review
+        url: https://www.pcgamer.com/uk/games/roguelike/megabonk-review/
+        needs_verification: false
+    patterns: [ greed-vs-tempo ]
+  - kind: fantasy
+    mechanic: >-
+      Stacking random weapon and tome upgrades and items (70+) escalates toward near-invincible runs with screen-filling attacks against hundreds of enemies.
+    why_it_works: >-
+      The classic bullet-heaven power fantasy, now seen in 3D at your own feet, makes 'broken' builds feel spectacular and accomplished.
+    patterns: [ power-fantasy-escalation, pick-one-of-few ]
+    confidence: medium
+    evidence:
+      - type: review_analysis
+        title: PC Gamer – Megabonk review (near-invincible runs feel like an accomplishment)
+        url: https://www.pcgamer.com/uk/games/roguelike/megabonk-review/
+        needs_verification: false
+  - kind: discovery
+    mechanic: >-
+      240 quests unlock 20 characters and new items over time, giving every run checklist goals.
+    why_it_works: >-
+      Concrete quest prompts direct experimentation and ensure even failed runs tick boxes, which sustains the 'one more run' loop.
+    patterns: [ meta-unlocks, collection-checklist, one-more-run ]
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Steam store page – 240 quests, 20 characters, 70+ items
+        url: https://store.steampowered.com/app/3405340/
+        needs_verification: false
+  - kind: sensation
+    mechanic: >-
+      Deliberately crude low-poly, pixel-textured art and meme humour (bananas as weapons, absurd characters) that keeps hundreds of enemies on screen without slowdown.
+    why_it_works: >-
+      Performance preserves the juice of mass destruction; the silly tone makes it clip-friendly and lowers expectations so the polish of the loop surprises.
+    patterns: [ juicy-core-verb, clumsy-body-comedy ]
+    confidence: medium
+    evidence:
+      - type: review_analysis
+        title: PC Gamer – Megabonk review (lo-fi look lets hundreds of enemies share the screen)
+        url: https://www.pcgamer.com/uk/games/roguelike/megabonk-review/
+        needs_verification: false
+  - kind: fellowship
+    mechanic: >-
+      Built in public through anonymous YouTube Shorts devlogs (turning viewer requests like banana weapons into features) and a Steam Next Fest demo (about 60,000 downloads) under the alias 'vedinad'.
+    why_it_works: >-
+      Viewers saw their suggestions become content, creating ownership and early word of mouth independent of the creator's large channel.
+    confidence: high
+    evidence:
+      - type: article
+        title: Inven Global – How anonymous indie hit Megabonk succeeded
+        url: https://www.invenglobal.com/articles/30293/how-anonymous-indie-hit-megabonk-succeeded-the-experiment-of-a-37m-subscriber-youtuber-hiding-his-identity
+        needs_verification: false
+    patterns: []
+
+hooks: [ low_price, short_session, streamer_friendly, word_of_mouth ]
+
+success_signals:
+  - signal: Sold 1 million copies in two weeks after its 18 September 2025 launch, peaking above 100,000 concurrent Steam players; later reported at 4 million copies
+    evidence:
+      type: article
+      title: Inven Global – How anonymous indie hit Megabonk succeeded
+      url: https://www.invenglobal.com/articles/30293/how-anonymous-indie-hit-megabonk-succeeded-the-experiment-of-a-37m-subscriber-youtuber-hiding-his-identity
+      needs_verification: false
+  - signal: Very Positive Steam rating (93% of 60,000+ English reviews)
+    evidence:
+      type: store_page
+      title: Steam store page
+      url: https://store.steampowered.com/app/3405340/
+      needs_verification: false
+
+monetization: Low-priced premium game (about $10) with a soundtrack DLC; no microtransactions.
+
+criticisms:
+  - Few maps at launch; reviewers wanted more levels to explore.
+  - Some players find it 'a mile wide and an inch deep' after the novelty fades.
+  - Limited variety in run modifiers/challenges and music that wears thin.
+  - 3D adds camera and readability problems that 2D survivors-likes avoid.
+
+lessons:
+  - Add a spatial goal (find the exit/boss under a timer) to an auto-combat loop to create routing decisions.
+  - Lo-fi visuals can be a performance strategy that protects the core spectacle.
+  - Turning community requests into visible features during development builds an audience before launch.
+  - A demo at a Steam festival is still the cheapest proof of fun.
+
+status: draft
+contributors: [ atlas-research-agent ]

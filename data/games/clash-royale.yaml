@@ -1,0 +1,122 @@
+id: clash-royale
+title: Clash Royale
+ko_title: 클래시 로얄
+category: mobile-casual-competitive
+year: 2016
+developer: Supercell
+genres: [ pvp, real-time-strategy, card-battler, tower-defense ]
+platforms: [ ios, android ]
+summary: A three-minute 1v1 real-time duel that compresses RTS, MOBA lanes and collectible card games into an 8-card deck, a regenerating elixir bar and three towers on a two-lane arena.
+unique_hook: A full RTS/TCG duel in three minutes on a phone. A 4-card hand cycling from an 8-card deck plus a shared elixir clock make every placement a readable trade of cost and counter.
+audience: Competitive mobile players from teens upward who like short, skill-expressive PvP and deck theory; also a large spectator and esports audience.
+first_minutes: A short scripted tutorial against a bot teaches dropping a unit, the river and towers. The first real match is against an equally new player within a minute, wins give a chest and trophies, and a new arena unlock appears after a few victories.
+
+core_loop:
+  - Build an 8-card deck from your collection
+  - In a 3-minute match, spend elixir (roughly 1 point every 2-3 s, max 10; doubles in the last minute) to drop units and spells from a 4-card hand
+  - Defend efficiently, then counterpush across one of two lanes to destroy towers (1 crown each; king tower = 3 crowns and instant win)
+  - Win trophies to climb arenas; earn chests and cards
+  - Upgrade cards with duplicates and gold; request and donate cards in your clan
+  - Refine the deck against the shifting meta and seasonal balance changes
+
+fun_factors:
+  - kind: challenge
+    mechanic: Elixir economy. Both players regenerate the same elixir; every card has a cost, so a cheap card that neutralises an expensive one creates an "elixir advantage" that can be converted into a winning push.
+    why_it_works: Every placement is a visible trade with an immediately felt result, which produces rapid mastery feedback. Out-trading the opponent feels like outthinking them, and the shared clock keeps tension high with no downtime.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Clash Royale - Deconstructing Supercell's Next Billion Dollar Game (Deconstructor of Fun)"
+        url: https://www.deconstructoroffun.com/blog//2016/02/clash-royale-next-billion-dollar-game.html
+        needs_verification: false
+        note: Elixir regen, max 10, doubles after two minutes; 4 cards in hand from 8.
+    patterns: [ shared-resource-clock ]
+  - kind: challenge
+    mechanic: Three-minute matches with a visible timer, double elixir in the final minute and sudden-death overtime; destroying the king tower ends the match instantly.
+    why_it_works: A built-in dramatic arc (careful opening, escalating final minute, sudden death) fits a bus ride and guarantees a climax every match; comebacks remain possible until the last second.
+    confidence: high
+    evidence:
+      - type: article
+        title: "Clash Royale - Deconstructing Supercell's Next Billion Dollar Game (Deconstructor of Fun)"
+        url: https://www.deconstructoroffun.com/blog//2016/02/clash-royale-next-billion-dollar-game.html
+        needs_verification: false
+    patterns: [ compressed-match-arc ]
+  - kind: expression
+    mechanic: 8-card decks (versus 30-40 in typical card games) drawn from 100+ cards, with frequent balance changes; card Evolutions and Tower Troops added new twists to owned cards.
+    why_it_works: A small deck makes each choice weighty and the player's style legible ("hog cycle", "golem beatdown"). Small size keeps theory-crafting accessible while the meta keeps shifting.
+    confidence: medium
+    evidence:
+      - type: article
+        title: 24 Competitive Ingredients of Clash Royale (Game Developer)
+        url: https://www.gamedeveloper.com/design/24-competitive-ingredients-of-clash-royale
+        needs_verification: false
+        note: Traces mechanics to Chess, Hearthstone, RTS, MOBA and Counter-Strike; 8-card deck versus Hearthstone's 30.
+      - type: talk
+        title: Supercell explains Clash Royale's big comeback (GDC, reported by mobilegamer.biz)
+        url: https://mobilegamer.biz/supercell-explains-clash-royales-big-comeback/
+        needs_verification: false
+        note: Evolutions added novelty to already owned cards.
+    patterns: [ slot-budget-loadout, rotating-setting-same-rules ]
+  - kind: fellowship
+    mechanic: Clans where members request cards on a timer and donate duplicates for gold and XP; friendly battles with no cost; spectating of top matches (TV Royale).
+    why_it_works: Donations make generosity personally rewarding, creating daily reciprocal ties. Friendly battles and spectating turn the duel into a shared hobby and a way to learn.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Clash Royale - Deconstructing Supercell's Next Billion Dollar Game (Deconstructor of Fun)"
+        url: https://www.deconstructoroffun.com/blog//2016/02/clash-royale-next-billion-dollar-game.html
+        needs_verification: false
+    patterns: [ pooled-co-op-goal, compressed-match-arc ]
+  - kind: discovery
+    mechanic: Trophy road with arenas as league tiers, each unlocking new cards and better rewards; wins give chests rather than currency.
+    why_it_works: Climbing gives visible status and steady novelty; giving chests (not cash) for wins removes the incentive to deliberately lose and keeps matches honest.
+    patterns: [ meta-unlocks, visible-ladder-map ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Clash Royale - Deconstructing Supercell's Next Billion Dollar Game (Deconstructor of Fun)"
+        url: https://www.deconstructoroffun.com/blog//2016/02/clash-royale-next-billion-dollar-game.html
+        needs_verification: false
+  - kind: challenge
+    mechanic: Hidden hand information. Players cannot see the opponent's next cards, so tracking the opponent's 8-card cycle becomes an expert skill.
+    why_it_works: Partial information makes bluffing and baiting possible, keeping matches tense and watchable while rewarding memory and prediction.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Clash Royale - Deconstructing Supercell's Next Billion Dollar Game (Deconstructor of Fun)"
+        url: https://www.deconstructoroffun.com/blog//2016/02/clash-royale-next-billion-dollar-game.html
+        needs_verification: false
+    patterns: [ known-odds-hidden-order ]
+
+hooks: [ short_session, streamer_friendly, free_updates ]
+
+success_signals:
+  - signal: Billion-dollar Supercell title since 2016; team staged a comeback in 2024-2025 with DAU growing at its fastest rate in years
+    evidence:
+      type: talk
+      title: Supercell explains Clash Royale's big comeback (GDC, reported by mobilegamer.biz)
+      url: https://mobilegamer.biz/supercell-explains-clash-royales-big-comeback/
+      needs_verification: false
+  - signal: Card balance lead presented "Quest for the Healthy Metagame" at GDC 2017
+    evidence:
+      type: talk
+      title: "Quest for the Healthy Metagame: Balancing Cards in Clash Royale (GDC 2017)"
+      url: https://www.gamedeveloper.com/design/-i-clash-royale-i-s-card-balancing-guru-leans-less-on-metrics-more-on-design-intuition
+      needs_verification: true
+
+monetization: Free-to-play with gems, a battle pass (Pass Royale) and offers. Spending accelerates card levels, which affects PvP stats; originally chest timers and gem skips, later Magic Items to choose upgrades. Monetization rides on the desire to field your favourite deck at a competitive level.
+
+criticisms:
+  - Pay-to-win perception, because card levels raise stats in PvP.
+  - Random chests made progression feel slow and arbitrary for years (later partly fixed by Magic Items).
+  - Several updates (Goblin Queen's Journey, Season Shop removal) caused backlash and metric dips.
+  - Stagnant periods with little new content (only three novel releases in 2022).
+
+lessons:
+  - Compress a deep genre into a short, fixed-length match with an escalating final phase.
+  - A shared, visible resource clock makes every action a readable trade.
+  - Small decks or loadouts make choices weighty and player identity legible.
+  - Make generosity rewarding (donations) to build daily social bonds.
+
+status: draft
+contributors: [ atlas-research-agent ]

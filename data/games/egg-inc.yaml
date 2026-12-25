@@ -1,0 +1,116 @@
+id: egg-inc
+title: Egg, Inc.
+ko_title: 에그 주식회사
+category: idle-incremental
+year: 2016
+developer: Auxbrain
+genres: [ idle, clicker, tycoon ]
+platforms: [ ios, android ]
+links:
+  wikipedia: https://en.wikipedia.org/wiki/Egg,_Inc.
+  ios: https://apps.apple.com/app/993492744
+summary: Hold a button and chickens stream into a tiny 3D farm. Hen houses, trucks and research scale egg income; swapping to ever-wilder egg types and prestiging for soul eggs keep it fresh, and timed co-op contracts add a social layer.
+unique_hook: A physical, tactile tap-and-hold spawning button (chickens visibly run across the yard) paired with a ladder of absurd egg types - from edible to antimatter to "universe" eggs - that each restart the farm at a higher value.
+audience: Mobile casual players who like tycoon sims and gentle progression; long-term optimizers in co-op contract communities.
+first_minutes: You press and hold the red chicken button and a stream of tiny chickens pours out of the hatchery into a hen house; eggs roll out, trucks drive off, money pops. Within minutes you buy a better hen house and truck and research a cheap egg-value boost. Drones fly by and tapping them drops cash, teaching that attention pays.
+core_loop:
+  - Tap or hold the hatch button to release chickens into hen houses
+  - Earn money from eggs shipped by vehicles; buy hen houses, vehicles, silos (longer offline time)
+  - Buy common research that boosts egg value, laying rate and capacity
+  - Upgrade to the next egg type when farm value hits a threshold, restarting at a higher base price
+  - Prestige for soul eggs (permanent % boost) and spend golden eggs on epic research
+  - Join timed contracts and co-ops, ship rockets for artifacts, and stack long-term permanent bonuses
+fun_factors:
+  - kind: sensation
+    mechanic: A large hold-to-hatch button spawns chickens that physically run into the hen houses; the farm is a small 3D diorama with trucks driving and buildings upgrading.
+    why_it_works: Turns the abstract tap into something living - you see your input become creatures. Players describe watching the tiny chickens as calming; the diorama makes upgrades readable without numbers.
+    patterns: [ juicy-core-verb ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Egg, Inc. (Wikipedia) - tap or hold a large red button to release chickens
+        url: https://en.wikipedia.org/wiki/Egg,_Inc.
+        needs_verification: false
+      - type: review_analysis
+        title: Review coverage noting the calming chickens
+        url: https://m-s-y.com/en/app/review/egg-inc/
+        needs_verification: true
+  - kind: discovery
+    mechanic: A ladder of egg types (edible, superfood, medical, rocket fuel ... up to universe/enlightenment) each reached by hitting a farm-value goal and each restarting the farm at a higher egg price.
+    why_it_works: A soft, mid-run reset with a new name and joke every time; curiosity about the next absurd egg pulls players through, and each restart replays the satisfying early growth at higher stakes.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Egg, Inc. (Wikipedia) - upgrading egg type restarts the farm with a higher base price
+        url: https://en.wikipedia.org/wiki/Egg,_Inc.
+        needs_verification: false
+      - type: store_page
+        title: App Store listing advertises a nested prestige system
+        url: https://apps.apple.com/app/993492744
+        needs_verification: true
+    patterns: [ prestige-reset, escalating-scale-reveal ]
+  - kind: challenge
+    mechanic: Prestige converts farm value into soul eggs (each a permanent % boost); prophecy eggs from contracts multiply the soul-egg bonus; epic research bought with golden eggs is never reset.
+    why_it_works: Layered permanent multipliers give a near-endless long-term goal and make every reset noticeably faster. The arithmetic invites optimization without punishing casual players.
+    patterns: [ meta-unlocks, prestige-reset ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Egg, Inc. (Wikipedia) - prestige, soul eggs, eggs of prophecy, epic research
+        url: https://en.wikipedia.org/wiki/Egg,_Inc.
+        needs_verification: false
+  - kind: fellowship
+    mechanic: Time-limited contracts (often themed on real-world events) where co-op members' shipped eggs pool toward shared goals for rewards including prophecy eggs.
+    why_it_works: Adds deadline tension and social accountability to a solitary genre; players coordinate in Discord/Reddit and feel obliged to check in. Pooled goals mean contributing is always useful, never competitive shame.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Egg Inc fan wiki (Contracts) via search snippets - eggs pooled toward co-op goals
+        url: https://egg-inc.fandom.com/wiki/Contracts
+        needs_verification: true
+    patterns: [ pooled-co-op-goal ]
+  - kind: submission
+    mechanic: Offline earnings accumulate up to a cap set by grain silos, and the game states the cap openly; no penalty for long absences beyond lost earnings.
+    why_it_works: A gentle return trigger without guilt - the "full silo" is a reason to come back, but nothing dies. PocketGamer.biz noted the absence of FarmVille-style punishment builds goodwill.
+    confidence: high
+    evidence:
+      - type: article
+        title: "Why Egg, Inc. is the gold standard of idle games (PocketGamer.biz, 2016)"
+        url: https://www.pocketgamer.biz/egg-inc-idle-games-gold-standard/
+        needs_verification: false
+    patterns: [ offline-progress-return-gift ]
+  - kind: challenge
+    mechanic: The Piggy Bank IAP gains one golden egg for every building, vehicle or research purchase and can only be cracked open by paying.
+    why_it_works: Turns play itself into a growing, visible deal; the more you play, the better the value, so the purchase feels earned rather than pushed. Framed as a playful player-vs-developer bet.
+    confidence: high
+    evidence:
+      - type: article
+        title: "Why Egg, Inc. is the gold standard of idle games (PocketGamer.biz, 2016)"
+        url: https://www.pocketgamer.biz/egg-inc-idle-games-gold-standard/
+        needs_verification: false
+    patterns: []
+hooks: [ word_of_mouth, free_updates, short_session ]
+success_signals:
+  - signal: 10M+ downloads and 4.7 rating with about 1.4M reviews on Google Play (search snippet, date unknown)
+    evidence:
+      type: store_page
+      title: Google Play listing
+      needs_verification: true
+  - signal: Described by PocketGamer.biz as the gold standard of idle game monetization at launch
+    evidence:
+      type: article
+      title: PocketGamer.biz (Ric Cowley, 2016)
+      url: https://www.pocketgamer.biz/egg-inc-idle-games-gold-standard/
+      needs_verification: false
+monetization: Free-to-play with optional rewarded ads (double earnings, gift boxes), golden-egg IAP, a Piggy Bank that fills through play, and a Pro Permit. Monetization is built on goodwill - nothing is required to progress and failure is impossible, only slower.
+criticisms:
+  - Slow, plain early game before the hooks land (Gamezebo called it ultimately a little pointless).
+  - Late-game cost cliffs (e.g. a much more expensive hen house) and heavy waiting.
+  - Contract/co-op meta is complex and coordination-heavy for casual players.
+lessons:
+  - Make the core tap physical - spawn something that visibly moves.
+  - Use themed sub-resets with funny names so each restart feels like a new chapter.
+  - Cap offline gains openly instead of punishing absence; goodwill drives voluntary spending.
+  - Tie a purchase's value to how much the player has played.
+status: draft
+contributors: [ atlas-research-agent ]

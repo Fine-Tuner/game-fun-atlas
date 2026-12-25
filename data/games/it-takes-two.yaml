@@ -1,0 +1,123 @@
+id: it-takes-two
+title: It Takes Two
+ko_title: 잇 테이크 투
+year: 2021
+developer: Hazelight Studios
+category: coop-social
+genres: [ co-op, action-adventure, platformer, puzzle ]
+platforms: [ pc, playstation, xbox, switch ]
+links:
+  wikipedia: https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)
+summary: A two-player-only co-op romantic comedy where a divorcing couple turned into dolls must work together; every chapter gives each player a new, complementary ability that is rarely reused.
+unique_hook: Mandatory two-player design with a new pair of interlocking abilities every chapter (nail and hammer, magnet poles, time rewind and clone), so the partners must constantly relearn how to need each other.
+audience: Couples, siblings, parent-child pairs and friends; players who like story games and want something to finish together; less experienced players paired with experienced ones.
+first_minutes: Cody and May argue about divorce, their daughter cries over dolls, and the parents wake up as those dolls. Within minutes you are given different tools and a ledge only reachable if one player helps the other, plus a talking therapy book telling you to cooperate. The theme and the mechanic are introduced as the same thing.
+
+core_loop:
+  - Enter a themed chapter with a fresh ability pair for each player
+  - Solve platforming and puzzle setups that need both abilities together
+  - Fight set-piece bosses that remix the chapter's abilities
+  - Discover optional competitive minigames hidden along paths
+  - Watch story scenes that frame the next chapter; abilities change again
+  - Finish the 12-15 hour campaign together
+
+fun_factors:
+  - kind: fellowship
+    mechanic: No single-player mode; split-screen on one screen, local or online; each player has different abilities that only work in combination (e.g. Cody throws nails as anchors, May swings on them with a hammer head).
+    why_it_works: Interdependence is enforced, so every success is shared and communication is the core skill. Each player constantly sees what the other sees, which builds trust and turns the couch into the game's real stage.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: It Takes Two - Wikipedia (gameplay, development)
+        url: https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)
+        needs_verification: false
+      - type: interview
+        title: Josef Fares on It Takes Two and co-op (The Ringer)
+        url: https://www.theringer.com/platform/amp/2021/4/22/22396763/josef-fares-it-takes-two-interview-co-op-gaming
+        needs_verification: false
+        note: Built as co-op from the start; split-screen keeps communication central.
+    patterns: [ interlocking-abilities ]
+  - kind: discovery
+    mechanic: Each chapter introduces new mechanics tied to its setting and story, then discards them; the team deliberately avoided reusing mechanics so each stays special.
+    why_it_works: Constant novelty keeps both players in the curious beginner state together, so a skill gap between partners rarely forms. Players never get bored because a mechanic is retired before it is milked.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: It Takes Two - Wikipedia (Fares on variety)
+        url: https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)
+        needs_verification: false
+    patterns: [ new-toy-every-level ]
+  - kind: fellowship
+    mechanic: Optional competitive minigames (roughly two dozen by community count) (e.g. whack-a-mole, tug of war, shuffleboard) hidden in levels, with a persistent win counter between the two players.
+    why_it_works: Short bursts of friendly rivalry relieve the constant cooperation and give pairs bragging rights; finding them also rewards exploration.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: It Takes Two - Wikipedia (minigames)
+        url: https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)
+        needs_verification: false
+    patterns: []
+  - kind: narrative
+    mechanic: A romantic-comedy story about a couple who must cooperate to get back to their daughter; the guiding word for the project was collaboration, and gameplay is meant to carry the narrative.
+    why_it_works: When the story's theme is the same as the mechanic, players feel the relationship arc through their hands - the real pair at the couch mirrors the fictional couple.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: It Takes Two - Wikipedia (development)
+        url: https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)
+        needs_verification: false
+    patterns: [ mechanics-as-metaphor ]
+  - kind: fellowship
+    mechanic: Friend's Pass lets one buyer invite a friend to play online for free.
+    why_it_works: Removes the biggest barrier for a two-player-only game (both must buy) and turns every buyer into a recruiter, mirroring couch co-op where only one copy is needed.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: It Takes Two - Wikipedia (release)
+        url: https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)
+        needs_verification: false
+    patterns: []
+  - kind: sensation
+    mechanic: Genre-hopping set pieces (shooter, racing, flight, fighting, rhythm sequences) with Pixar-like presentation and heavy polish on short scenes.
+    why_it_works: Each scene feels like a movie moment; the variety and spectacle keep energy high and make it watchable for others in the room.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Josef Fares on short polished set pieces (The Ringer)
+        url: https://www.theringer.com/platform/amp/2021/4/22/22396763/josef-fares-it-takes-two-interview-co-op-gaming
+        needs_verification: false
+    patterns: [ new-toy-every-level ]
+
+hooks: [ co_op, word_of_mouth ]
+
+success_signals:
+  - signal: Game of the Year at The Game Awards 2021 and D.I.C.E. Awards; BAFTA for multiplayer
+    evidence:
+      type: wiki
+      title: It Takes Two - Wikipedia (reception)
+      url: https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)
+      needs_verification: false
+  - signal: Over 30 million copies sold by April 2026
+    evidence:
+      type: wiki
+      title: It Takes Two - Wikipedia (sales)
+      url: https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)
+      needs_verification: false
+
+monetization: Premium (about US$40) with Friend's Pass; no microtransactions.
+
+criticisms:
+  - Story and writing tone are uneven; the protagonists can be unlikeable.
+  - Dr. Hakim, the talking book, was widely found irritating.
+  - Some scenes (notably a cruel sequence with the daughter's toy) felt tonally jarring.
+  - Little replay value for a linear campaign once completed.
+
+lessons:
+  - If cooperation is the point, make abilities interlock so neither player can progress alone.
+  - Retire mechanics before they get stale; novelty keeps mismatched partners on equal footing.
+  - Let the theme of the story be the mechanic the players perform.
+  - Remove purchase friction for the second player in mandatory co-op.
+  - Sprinkle small competitive breaks inside a cooperative experience.
+
+status: draft
+contributors: [ atlas-research-agent ]

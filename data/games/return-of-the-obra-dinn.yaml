@@ -1,0 +1,121 @@
+id: return-of-the-obra-dinn
+title: Return of the Obra Dinn
+ko_title: 오브라 딘 호의 귀환
+category: narrative-puzzle
+year: 2018
+developer: Lucas Pope (3909 LLC)
+genres: [ deduction, mystery, first-person, logic-puzzle ]
+platforms: [ pc, console ]
+links:
+  steam: https://store.steampowered.com/app/653530/
+  wikipedia: https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn
+summary: An insurance investigator uses a watch that freezes the moment of each death to identify all 60 crew of a ghost ship, filling a logbook that only confirms answers three at a time.
+unique_hook: A deduction game that refuses to confirm single guesses. Correct fates lock in only in sets of three, so the player must reason, not brute-force, and the confirmation chime becomes one of the most earned rewards in games.
+audience: Players who love logic grids, detective fiction and slow observational play; people who enjoy notes, cross-referencing and "I can prove it" certainty.
+first_minutes: You row to an abandoned ship, find a corpse, and the Memento Mortem watch plays its last words in darkness, then drops you into a frozen 3D diorama of the death. You learn the logbook (drawings, crew roster, deck plan), name your first victim easily, and the game then reveals the sheer scale of 60 unknown faces.
+
+core_loop:
+  - Find remains on the ship and use the watch to enter the frozen death scene
+  - Listen to the final audio, then walk the frozen diorama to inspect every person present
+  - Note clues (uniforms, accents, bunk numbers, who stands with whom, tattoos)
+  - Assign names and causes of death (from a catalogue, plus killer) in the logbook
+  - Get confirmation when three fates are correct at once; keep partial hypotheses otherwise
+  - Unlock new scenes and chapters, re-examine old scenes with new knowledge
+  - Finish all 60 fates or file the insurance report early for an ending
+
+fun_factors:
+  - kind: challenge
+    mechanic: Fates are checked only in batches of three correct answers (last six in pairs); no feedback for individual entries.
+    why_it_works: Removing single-guess feedback kills trial-and-error and makes every confirmation a proof of reasoning. The delayed batch reward creates tension and a strong release; certainty, not luck, gets you there.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Return of the Obra Dinn (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn
+        needs_verification: false
+        note: Correct fates confirmed in sets of three to discourage guessing; final six in sets of two.
+    patterns: [ evidence-elimination ]
+  - kind: discovery
+    mechanic: Each death is a frozen 3D tableau plus a few seconds of audio; the player can walk anywhere inside it and spot people who are not the victim.
+    why_it_works: A single moment holds dozens of incidental clues, so close observation is rewarded. Coming back to an old scene with new knowledge and suddenly seeing a face differently is a powerful re-reading pleasure.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Return of the Obra Dinn (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn
+        needs_verification: false
+    patterns: [ frozen-moment-investigation, knowledge-as-progression ]
+  - kind: challenge
+    mechanic: The central puzzle is identity, a Clue-like matrix of features versus names, rather than cause of death, which is usually visible.
+    why_it_works: Pope changed focus late because cause of death was too easy to read. Identity requires cross-referencing many weak signals (accents, uniforms, bunk position, who someone is near), which makes the eventual click feel like detective work rather than spotting.
+    confidence: high
+    evidence:
+      - type: interview
+        title: For Lucas Pope, Return of the Obra Dinn was a bunch of appealing design problems (Game Developer)
+        url: https://gamedeveloper.com/design/for-lucas-pope-i-return-of-the-obra-dinn-i-was-a-bunch-of-appealing-design-problems
+        needs_verification: false
+        note: Pope describes the core loop as filling out a matrix of features for identities, and the late shift from how they died to who they were.
+      - type: interview
+        title: Everything changed between Return of the Obra Dinn's demo and launch (PC Gamer)
+        url: https://www.pcgamer.com/everything-changed-between-return-of-the-obra-dinns-demo-and-launch
+        needs_verification: false
+    patterns: [ evidence-elimination ]
+  - kind: sensation
+    mechanic: 1-bit dithered monochrome inspired by Macintosh Plus games, with every shape outlined in the inverse color and a dither pattern fixed to the scene.
+    why_it_works: Instantly memorable look that also serves the puzzle; low detail forces attention to silhouettes and context, and the period-appropriate starkness sells the eerie, frozen-in-time fantasy.
+    confidence: high
+    evidence:
+      - type: interview
+        title: For Lucas Pope, Return of the Obra Dinn was a bunch of appealing design problems (Game Developer)
+        url: https://gamedeveloper.com/design/for-lucas-pope-i-return-of-the-obra-dinn-i-was-a-bunch-of-appealing-design-problems
+        needs_verification: false
+    patterns: [ distinctive-constrained-art-style ]
+  - kind: narrative
+    mechanic: The story is told backwards through chapters of disasters, and scenes are experienced out of order; the logbook organises them into a book.
+    why_it_works: Reverse chronology creates constant "how did it come to this" curiosity, and the player builds the timeline themselves, making the reconstructed tragedy feel discovered rather than narrated.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Chapters unlock as the player traces deaths backwards through the ship's voyage
+    patterns: [ frozen-moment-investigation ]
+  - kind: expression
+    mechanic: The logbook is the player's notebook; tentative names can be entered and changed freely without penalty.
+    why_it_works: Holding hypotheses in the UI supports "maybe" thinking and reduces memory load, so players can focus on reasoning rather than bookkeeping.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Logbook holds unconfirmed answers until a batch of three is correct
+    patterns: [ free-revision ]
+
+hooks: [ word_of_mouth ]
+
+success_signals:
+  - signal: IGF Seumas McNally Grand Prize, The Game Awards 2018 Best Art Direction, BAFTA Game Design; Metacritic 89 (PC)
+    evidence:
+      type: wiki
+      title: Return of the Obra Dinn (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn
+      needs_verification: false
+  - signal: Pope chose not to do traditional marketing, relying on reputation and word of mouth
+    evidence:
+      type: article
+      title: Why Lucas Pope didn't market Return of the Obra Dinn (Game Developer)
+      url: https://gamedeveloper.com/business/why-lucas-pope-didn-t-market-i-return-of-the-obra-dinn-i-
+      needs_verification: true
+
+monetization: Premium one-time purchase; no extra content.
+
+criticisms:
+  - Some identities rely on very thin or ambiguous evidence (e.g. accents, positions), leading to forced guessing late game.
+  - The 1-bit style can cause visual discomfort or eye strain for some players.
+  - Very little replay value once solved.
+  - Scaling from 4 to about 60 crew nearly cost an extra year of development, a scope warning for small teams.
+
+lessons:
+  - Feedback granularity is a design lever; confirming answers in batches turns guessing into reasoning.
+  - A single frozen moment, densely staged, can carry more story than a cutscene.
+  - Pick the hard question (who) over the obvious one (how) when building deduction.
+  - Let the player's notebook live in the UI so cognitive load goes to thinking, not memory.
+
+status: draft
+contributors: [ atlas-research-agent ]

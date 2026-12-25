@@ -1,0 +1,33 @@
+id: daily-rule-bulletin
+name: Daily rule bulletin
+ko: 매일 하나씩 추가되는 규칙
+kinds:
+- challenge
+tier: signature
+description: 'Each new day adds one rule or document type to a task the player has already automated. For example, in Papers, Please: new rules arrive through a daily bulletin (new documents, banned countries, required permits), scripted encounters mixed with random travelers.'
+why_transferable: Keeps players at the edge of competence with minimal new content per day.
+how_to_apply:
+- Start with one trivial rule.
+- Deliver new rules in a dedicated in-world document at day start.
+- Never change rules on days with a major story interruption, so the bulletin is not ignored.
+- Write the 10 rules first; each day's build is just one rule plus one document variant.
+pitfalls:
+- Late stacking becomes busywork; prune or automate old rules.
+- Rules that feel arbitrary break immersion.
+keywords:
+- daily rule bulletin
+- papers please
+- 매일 하나씩 추가되는 규칙
+related:
+- tactile-desk-ui
+- irreversible-moral-tradeoffs
+- three-word-rules
+- incremental-difficulty-ladder
+fits_categories:
+- narrative-puzzle
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 5
+  market: 3

@@ -1,0 +1,45 @@
+id: fourth-wall-break
+name: Fourth-wall break into the player's machine
+ko: 게임 밖으로 넘어오는 게임
+kinds:
+- discovery
+- narrative
+tier: signature
+description: 'Extend the game beyond its window: files to edit, characters who remember previous saves and resets and comment on them.'
+why_transferable: Transgressing the screen boundary makes the player complicit and is memorable in any meta-narrative.
+how_to_apply:
+- Use a virtual desktop on consoles and platforms that forbid file access.
+- Make the file action a single, unforgettable story beat.
+- Address the player directly at key moments (characters noticing them.
+- Store a small persistent flag file separate from save slots.
+- DDLC's content warnings show the need for clear disclaimers on mental-health themes.
+- Corrupting text).
+pitfalls:
+- Platform restrictions and player distrust; never actually harm the system.
+- Fourth-wall tricks lose impact on replays or when spoiled.
+keywords:
+- fourth-wall break into the player's machine
+- the game remembers reloads
+- game files as play space
+- fourth wall break
+- game remembers reloads
+- fourth wall memory
+- inscryption
+- undertale
+- doki doki literature club
+- 게임 밖으로 넘어오는 게임
+- 다시 불러와도 기억하는 게임
+related:
+- genre-shift-reveal
+- tug-of-war-health
+- sacrifice-economy
+- non-violent-resolution
+fits_categories:
+- narrative-puzzle
+cost: low
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Merged the game remembers reloads here as the reviewers suggested.

@@ -1,0 +1,49 @@
+id: compressed-match-arc
+name: Compressed match arc
+ko: 2~3분 압축 매치
+kinds:
+- challenge
+- sensation
+- fellowship
+tier: situational
+description: Matches last 2-3 minutes (or first-to-N duels of seconds) with a fixed timer, an escalating final phase and an instant rematch.
+why_transferable: Fits mobile sessions and guarantees a climax in every match.
+how_to_apply:
+- Start action within seconds; remove setup phases.
+- Show a timer and change rules in the last phase (double resource, shrinking zone).
+- Provide a decisive instant-win condition.
+- Build a pool of short round types with different skills.
+- Rounds under 30 seconds.
+pitfalls:
+- Very short matches limit strategic depth if not paired with deck or loadout choices.
+- Players who fall behind early may feel there is no time to recover.
+keywords:
+- compressed match arc
+- random round elimination show
+- quick duels with instant rematch
+- escalating final phase
+- random round gauntlet
+- nonviolent battle royale
+- short duel rounds
+- lobby challenge pads
+- brawl stars
+- clash royale
+- 2~3분 압축 매치
+- 무작위 라운드 탈락전
+- 짧은 결투와 즉시 재대결
+related:
+- rotating-setting-same-rules
+- shared-resource-clock
+- pooled-co-op-goal
+- known-odds-hidden-order
+fits_categories:
+- mobile-casual-competitive
+- coop-social
+- roblox
+cost: low
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 2
+  market: 5
+debate_note: Transfer scored it 2 against market's 5; kept as situational because it is strong in the genres it fits, even if narrow; merged random round elimination show, quick duels with instant rematch here because they deliver the same mechanic and feeling.

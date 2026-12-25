@@ -1,0 +1,39 @@
+id: visible-assist-options
+name: Non-judgmental assist options
+ko: 눈치 주지 않는 도움 옵션
+kinds:
+- expression
+- challenge
+tier: core
+description: Offer granular assists (game speed, infinite stamina, invincibility) framed as a valid way to play, not a cheat, without locking content. An optional mode that gives a bit more protection after each death, guaranteeing eventual progress.
+why_transferable: Expands audience at low cost in any skill-based game.
+how_to_apply:
+- Name it Assist, never Easy or Cheat.
+- Make assists granular toggles.
+- Do not gate story, achievements or endings behind not using it.
+pitfalls:
+- Designers may feel it breaks intent; that's acceptable if the default remains tuned.
+- Gating content (Cuphead's simple mode) undermines the goal.
+- Must not disable content or achievements harshly.
+keywords:
+- non-judgmental assist options
+- nonjudgmental assist mode
+- opt in assist that scales with failure
+- hades
+- hades ii
+- celeste
+- 눈치 주지 않는 도움 옵션
+related:
+- route-choice-map
+- reactive-dialogue-priority-queue
+- death-advances-story
+- incremental-difficulty-ladder
+fits_categories:
+- roguelite
+- action-platformer
+cost: low
+scores:
+  producer: 4
+  psychology: 5
+  transfer: 3
+  market: 4

@@ -1,0 +1,37 @@
+id: interlocking-abilities
+name: Interlocking abilities
+ko: 맞물리는 협동 능력
+kinds:
+- fellowship
+- challenge
+tier: signature
+description: Each player gets a different ability that only solves problems in combination with the partner's, changing every chapter. Co-op puzzles that cannot be solved by one player, with precise non-verbal communication tools (pings, countdowns, gestures).
+why_transferable: Enforced interdependence guarantees communication in any co-op design.
+how_to_apply:
+- Design abilities as pairs (anchor and swing, magnet poles, rewind and clone).
+- Build each puzzle so both are required.
+- Retire the pair after one chapter.
+pitfalls:
+- High content cost; one player can feel like the helper if abilities are unbalanced.
+- One player dominating; awkward with strangers.
+keywords:
+- interlocking abilities
+- mandatory two player
+- portal 2
+- it takes two
+- 맞물리는 협동 능력
+related:
+- one-verb-deep-system
+- one-insight-per-puzzle
+- skills-as-inner-voices
+- new-toy-every-level
+fits_categories:
+- coop-social
+- narrative-puzzle
+cost: high
+scores:
+  producer: 1
+  psychology: 5
+  transfer: 4
+  market: 4
+debate_note: Producer (1) priced a full It Takes Two campaign; kept because a two-verb co-op puzzle prototype is a weekend of work.

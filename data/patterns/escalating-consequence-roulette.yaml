@@ -1,0 +1,42 @@
+id: escalating-consequence-roulette
+name: Escalating consequence roulette
+ko: 점점 위험해지는 벌칙 룰렛
+kinds:
+- challenge
+- sensation
+- fantasy
+tier: signature
+description: Losing a challenge triggers a chance-based elimination whose odds worsen each time, staged at a physical table with tactile props.
+why_transferable: Escalating stakes turn small repeated decisions into dramatic peaks; easy to bolt onto old rule sets.
+how_to_apply:
+- Attach a visible, ritual punishment to failure in a familiar social game.
+- Increase its probability with each survival.
+- Make the accuser also risk it when wrong.
+- Replace menus with objects on a table that players pick up.
+pitfalls:
+- Elimination leaves players waiting; add spectator or second-chance activity.
+- Pure luck eliminations can feel unfair to skilled players.
+- 'Ethics: Gun/gambling iconography affects ratings and store visibility for younger audiences.'
+keywords:
+- escalating consequence roulette
+- ritualized table presentation
+- accuser also risks
+- ritualized table ui
+- buckshot roulette
+- liars bar
+- 점점 위험해지는 벌칙 룰렛
+- 의식 같은 테이블 연출
+related:
+- licensed-betrayal
+- known-odds-hidden-order
+- instantly-readable-clip
+- extract-or-lose-it
+fits_categories:
+- coop-social
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 4
+  market: 4
+debate_note: Merged ritualized table presentation here as the reviewers suggested.

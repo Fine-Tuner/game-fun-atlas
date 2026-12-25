@@ -1,0 +1,42 @@
+id: one-hit-choreography
+name: One-hit choreography
+ko: 한 방에 죽는 안무 퍼즐
+kinds:
+- challenge
+- sensation
+tier: signature
+description: The player and almost every enemy die in one hit, turning encounters into split-second puzzles; deflects and a slow-motion meter give the player tools to stage them.
+why_transferable: Equal stakes create instant tension and legible fairness in any real-time combat game.
+how_to_apply:
+- Give enemies readable patrols or wind-ups so lethality stays fair.
+- Pair with instant restart and small encounter units.
+- Add a few tools (thrown objects, doors, reflected bullets) so there are many valid solutions.
+- Give the main attack a deflect window that returns projectiles.
+pitfalls:
+- Off-screen or unreadable threats make it feel cheap.
+- Bosses that break the rule can feel arbitrary (Hotline Miami critique).
+keywords:
+- one-hit choreography
+- timed deflect and metered slow-mo
+- symmetric one hit lethality
+- choreography puzzle
+- reflect projectile parry
+- metered bullet time
+- hotline miami
+- katana zero
+- 한 방에 죽는 안무 퍼즐
+- 반사와 슬로모션 게이지
+related:
+- instant-restart
+- post-clear-highlight-replay
+- distinctive-constrained-art-style
+- mechanics-as-metaphor
+fits_categories:
+- action-platformer
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 3
+debate_note: Merged timed deflect and metered slow-mo here because they deliver the same mechanic and feeling.

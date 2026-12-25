@@ -1,0 +1,123 @@
+id: monopoly-go
+title: MONOPOLY GO!
+ko_title: 모노폴리 고
+category: mobile-casual-competitive
+year: 2023
+developer: Scopely
+genres: [ casual, board, social-casino-lite ]
+platforms: [ ios, android ]
+summary: Roll dice on a Monopoly board to earn cash and build landmarks, raid friends' boards, and chase a dense stack of short events; dice multipliers let players bet bigger for bigger swings.
+unique_hook: A slot-machine-like dice economy dressed as a beloved board game, plus co-op partner events and a tradeable sticker album that turn friends into necessary teammates.
+audience: Broad casual adults, including lapsed and non-gamers who know the Monopoly brand; strong with players who enjoy social-casino style chance and collecting.
+first_minutes: The board, tokens and Chance cards are instantly familiar. The first rolls are scripted to land on generous spaces, the player builds a first landmark within a couple of minutes, and an early raid on another player's city introduces playful aggression. Free dice are plentiful until the habit forms.
+
+core_loop:
+  - Tap to roll dice (one roll consumed), optionally with a multiplier (x2 up to x1000+ as net worth grows)
+  - Land on spaces for cash, Chance cards, tax, railroads (raid/shutdown other players) or event tokens
+  - Spend cash to build and upgrade landmarks; finishing a board moves you to the next themed city
+  - Open sticker packs to fill a seasonal album; trade duplicates with friends
+  - Progress overlapping 1-2 day events and tournaments that reward more dice
+  - Run out of dice, wait for regeneration or buy more; return when dice refill or a new event starts
+
+fun_factors:
+  - kind: sensation
+    mechanic: Dice multipliers. The player chooses how many rolls to stake per throw; landing on an event or reward space multiplies the payout by the same factor.
+    why_it_works: Turns a passive tap into a bet. Players time high multipliers for when they are near a valuable space, creating anticipation and big swings that feel like their own clever risk-taking rather than pure luck.
+    patterns: [ juicy-core-verb ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Under the hood: deconstructing Monopoly GO! as it passes $2 billion in revenue (PocketGamer.biz)"
+        url: https://www.pocketgamer.biz/feature/82065/under-the-hood-deconstructing-monopoly-go-as-it-passes-2-billion-in-revenue/
+        needs_verification: false
+        note: Notes dice roll multipliers are borrowed from Board Kings.
+      - type: article
+        title: "Deconstructing Monopoly GO! Through Progression Vectors (Games Alchemy)"
+        url: https://gamesalchemy.substack.com/p/54-deconstructing-monopoly-go-through
+        needs_verification: false
+        note: Dice are both the core heartbeat and the bottleneck resource.
+  - kind: fellowship
+    mechanic: Partner events (e.g. Backing Partners) pair the player with up to four friends to complete shared builds; each partner contributes rolls on a wheel, and four completions unlock the grand prize.
+    why_it_works: Cooperative obligation. Knowing a friend depends on your contribution creates responsibility and belonging, and the shared goal makes spending feel like helping a teammate.
+    confidence: high
+    evidence:
+      - type: data
+        title: "Decoding the live ops strategy of Monopoly GO (PocketGamer.biz)"
+        url: https://www.pocketgamer.biz/feature/82961/decoding-the-live-ops-strategy-of-monopoly-go/
+        needs_verification: false
+        note: Sensor Tower data cited; Backing Partners raised revenue 34% and ARPDAU 26%, time spent +60%.
+    patterns: [ pooled-co-op-goal ]
+  - kind: discovery
+    mechanic: Seasonal sticker albums with sets; packs drop from events, duplicates can be traded with friends (with special gold-sticker trade windows), and the album expires at a deadline.
+    why_it_works: Completion drive meets scarcity. Visible empty slots create a curiosity and completion itch, trading makes duplicates valuable and friends necessary, and the deadline adds loss aversion.
+    patterns: [ collection-checklist, player-trading-economy ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "What Monopoly Go can teach developers about building lasting player communities (PocketGamer.biz)"
+        url: https://www.pocketgamer.biz/what-monopoly-go-can-teach-developers-about-building-lasting-player-communities/
+        needs_verification: false
+        note: Players cannot always obtain every sticker alone, so duplicates become trade goods; engagement stronger with 5+ active friends.
+  - kind: fellowship
+    mechanic: Railroad spaces send the player to friends' or strangers' cities to shut down landmarks or play a bank heist tile-reveal (match three of coins, bills or rings); a shield system blocks attacks.
+    why_it_works: Light, consequence-limited aggression adds social spice and revenge motivation; the reveal mini-game is a quick variable-reward gamble with a visible tally that suggests strategy.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Under the hood: deconstructing Monopoly GO! (PocketGamer.biz)"
+        url: https://www.pocketgamer.biz/feature/82065/under-the-hood-deconstructing-monopoly-go-as-it-passes-2-billion-in-revenue/
+        needs_verification: false
+    patterns: [ async-ghost-pvp ]
+  - kind: challenge
+    mechanic: Dense live ops. Many events last about two days (57% run 1-2 days), and rewards from one event feed the next in a "reward flow" so the player always has a near-complete milestone.
+    why_it_works: Constant short deadlines create urgency without requiring skill; chaining rewards means stopping always leaves value on the table.
+    confidence: medium
+    evidence:
+      - type: data
+        title: "Decoding the live ops strategy of Monopoly GO (PocketGamer.biz)"
+        url: https://www.pocketgamer.biz/feature/82961/decoding-the-live-ops-strategy-of-monopoly-go/
+        needs_verification: false
+    patterns: [ rotating-setting-same-rules ]
+  - kind: fantasy
+    mechanic: Licensed Monopoly brand with themed city boards and classic tokens, buildings that persist and upgrade to hotels.
+    why_it_works: Nostalgia and instant comprehension lower the barrier for non-gamers; building a skyline delivers a light tycoon fantasy.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Under the hood: deconstructing Monopoly GO! (PocketGamer.biz)"
+        url: https://www.pocketgamer.biz/feature/82065/under-the-hood-deconstructing-monopoly-go-as-it-passes-2-billion-in-revenue/
+        needs_verification: false
+    patterns: [ familiar-ruleset-as-onboarding ]
+
+hooks: [ short_session, word_of_mouth, co_op ]
+
+success_signals:
+  - signal: Passed $2B revenue about 10 months after its April 2023 launch; first $1B in roughly six to seven months
+    evidence:
+      type: article
+      title: "Under the hood: deconstructing Monopoly GO! (PocketGamer.biz)"
+      url: https://www.pocketgamer.biz/feature/82065/under-the-hood-deconstructing-monopoly-go-as-it-passes-2-billion-in-revenue/
+      needs_verification: false
+  - signal: Companion Monopoly Go Chat app became the top free app in several countries shortly after its March 2026 launch
+    evidence:
+      type: article
+      title: "What Monopoly Go can teach developers about building lasting player communities (PocketGamer.biz)"
+      url: https://www.pocketgamer.biz/what-monopoly-go-can-teach-developers-about-building-lasting-player-communities/
+      needs_verification: false
+
+monetization: IAP centred on dice rolls (the bottleneck resource), triggered offers when dice run out, event bundles and limited seasonal offers. Multipliers and events tie spend directly to excitement; partner events and album deadlines add social and time pressure to buy.
+
+criticisms:
+  - Widely described as slot-machine design; outcomes feel controlled by hidden tables rather than chance.
+  - Album deadlines and short gold-sticker trade windows create stress and FOMO; some players quit over them.
+  - Early sticker trading was rife with scams before safer exchange systems were added.
+  - Very little player agency outside choosing a multiplier.
+
+lessons:
+  - Letting the player choose their stake turns a passive random action into an engaging decision.
+  - Co-op goals with friends create strong obligation-based retention; make contributions visible.
+  - Tradeable duplicates turn a solo collection into a social network.
+  - Chain event rewards so finishing one event seeds the next, but watch ethical limits on gambling-like pressure.
+
+status: draft
+contributors: [ atlas-research-agent ]

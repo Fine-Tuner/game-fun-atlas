@@ -1,0 +1,62 @@
+id: juicy-core-verb
+name: Juicy core verb and feedback
+ko: 손맛 나는 핵심 동작과 피드백
+kinds:
+- sensation
+- challenge
+- narrative
+tier: core
+description: 'The action the player repeats most, and the rewards it produces, get the most feedback tuning: freeze frames, shake, particles, counters, rich surface-dependent sound, and music that reacts to play state (pounding in action, silence when the job is done).'
+why_transferable: A great-feeling core verb carries any action game through repetition.
+how_to_apply:
+- Identify the single most repeated verb and prototype it in an empty room until it is fun.
+- Add hit-stop.
+- Shake.
+- Give every pickup a sound and a small motion.
+- Record real materials; use shared material sets with object-specific sweeteners.
+- Budget a juice pass in the last 20% of every project.
+pitfalls:
+- Over-juicing (long hit-stop.
+- Heavy shake) hurts readability.
+- Tuning one verb late is expensive - do it first.
+- 'Ethics: Excessive slot-machine style feedback on paid rolls attracts gambling criticism.'
+keywords:
+- juicy core verb and feedback
+- juicy core verb
+- juicy reward feedback
+- quiet tactile feedback
+- tactile spawn button
+- music tied to play state
+- procedural music from player actions
+- responsive dash combat
+- setup payoff combo
+- tactile foley per object
+- 손맛 나는 핵심 동작과 피드백
+- 손맛 있는 핵심 동작
+- 손맛 있는 보상 연출
+- 잔잔한 촉감 피드백
+- 누르면 살아 움직이는 생산
+- 플레이와 맞물린 음악
+related:
+- one-more-run
+- ritualized-reveal
+- collection-checklist
+- sawtooth-difficulty-pacing
+fits_categories:
+- roguelite
+- action-platformer
+- survival-sandbox
+- cozy-sim
+- strategy-tactics
+- mobile-rpg-idle
+- mobile-casual-competitive
+- idle-incremental
+- roblox
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 3
+debate_note: The rebuttal folded the old juicy-reward-feedback seed in as generic advice; merged with tactile sound and reactive music into one feedback pattern.

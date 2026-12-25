@@ -1,0 +1,35 @@
+id: shared-daily-seed
+name: Shared daily seed
+ko: 모두에게 같은 오늘의 맵
+kinds:
+- fellowship
+- discovery
+tier: signature
+description: The level layout or map rotates once per real day at a fixed time, identical for every player. Everyone talks about the same mountain or dungeon today, and tomorrow brings a new one.
+why_transferable: A shared daily seed creates common conversation and fair comparison in any procedural game.
+how_to_apply:
+- Generate content from a date-based seed.
+- Rotate at a fixed global time and show a countdown.
+- Keep a few fixed anchor sections so the run stays learnable.
+- Seed from UTC date and show a share string at the end.
+- Add a daily leaderboard or shared talking point.
+pitfalls:
+- A bad seed spoils a whole day.
+- Players in different time zones get uneven windows.
+keywords:
+- shared daily seed
+- peak
+- 모두에게 같은 오늘의 맵
+related:
+- mystery-consumable-gamble
+- interlocking-survival-meters
+- co-carry-physics
+- proximity-voice-as-mechanic
+fits_categories:
+- coop-social
+cost: low
+scores:
+  producer: 5
+  psychology: 3
+  transfer: 4
+  market: 4

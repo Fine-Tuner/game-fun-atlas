@@ -1,0 +1,36 @@
+id: depth-as-progression
+name: Depth as the progression axis
+ko: 깊이가 곧 진행
+kinds:
+- sensation
+- discovery
+tier: situational
+description: 'Make one spatial direction (down, dark, far) the main progression path, where each upgrade unlocks scarier, more rewarding space. For example, in Subnautica: depth as the main progression axis, with light falloff, darker biomes, distant roars and huge silhouettes.'
+why_transferable: Progress becomes physically felt and easy to read in any exploration game.
+how_to_apply:
+- Gate access by a single stat (oxygen, depth rating, light radius).
+- Make the environment visibly harsher along the axis.
+- Place the best resources and story at the extremes.
+pitfalls:
+- If the axis is too narrow, the world feels linear.
+- Phobia-driven design can push away players sensitive to darkness or deep water.
+keywords:
+- depth as the progression axis
+- depth as progression
+- depth equals reward
+- minecraft
+- subnautica
+- 깊이가 곧 진행
+related:
+- material-tier-ladder
+- anomaly-as-hook
+- no-combat-keeps-fear
+- tension-calm-alternation
+fits_categories:
+- survival-sandbox
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3

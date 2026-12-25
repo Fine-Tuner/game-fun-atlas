@@ -1,0 +1,46 @@
+id: visible-status-in-shared-spaces
+name: Visible status in shared spaces
+ko: 모두가 보는 공간의 지위 표시
+kinds:
+- fellowship
+- expression
+- challenge
+tier: situational
+description: Show players' gear, cosmetics and rankings in shared spaces, and sell items that change how you look to others but never your power.
+why_transferable: An audience makes numbers meaningful in any progression game.
+how_to_apply:
+- Add a shared hub or inspect panel.
+- Award limited cosmetics to top rankers.
+- Place player bases or plots in one shared map.
+- Mark paid items visually (star, tag).
+- Render rare items with oversized or glowing visuals.
+pitfalls:
+- Without catch-up, late joiners churn.
+- Visible wealth gaps can discourage new players; give newcomers a quick early showpiece.
+keywords:
+- visible status in shared spaces
+- status, not power, monetisation
+- visible status cosmetics
+- walkable progress showcase
+- status not power monetisation
+- cosmetic only competitive
+- grow a garden
+- legend of mushroom
+- pet simulator 99
+- 모두가 보는 공간의 지위 표시
+- 힘이 아닌 지위를 파는 과금
+related:
+- world-jackpot-event
+- player-trading-economy
+- shared-restock-shop
+- every-roll-pays-something
+fits_categories:
+- mobile-rpg-idle
+- roblox
+cost: medium
+scores:
+  producer: 2
+  psychology: 4
+  transfer: 3
+  market: 5
+debate_note: Producer scored it 2 against market's 5; kept as situational because it is strong in the genres it fits, even if narrow; merged status, not power, monetisation here because they deliver the same mechanic and feeling.

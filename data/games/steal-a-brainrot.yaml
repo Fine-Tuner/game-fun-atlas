@@ -1,0 +1,125 @@
+id: steal-a-brainrot
+title: Steal a Brainrot
+ko_title: 스틸 어 브레인롯
+category: roblox
+year: 2025
+developer: SpyderSammy / DoBig Studios (Spyder Games)
+genres: [ tycoon, collecting, pvp-light, social-sim ]
+platforms: [ roblox, pc, mobile, console ]
+links:
+  wikipedia: https://en.wikipedia.org/wiki/Steal_a_Brainrot
+summary: An idle tycoon where you buy meme characters off a shared conveyor belt to earn cash in your base, then sneak into other players' bases to steal theirs while they race to lock doors; capture-the-flag tension on top of a collect-and-earn loop.
+unique_hook: Your income engine is also the loot everyone else is trying to carry away; every rare Brainrot you own is visible, stealable and defendable, so a passive tycoon becomes a live heist game.
+audience: Young Roblox players (roughly 8-14) steeped in TikTok "Italian brainrot" memes; mobile-heavy, short sessions, high tolerance for chaos.
+first_minutes: You spawn in a numbered base with a little cash beside a conveyor where cartoon meme characters slide past with prices and income-per-second labels. You buy one, walk it home and watch cash tick up. Within a minute you see someone else carrying a glowing character out of a base while its owner chases them, and you realise you can do that too; the next few minutes alternate between buying, stealing and running back to lock your door.
+
+core_loop:
+  - Watch the shared conveyor for Brainrots and buy ones you can afford before others do
+  - Place them in your base where each earns cash per second
+  - Sneak into other bases, grab a Brainrot and run it home before the owner stops you
+  - Defend your base with a timed lock button, traps and items
+  - Collect income and upgrade to rarer, higher-earning Brainrots
+  - Rebirth to reset for permanent multipliers and new tiers
+  - Log in for admin events and weekly updates with exclusive Brainrots
+
+fun_factors:
+  - kind: challenge
+    mechanic: Any player can enter another's base, pick up a Brainrot and carry it back to their own; the owner can chase, hit and recover it, and each base has a button that raises a temporary shield.
+    why_it_works: Loss aversion and revenge drive everything. Owning something stealable makes players check their base constantly, and a successful theft is a burst of triumph. It is capture the flag in which the flag is your own income, so every round has personal stakes.
+    confidence: high
+    evidence:
+      - type: article
+        title: Steal a Brainrot (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Steal_a_Brainrot
+        needs_verification: false
+        note: Describes base, conveyor purchase, central stealing loop likened to capture the flag, shield button and rebirth.
+    patterns: [ stealable-income-engine ]
+  - kind: fantasy
+    mechanic: Collectibles are voxel versions of viral "Italian brainrot" AI meme characters (e.g. Tung Tung Tung Sahur), already famous on TikTok before players open the game.
+    why_it_works: Borrowed familiarity means kids already love the characters and their names are jokes they share at school. The game rides an existing meme wave instead of building IP, and every new character drop maps onto TikTok trends.
+    confidence: high
+    evidence:
+      - type: article
+        title: Steal a Brainrot (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Steal_a_Brainrot
+        needs_verification: false
+        note: Also documents removal and return of Tung Tung Tung Sahur after a licensing dispute, showing IP risk.
+    patterns: [ familiar-ruleset-as-onboarding ]
+  - kind: discovery
+    mechanic: A single conveyor shared by the server sends random Brainrots of different rarities past every base; rare ones show up briefly and anyone with cash can grab them first.
+    why_it_works: A shared variable-reward stream creates races and shouting moments. Players watch the belt like a slot reel, and a rare drop instantly becomes a server-wide target, which feeds the stealing loop.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Steal a Brainrot (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Steal_a_Brainrot
+        needs_verification: false
+    patterns: [ shared-restock-shop ]
+  - kind: fellowship
+    mechanic: Scheduled admin-abuse events (e.g. the 23 August 2025 mock "admin war" with Grow a Garden's developer, the 13 September 2025 Extinct Event, a January 2026 Bruno Mars concert) spawn exclusive Brainrots and spectacle.
+    why_it_works: Appointment events concentrate the whole audience into one hour, guaranteeing full servers, clips and FOMO. The cross-game rivalry framing let two audiences cheer for "their" developer.
+    confidence: high
+    evidence:
+      - type: article
+        title: Steal a Brainrot (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Steal_a_Brainrot
+        needs_verification: false
+        note: 24m CCU during Extinct Event, 12.8m during Bruno Mars concert.
+    patterns: [ world-jackpot-event ]
+  - kind: challenge
+    mechanic: Rebirth resets your base for permanent stat and income multipliers and access to higher tiers.
+    why_it_works: Classic incremental prestige; it restarts the satisfying early climb with more power and gives long-term goals beyond the current server.
+    patterns: [ meta-unlocks, prestige-reset ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Steal a Brainrot (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Steal_a_Brainrot
+        needs_verification: false
+
+hooks: [ short_session, streamer_friendly, word_of_mouth, free_updates ]
+
+success_signals:
+  - signal: Peaked at 25.4 million concurrent users on 7 October 2025, the only Roblox game above 25m and above any previous single-game record.
+    evidence:
+      type: data
+      title: Roblox's Steal a Brainrot becomes first game to surpass 25m concurrent players (PocketGamer.biz)
+      url: https://www.pocketgamer.biz/robloxs-steal-a-brainrot-becomes-first-game-to-surpass-25m-concurrent-players
+      needs_verification: true
+      note: Wikipedia (opened) also gives 25.4m in October 2025.
+  - signal: Still ranked sixth by total playtime on Roblox in 2026 with a 13m+ peak, per Roblox Replay 2026.
+    evidence:
+      type: data
+      title: Roblox 2026 Replay stats reveal the most popular games (Beebom)
+      url: https://beebom.com/roblox-2026-replay-stats-revealed/
+      needs_verification: false
+  - signal: Licensed into Fortnite Creative as Steal the Brainrot, which hit 400-500k CCU and briefly beat Fortnite's battle royale mode.
+    evidence:
+      type: article
+      title: Steal a Brainrot (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Steal_a_Brainrot
+      needs_verification: false
+  - signal: Estimated $3-7m monthly and reportedly #1 Roblox game on mobile revenue in January 2026 (third-party estimate).
+    evidence:
+      type: data
+      title: The 10 highest-earning Roblox games in 2026 (RoWatcher)
+      url: https://rowatcher.com/news/the-10-highest-earning-roblox-games-in-2026-and-what-they-mean-for-the-platform
+      needs_verification: false
+      note: Directional ranges only; Roblox does not publish per-game revenue.
+
+monetization: Free to play. Robux buys traps, defensive items, lucky boosts and rare Brainrots, and Polygon reported the strongest items are cash-only and server-admin powers can be bought. Monetisation is tied directly to the stealing tension (pay to defend what you love or to steal faster), plus limited-time event Brainrots and private servers. Effective but widely criticised as pay-to-win for a child audience.
+
+criticisms:
+  - Pay-to-win, since the best traps and items are Robux-only, which makes stealing and defending feel unfair (Polygon).
+  - Rampant cheating with automation scripts for cash collection and theft (GameRant).
+  - Reliance on third-party meme IP created licensing disputes; a headline character was pulled for two months.
+  - Theft can make younger players cry or quit; constant loss threat suits some players and repels others.
+
+lessons:
+  - Make the thing a player cares about most vulnerable to other players, and give them a simple, timed way to protect it.
+  - Riding a living meme can give instant familiarity, but secure rights early or the wave can crash on you.
+  - A shared random stream (conveyor) gives everyone the same reason to race and talk.
+  - Live, scheduled spectacle events can multiply concurrency several times over the baseline; plan the economy for the flood.
+
+status: draft
+contributors: [ atlas-research-agent ]

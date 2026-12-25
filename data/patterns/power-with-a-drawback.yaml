@@ -1,0 +1,44 @@
+id: power-with-a-drawback
+name: Power with a drawback
+ko: 대가가 붙은 강력한 보상
+kinds:
+- challenge
+- expression
+tier: core
+description: 'Offer very strong rewards that carry a meaningful cost, so accepting is a memorable gamble. A sharp variant gates the offer on skill: a no-hit boss clear unlocks a devil deal, while getting hit gives a consolation spin instead (Archero).'
+why_transferable: Trade-offs generate stories and identity in any build system.
+how_to_apply:
+- Pair a large upside with a downside that changes play (no healing, max HP loss, map collapse).
+- Present these at high-stakes moments (boss reward, act start).
+- Write the downside on the same card as the upside so the trade is read in one glance.
+- Track no-damage clears per encounter.
+- Make the downside alter a verb (no healing, faster enemies) rather than a stat; small teams can balance verbs faster than curves.
+- Announce the condition on the boss intro card so it reads as a dare, not a hidden test.
+pitfalls:
+- If downsides are trivial, the choice is fake; if huge, nobody picks them.
+- Hidden or delayed downsides feel like traps rather than gambles.
+- 'Ethics: Make the drawback change behaviour the player can plan around; pure stat penalties read as tax, not gamble.'
+keywords:
+- power with a drawback
+- flawless bonus offer
+- pay with health
+- slay the spire
+- the binding of isaac
+- risk of rain 2
+- 대가가 붙은 강력한 보상
+- 무피격 보너스 제안
+related:
+- move-or-shoot-tension
+- multiplicative-scoring-engine
+- meta-unlocks
+- pick-one-of-few
+fits_categories:
+- roguelite
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: The rebuttal wanted flawless-bonus-offer kept for its skill gate; merged because the devil deal is a drawback offer, with the no-hit gate kept as a step.

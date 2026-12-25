@@ -1,0 +1,38 @@
+id: multiplicative-scoring-engine
+name: Multiplicative scoring engine
+ko: 곱셈 점수 엔진
+kinds:
+- expression
+- discovery
+tier: core
+description: 'Split output into a base value and a multiplier, and let upgrades add to either or multiply the multiplier, so combinations grow exponentially. For example, in Balatro: score = chips x mult. Jokers (5 slots by default) add flat chips, add +Mult, or multiply xMult, and many react to conditions (suit, hand type, discards, money, card position).'
+why_transferable: Exponential growth creates memorable spikes and 'what if' curiosity in any build-based game.
+how_to_apply:
+- Define output as base x multiplier.
+- Create three upgrade families - +base, +mult, xmult - with xmult rarest.
+- Make order or slot position affect the result to add a placement puzzle.
+- Keep both numbers on screen at all times so players see which side an upgrade feeds.
+- Make position matter so the engine is also a spatial puzzle.
+- Give players a readable formula display so the spike feels earned rather than random.
+pitfalls:
+- Numbers can overflow or trivialize content; plan a ceiling or endless mode.
+- Balance becomes dominated by the rarest xmult pieces.
+keywords:
+- multiplicative scoring engine
+- slot order matters
+- balatro
+- risk of rain 2
+- 곱셈 점수 엔진
+related:
+- interest-on-savings
+- shop-between-waves
+- power-fantasy-escalation
+- power-with-a-drawback
+fits_categories:
+- roguelite
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 4
+  market: 4

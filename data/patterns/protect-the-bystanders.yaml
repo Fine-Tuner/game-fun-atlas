@@ -1,0 +1,36 @@
+id: protect-the-bystanders
+name: Protect the bystanders as your health
+ko: 내 유닛보다 지켜야 할 것
+kinds:
+- challenge
+- fantasy
+tier: signature
+description: 'Make the loss condition damage to third parties (cities, civilians, a cargo) rather than the player''s units, so units become tools to sacrifice. For example, in Into the Breach: the run''s health is a shared Power Grid (max 7 points) that drops when civilian buildings take damage.'
+why_transferable: Shifting what is at stake changes risk behaviour and creates heroic body-block moments in any combat genre.
+how_to_apply:
+- Create a small shared health pool tied to objects on the map (e.g. 7 grid points).
+- Fully heal player units between encounters.
+- Have enemies target the protected objects, not only the player.
+pitfalls:
+- If units are too disposable, unit progression loses meaning.
+- Escort-mission frustration if bystanders behave stupidly.
+keywords:
+- protect the bystanders as your health
+- protect the bystanders health
+- expendable units precious objective
+- plants vs zombies
+- into the breach
+- 내 유닛보다 지켜야 할 것
+related:
+- single-undo-per-encounter
+- displacement-over-damage
+- telegraphed-intent
+- new-toy-every-level
+fits_categories:
+- strategy-tactics
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 5
+  market: 3

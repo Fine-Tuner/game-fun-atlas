@@ -1,0 +1,38 @@
+id: host-tunable-ruleset
+name: Host-tunable ruleset
+ko: 방장이 조절하는 규칙
+kinds:
+- fellowship
+- expression
+tier: situational
+description: The lobby host can tune core numbers - speed, vision, cooldowns, number of meetings, hiding time, task counts - so each friend group shapes the game to its own taste and skill. House rules keep a simple game fresh for years.
+why_transferable: Tunable rules let any party or social game adapt to different groups at almost no content cost.
+how_to_apply:
+- Expose 8-15 core parameters as lobby sliders with sane defaults.
+- Group them into presets (casual.
+- Standard.
+- Hardcore).
+- Show active settings to everyone before the round starts.
+pitfalls:
+- Extreme settings can produce broken.
+- Unfun rounds.
+- Public lobbies with odd settings confuse newcomers.
+keywords:
+- host-tunable ruleset
+- host tunable ruleset
+- meccha chameleon
+- among us
+- 방장이 조절하는 규칙
+related:
+- dead-chat-commentary
+- camouflage-and-perceptual-hunt
+- licensed-betrayal
+- instantly-readable-clip
+fits_categories:
+- coop-social
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 4

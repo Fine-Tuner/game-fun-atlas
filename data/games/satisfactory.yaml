@@ -1,0 +1,109 @@
+id: satisfactory
+title: Satisfactory
+ko_title: 새티스팩토리
+category: survival-sandbox
+year: 2019
+developer: Coffee Stain Studios
+genres: [ automation, factory-building, first-person, exploration ]
+platforms: [ pc, console ]
+links:
+  steam: https://store.steampowered.com/app/526870/
+summary: A first-person 3D factory builder on a hand-crafted alien planet, combining Factorio-style production chains with exploration, vertical construction and the spectacle of walking through the machine you built.
+unique_hook: Factory automation experienced from ground level in first person - you physically walk, jetpack and drive through your own sprawling 3D factory, making scale awe-inspiring instead of abstract.
+audience: PC/console players who like building and optimisation but want a calmer, more visual and explorative experience than top-down automation games; co-op friend groups.
+first_minutes: You drop from orbit in a pod onto a lush biome; the HUB tutorial walks you through hand-gathering iron and building the first Miner. Within ten minutes a conveyor carries ingots to a Constructor and you watch your first automated plates pile up. Milestones in the HUB give clear, short goals, and the "FICSIT" corporate humour (an AI voice cheerfully dismissing worker safety) sets a comic tone.
+
+core_loop:
+  - Explore biomes to find resource nodes, artifacts and alternate recipes in crash-site hard drives
+  - Build miners, smelters and constructors connected by belts, pipes and power lines
+  - Deliver parts to the HUB for milestones and to the Space Elevator for phase unlocks
+  - Redesign and scale factories vertically using foundations, walls and blueprints
+  - Build logistics (trucks, trains, drones) to link distant resources
+  - Complete Space Elevator phases toward Project Assembly
+
+fun_factors:
+  - kind: sensation
+    mechanic: First-person perspective with full 3D construction (foundations, multi-floor factories, conveyor lifts) and personal traversal tools (jetpack, hypertubes, zipline).
+    why_it_works: Being physically inside your factory turns production numbers into architecture you can walk through; scale produces awe and pride that top-down views cannot. Builders spend hours making factories look good, not just work.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: How Satisfactory is combining crafting, gunplay and vehicles (Unreal Engine developer interview)
+        url: https://www.unrealengine.com/developer-interviews/how-satisfactory-is-combining-crafting-gunplay-and-vehicles-into-one-ambitious-building-simulator
+        needs_verification: true
+        note: Search summary - team members obsessed with Factorio prototyped a 3D first-person version.
+    patterns: []
+  - kind: submission
+    mechanic: Calm atmosphere with light, avoidable combat; no pollution-driven attacks on the factory; building can be dismantled with full refunds.
+    why_it_works: Removing base threats and making rebuilds free lets players plan and rework without frustration, inviting long, relaxed flow sessions of tinkering.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Coffee Stain developer interviews on design pillars
+        needs_verification: true
+        note: Search summaries report Jace Varlet describing exploration as a pillar and the calm atmosphere as intentional.
+    patterns: [ free-revision ]
+  - kind: discovery
+    mechanic: A hand-crafted (not procedural) map with varied biomes, plus hard drives from crash sites that offer a pick of alternate recipes, and slugs/somersloops that boost production.
+    why_it_works: Exploration has direct factory payoff - alternate recipes can transform designs - creating a loop between adventuring and optimising; hand-crafted vistas make exploration memorable.
+    patterns: [ pick-one-of-few ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Hard drive alternate recipe selection
+  - kind: challenge
+    mechanic: Production chains with per-minute rates, overclocking with power shards, and fluids/power networks; milestones gate new machines.
+    why_it_works: Clear per-minute numbers make ratio planning satisfying; each milestone introduces a new production problem at a digestible pace.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Production rates and HUB milestones
+    patterns: [ self-revealing-bottlenecks, material-tier-ladder ]
+  - kind: fellowship
+    mechanic: Co-op for up to 4 in a shared world, plus a culture of sharing factory screenshots and blueprints.
+    why_it_works: Friends split roles (logistics, production, decoration) and visual factories are naturally shareable on social media.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Co-op and community sharing
+    patterns: [ shareable-creations ]
+  - kind: narrative
+    mechanic: The FICSIT corporate framing - a cheerful AI assistant, absurd corporate safety messaging, and a mystery around the planet revealed in 1.0.
+    why_it_works: Comic tone gives personality to a systems game and gently satirises the player's own exploitative growth.
+    confidence: low
+    evidence:
+      - type: observation
+        title: FICSIT voice lines and tone
+    patterns: [ escalating-scale-reveal ]
+
+hooks: [ early_access_iteration, co_op, word_of_mouth, free_updates, streamer_friendly ]
+
+success_signals:
+  - signal: Reported 5.5 million sales by early 2024 before 1.0 (Eurogamer report cited on Wikipedia)
+    evidence:
+      type: article
+      title: Satisfactory sales report (Eurogamer via Wikipedia)
+      needs_verification: true
+  - signal: 1.0 release in September 2024 after five years of Early Access with Overwhelmingly Positive Steam reviews
+    evidence:
+      type: store_page
+      title: Satisfactory Steam page
+      url: https://store.steampowered.com/app/526870/
+      needs_verification: true
+
+monetization: Premium (about 40 USD) with free updates through Early Access to 1.0.
+
+criticisms:
+  - Late-game production chains become very long and laborious to build.
+  - Combat and creatures feel underdeveloped and occasionally irritating.
+  - First-person can make large factory planning harder than a top-down view.
+  - Performance drops with huge factories.
+
+lessons:
+  - Let players inhabit the systems they build; a changed perspective can refresh a known genre.
+  - Free refunds on dismantling encourage experimentation and redesign.
+  - Tie exploration rewards to the core optimisation loop.
+  - Tone (humour) can give personality to an otherwise mechanical game.
+
+status: draft
+contributors: [ atlas-research-agent ]

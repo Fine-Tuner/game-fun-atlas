@@ -1,0 +1,35 @@
+id: shared-clock-race
+name: Shared clock race (winner accelerates timer)
+ko: 1등이 시간을 빠르게
+kinds:
+- fellowship
+- challenge
+tier: signature
+description: 'Everyone plays the same course on one timer; when someone finishes, the timer speeds up for the rest. For example, in Tower of Hell: all players share one tower and one 8-minute timer.'
+why_transferable: Turns solo challenges into social races with built-in late-round panic.
+how_to_apply:
+- Start all players together.
+- Show other players' progress.
+- Accelerate the clock on first finish.
+pitfalls:
+- Experts end rounds too fast for newcomers.
+- Losing because of someone else's speed can feel unfair.
+keywords:
+- shared clock race (winner accelerates timer)
+- shared clock race
+- winner accelerates timer
+- tower of hell
+- 1등이 시간을 빠르게
+related:
+- losable-physical-progress
+- random-section-assembly
+- instantly-readable-clip
+- one-more-run
+fits_categories:
+- roblox
+cost: low
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 4
+  market: 3

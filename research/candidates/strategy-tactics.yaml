@@ -1,0 +1,437 @@
+- slug: perfect-information-puzzle-combat
+  name: Perfect-information puzzle combat
+  kinds: [challenge]
+  description: Show every enemy action, target and resolution order before the player commits, so each turn is a deterministic puzzle rather than a gamble.
+  how_to_apply:
+    - Display each enemy's next attack as a tile or arrow overlay with damage numbers
+    - Number the order in which enemy actions resolve
+    - Keep the board small enough to fit one screen (e.g. 8x8)
+    - Remove hidden rolls from core combat; put randomness in map/rewards instead
+  pitfalls:
+    - Once solved, encounters lose replay value; needs varied enemy mixes
+    - Clutter from too many indicators overwhelms new players
+  fits_genres: [tactics, roguelite, puzzle, card-battler]
+  source_games: [into-the-breach]
+  why_transferable: Fairness through information makes losses feel like the player's own mistake, which drives retries in any turn-based game.
+  implementation_cost: medium
+
+- slug: protect-the-bystanders-health
+  name: Protect the bystanders as your health
+  kinds: [challenge, fantasy]
+  description: Make the loss condition damage to third parties (cities, civilians, a cargo) rather than the player's units, so units become tools to sacrifice.
+  how_to_apply:
+    - Create a small shared health pool tied to objects on the map (e.g. 7 grid points)
+    - Fully heal player units between encounters
+    - Have enemies target the protected objects, not only the player
+  pitfalls:
+    - If units are too disposable, unit progression loses meaning
+    - Escort-mission frustration if bystanders behave stupidly
+  fits_genres: [tactics, tower-defense, action, escort]
+  source_games: [into-the-breach, plants-vs-zombies]
+  why_transferable: Shifting what is at stake changes risk behaviour and creates heroic body-block moments in any combat genre.
+  implementation_cost: low
+
+- slug: displacement-over-damage
+  name: Displacement over damage
+  kinds: [challenge, discovery]
+  description: Give players push, pull and swap tools that redirect enemies and their attacks into each other or hazards, so leverage beats raw damage.
+  how_to_apply:
+    - Keep weapon damage low and enemy HP small so position matters more
+    - Add hazards (water, chasms, fire) and friendly-fire for enemy attacks
+    - Preview resulting positions and damage on hover
+  pitfalls:
+    - Chain interactions become hard to read without previews
+  fits_genres: [tactics, puzzle, action-roguelite, physics]
+  source_games: [into-the-breach]
+  why_transferable: Using the enemy's power against itself feels clever in any genre with positioning.
+  implementation_cost: medium
+
+- slug: diegetic-restart
+  name: Diegetic restart
+  kinds: [narrative]
+  description: Frame run failure as an in-world event (time travel, heir inherits the crown) and carry one thread of continuity into the next attempt.
+  how_to_apply:
+    - Write a fictional reason for resetting
+    - Let the player keep one character, item or partial structure
+  pitfalls:
+    - Fiction that contradicts mechanics feels hollow
+  fits_genres: [roguelite, strategy, survival]
+  source_games: [into-the-breach, kingdom-two-crowns, against-the-storm]
+  why_transferable: Softens the sting of loss and makes restarts feel like story chapters.
+  implementation_cost: low
+
+- slug: command-not-control
+  name: Command, not control
+  kinds: [fantasy]
+  description: Put the player in a leader role who allocates resources and gives orders to semi-autonomous units, with pause available, instead of directly piloting.
+  how_to_apply:
+    - Represent the vehicle/base as rooms or systems with a shared power budget
+    - Let crew/units execute orders automatically
+    - Allow pause at any time to issue commands
+  pitfalls:
+    - Players feel helpless if units ignore orders without explanation
+  fits_genres: [strategy, sim, roguelite, management]
+  source_games: [ftl-faster-than-light, kingdom-two-crowns]
+  why_transferable: Delivers captain/ruler fantasies to non-twitch players and scales from small to big games.
+  implementation_cost: medium
+
+- slug: power-budget-allocation
+  name: Power budget allocation
+  kinds: [challenge]
+  description: A fixed pool of energy bars dragged between systems (shields, weapons, engines) during play, making priorities a live decision.
+  how_to_apply:
+    - Show a small integer pool (e.g. 8 bars) and per-system slots
+    - Make enemy attacks disable systems so reallocation is needed mid-fight
+  pitfalls:
+    - Too many systems turns it into busywork
+  fits_genres: [strategy, sim, mech, space]
+  source_games: [ftl-faster-than-light]
+  why_transferable: A tactile, readable trade-off that works in any game with multiple abilities.
+  implementation_cost: low
+
+- slug: advancing-doom-front
+  name: Advancing doom front
+  kinds: [challenge]
+  description: A visible threat advances one step per player action (jump, turn, day), pricing exploration without a real-time clock.
+  how_to_apply:
+    - Show the front on the map and its advance per move
+    - Put rewards off the main path so detours are tempting
+  pitfalls:
+    - If too fast, players never explore; if too slow, it is ignored
+  fits_genres: [roguelite, strategy, survival, exploration]
+  source_games: [ftl-faster-than-light]
+  why_transferable: Converts free exploration into risk/reward decisions in any map-based game.
+  implementation_cost: low
+
+- slug: build-gated-event-options
+  name: Build-gated event options
+  kinds: [discovery, narrative]
+  description: Narrative events show special choices only if the player carries a specific unit, item or system.
+  how_to_apply:
+    - Tag event options with requirements; highlight them in a distinct colour
+    - Make the special option clearly better or more interesting
+  pitfalls:
+    - Content cost grows quickly with many conditions
+  fits_genres: [roguelite, rpg, strategy]
+  source_games: [ftl-faster-than-light]
+  why_transferable: Rewards past build choices outside combat and seeds curiosity about other builds.
+  implementation_cost: medium
+
+- slug: irreversible-moral-tradeoff-laws
+  name: Irreversible moral trade-off laws
+  kinds: [narrative, challenge]
+  description: Offer policies that solve practical problems at a moral cost, permanent once signed, so players slide into choices they would never pick upfront.
+  how_to_apply:
+    - Tie each law to a concrete crisis (food, sick, labour)
+    - Make laws permanent with a cooldown between signings
+    - Branch laws toward extremes that unlock stronger tools
+    - Reflect consequences in an end-of-game epilogue
+  pitfalls:
+    - Once numbers are known, dilemmas become optimisation
+    - Irreversibility can feel punishing without warning
+  fits_genres: [city-builder, survival, narrative, management]
+  source_games: [frostpunk]
+  why_transferable: The incremental slide creates self-authored drama in any management game.
+  implementation_cost: medium
+
+- slug: dual-meter-social-fail-state
+  name: Dual social fail state
+  kinds: [challenge]
+  description: Pair a resource fail state with a morale fail state (hope/discontent) so ruthless efficiency is self-defeating.
+  how_to_apply:
+    - Add two morale meters with a clear revolt/exile threshold
+    - Make efficient actions cost morale and humane actions cost resources
+  pitfalls:
+    - Too much meter management feels like bookkeeping
+  fits_genres: [city-builder, survival, management, colony-sim]
+  source_games: [frostpunk, against-the-storm]
+  why_transferable: Forces trade-offs in any game where pure optimisation would otherwise dominate.
+  implementation_cost: low
+
+- slug: known-climax-countdown
+  name: Known climax countdown
+  kinds: [narrative, challenge]
+  description: Tell players a final catastrophe is coming and end the scenario at its peak.
+  how_to_apply:
+    - Announce the climax early and schedule escalating rehearsals
+    - End the session after the climax instead of opening a sandbox
+  pitfalls:
+    - Low replay value once the script is known
+  fits_genres: [city-builder, survival, tower-defense, narrative]
+  source_games: [frostpunk]
+  why_transferable: Gives sandbox genres a dramatic arc and natural ending.
+  implementation_cost: low
+
+- slug: one-verb-interface
+  name: One-verb interface
+  kinds: [discovery, sensation]
+  description: Run the whole economy through a single physical action (drop a coin) on visible markers, with no menus or text tutorial.
+  how_to_apply:
+    - Show cost slots over interactable objects
+    - Make every purchase produce an immediately visible change
+    - Teach by a silent guide or first-island scripting
+  pitfalls:
+    - Opaque mechanics push players to wikis
+  fits_genres: [strategy, casual, mobile, idle]
+  source_games: [kingdom-two-crowns]
+  why_transferable: Lowers the entry barrier dramatically and makes learning feel like discovery.
+  implementation_cost: low
+
+- slug: physical-currency-1to1
+  name: Physical currency with overflow
+  kinds: [sensation]
+  description: Represent money as individual objects that drop one by one and spill away when the pouch is full.
+  how_to_apply:
+    - Render each coin; animate spending one at a time with sound
+    - Cap capacity and destroy overflow
+  pitfalls:
+    - Large numbers cannot be represented 1:1
+  fits_genres: [strategy, casual, action-rpg]
+  source_games: [kingdom-two-crowns]
+  why_transferable: Makes spending tactile and pushes players to spend rather than hoard.
+  implementation_cost: low
+
+- slug: day-build-night-defend
+  name: Day build, night defend
+  kinds: [challenge]
+  description: Alternate safe building phases with timed defence phases that test those investments.
+  how_to_apply:
+    - Telegraph dusk; escalate night threats over days
+    - Make losses at night material (coins, structures) but recoverable
+  pitfalls:
+    - Repetitive nights if threats do not vary
+  fits_genres: [survival, base-defense, tower-defense]
+  source_games: [kingdom-two-crowns, frostpunk]
+  why_transferable: Reliable tension-release rhythm for any build-and-defend game.
+  implementation_cost: low
+
+- slug: race-two-bars
+  name: Race two bars
+  kinds: [challenge]
+  description: A goal bar and a doom bar fill in parallel; progress on the goal slows the doom.
+  how_to_apply:
+    - Put both bars side by side at the top of the screen
+    - Give several ways to fill the goal bar
+    - Personify the doom bar (a queen, a boss) to add emotion
+  pitfalls:
+    - Players take the easiest goal source and ignore playstyle variety
+  fits_genres: [city-builder, management, roguelite, survival]
+  source_games: [against-the-storm]
+  why_transferable: Gives open-ended genres a clear finish line and clock.
+  implementation_cost: low
+
+- slug: drafted-building-set
+  name: Drafted building set
+  kinds: [expression, challenge]
+  description: Never give the full building/tool list; draft one of several options at milestones so each run demands improvised production chains.
+  how_to_apply:
+    - Split the catalogue into a starting core plus draftable blueprints
+    - Offer pick-1-of-3 at progress milestones; allow rerolls with a resource
+  pitfalls:
+    - Missing a key building can feel like an unwinnable run
+  fits_genres: [city-builder, factory, colony-sim, tower-defense]
+  source_games: [against-the-storm]
+  why_transferable: Brings roguelite variety into sandbox genres.
+  implementation_cost: medium
+
+- slug: end-before-stability
+  name: End before stability
+  kinds: [challenge]
+  description: Finish each session before the economy becomes self-sustaining, keeping play in the tense middle game.
+  how_to_apply:
+    - Set win conditions reachable around when stability would set in (1-2 hours)
+    - Use seasonal disruptions to break stability
+    - Make perks overpowered since they last only one run
+  pitfalls:
+    - Players who enjoy the beautiful late-game city feel robbed
+  fits_genres: [city-builder, strategy, survival]
+  source_games: [against-the-storm]
+  why_transferable: Removes the boring plateau that ends many sandbox sessions.
+  implementation_cost: low
+
+- slug: visible-overload-timer
+  name: Visible overload timer
+  kinds: [challenge]
+  description: Each overloaded node shows a filling timer; the game ends when one completes.
+  how_to_apply:
+    - Show capacity and a radial timer on each node
+    - Ensure loss always points to one visible location
+  pitfalls:
+    - Inevitable loss in endless modes can feel unsatisfying
+  fits_genres: [puzzle, management, tower-defense]
+  source_games: [mini-metro]
+  why_transferable: Loss is legible and cause is obvious, driving retries.
+  implementation_cost: low
+
+- slug: live-reroutable-network
+  name: Live reroutable network
+  kinds: [expression]
+  description: Let players redraw structures at zero cost while the simulation runs.
+  how_to_apply:
+    - Allow drag edits; agents finish their current task and follow new routes
+    - Keep scarcity on the number of lines, not edits
+  pitfalls:
+    - Makes some challenge trivial if editing is too powerful
+  fits_genres: [puzzle, transit, factory, sim]
+  source_games: [mini-metro]
+  why_transferable: Low-cost undo invites tinkering and authorship.
+  implementation_cost: medium
+
+- slug: procedural-music-from-player-actions
+  name: Procedural music from player actions
+  kinds: [sensation, submission]
+  description: Generate the soundtrack from what the player builds and what agents do.
+  how_to_apply:
+    - Map entities (stations, trains) to notes and rhythms
+    - Shift harmony as the structure grows
+  pitfalls:
+    - Cacophony at high entity counts; needs quantisation
+  fits_genres: [puzzle, sim, rhythm, cozy]
+  source_games: [mini-metro]
+  why_transferable: Makes building feel like composing and adds flow.
+  implementation_cost: medium
+
+- slug: three-path-upgrade-tree
+  name: Three-path upgrade tree with crosspath cap
+  kinds: [expression]
+  description: Each unit has three upgrade paths of five tiers; one path may reach the top, a second only partway.
+  how_to_apply:
+    - Make each path change behaviour, not just stats
+    - Cap secondary path at tier 2 to force identity choices
+    - Make top tiers expensive visual transformations
+  pitfalls:
+    - Balance load grows with 15 upgrades per unit
+  fits_genres: [tower-defense, rpg, autobattler, mobile]
+  source_games: [bloons-td-6]
+  why_transferable: Deepens a small cast cheaply instead of adding units.
+  implementation_cost: medium
+
+- slug: counter-property-enemies
+  name: Counter-property enemies
+  kinds: [challenge]
+  description: Enemies carry properties (camo, armour, magic immunity) that require specific counters, forcing diverse compositions.
+  how_to_apply:
+    - Define 4-6 properties with clear visual tells
+    - Introduce each gradually and preview them before waves
+  pitfalls:
+    - Hard counters can feel unfair without preview
+  fits_genres: [tower-defense, autobattler, rpg]
+  source_games: [bloons-td-6, plants-vs-zombies]
+  why_transferable: Composition decisions are interesting in any squad/loadout game.
+  implementation_cost: low
+
+- slug: invisible-tutorial
+  name: Invisible tutorial
+  kinds: [challenge]
+  description: Teach by doing in a safe space, spread mechanics across many levels, keep text to about eight words and show tips only when a player errs.
+  how_to_apply:
+    - First level offers one action and one enemy
+    - Introduce one mechanic per level
+    - Use arrows and blinking cues; non-blocking messages
+    - Trigger hints only on detected mistakes
+  pitfalls:
+    - Too slow a drip bores experienced players
+  fits_genres: [all, casual, mobile]
+  source_games: [plants-vs-zombies, kingdom-two-crowns]
+  why_transferable: Onboarding quality decides mass-market reach in every genre.
+  implementation_cost: low
+
+- slug: new-toy-every-level
+  name: New toy every level
+  kinds: [discovery]
+  description: Award a new unit, tool or twist after nearly every level of the campaign.
+  how_to_apply:
+    - Plan the unlock order so each new tool answers a new threat
+    - Present the unlock with a ceremony (seed packet, almanac entry)
+  pitfalls:
+    - Content cost; later unlocks must stay meaningful
+  fits_genres: [tower-defense, puzzle, casual, platformer]
+  source_games: [plants-vs-zombies]
+  why_transferable: Steady novelty sustains long campaigns.
+  implementation_cost: medium
+
+- slug: preview-enemy-roster-before-loadout
+  name: Preview enemy roster before loadout
+  kinds: [challenge]
+  description: Show which enemies a level contains before players choose limited loadout slots.
+  how_to_apply:
+    - Display enemy icons on the loadout screen
+    - Limit slots so choices exclude options
+  pitfalls:
+    - Too many slots remove trade-offs
+  fits_genres: [tower-defense, rpg, roguelite, card-battler]
+  source_games: [plants-vs-zombies]
+  why_transferable: Fair-information planning is satisfying in any pre-battle setup.
+  implementation_cost: low
+
+- slug: willingness-vs-ability-stat
+  name: Willingness versus ability stat
+  kinds: [narrative, challenge]
+  description: Track a unit's will to fight (stress) separately from HP; at a threshold the unit rolls for a negative affliction or a rare heroic virtue and may act on its own.
+  how_to_apply:
+    - Show stress numerically with clear sources (crits, darkness, deaths)
+    - At max, roll affliction (common) vs virtue (rare) with distinct behaviours and barks
+    - Provide costly recovery (time, gold)
+  pitfalls:
+    - Loss of agency frustrates if too frequent
+  fits_genres: [rpg, tactics, survival, colony-sim]
+  source_games: [darkest-dungeon]
+  why_transferable: Units with moods generate emergent stories and new resource trade-offs.
+  implementation_cost: medium
+
+- slug: reactive-narrator
+  name: Reactive narrator
+  kinds: [sensation, narrative]
+  description: A voice comments on crits, deaths and wins, rarely praising, to dramatise random outcomes.
+  how_to_apply:
+    - Record short lines for key events with multiple takes
+    - Reserve excited lines for big moments to keep them rewarding
+  pitfalls:
+    - Repetition fatigue without enough variants
+  fits_genres: [roguelite, rpg, action, strategy]
+  source_games: [darkest-dungeon]
+  why_transferable: Cheap way to add personality and emotional weight to systemic events.
+  implementation_cost: medium
+
+- slug: self-tuned-risk-dial
+  name: Self-tuned risk dial
+  kinds: [challenge]
+  description: A resource the player manages (torchlight, provisions) that trades safety for reward, letting them set their own difficulty moment to moment.
+  how_to_apply:
+    - Tie lower safety to higher loot and danger, visibly
+    - Make the resource purchasable before runs
+  pitfalls:
+    - Optimal setting may be obvious, removing the choice
+  fits_genres: [roguelite, rpg, survival, horror]
+  source_games: [darkest-dungeon]
+  why_transferable: Disasters feel self-inflicted and therefore fair.
+  implementation_cost: low
+
+- slug: spatial-inventory-as-build
+  name: Spatial inventory as build
+  kinds: [expression, discovery]
+  description: Items with shapes placed on a grid where adjacency triggers synergies and merges; arrangement is the build.
+  how_to_apply:
+    - Give items shapes and star markers showing which neighbours buff them
+    - Merge adjacent recipe items between rounds
+    - Let containers expand and modify space
+  pitfalls:
+    - Item text overload; hard to read many interactions
+  fits_genres: [autobattler, rpg, roguelite, deckbuilder]
+  source_games: [backpack-battles]
+  why_transferable: Adds a spatial puzzle to any build system and taps packing satisfaction.
+  implementation_cost: medium
+
+- slug: async-ghost-pvp
+  name: Asynchronous ghost PvP
+  kinds: [fellowship]
+  description: Players fight recorded snapshots of other players' builds at the same progress point.
+  how_to_apply:
+    - Save builds per round/stage; match against stored snapshots
+    - Show opponent name and build after the fight
+  pitfalls:
+    - No live adaptation; meta can stagnate without updates
+  fits_genres: [autobattler, card-battler, mobile, roguelite]
+  source_games: [backpack-battles]
+  why_transferable: PvP freshness without matchmaking cost, toxicity or time pressure; cheap for small teams.
+  implementation_cost: medium

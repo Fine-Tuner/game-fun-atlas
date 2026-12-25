@@ -1,0 +1,34 @@
+id: timer-as-reward-currency
+name: Timer as reward currency
+ko: 잘하면 늘어나는 시간
+kinds:
+- challenge
+tier: signature
+description: 'The session''s remaining length (tiles, turns) is replenished by playing well, so skill buys more time in the calm activity. For example, in Dorfromantik: the tile count is the timer, and quests on certain tiles ask for features of a target size (the windmill wants to border 6 grain fields).'
+why_transferable: Elegant tension without punishment; works for any session-based game.
+how_to_apply:
+- Use a finite stack or count as the game timer.
+- Award extra stack for completing goals or perfect actions.
+- End when it runs out, with a score.
+pitfalls:
+- RNG droughts can end good runs early; add a small safety net.
+- Players who struggle get shorter sessions.
+- Which can feel punishing in a calm game.
+keywords:
+- timer as reward currency
+- quest flags on board
+- dorfromantik
+- 잘하면 늘어나는 시간
+related:
+- no-timer-placement-puzzle
+- opt-in-challenge-layers
+- shareable-creations
+- juicy-core-verb
+fits_categories:
+- cozy-sim
+cost: low
+scores:
+  producer: 5
+  psychology: 3
+  transfer: 4
+  market: 3

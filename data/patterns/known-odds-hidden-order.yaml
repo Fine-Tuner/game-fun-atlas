@@ -1,0 +1,45 @@
+id: known-odds-hidden-order
+name: Known odds, hidden order
+ko: 확률은 알고 순서는 모른다
+kinds:
+- challenge
+tier: signature
+description: Reveal the composition of a random pool but not the order, and make the strongest items ones that reveal hidden state, turning luck into probability decisions.
+why_transferable: Any random system becomes more strategic and less frustrating with partial information.
+how_to_apply:
+- Display the counts at the start of each cycle.
+- Add items that peek, skip or flip the next element.
+- Give a tempo bonus for risky self-targeted plays.
+- Create items that peek at the next card/shell, reveal a role or show enemy intent.
+- Use a fixed-size deck or cycle that repeats predictably.
+- Pair with peek/skip items so the counting has tools.
+pitfalls:
+- With too few elements choices become obvious; with too many, counting is tedious.
+- Players may feel cheated by streaks if they misunderstand probability.
+keywords:
+- known odds, hidden order
+- information as item
+- trackable hidden cycle
+- known odds hidden order
+- self risk for tempo
+- combo turn swing
+- clash royale
+- buckshot roulette
+- 확률은 알고 순서는 모른다
+- 정보가 곧 아이템
+- 추적할 수 있는 숨은 순환
+related:
+- shared-resource-clock
+- escalating-consequence-roulette
+- visible-ladder-map
+- compressed-match-arc
+fits_categories:
+- coop-social
+- mobile-casual-competitive
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Merged information as item, trackable hidden cycle here because they deliver the same mechanic and feeling.

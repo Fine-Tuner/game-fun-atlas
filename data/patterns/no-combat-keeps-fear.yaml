@@ -1,0 +1,38 @@
+id: no-combat-keeps-fear
+name: No combat keeps fear alive
+ko: 싸울 수 없어서 무섭다
+kinds:
+- challenge
+- sensation
+tier: signature
+description: 'Deny the player lethal weapons against major threats so fear and wonder never get neutralised by a power fantasy. For example, in Subnautica: no lethal weapons (only a knife, a stasis rifle and repulsion tools).'
+why_transferable: Removing the obvious answer (kill it) forces creative problem-solving and preserves tension.
+how_to_apply:
+- Provide only avoidance tools (stasis, distraction, speed) against big creatures.
+- Design routes and safe zones that make avoidance a skill.
+- Signal threats with sound and silhouettes well before contact.
+pitfalls:
+- Some players feel helpless and quit; give enough escape tools.
+- Without any way to fight back.
+- Repeated chases can become tedious.
+keywords:
+- no combat keeps fear alive
+- no combat keeps fear
+- avoidance over killing
+- subnautica
+- animal well
+- 싸울 수 없어서 무섭다
+related:
+- depth-as-progression
+- small-dense-world
+- material-tier-ladder
+- anomaly-as-hook
+fits_categories:
+- survival-sandbox
+- action-platformer
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3

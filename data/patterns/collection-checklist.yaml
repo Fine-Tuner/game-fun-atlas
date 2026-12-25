@@ -1,14 +1,55 @@
 id: collection-checklist
 name: Collection checklist
 ko: 수집 체크리스트
-kinds: [discovery, submission]
-description: A visible grid or list of things to find/complete, with blanks showing what is left.
+kinds:
+- discovery
+- submission
+- challenge
+tier: core
+description: A visible grid or list of things to find or complete, with blanks showing what is left. Make entries require different systems so finishing it tours the game, and give a gentle reveal tool or end check for the last few percent.
+why_transferable: A visible list of blanks motivates completionists in any game with collectables.
 how_to_apply:
-  - Show empty slots so players know how much is left.
-  - Group items into small sets that give rewards when completed.
-  - Let completion order be free so self-directed players can choose goals.
+- Show empty slots so players know how much is left.
+- Group items into small sets that give rewards when completed.
+- Let completion order be free so self-directed players can choose goals.
+- Group requirements into themed sets, each needing items from different activities.
+- Add a button or item that briefly highlights remaining targets.
 pitfalls:
-  - Checklists made only of grind feel like chores.
-  - A final reward that is weaker than the effort deflates completion.
-keywords: [collection, bundle, museum, compendium, completion, 도감, 수집, 업적]
-related: [hidden-combo-discovery, meta-unlocks]
+- Checklists made only of grind feel like chores.
+- A final reward that is weaker than the effort deflates completion.
+keywords:
+- collection checklist
+- checklist as guided tour
+- last-percent hunt with reveal tool
+- soft completion check
+- first n capture bonus
+- collection unlocks world change
+- last percent hunt with reveal tool
+- plants vs zombies
+- balatro
+- 99 nights in the forest
+- 수집 체크리스트
+- 체크리스트로 콘텐츠 안내
+- 마지막 몇 퍼센트 찾기 도구
+- 부드러운 마무리 확인
+related:
+- familiar-ruleset-as-onboarding
+- variant-and-mutation-collection
+- player-trading-economy
+- activity-as-social-excuse
+fits_categories:
+- roguelite
+- survival-sandbox
+- cozy-sim
+- strategy-tactics
+- mobile-rpg-idle
+- mobile-casual-competitive
+- idle-incremental
+- roblox
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 2
+  market: 3
+debate_note: The rebuttal noted the old seed is a convention with a wrong illustration; kept as core because it is the hub that absorbs guided-tour checklists and last-percent reveal tools.

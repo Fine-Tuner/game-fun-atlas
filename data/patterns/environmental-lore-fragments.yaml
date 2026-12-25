@@ -1,0 +1,47 @@
+id: environmental-lore-fragments
+name: Story in objects and places
+ko: 사물과 장소에 담긴 이야기
+kinds:
+- narrative
+- discovery
+tier: core
+description: 'Story is scattered in the world and its objects: sparse dialogue, ruins, tablets, and the belongings a character owns and how they change over time.'
+why_transferable: Found lore delivers story without cutscenes in any exploration game.
+how_to_apply:
+- Write lore as short.
+- Standalone fragments placed where they make sense spatially.
+- Make fragment writers face the player's current predicament so lore doubles as hints.
+- Write a character biography, then give every trait a physical item ("no item, no trait").
+- Apply 'no item, no trait' and reuse objects across chapters to show change.
+- Leave gaps for interpretation.
+pitfalls:
+- Too cryptic and players disengage.
+- Fragments as walls of text break pacing.
+keywords:
+- story in objects and places
+- environmental lore fragments
+- story through inventory
+- parallel predicament storytelling
+- persistent object across chapters
+- hollow knight
+- outer wilds
+- spiritfarer
+- 사물과 장소에 담긴 이야기
+- 흩어진 환경 속 이야기 조각
+- 물건으로 전하는 이야기
+related:
+- clockwork-world-schedule
+- gather-then-convert
+- care-builds-attachment
+- offense-funds-healing
+fits_categories:
+- action-platformer
+- narrative-puzzle
+- cozy-sim
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 3
+debate_note: Merged story through inventory here because they deliver the same mechanic and feeling.

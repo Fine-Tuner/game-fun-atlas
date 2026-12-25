@@ -1,0 +1,44 @@
+id: visible-ladder-map
+name: Visible progression ladder map
+ko: 보이는 진행 사다리 지도
+kinds:
+- challenge
+- submission
+- fantasy
+tier: core
+description: Progress is a visible path (saga map, arena ladder, follower count on an in-game social feed) where each step is a small goal and the next one is always in view.
+why_transferable: A spatial progress map makes long-term goals legible in any level or rank-based game.
+how_to_apply:
+- Lay out levels or ranks along one visible path.
+- Put a reward or unlock at regular steps.
+- Show upcoming themed lands or arenas ahead.
+- Map progress to followers or stars.
+- Mark the player's position prominently.
+pitfalls:
+- A linear road can feel endless without themed breaks.
+- Losing rank on a ladder can feel like losing unlocks.
+keywords:
+- visible progression ladder map
+- social feed as progress meter
+- saga map progress
+- arena ladder unlocks
+- dave the diver
+- candy crush saga
+- clash royale
+- 보이는 진행 사다리 지도
+- SNS 팔로워가 진행 게이지
+related:
+- shared-resource-clock
+- known-odds-hidden-order
+- new-toy-every-level
+- small-dense-world
+fits_categories:
+- mobile-casual-competitive
+- cozy-sim
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 2
+  market: 4
+debate_note: Merged social feed as progress meter here because they deliver the same mechanic and feeling.

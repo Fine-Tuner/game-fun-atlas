@@ -1,0 +1,52 @@
+id: player-trading-economy
+name: Player-run trading economy
+ko: 플레이어 간 거래 경제
+kinds:
+- fellowship
+- challenge
+- expression
+tier: situational
+description: Players trade items directly or through an auction board; community value lists, retired items and trade-to-complete albums turn the collection into a social economy.
+why_transferable: Trading converts content into a social market that can outlive the content itself.
+how_to_apply:
+- Two-sided trade window with confirmations and visible item values.
+- Trade licences or age gates for high-value items.
+- Plan sinks and watch for duplication exploits.
+- Make some items too rare to complete alone.
+- Announce the retirement date in advance.
+pitfalls:
+- Scams on young players; real-money trading; a single exploit can collapse the game.
+- Scams.
+- Dupes.
+- 'Ethics: Add trade confirmation, value display and anti-scam safeguards for minors.'
+- 'Ethics: Album completion with paid packs is close to loot boxes; disclose odds.'
+keywords:
+- player-run trading economy
+- tradeable collection album
+- retirement scarcity appreciation
+- player run trade economy
+- player trading economy
+- deadline completion pressure
+- permanent retirement scarcity
+- seasonal scarcity appreciation
+- 99 nights in the forest
+- grow a garden
+- 플레이어 간 거래 경제
+- 교환 가능한 수집 앨범
+- 단종으로 오르는 가치
+related:
+- shared-restock-shop
+- world-jackpot-event
+- visible-status-in-shared-spaces
+- collection-checklist
+fits_categories:
+- idle-incremental
+- roblox
+- mobile-casual-competitive
+cost: high
+scores:
+  producer: 2
+  psychology: 3
+  transfer: 3
+  market: 4
+debate_note: Producer scored it 1 against market's 4, producer wanted to drop it; kept as situational because it is strong in the genres it fits, even if narrow; merged tradeable collection album, retirement scarcity appreciation here because they deliver the same mechanic and feeling.

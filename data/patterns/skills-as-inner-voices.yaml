@@ -1,0 +1,43 @@
+id: skills-as-inner-voices
+name: Systems that talk
+ko: 말을 거는 시스템
+kinds:
+- narrative
+- expression
+tier: signature
+description: Stats, skills, cards or tools speak as distinct characters with opinions, interjecting, advising and arguing, so a build or a deck becomes a personality.
+why_transferable: Makes progression legible and characterful; even a few talking stats add personality to any dialogue game.
+how_to_apply:
+- Give each skill a name, tone and agenda.
+- Run passive checks on dialogue lines so high skills interject automatically.
+- Let skills be wrong or manipulative sometimes.
+- Pick 2-4 pieces to give personalities.
+pitfalls:
+- Writing volume explodes; scope to a few voices for small teams.
+- Too many interjections interrupt conversation flow.
+keywords:
+- systems that talk
+- skills as inner voices
+- talking game pieces
+- passive check interjections
+- game master antagonist
+- inscryption
+- portal 2
+- disco elysium
+- 말을 거는 시스템
+- 스킬이 내면의 목소리
+- 말하는 게임 말
+related:
+- tug-of-war-health
+- sacrifice-economy
+- failure-is-content
+- escape-room-meta-progression
+fits_categories:
+- narrative-puzzle
+cost: high
+scores:
+  producer: 2
+  psychology: 4
+  transfer: 5
+  market: 2
+debate_note: Producer and market priced 24 voiced skills and wanted it dropped; kept as a signature hook at the 3-4 voice scale and widened to talking cards and tools.

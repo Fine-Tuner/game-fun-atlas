@@ -1,0 +1,137 @@
+id: balatro
+title: Balatro
+ko_title: 발라트로
+year: 2024
+developer: LocalThunk
+genres: [ roguelite, deckbuilder, card-game, score-attack ]
+category: roguelite
+platforms: [ pc, console, mobile ]
+links:
+  steam: https://store.steampowered.com/app/2379780/
+  wikipedia: https://en.wikipedia.org/wiki/Balatro
+summary: A solo-made poker roguelike where you play familiar poker hands to beat escalating score targets, and Jokers turn the chips x mult formula into exponential, game-breaking combo engines.
+unique_hook: Uses poker hands everyone already knows as the input, then hands the player a multiplicative scoring formula (chips x mult) plus 150 rule-bending Jokers, so the real game is building a score machine that eventually breaks the numbers.
+audience: Broad PC/console/mobile audience including non-deckbuilder players; poker literacy is enough to start, while number-crunchers chase high antes, stakes and endless mode.
+first_minutes: >-
+  Within seconds you are dealt 8 cards and asked to play a poker hand against a visible chip target (Small Blind 300). The rules are already in your head because they are poker. After the first blind a shop offers Jokers; buying one and watching it add red +Mult numbers with rising clinks on the next hand is the 'aha'. By the first Boss Blind (a rule twist such as 'all Hearts are debuffed') the player already understands the whole loop and wants to see what the next Joker does.
+
+core_loop:
+  - Draw 8 cards; choose up to 5 to play as a poker hand or discard (limited hands and discards per blind)
+  - Watch the scoring sequence add chips and mult card by card, Joker by Joker, against the blind's target
+  - Beat Small Blind, Big Blind (or skip them for a Tag) and the rule-changing Boss Blind of each ante
+  - Spend money (with interest on savings) in the shop on Jokers, Planet, Tarot and Spectral cards, booster packs and vouchers
+  - Reshape the deck (destroy, copy, enhance cards) and level up the hand type you are committed to
+  - Clear ante 8 to win, then push endless antes or replay on higher Stakes with other decks; unlock Jokers and decks
+
+fun_factors:
+  - kind: sensation
+    mechanic: >-
+      Scoring is resolved as a visible, sequential animation. Each card pops blue chip values, each Joker triggers in slot order with red +Mult or xMult, the counter ticks up with escalating pitch, and big totals set the score display on fire. The score is not previewed before you commit the hand.
+    why_it_works: >-
+      The hidden preview turns every played hand into a small suspense reveal. The player has built a 'Rube Goldberg machine' and now gets to watch it run, with rising audio and fire as tension-release. The developer explicitly chose this suspense over a calculator-like preview.
+    patterns: [ juicy-core-verb, watch-the-machine-run ]
+    confidence: high
+    evidence:
+      - type: article
+        title: "Game Maker's Toolkit: Balatro's 'Cursed' Design Problem"
+        url: https://gmtk.substack.com/p/balatros-cursed-design-problem
+        needs_verification: false
+        note: Reports LocalThunk prefers players set up the machine and watch it run instead of seeing a score preview.
+  - kind: expression
+    mechanic: >-
+      Score = chips x mult. Jokers (5 slots by default) add flat chips, add +Mult, or multiply xMult, and many react to conditions (suit, hand type, discards, money, card position). Slot order matters because xMult applied after +Mult is far stronger.
+    why_it_works: >-
+      Additive bonuses are forgettable; multiplicative stacking creates 'what if' spikes where one new Joker doubles or squares the output. Players feel like inventors finding an engine, and each run's engine (flush build, high-card build, Steel King build) becomes a personal identity.
+    patterns: [ hidden-combo-discovery, power-fantasy-escalation, multiplicative-scoring-engine ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Balatro (Wikipedia) – gameplay section
+        url: https://en.wikipedia.org/wiki/Balatro
+        needs_verification: false
+      - type: article
+        title: "Game Maker's Toolkit: Balatro's 'Cursed' Design Problem"
+        url: https://gmtk.substack.com/p/balatros-cursed-design-problem
+        needs_verification: false
+        note: Describes synergistic Joker interactions and the ability to break the game as core appeal.
+  - kind: challenge
+    mechanic: >-
+      Poker hand vocabulary (blinds, antes, chips, discards) is reused as onboarding, even though rules differ (based on the Asian game Big Two). A run is 8 antes of three blinds each, with targets that climb steeply and a Boss Blind that disables a strategy.
+    why_it_works: >-
+      Familiarity removes the learning wall that most deckbuilders have (no new keywords or HP/mana to learn), so the first decision is instant. Exponential targets then force players to grow their engine faster than the targets, a clear and constant pressure.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Game Developer – LocalThunk knew Balatro needed to draw players in with poker
+        url: https://gamedeveloper.com/business/localthunk-knew-balatro-needed-to-draw-players-in-with-poker
+        needs_verification: false
+        note: Developer calls poker terminology a 'coat of paint' to make the game approachable; core derives from Big Two.
+    patterns: [ familiar-ruleset-as-onboarding, multiplicative-scoring-engine ]
+  - kind: challenge
+    mechanic: >-
+      Economy layer. Money earned per blind plus $1 interest per $5 held (capped), unused hands pay out, rerolls cost increasing money, and skipping a blind trades a fight's money for a Tag (free pack, double next Tag, etc.).
+    why_it_works: >-
+      Saving vs. spending is a constant, legible temptation (classic auto-battler economy), so even the shop is a decision with tension. Skipping blinds is a push-your-luck bet that experts love.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Shop and interest rules visible in the first run
+        needs_verification: true
+    patterns: [ interest-on-savings, pick-one-of-few ]
+  - kind: discovery
+    mechanic: >-
+      Around 150 Jokers, plus Tarot/Planet/Spectral consumables, card enhancements, editions and seals, unlocked over time and recorded in a collection; rare Legendary Jokers only come from a Spectral card.
+    why_it_works: >-
+      A huge, partly hidden pool means early runs keep revealing new rules; the collection grid shows blanks to fill, feeding a long tail of 'one more run' to see a combo or unlock a deck.
+    patterns: [ collection-checklist, meta-unlocks, one-more-run ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Collection screen and unlock conditions
+        needs_verification: true
+  - kind: submission
+    mechanic: >-
+      Turn-based, untimed play with a lo-fi CRT look and a looping chill soundtrack; a run takes roughly 30-60 minutes and can be paused at any decision.
+    why_it_works: >-
+      Low pressure and no reflex demands make it a 'solitaire with modern bells and whistles' that fits commutes and second screens, which helped the mobile release sell about half of the 5 million copies.
+    confidence: medium
+    evidence:
+      - type: article
+        title: GamesRadar – Balatro dev says solitaire was debatably the most important inspiration
+        url: https://www.gamesradar.com/games/roguelike/balatro-dev-says-solitaire-exists-at-the-peak-of-game-culture-and-was-debatably-the-most-important-inspiration-for-his-poker-roguelike
+        needs_verification: true
+    patterns: [ one-more-run ]
+
+hooks: [ low_price, short_session, streamer_friendly, word_of_mouth, free_updates ]
+
+success_signals:
+  - signal: Over 1 million copies in the first month and more than 5 million by January 2025, roughly half after the mobile release
+    evidence:
+      type: wiki
+      title: Balatro (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Balatro
+      needs_verification: false
+  - signal: Won Best Independent Game, Best Debut Indie Game and Best Mobile Game at The Game Awards 2024; GDC Awards Game of the Year; BAFTA Debut Game
+    evidence:
+      type: wiki
+      title: Balatro (Wikipedia) – awards
+      url: https://en.wikipedia.org/wiki/Balatro
+      needs_verification: false
+
+monetization: Premium one-time purchase (~$15) with free content updates and crossover Joker packs; mobile is premium or Apple Arcade, no microtransactions.
+
+criticisms:
+  - Score is hidden but calculable, so strategy-minded players resort to spreadsheets and calculators; the suspense design frustrates optimizers.
+  - Gambling imagery led PEGI to briefly rate it 18+ and delist it in some regions before it was reclassified 12+.
+  - Late-game and higher Stakes lean heavily on finding specific xMult Jokers; runs can feel decided by shop luck.
+  - Endless mode eventually overflows into NaN scores, showing that the economy of numbers has no long-term ceiling.
+
+lessons:
+  - Borrow a ruleset players already know as onboarding and spend novelty on what you layer on top of it.
+  - Multiplicative stacking (x on top of +) creates memorable spikes; additive bonuses alone rarely do.
+  - Sequence the payoff visibly, one contributor at a time, with rising audio; let players watch their machine work.
+  - Hiding exact outcomes buys suspense but costs optimizers; decide consciously who you design for.
+  - A tiny team can win with deep systems and minimal art if feedback is crisp and readable.
+
+status: draft
+contributors: [ atlas-research-agent ]

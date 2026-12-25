@@ -1,0 +1,41 @@
+id: duplicate-merge-ladder
+name: Duplicate merge ladder
+ko: 중복 합쳐 등급 올리기
+kinds:
+- challenge
+- discovery
+tier: situational
+description: 'Combine several identical maxed items into one visibly upgraded version, and repeat at the next tier (Adopt Me 4 to Neon, 4 Neons to Mega-Neon). For example, in Adopt Me!: four identical Full Grown pets fuse into a glowing Neon.'
+why_transferable: Turns the frustration of duplicates into a goal and creates natural trade demand.
+how_to_apply:
+- Require exact copies so duplicates become progress.
+- Give each tier a strong visual change (glow, rainbow).
+- Let players trade to find copies.
+pitfalls:
+- 16x requirements at tier two can feel impossible without trading or spending.
+- Merging can delete items players cared about; confirm before destructive merges.
+- 'Ethics: Watch minors and real-money trading; tie merges to play, not paid duplicates.'
+- 'Ethics: Keep tier-two reachable without trading so the goal does not become a monetisation lever.'
+keywords:
+- duplicate merge ladder
+- four to one fusion ladder
+- merge duplicates to upgrade
+- pet simulator 99
+- brotato
+- gossip harbor
+- 중복 합쳐 등급 올리기
+related:
+- story-as-currency-sink
+- player-trading-economy
+- shop-between-waves
+- care-builds-attachment
+fits_categories:
+- roguelite
+- mobile-casual-competitive
+- roblox
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 3
+  market: 4

@@ -1,0 +1,5 @@
+# Slugs deliberately left out of research/clusters.yaml, with a reason.
+# Every slug from research/candidates/*.yaml and research/all-slugs.txt was folded into a cluster,
+# so nothing is dropped: generic-sounding slugs (e.g. designed-for-conversation, blame-yourself-difficulty)
+# were kept because their candidate entries carry a concrete, actionable mechanic.
+[]

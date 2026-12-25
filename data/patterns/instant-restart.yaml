@@ -1,0 +1,38 @@
+id: instant-restart
+name: Instant restart
+ko: 즉시 재시작
+kinds:
+- challenge
+- submission
+tier: core
+description: Death returns the player to the start of a short challenge in about a second with one button and no menus or lives. Failure leads back into play in one tap and under a few seconds, with no loading or menus in between.
+why_transferable: When failure costs a second, players experiment and enter flow; the same holds for puzzles, racing and even UI tutorials.
+how_to_apply:
+- Keep challenge units short (one screen, one room, a 20-60 second level).
+- Bind restart to a single key and skip all death animations after a brief beat.
+- Preserve the player's learned information (layout) but reset the state fully.
+pitfalls:
+- Long run-backs to restart points quietly destroy this benefit (a common Silksong complaint).
+- Without short challenge units the restart just becomes a long repeat.
+- Burying retry behind ads or upsells every time kills the loop.
+keywords:
+- instant restart
+- instant respawn
+- cuphead
+- royal match
+- celeste
+- 즉시 재시작
+related:
+- single-number-to-beat
+- one-hit-choreography
+- distinctive-constrained-art-style
+- streak-at-risk
+fits_categories:
+- action-platformer
+- mobile-casual-competitive
+cost: low
+scores:
+  producer: 5
+  psychology: 5
+  transfer: 3
+  market: 5

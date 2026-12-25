@@ -1,0 +1,37 @@
+id: stealable-income-engine
+name: Stealable income engine
+ko: 훔쳐 갈 수 있는 수입원
+kinds:
+- challenge
+- fellowship
+tier: signature
+description: The assets that generate a player's income are physically in their base and can be carried away by other players. A button that locks your base for a short time, then must be re-pressed, creating a rhythm of returning home.
+why_transferable: Loss aversion plus revenge gives any idle game active tension and stories.
+how_to_apply:
+- Make each earner a visible object worth stealing, with its value displayed.
+- Let thieves carry it slowly back home so owners can chase.
+- Give owners a simple timed defence (lock, shield) and recovery.
+- Protect newcomers and cap losses so theft stays dramatic, not demoralising.
+pitfalls:
+- Young players can be upset by repeated losses; cap losses or add protection for newcomers.
+- Paid defences make it pay-to-win quickly.
+- Scripts and exploits target theft first.
+keywords:
+- stealable income engine
+- timed base shield
+- steal an egg
+- steal a brainrot
+- 훔쳐 갈 수 있는 수입원
+related:
+- three-word-rules
+- random-golden-window
+- movement-as-currency
+- variant-and-mutation-collection
+fits_categories:
+- roblox
+cost: medium
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 5
+  market: 5

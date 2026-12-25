@@ -1,0 +1,135 @@
+id: celeste
+title: Celeste
+ko_title: 셀레스트
+year: 2018
+developer: Maddy Makes Games (Maddy Thorson, Noel Berry)
+category: action-platformer
+genres: [ precision-platformer, action-platformer, narrative ]
+platforms: [ pc, switch, playstation, xbox ]
+links:
+  steam: https://store.steampowered.com/app/504230/
+  wikipedia: https://en.wikipedia.org/wiki/Celeste_(video_game)
+  forgiveness_article: https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html
+summary: A brutally hard single-screen precision platformer that feels kind - a tiny moveset (jump, climb, one 8-way air dash), invisible input forgiveness, instant respawn and a story about anxiety make hundreds of deaths feel like progress.
+unique_hook: Difficulty and kindness at once - the screens are extremely demanding, but dozens of hidden grace mechanics fudge every timing in the player's favor, death costs about a second, and an Assist Mode lets anyone reach the summit without judgment.
+audience: Players who like execution challenge and also players who never finish hard games; story-driven players drawn by its mental-health themes; speedrunners.
+first_minutes: Within a minute you have every core verb - jump, wall-climb, and an air dash that refills on landing - and the hair color shows whether your dash is available. The first screens teach by doing with no text; death is instant and you reappear at the screen's start in about a second. A chase by a dark reflection of Madeline and a mountain-climbing goal set the emotional stakes by the end of chapter 1.
+
+core_loop:
+  - Read a single-screen room and plan a line through it
+  - Attempt it with jump, climb (limited stamina) and one 8-direction air dash that refills on landing or green crystals
+  - Die and respawn at the screen start in about a second, keeping the lesson
+  - Clear the screen; the next screen introduces or twists one mechanic
+  - Optionally detour for a strawberry or the hidden cassette tape
+  - Finish the chapter's story beat; unlock B-side and later C-side remixes
+  - Return for golden strawberries (whole chapter without dying), Farewell DLC and speedruns
+
+fun_factors:
+  - kind: challenge
+    mechanic: "Hidden forgiveness systems: coyote time (jump still allowed briefly after leaving a ledge), jump buffering (a press shortly before landing triggers on the landing frame), halved gravity at the jump peak, jump and dash corner correction, a wall-jump window 2 pixels from the wall (about 5 for the super wall-jump), and stamina refunds."
+    why_it_works: Players attribute success to their own skill while the game silently widens every timing window, so near-misses become successes and failures feel like your fault rather than the controls'. Thorson describes this as fudging everything a tiny bit in the player's favor - a major reason the game feels kind despite its difficulty.
+    confidence: high
+    evidence:
+      - type: article
+        title: Celeste & Forgiveness - Maddy Thorson
+        url: https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html
+        needs_verification: false
+        note: Developer-written list of 10 forgiveness techniques including the 2px and ~5px wall-jump windows.
+    patterns: [ forgiving-input ]
+  - kind: challenge
+    mechanic: Death restarts only the current screen, respawning the player in about one second with no lives, no lost collectibles on screen restart, and a death counter that loading screens frame as something to be proud of.
+    why_it_works: Near-zero cost of failure turns death into an experiment; players attempt risky lines because trying costs nothing, and the reframed death count recasts failure as evidence of persistence.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Celeste difficulty and Assist Mode - VICE
+        url: https://www.vice.com/en/article/celeste-difficulty-assist-mode
+        needs_verification: false
+        note: Describes the game as built around dying, learning and eventually succeeding.
+      - type: observation
+        title: Loading screen tips tell players to be proud of their death count
+        needs_verification: true
+    patterns: [ instant-restart ]
+  - kind: expression
+    mechanic: "Layered optional difficulty: strawberries hidden behind harder detours (worth nothing but bragging rights), cassette tapes unlocking B-sides, C-sides after all B-sides, golden strawberries for deathless chapters, and Assist Mode (game speed down to 50%, infinite stamina, infinite dashes, invincibility)."
+    why_it_works: Each player self-selects their challenge level without a global difficulty menu, so the main path stays tuned while experts and newcomers both find their edge. Naming it Assist rather than Cheat removed the shame; Thorson says the team valued empowering players even though it breaks the intended design.
+    confidence: high
+    evidence:
+      - type: article
+        title: Celeste difficulty and Assist Mode - VICE
+        url: https://www.vice.com/en/article/celeste-difficulty-assist-mode
+        needs_verification: false
+        note: Cheat Mode renamed because it felt judgmental; strawberries, B-sides and Assist help players find their level.
+      - type: wiki
+        title: Celeste (video game) - Wikipedia
+        url: https://en.wikipedia.org/wiki/Celeste_(video_game)
+        needs_verification: false
+    patterns: [ opt-in-challenge-layers, visible-assist-options ]
+  - kind: sensation
+    mechanic: The dash has strong feedback - a freeze frame, screen shake, hair color change from red to blue when the dash is spent, particle trail - and an 8-way digital input that is crisp and predictable.
+    why_it_works: Clear state readouts (hair color) let the player know their resources without UI, and the punchy dash makes the single most important verb feel powerful every time, which sustains hundreds of retries.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Hair color indicates dash availability; dash has freeze-frame and shake
+        needs_verification: true
+    patterns: [ diegetic-minimal-ui, juicy-core-verb ]
+  - kind: narrative
+    mechanic: The climb of Celeste Mountain is a metaphor for anxiety and depression; Madeline's dark reflection becomes a chase sequence, then a boss, then an ally, and the mechanics change with the story (e.g., a chapter where you must calm down to float).
+    why_it_works: Mechanical struggle mirrors emotional struggle, so the player's own perseverance becomes part of the story; reaching the summit feels like a personal victory with meaning beyond skill.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Celeste (video game) - Wikipedia
+        url: https://en.wikipedia.org/wiki/Celeste_(video_game)
+        needs_verification: false
+        note: Won Games for Impact; story on mental health.
+    patterns: [ mechanics-as-metaphor ]
+  - kind: challenge
+    mechanic: Each chapter introduces one new environmental mechanic (moving blocks, wind, bubbles, feathers, core heat/cold) and develops it across its screens, escalating to a combined finale.
+    why_it_works: Teach, test, twist, combine gives a steady learning curve where the player always has one new idea to master, keeping novelty high without expanding the core moveset.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Chapter-specific mechanics structure
+        needs_verification: true
+    patterns: [ incremental-difficulty-ladder ]
+
+hooks: [ word_of_mouth, streamer_friendly, genre_revival, free_updates ]
+
+success_signals:
+  - signal: About 500,000 units in 2018, nearly 1 million by March 2020, 1.7 million by January 2025
+    evidence:
+      type: wiki
+      title: Celeste (video game) - Wikipedia
+      url: https://en.wikipedia.org/wiki/Celeste_(video_game)
+      needs_verification: false
+  - signal: Nominated for The Game Awards 2018 Game of the Year; won Best Independent Game and Games for Impact there, plus D.I.C.E. Action Game of the Year; Metacritic 88-94
+    evidence:
+      type: wiki
+      title: Celeste (video game) - Wikipedia
+      url: https://en.wikipedia.org/wiki/Celeste_(video_game)
+      needs_verification: false
+  - signal: Began as a PICO-8 prototype made in about three days; the forgiveness tweet thread (March 2020) became a widely cited game-feel reference
+    evidence:
+      type: article
+      title: Celeste dev explains how they made their game feel - GameSpot
+      url: https://www.gamespot.com/articles/celeste-dev-explains-how-they-made-their-game-feel/1100-6474775/
+      needs_verification: true
+
+monetization: Premium at about US$20; the Farewell chapter was a free update in 2019.
+
+criticisms:
+  - Late-game content (C-sides, Farewell) is extremely hard and can feel like a different game to casual players who came for the story.
+  - Some players find the celebrated death counter at odds with the game's otherwise gentle tone.
+  - Narrative beats can feel heavy-handed to some; the platforming-first audience sometimes skips dialogue.
+
+lessons:
+  - Fudge timing windows in the player's favor invisibly; players will credit their own skill.
+  - Make failure nearly free (one-second respawn) and players will attempt harder, more creative actions.
+  - Put challenge in optional layers (collectibles, remixed levels) so the main path can stay tuned for the median player.
+  - Offer accessibility options without shame by naming and framing them carefully.
+  - Show resource state on the character (hair color) instead of HUD so attention stays on the action.
+
+status: draft
+contributors: [ atlas-research-agent ]

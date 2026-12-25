@@ -1,0 +1,50 @@
+id: friend-squad-roles
+name: Friend squad roles
+ko: 친구끼리 나누는 역할
+kinds:
+- fellowship
+- expression
+tier: situational
+description: 'Co-op work splits naturally into jobs (one keeps the fire or drives, others scout, gather or fight), so every friend has a place without a class system. Variants: characters with a strong perk and a real drawback that make players need each other, and a mission-control seat where one player stays safe with maps, cameras or a manual and guides those in danger.'
+why_transferable: Emergent role splits give every friend a purpose in any co-op survival, factory or business game.
+how_to_apply:
+- Design 3-4 parallel jobs that all matter at the same time (maintain.
+- Gather.
+- Defend.
+- Give each character one rule-bending perk tied to a survival system.
+- Give the base player unique information (radar, cameras) and actions (open doors, disable traps).
+- Design each drawback so only a teammate's perk covers it, otherwise it duplicates character-as-ruleset.
+pitfalls:
+- One boring job (stoking.
+- Waiting) that nobody wants.
+- Solo play becomes impossible if jobs are strictly required.
+keywords:
+- friend squad roles
+- perk-and-drawback role characters
+- mission control role
+- coop role split business
+- asymmetric role characters
+- perk plus drawback characters
+- 99 nights in the forest
+- dont starve together
+- lethal company
+- 친구끼리 나누는 역할
+- 친구끼리 자연스러운 역할 분담
+- 장단점이 뚜렷한 역할 캐릭터
+- 기지에서 돕는 관제 역할
+related:
+- sanity-as-resource
+- shared-fragile-base
+- proximity-voice-as-mechanic
+- one-rule-per-monster
+fits_categories:
+- survival-sandbox
+- roblox
+- coop-social
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: Reviewers split perk-and-drawback roles between character-as-ruleset and friend-squad-roles; placed here because Don't Starve Together's point is interdependence, and mission-control seats join as a role variant.

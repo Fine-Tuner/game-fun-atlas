@@ -1,0 +1,39 @@
+id: mystery-consumable-gamble
+name: Mystery consumable gamble
+ko: 정체 모를 소모품 도박
+kinds:
+- discovery
+- fellowship
+tier: signature
+description: Hand players consumables or cursed objects whose effects are unknown or double-edged, so using one is a dare in front of friends. A good outcome is a shortcut; a bad one is a funny or terrifying disaster that everyone remembers.
+why_transferable: Daring a friend to use the unknown item is a social moment that works in any co-op game with consumables.
+how_to_apply:
+- Make 5-10 items with a clear upside and a hidden or random downside.
+- Show the item name and a vague hint but not the exact roll.
+- Make the result visible to the whole group (sound and animation).
+- Keep the table to 6-10 effects with at least two that are funny rather than lethal.
+- Make the outcome public and loud; the transfer value is the social dare, not the item.
+- Let the group learn item tendencies over sessions so daring evolves into informed risk-taking.
+pitfalls:
+- If downsides are pure punishment players stop using the items.
+- Too many unknowns makes outcomes feel arbitrary instead of daring.
+keywords:
+- mystery consumable gamble
+- mystery consumable dare
+- cursed shortcut gamble
+- phasmophobia
+- peak
+- 정체 모를 소모품 도박
+related:
+- proximity-voice-as-mechanic
+- shared-daily-seed
+- sanity-as-resource
+- noise-attracts-threat
+fits_categories:
+- coop-social
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 4

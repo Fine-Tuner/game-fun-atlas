@@ -1,0 +1,118 @@
+id: legend-of-mushroom
+title: Legend of Mushroom
+ko_title: 버섯커 키우기
+category: mobile-rpg-idle
+year: 2023
+developer: Joy Nice Games (4399)
+genres: [ idle-rpg, gacha ]
+platforms: [ android, ios ]
+links:
+  app_store_kr: https://apps.apple.com/kr/app/%EB%B2%84%EC%84%AF%EC%BB%A4-%ED%82%A4%EC%9A%B0%EA%B8%B0/id6467117398
+summary: An "RPG-themed slot machine" where boss kills drop magic lamps; every lamp tap rolls a random gear piece you equip or sell for EXP, stacked under 11 progression tracks that unlock over two weeks.
+unique_hook: Monster kills give no EXP. Character level only comes from opening lamps and selling the gear you don't keep, so the core verb is a gacha tap, not combat.
+audience: Broad casual-to-core mobile players in Korea, Japan and Taiwan, including MMORPG players looking for something lighter; Sensor Tower found its audience over-indexed on core gamers.
+first_minutes: A cute mushroom hero auto-fights waves; a lamp button glows at the bottom. Each tap pops a gear item with a rarity color and a green or red arrow versus your current piece; you equip or sell, level up, and the next stage starts. Korean voice lines and a popular comedian from the ads set a jokey tone. Auto-open unlocks at level 16.
+
+core_loop:
+  - Hero auto-fights waves of minions and a stage boss; bosses and dungeons drop lamps
+  - Tap a lamp to roll one random gear piece in one of 10 slots with random secondary stats
+  - Equip if better (arrow comparison), otherwise sell for gold and EXP; EXP is the main way to level
+  - Spend gold and time to raise lamp level, which raises odds of higher rarity
+  - Spend daily keys on mini-dungeons (Lamp Thief, Chrono Tower, Molten Ruins, Prayer Garden) and guild boss
+  - Unlock mounts, relics, skills, pals, souls and guild tech as new power tracks over the first 14 days
+  - Climb event leaderboards and guild-vs-guild for exclusive items; lamps run out, return tomorrow
+
+fun_factors:
+  - kind: sensation
+    mechanic: Each lamp tap is a micro-gacha roll with rarity color, stat arrows and an equip-or-sell decision; an auto-sell filter can open hundreds in a row while the phone charges.
+    why_it_works: Variable reward on every tap with a trivial decision attached. The player feels in control (equip/sell) while experiencing a slot-machine cadence; even a bad roll pays EXP, so no tap feels wasted.
+    patterns: [ juicy-core-verb, ritualized-reveal, every-roll-pays-something ]
+    confidence: high
+    evidence:
+      - type: article
+        title: "Deconstructor of Fun: The Magic of Legend of Mushroom"
+        url: https://www.deconstructoroffun.com/blog/2024/4/15/the-magic-of-legend-of-mushroom
+        needs_verification: false
+      - type: article
+        title: 머니투데이 체험기 — 램프로만 경험치와 아이템을 얻는 구조
+        url: https://www.mt.co.kr/tech/2024/02/10/2024020813103016706
+        needs_verification: false
+  - kind: discovery
+    mechanic: 11 power verticals (gear, mounts, artifacts, relics, skills/pals, hero level, lamp level, guild level, tech, prayer garden, souls) unlock one by one over the first 14 real days, each with its own launch event and pass.
+    why_it_works: Just as one track starts to plateau, a new system opens with fresh cheap upgrades, so the steep early power curve is reset several times. It feels like the game keeps getting bigger.
+    confidence: high
+    evidence:
+      - type: article
+        title: Deconstructor of Fun — progression verticals and unlock timing
+        url: https://www.deconstructoroffun.com/blog/2024/4/15/the-magic-of-legend-of-mushroom
+        needs_verification: false
+    patterns: [ interface-as-progression, geometric-cost-curve ]
+  - kind: challenge
+    mechanic: Lamp level as a meta-upgrade on the gacha itself (gold plus a timer to raise rarity odds), plus stage difficulty that rises faster than income.
+    why_it_works: Upgrading the odds is a long-term goal that changes the quality of every future roll, which players experience as investing in luck. The rising wall then creates the pause in which payment or daily return feels needed.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Deconstructor of Fun — lamp level mechanics
+        url: https://www.deconstructoroffun.com/blog/2024/4/15/the-magic-of-legend-of-mushroom
+        needs_verification: false
+    patterns: [ ritualized-reveal ]
+  - kind: fellowship
+    mechanic: Event leaderboards with exclusive mounts for top ranks, guild towns, inspect-and-compare panels, guild-vs-guild and a 3-player daily boss.
+    why_it_works: Peacocking. Comparing gear in public turns a solo slot loop into a status race, and early leaderboard winners get power that later players cannot match, which drives early spending.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Deconstructor of Fun — leaderboards, peacocking, no catch-up
+        url: https://www.deconstructoroffun.com/blog/2024/4/15/the-magic-of-legend-of-mushroom
+        needs_verification: false
+    patterns: [ visible-status-in-shared-spaces, single-number-to-beat ]
+  - kind: submission
+    mechanic: Daily key and lamp limits; when lamps run out the session ends and keys refresh after 24 hours.
+    why_it_works: A clear stop point turns the game into a daily ritual and gives a guilt-free exit; the refresh is the reason to come back tomorrow.
+    patterns: [ daily-cycle-pacing ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Deconstructor of Fun — daily comeback via key refresh
+        url: https://www.deconstructoroffun.com/blog/2024/4/15/the-magic-of-legend-of-mushroom
+        needs_verification: false
+
+hooks: [ short_session ]
+
+success_signals:
+  - signal: "Korea: 21 days as #1 daily grossing mobile game, beating domestic MMORPGs; record for a foreign non-MMORPG (Genshin had fewer than 10). About US$64M of US$97M lifetime revenue came from Korea by March 2024"
+    evidence:
+      type: data
+      title: Sensor Tower — 버섯커 키우기 6,400만 달러
+      url: https://sensortower.com/ko/blog/Growing-Mushroom-has-earned-64-million-dollars-in-revenue
+      needs_verification: false
+  - signal: About US$243M IAP in its first seven months worldwide, plus ad revenue
+    evidence:
+      type: data
+      title: Naavik — Lessons learned from AFK Journey
+      url: https://naavik.co/digest/lessons-learned-from-afk-journey/
+      needs_verification: false
+  - signal: First foreign mobile game to top weekly Korean grossing over Lineage M since Umamusume in 2022
+    evidence:
+      type: article
+      title: Korean press coverage, January 2024 (Newsis, YTN)
+      url: https://www.newsis.com/view/NISX20240124_0002603942
+      needs_verification: true
+
+monetization: Starter bundles from US$0.99 to 9.99, a battle pass on nearly every system (free / 4.99 / 9.99), key and lamp packs, shard gacha for skills and pals, remove-ads pack. Spending buys more taps of the core slot machine, so paying intensifies exactly the fun the game is about. Heavy launch UA (AdMob, Unity, TikTok, YouTube; comedian 나선욱 ads) then organic search traffic.
+
+criticisms:
+  - '"An idle game you cannot leave idle": lamps must be tapped by hand to progress, which tires busy players.'
+  - Cluttered UI with event pop-ups covering the boss HP bar.
+  - Leaderboard rewards with no catch-up create early-spender lock-in and a sharkfin revenue curve.
+  - Trust problems in Korea (payment errors, unclear operator identity, speculation about chart manipulation) and very thin art and gameplay.
+
+lessons:
+  - If your audience likes rolling for loot, make the roll the core verb and let every roll pay something.
+  - Stagger system unlocks across days so the power curve gets a fresh steep start just as the previous one flattens.
+  - A daily resource cap gives a clean exit and a reason to return.
+  - Public compare panels convert private numbers into social status; pair them with catch-up mechanics or late joiners churn.
+
+status: draft
+contributors: [ atlas-research-agent ]

@@ -1,0 +1,120 @@
+id: valheim
+title: Valheim
+ko_title: 발헤임
+category: survival-sandbox
+year: 2021
+developer: Iron Gate Studio
+genres: [ survival, crafting, co-op, open-world, action ]
+platforms: [ pc, console ]
+links:
+  steam: https://store.steampowered.com/app/892970/
+summary: A Viking co-op survival game that strips out punishing needs (no hunger damage, no thirst) and replaces them with buffs for eating and resting, sending small groups on biome-by-biome expeditions gated by boss trophies and ore.
+unique_hook: Survival needs are framed entirely as rewards - food raises max health and stamina, a warm furnished home grants the Rested buff - so the "survival" chores feel like preparation for adventure rather than upkeep.
+audience: Groups of 2-10 friends on PC who want an adventure-survival game with low tedium; also solo players drawn by atmosphere and exploration.
+first_minutes: A raven-delivered intro drops you on a stone altar in the calm Meadows. Huginn the raven pops up with short hints as you pick up stones and branches, craft a club and hammer, and place a workbench that unlocks building. You eat berries and mushrooms and immediately see your health bar grow, then build a lean-to with a fire, sit by it, and receive the Rested buff. The first boss altar (Eikthyr) is pointed out early, giving a goal within the first hour.
+
+core_loop:
+  - Eat up to three foods to raise max health/stamina, then venture out from a Rested state
+  - Explore a biome, gather materials and fight its creatures
+  - Return home (by boat, portal or on foot) to craft and upgrade gear at stations whose level depends on surrounding upgrades
+  - Find and summon the biome's boss with collected offerings; its trophy/drop unlocks the tool needed for the next biome's resources
+  - Build and furnish bases that raise Comfort and the Rested duration
+  - Push into the next, more dangerous biome (Meadows -> Black Forest -> Swamp -> Mountain -> Plains -> Mistlands -> Ashlands)
+
+fun_factors:
+  - kind: challenge
+    mechanic: Food has no starvation penalty; each of three food slots adds max health/stamina for a timed duration that decays, and Comfort around beds/fires extends the Rested buff (faster stamina regen, skill gain) from roughly 8 minutes upward by comfort level.
+    why_it_works: Positive reinforcement instead of punishment turns upkeep into a pre-expedition ritual players want to perform. Players feel stronger for engaging with systems rather than nagged when they forget, which keeps the tone adventurous and lowers churn from tedium.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Valheim is better because it rejects boring survival systems (PC Gamer)
+        url: https://www.pcgamer.com/valheim-is-better-because-it-rejects-boring-survival-systems
+        needs_verification: true
+        note: Only headline/subtitle retrieved ("RIP starvation and repair bills").
+      - type: interview
+        title: Iron Gate interviews (Automaton, PC Gamer) on simulation being subordinate to gameplay
+        needs_verification: true
+        note: Search summaries report devs saying mechanics should reward, not punish.
+      - type: wiki
+        title: Comfort and Rested guides (Mobalytics, Corrosionhour)
+        needs_verification: true
+        note: Guides disagree on exact numbers across versions.
+    patterns: [ needs-as-buffs ]
+  - kind: discovery
+    mechanic: Procedurally generated seeds with biomes of clearly tiered danger; metal ores cannot pass through portals, forcing ore to be carried by boat or cart over land and sea.
+    why_it_works: The portal restriction turns resource gathering into planned journeys with real logistics and risk, generating memorable co-op stories (a boat full of iron, a storm, a sea serpent). Visible but unreachable dangers (looming mountains, plains) create anticipation.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Portal ore restriction and biome tiers
+    patterns: [ logistics-restriction-creates-journeys, material-tier-ladder ]
+  - kind: challenge
+    mechanic: Stamina-based melee with parry, block and dodge; bosses are summoned at altars with offerings found in the world; boss trophies hung at the start altar grant a selectable power.
+    why_it_works: Souls-lite combat with clear tells rewards skill over grind; summoning means players choose when to commit, and the trophy ritual is a tangible, shared memory marker.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Boss summoning and Forsaken powers
+    patterns: [ player-summoned-boss ]
+  - kind: sensation
+    mechanic: Low-poly models with modern lighting, volumetric fog, dynamic weather and water; boat sailing with sail physics and waves.
+    why_it_works: The look is cheap to produce but atmospherically rich; sailing into a storm at sunset is a frequent "screenshot moment" that sells the fantasy and spreads on social media.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Valheim art director interview on rule-of-cool aesthetic (Sportskeeda)
+        needs_verification: true
+    patterns: [ clumsy-body-comedy ]
+  - kind: expression
+    mechanic: Freeform structural building with structural integrity (colour-coded stability), roof requirements for fires, and comfort items that have mechanical value.
+    why_it_works: Building has stakes (collapse, rain, smoke) and functional payoff (Comfort), so decorating is never purely cosmetic; groups take pride in shared longhouses.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Building stability and Comfort mechanics
+    patterns: [ needs-as-buffs ]
+  - kind: fellowship
+    mechanic: Up to 10 players on a dedicated or hosted world; characters are portable between worlds; enemy difficulty scales with nearby players.
+    why_it_works: Shared expeditions and shared bases make the game a social hangout; the viral spread came largely from friend groups pulling each other in.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Valheim may well be Steam's biggest-ever viral hit (PC Gamer)
+        url: https://pcgamer.com/valheim-may-well-be-steams-biggest-ever-viral-hit
+        needs_verification: true
+    patterns: []
+
+hooks: [ co_op, word_of_mouth, low_price, early_access_iteration, streamer_friendly ]
+
+success_signals:
+  - signal: 12 million copies sold (reported by Embracer in 2023)
+    evidence:
+      type: article
+      title: Valheim has crafted 12 million sold copies (Game Developer)
+      url: https://gamedeveloper.com/business/-i-valheim-i-has-crafted-12-million-sold-copies
+      needs_verification: true
+  - signal: Over 2 million copies in under two weeks of Early Access with a very small team
+    evidence:
+      type: article
+      title: PC Gamer Iron Gate interview coverage
+      url: https://www.pcgamer.com/valheim-developer-says-zelda-and-skyrim-were-bigger-influences-than-survival-games
+      needs_verification: false
+
+monetization: Premium, about 20 USD; no microtransactions; biome updates delivered free during a long Early Access.
+
+criticisms:
+  - Very slow Early Access update cadence after the viral launch frustrated players.
+  - Late-game grinding for materials and long sailing trips can feel tedious.
+  - Some biomes (Swamp, Mistlands) frustrate with visibility and difficulty spikes.
+  - Death penalty (corpse run plus skill loss) can be harsh for solo players.
+
+lessons:
+  - Reward players for engaging with maintenance systems instead of punishing neglect.
+  - Constrain one logistic (e.g. no teleporting ore) to create journeys and stories.
+  - Let players choose when to start the big fight via summonable bosses.
+  - Strong lighting and atmosphere can carry cheap, stylised assets.
+  - Small co-op groups spread a game faster than marketing.
+
+status: draft
+contributors: [ atlas-research-agent ]

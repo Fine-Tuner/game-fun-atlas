@@ -1,0 +1,89 @@
+id: murder-mystery-2
+title: Murder Mystery 2
+ko_title: 머더 미스터리 2
+category: roblox
+year: 2014
+developer: Nikilis
+genres: [ social-deduction, party, pvp ]
+platforms: [ roblox, pc, mobile, console ]
+summary: A quick-round social deduction game - one secret Murderer, one Sheriff, everyone else Innocent - whose knife and gun skins became one of Roblox's biggest trading economies, keeping a decade-old game in the top 10.
+unique_hook: A tiny, readable hidden-role round where the weapon you flaunt is a collectible with community market value - round play and trading reinforce each other.
+audience: Roblox players aged roughly 8-15, playing with friends or strangers; traders and collectors; YouTubers doing murderer montages.
+first_minutes: You load into a lobby, get teleported to a map and see your role card - most likely Innocent. You collect coins scattered on the map, hear a scream, and see someone with a knife; within three minutes you have died or watched the Sheriff take a shot. The next round you might be the Murderer, which is the hook.
+core_loop:
+  - Get a random role - Murderer, Sheriff or Innocent - on a rotating map
+  - Innocents collect coins and survive; Sheriff deduces and shoots; Murderer hunts unseen
+  - If the Sheriff dies, their gun drops and any Innocent can become the hero
+  - Round ends in a few minutes; earn coins and XP
+  - Spend coins/Robux on boxes for knife and gun skins, then trade and show them off
+fun_factors:
+  - kind: fellowship
+    mechanic: Hidden roles with asymmetric goals; the Murderer must hide in a crowd; the Sheriff gets one gun and a miss can kill an Innocent.
+    why_it_works: Simple bluff and deduction that kids grasp instantly; suspicion and betrayal create stories and banter among friends.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Round roles as played
+    patterns: [ tiny-hidden-role-round ]
+  - kind: fantasy
+    mechanic: Being picked as the Murderer (random, with a visible chance boost via perks) gives a short power-trip round.
+    why_it_works: Rare high-power role is a variable reward - every round is a lottery for the fun role, which drives "one more round".
+    patterns: [ one-more-run, tiny-hidden-role-round ]
+    confidence: low
+    evidence:
+      - type: observation
+        title: Role rotation
+  - kind: sensation
+    mechanic: Dropped gun when the Sheriff dies lets any Innocent grab it and become the hero.
+    why_it_works: Comeback mechanic that keeps everyone alive invested until the end; produces clutch moments for clips.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Gun drop rule
+    patterns: [ rescue-is-a-mechanic ]
+  - kind: expression
+    mechanic: Knife and gun skins in tiers (Godly, Chroma, Ancient, Unique) from boxes and seasonal events; event items start abundant and appreciate as supply shrinks.
+    why_it_works: Your weapon is visible only when you use it, so pulling a rare knife as Murderer is a status reveal; scarcity and seasonality create collector psychology.
+    patterns: [ collection-checklist, player-trading-economy, visible-status-in-shared-spaces ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Murder Mystery 2 Trading Guide 2026 (RoWatcher)"
+        url: https://rowatcher.com/news/murder-mystery-2-trading-guide-2026-how-the-knife-economy-works
+        needs_verification: false
+  - kind: fellowship
+    mechanic: Player trading with community-made value lists (no official list from the developer), trading Discords and value YouTube videos.
+    why_it_works: A meta-game outside rounds; trading builds social status and lets players who lose rounds still "win" economically.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Murder Mystery 2 Trading Guide 2026 (RoWatcher)"
+        url: https://rowatcher.com/news/murder-mystery-2-trading-guide-2026-how-the-knife-economy-works
+        needs_verification: false
+    patterns: [ player-trading-economy ]
+hooks: [ short_session, word_of_mouth, streamer_friendly ]
+success_signals:
+  - signal: "#7 most-played Roblox experience of 2026 and 2M+ peak concurrent in 2026, more than a decade after launch"
+    evidence:
+      type: data
+      title: Roblox 2026 Replay stats (Beebom)
+      url: https://beebom.com/roblox-2026-replay-stats-revealed/
+      needs_verification: false
+  - signal: Over 24.6 billion lifetime visits; seasonal events (Christmas 2025 30-tier battle pass with crafting, Valentine's 2026 daily-quest currency)
+    evidence:
+      type: article
+      title: "Murder Mystery 2 Trading Guide 2026 (RoWatcher)"
+      url: https://rowatcher.com/news/murder-mystery-2-trading-guide-2026-how-the-knife-economy-works
+      needs_verification: false
+monetization: Free-to-play. Weapon boxes and Godly bundles for Robux, seasonal event passes and event currencies, radio/elite game passes. All purchases are cosmetic; trading gives paid items a resale value, which increases willingness to pay.
+criticisms:
+  - Trading scams (fake middlemen, item switching) and a 2017 duplication glitch that forced trading to be paused.
+  - Gameplay has changed little in a decade; rounds can feel samey.
+  - Teamers and murderer camping can spoil public rounds.
+lessons:
+  - A 3-minute hidden-role round is enough of a core if roles rotate and stakes flip.
+  - Cosmetics shown at the moment of power (the kill) are worth more than cosmetics always on screen.
+  - Seasonal limited items that appreciate over time sustain a trading meta for years.
+  - Give everyone left a way to be the hero (dropped weapon) so the round stays tense.
+status: draft
+contributors: [ atlas-research-agent ]

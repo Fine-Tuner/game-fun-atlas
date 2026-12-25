@@ -1,0 +1,93 @@
+id: bongo-cat
+title: Bongo Cat (Steam)
+ko_title: 봉고 캣
+category: idle-incremental
+year: 2025
+developer: Irox Games
+genres: [ idle, desktop-companion, clicker ]
+platforms: [ pc ]
+links:
+  steam: https://store.steampowered.com/app/3419430/Bongo_Cat/
+summary: A free desktop pet built on a 2018 meme. The cat drums on your taskbar for every key press and mouse click, those inputs become points, and periodic drops of tradable cosmetic hats turn ordinary work into a slow loot game.
+unique_hook: Your real computer use is the input. Typing an email or playing another game feeds the meter, so the game generates progress without ever asking for attention, while a visible, reactive mascot keeps it emotionally present.
+audience: Steam users of all kinds, streamers, office workers and gamers who want a cute companion running in the corner; collectors and item traders.
+first_minutes: Install for free, a familiar meme cat appears above the taskbar and immediately slaps in sync with whatever you type. The counter climbs from the first keystroke; within a short session the first item drop arrives and you can put a hat on the cat. Zero tutorial is needed.
+core_loop:
+  - Use the computer normally; each key press or click makes the cat drum and adds a point
+  - Points accumulate toward unlocks and shop items while play time triggers periodic item drops
+  - Open drops of cosmetic hats/skins with tiered rarity (Common 90% ... Legendary 1 in 500,000)
+  - Equip, show off, or sell/trade items on the Steam Community Market
+  - Return for events, achievements, collabs and multiplayer where other players' cats share your screen
+fun_factors:
+  - kind: submission
+    mechanic: Global key and click counting - the cat animates per input and the counter rises with zero dedicated play.
+    why_it_works: Reframes mundane activity as progress; players forget it is running and later feel pleasantly surprised by a big number. There is no failure, no attention cost and no guilt, which makes it the most frictionless "game" possible to keep open.
+    patterns: [ low-input-high-output, desktop-strip-ui ]
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Steam store page - typing, clicking and playing earn points; cat punches the taskbar per press
+        url: https://store.steampowered.com/app/3419430/Bongo_Cat/
+        needs_verification: false
+  - kind: sensation
+    mechanic: A beloved meme character reacts instantly to every keystroke with a paw slap and sound, and can be resized and customized.
+    why_it_works: Immediate, personal feedback on something the player was going to do anyway; it turns typing into a tiny drum performance. Familiar meme recognition lowers the barrier to install.
+    patterns: [ juicy-core-verb, reactive-dialogue-priority-queue, familiar-ruleset-as-onboarding ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "AUTOMATON: Bongo Cat revenue and origins (2025)"
+        url: https://automaton-media.com/articles/newsjp/bongo-cat-20250627-346431/
+        needs_verification: false
+        note: Began as a test of the Steam market with a stone-drilling prototype; the meme cat replaced it.
+  - kind: discovery
+    mechanic: Item drops use explicit rarity odds (Common 90%, Uncommon 9.5%, Rare 0.49%, Epic 0.01%, Legendary 1 in 500,000) and items are tradable on the Steam market.
+    why_it_works: A slot-like variable reward on a slow drip, plus real resale value, gives a reason to keep the cat open for weeks. Market prices act as social proof that your hat is special.
+    confidence: high
+    evidence:
+      - type: store_page
+        title: Steam store page - published drop rarity table
+        url: https://store.steampowered.com/app/3419430/Bongo_Cat/
+        needs_verification: false
+    patterns: [ show-the-odds, player-trading-economy ]
+  - kind: fellowship
+    mechanic: Multiplayer update lets many players' cats appear on one screen; hats are visible to friends and streams; seasonal events and crossover collabs.
+    why_it_works: Turns a solitary background toy into shared presence - a low-effort way to be "together" while working. Visible cosmetics give status.
+    confidence: low
+    evidence:
+      - type: article
+        title: PC Gamer headline on multiplayer allowing up to 100 cats on screen
+        url: https://www.pcgamer.com/games/life-sim/bongo-cat-still-one-of-the-biggest-games-on-steam-gets-even-bigger-with-multiplayer-you-can-now-have-up-to-100-cats-on-your-screen-at-once-all-of-them-happily-bapping-away-as-their-owners-type
+        needs_verification: true
+    patterns: [ desktop-strip-ui ]
+hooks: [ low_price, word_of_mouth, streamer_friendly, free_updates ]
+success_signals:
+  - signal: Reached about 150,000 concurrent players and 4th on Steam's most-played list in April 2025; later all-time peak reported at 210,857
+    evidence:
+      type: article
+      title: Gamepressure and dlcompare coverage of Bongo Cat player counts
+      url: https://www.dlcompare.com/gaming-news/bongo-cat-hits-210k-players-as-idle-games-take-over-steam
+      needs_verification: false
+  - signal: Overwhelmingly Positive, 96% of about 33,000 English reviews
+    evidence:
+      type: store_page
+      title: Steam store page
+      url: https://store.steampowered.com/app/3419430/Bongo_Cat/
+      needs_verification: false
+  - signal: Developer estimated about half of concurrent users were bots farming tradable items; net revenue only about $3,000/month, but it drove 50,000+ wishlists for the studio's next game OKU
+    evidence:
+      type: article
+      title: "AUTOMATON: Bongo Cat earns little but works as marketing"
+      url: https://automaton-media.com/articles/newsjp/bongo-cat-20250627-346431/
+      needs_verification: false
+monetization: Free to play; cosmetic DLC packs, a seasonal pass and Steam market fees. Explicitly a loss-making marketing funnel - wishlisting the studio's next game OKU grants exclusive items.
+criticisms:
+  - Bot farms inflate player counts and suppress item prices; trading restrictions to fight bots also hurt real players.
+  - Barely a game - critics question whether it has any decisions at all.
+  - Tradable loot on a slot-style rarity table raises gambling-adjacent concerns; meme creators' involvement was unclear at launch.
+lessons:
+  - Count activity the player already does as play; ambient input lowers the cost of staying installed to zero.
+  - A free, tiny, viral toy can be a marketing channel for a bigger game; wire the funnel in (wishlist rewards).
+  - Tradable rewards on Steam attract bots; design anti-bot limits before launch, not after.
+status: draft
+contributors: [ atlas-research-agent ]

@@ -1,0 +1,51 @@
+id: shared-restock-shop
+name: Shared server stock
+ko: 서버 공용 상점
+kinds:
+- fellowship
+- discovery
+- expression
+tier: situational
+description: Random stock (a shop, a conveyor belt of items, other players' pulls) is the same for everyone in the server and refreshes on a short visible clock, so the server reacts together.
+why_transferable: A shared clock turns solo shopping into a group event and creates appointment play in short slices.
+how_to_apply:
+- Show the countdown on screen at all times.
+- Make rare stock appear rarely and sell out per player or per server.
+- Announce rare stock to the server so players call it out together.
+- Show recent pulls from friends and random players.
+- Show rarity and price clearly on each item.
+pitfalls:
+- Too short a timer makes it noise; too long removes the heartbeat.
+- Paid restock skips can feel unfair if rare items are only practically reachable with money.
+- Paid rerolls read as paywall (player petitions).
+- 'Ethics: Paid restock skips risk pay pressure; keep restock earned.'
+keywords:
+- shared server stock
+- shared rotating restock shop
+- pick from others' luck
+- shared loot conveyor
+- shared restock timer
+- rotating shop stock
+- pick from others luck
+- 99 nights in the forest
+- grow a garden
+- pokemon tcg pocket
+- 서버 공용 상점
+- 다 같이 보는 재입고 상점
+- 남의 뽑기에서 고르기
+- 모두 앞을 지나는 전리품 벨트
+related:
+- world-jackpot-event
+- player-trading-economy
+- visible-status-in-shared-spaces
+- stealable-income-engine
+fits_categories:
+- roblox
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 3
+  market: 4
+debate_note: Merged pick from others' luck, shared loot conveyor here because they deliver the same mechanic and feeling.

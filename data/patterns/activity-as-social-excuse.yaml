@@ -1,0 +1,51 @@
+id: activity-as-social-excuse
+name: Hangout first
+ko: 먼저 어울리는 공간
+kinds:
+- fellowship
+- submission
+- discovery
+tier: situational
+description: 'Build a space where friends enjoy simply hanging out: a low-attention shared activity (fishing), open toys (chalk, instruments, emotes), or a roleplay stage where every prop is free from the start. A collection layer can come later.'
+why_transferable: Third places need something to do; any multiplayer game can include a lounge activity.
+how_to_apply:
+- Make the core activity simple, slow and penalty-free.
+- Keep the map small so players are near each other.
+- Show chat as speech bubbles above avatars.
+- Start with a place and roles that make hanging out easy.
+- Spawnable props and roles in a menu from second one.
+pitfalls:
+- Public lobbies need moderation tools.
+- Shallow activity leads to drop-off once novelty fades.
+- 'Ethics: Hangouts for minors need strong moderation and chat safety.'
+keywords:
+- hangout first
+- activity as social excuse
+- social space first, then collect
+- props, not progression
+- social sandbox toys
+- idle hands hangout
+- social space first then collect
+- default hangout network effect
+- props not progression
+- instant free toolbox
+- 먼저 어울리는 공간
+- 수다 떨 핑계가 되는 활동
+- 먼저 놀이터, 그다음 수집
+- 성장 말고 소품
+- 함께 노는 장난감
+related:
+- care-builds-attachment
+- collection-checklist
+- show-the-odds
+- three-word-rules
+fits_categories:
+- cozy-sim
+- roblox
+cost: medium
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 3
+  market: 4
+debate_note: Merged social space first, then collect, props, not progression, social sandbox toys here because they deliver the same mechanic and feeling.

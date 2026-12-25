@@ -1,0 +1,33 @@
+id: parallel-puzzle-gating
+name: Parallel puzzle gating with soft-gated extras
+ko: 여러 퍼즐 동시 개방
+kinds:
+- challenge
+tier: situational
+description: 'Offer several unsolved puzzles at once and mark the hardest as optional extras, so stuck players can switch problems. For example, in Baba Is You: world map organised by the word each area introduces.'
+why_transferable: Being stuck is the main churn point in puzzle content; parallel options keep momentum.
+how_to_apply:
+- Open a hub of 5-10 puzzles where only a subset is needed to progress.
+- Label the hardest as "Extra" and avoid numbering that implies linear order.
+- Provide unlimited undo/restart.
+pitfalls:
+- Numbered levels imply an order and trap players on hard ones.
+- Too many open puzzles can overwhelm and scatter focus.
+keywords:
+- parallel puzzle gating with soft-gated extras
+- parallel puzzle gating
+- baba is you
+- 여러 퍼즐 동시 개방
+related:
+- rules-as-objects
+- one-verb-deep-system
+- one-insight-per-puzzle
+- free-revision
+fits_categories:
+- narrative-puzzle
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 2
+  market: 3

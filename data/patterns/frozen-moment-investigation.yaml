@@ -1,0 +1,35 @@
+id: frozen-moment-investigation
+name: Frozen moment investigation
+ko: 멈춘 순간 속을 조사
+kinds:
+- discovery
+- narrative
+tier: signature
+description: 'Present key story beats as explorable frozen 3D tableaux with a few seconds of audio; the player walks inside the moment to gather clues. For example, in Return of the Obra Dinn: each death is a frozen 3D tableau plus a few seconds of audio.'
+why_transferable: Replaces cutscenes with active observation, turning story delivery into gameplay.
+how_to_apply:
+- Stage each moment densely with incidental details and bystanders.
+- Pair it with a short audio clip that sets context but does not explain.
+- Allow revisiting old moments later with new knowledge.
+pitfalls:
+- Expensive if each tableau needs bespoke posing; limit count.
+- Players may get lost without guidance about what to look for.
+keywords:
+- frozen moment investigation
+- reverse chronology reveal
+- return of the obra dinn
+- 멈춘 순간 속을 조사
+related:
+- evidence-elimination
+- distinctive-constrained-art-style
+- free-revision
+- knowledge-as-progression
+fits_categories:
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 2
+  psychology: 3
+  transfer: 5
+  market: 1
+debate_note: Market (1) called it Obra Dinn specific; kept because a frozen tableau is cheaper than a cutscene and no other pattern covers stepping into a moment.

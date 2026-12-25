@@ -1,0 +1,35 @@
+id: streak-reset-tension
+name: Streak counter with full reset
+ko: 한 번 실수에 0으로
+kinds:
+- challenge
+tier: signature
+description: 'Progress is a visible streak counter (0 to N) and any single mistake resets it to zero. For example, in The Exit 8: one binary decision per loop (go forward or turn back) with an exit counter from 0 to 8.'
+why_transferable: Loss aversion grows with every correct step, producing rising tension with no extra content.
+how_to_apply:
+- Show the counter prominently in the world (an exit sign number).
+- Keep each step short so a reset costs minutes, not hours.
+- Keep N small (around 8).
+pitfalls:
+- Long steps or opaque failure reasons make resets rage-inducing.
+- Players may feel the reset is arbitrary if the mistake was unclear.
+keywords:
+- streak counter with full reset
+- streak reset tension
+- binary judgement loop
+- the exit 8
+- 한 번 실수에 0으로
+related:
+- learn-the-baseline
+- slow-burn-unease
+- anomaly-as-hook
+- knowledge-as-progression
+fits_categories:
+- narrative-puzzle
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 4
+  market: 3
+debate_note: Producer wanted it merged into streak-at-risk; kept because a counter that is the only progress (The Exit 8) is the opposite structure from a bonus streak on top of progress.

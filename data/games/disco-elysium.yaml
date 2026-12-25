@@ -1,0 +1,131 @@
+id: disco-elysium
+title: Disco Elysium
+ko_title: 디스코 엘리시움
+category: narrative-puzzle
+year: 2019
+developer: ZA/UM
+genres: [ rpg, detective, narrative, isometric ]
+platforms: [ pc, console ]
+links:
+  steam: https://store.steampowered.com/app/632470/
+  wikipedia: https://en.wikipedia.org/wiki/Disco_Elysium
+summary: A combat-free detective RPG where your 24 skills are voices in your head that interrupt conversations, argue with you and lie to you, so building a character means building a personality.
+unique_hook: Skills are characters. Each of the 24 skills speaks as its own narrator inside dialogue, so stats are not just numbers but competing inner voices, and failing a check produces some of the best writing.
+audience: Readers of literary fiction and fans of tabletop RPGs who enjoy dense dialogue, dark humour, politics and role-playing a broken person; little appeal to players who want action.
+first_minutes: You wake up hungover and nameless in a trashed hostel room, and your Ancient Reptilian Brain and Limbic System talk to you before you even open your eyes. Getting your tie off the ceiling fan and finding your shoes are mini skill-check puzzles; you then meet your partner Kim Kitsuragi and see the corpse hanging behind the hostel.
+
+core_loop:
+  - Talk to characters; skills interject with ideas, warnings and jokes based on their level
+  - Choose dialogue options, some gated by visible dice checks (2d6 plus skill vs difficulty)
+  - Pass or fail; both branches produce new content and consequences
+  - Collect clues and leads, follow up with Kim and witnesses across the district
+  - Internalise thoughts in the Thought Cabinet over in-game time for bonuses and drawbacks
+  - Spend skill points to shape which voices are loudest
+  - Close the murder case and decide what kind of person and politics your detective has
+
+fun_factors:
+  - kind: narrative
+    mechanic: Four attributes (Intellect, Psyche, Physique, Motorics) with six skills each, for 24 skills; each skill speaks as a distinct voice in dialogue via passive checks the player does not trigger.
+    why_it_works: Character progression becomes characterisation. Raising Electrochemistry or Inland Empire changes what you hear and therefore who you are, so a build is a personality and the player feels genuinely inhabited by a mind.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Disco Elysium (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Disco_Elysium
+        needs_verification: false
+        note: 4 attributes x 6 skills = 24; dice-based checks.
+      - type: article
+        title: Your skills talk to you in Disco Elysium (PC Gamer)
+        url: https://www.pcgamer.com/au/your-skills-talk-to-you-in-disco-elysium-an-inventive-rpg-that-keeps-impressing/
+        needs_verification: false
+        note: Describes skills as separate arguing voices such as a personified lizard brain.
+    patterns: [ skills-as-inner-voices ]
+  - kind: narrative
+    mechanic: Visible active checks show the odds before you choose; failure branches are fully written, often funnier or more revealing than success.
+    why_it_works: Removes the urge to save-scum because failing is content, not punishment. Players lean into risky choices, and the game feels like a tabletop session with a game master who rewards bold role-play.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Check odds shown on dialogue options; failed checks lead to unique scenes
+      - type: article
+        title: Disco Elysium has great character building (The Escapist)
+        url: https://www.escapistmagazine.com/disco-elysium-character-building-fascinating/
+        needs_verification: true
+    patterns: [ failure-is-content ]
+  - kind: expression
+    mechanic: The Thought Cabinet; ideas unlocked in conversation can be internalised in limited slots over in-game time, granting bonuses and sometimes penalties.
+    why_it_works: Turns beliefs into equipment. Players choose ideologies and obsessions that shape stats, so expression of identity has mechanical weight and delayed payoff creates anticipation.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Disco Elysium (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Disco_Elysium
+        needs_verification: false
+    patterns: [ beliefs-as-equipment ]
+  - kind: expression
+    mechanic: Political and personal alignment emerges from dialogue picks (communist, fascist, ultraliberal, moralist and many more); the protagonist has limited material power by design.
+    why_it_works: The designers chose a Yojimbo-style hero who cannot reshape the world, only what it means to him. Role-play is about meaning rather than conquest, which makes small choices feel intimate and honest.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Player agency, politics, and narrative design in Disco Elysium (Game Developer, Justin Keenan GDC Podcast)
+        url: https://gamedeveloper.com/design/player-agency-politics-and-narrative-design-in-disco-elysium-
+        needs_verification: false
+    patterns: [ beliefs-as-equipment ]
+  - kind: discovery
+    mechanic: A small but deep map (Martinaise) with many reasons to revisit characters and locations as skills, time of day and case progress open new lines.
+    why_it_works: Density over size means every corner hides writing; returning to a known person with a new clue or a higher skill feels like unlocking a hidden door made of words.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Player agency, politics, and narrative design in Disco Elysium (Game Developer)
+        url: https://gamedeveloper.com/design/player-agency-politics-and-narrative-design-in-disco-elysium-
+        needs_verification: false
+    patterns: [ small-dense-world ]
+  - kind: fellowship
+    mechanic: Kim Kitsuragi, a calm partner who reacts to everything you do, keeps a notebook and quietly judges or supports you.
+    why_it_works: A grounded companion gives emotional feedback on the player's absurd choices, providing a moral mirror and a relationship that grows through shared work.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Kim comments on most major choices and his trust shapes the ending
+    patterns: [ reactive-dialogue-priority-queue ]
+
+hooks: [ word_of_mouth ]
+
+success_signals:
+  - signal: Won all four nominations at The Game Awards 2019 (Best Independent Game, Narrative, RPG, Fresh Indie Game)
+    evidence:
+      type: wiki
+      title: Disco Elysium (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Disco_Elysium
+      needs_verification: false
+  - signal: Over 5 million copies sold as of September 2025
+    evidence:
+      type: wiki
+      title: Disco Elysium (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Disco_Elysium
+      needs_verification: false
+  - signal: The Final Cut (2021) added full voice acting for about 100 characters including skills
+    evidence:
+      type: wiki
+      title: Disco Elysium (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Disco_Elysium
+      needs_verification: false
+
+monetization: Premium purchase; The Final Cut was a free upgrade for existing owners.
+
+criticisms:
+  - Enormous amount of text; players who are not heavy readers bounce off.
+  - Critics noted limited role-playing impact on the main plot and a lack of focus.
+  - Console launch of The Final Cut shipped with quest-breaking bugs.
+  - The Thought Cabinet was reportedly called by its lead designer a feature that nearly sank the project (GameSpot interview, not verified); complex systems cost a lot for small teams.
+
+lessons:
+  - Make stats speak; a skill that has a voice teaches the player who they are becoming.
+  - Write failure branches as lovingly as success so players take risks.
+  - Turn beliefs or opinions into slot-limited equipment to give identity mechanical weight.
+  - A small, dense space with layered revisits beats a big, thin one.
+
+status: draft
+contributors: [ atlas-research-agent ]

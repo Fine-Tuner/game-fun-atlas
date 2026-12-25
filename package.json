@@ -40,7 +40,7 @@
   ],
   "scripts": {
     "validate": "node scripts/validate.mjs",
-    "build": "node scripts/build-index.mjs",
+    "build": "node scripts/build-index.mjs && node scripts/build-skill.mjs",
     "check": "npm run validate && npm run build",
     "mcp": "node mcp/server.mjs",
     "test": "node scripts/smoke-test.mjs",

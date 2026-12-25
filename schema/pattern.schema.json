@@ -4,19 +4,138 @@
   "title": "Design pattern entry",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "name", "kinds", "description", "how_to_apply", "pitfalls"],
+  "required": [
+    "id",
+    "name",
+    "kinds",
+    "description",
+    "how_to_apply",
+    "pitfalls"
+  ],
   "properties": {
-    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
-    "name": { "type": "string" },
-    "ko": { "type": "string", "description": "Korean name." },
-    "kinds": {
-      "type": "array", "minItems": 1,
-      "items": { "enum": ["sensation", "fantasy", "narrative", "challenge", "fellowship", "discovery", "expression", "submission"] }
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
     },
-    "description": { "type": "string" },
-    "how_to_apply": { "type": "array", "minItems": 1, "items": { "type": "string" } },
-    "pitfalls": { "type": "array", "minItems": 1, "items": { "type": "string" } },
-    "keywords": { "type": "array", "items": { "type": "string" }, "description": "Search terms in any language." },
-    "related": { "type": "array", "items": { "type": "string" } }
+    "name": {
+      "type": "string"
+    },
+    "ko": {
+      "type": "string",
+      "description": "Korean name."
+    },
+    "kinds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "sensation",
+          "fantasy",
+          "narrative",
+          "challenge",
+          "fellowship",
+          "discovery",
+          "expression",
+          "submission"
+        ]
+      }
+    },
+    "description": {
+      "type": "string"
+    },
+    "how_to_apply": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "pitfalls": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Search terms in any language."
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tier": {
+      "enum": [
+        "core",
+        "signature",
+        "situational"
+      ],
+      "description": "core = broadly useful foundation; signature = memorable hook that can define a game; situational = strong in specific genres."
+    },
+    "fits_categories": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "roguelite",
+          "coop-social",
+          "survival-sandbox",
+          "cozy-sim",
+          "action-platformer",
+          "narrative-puzzle",
+          "strategy-tactics",
+          "mobile-rpg-idle",
+          "mobile-casual-competitive",
+          "idle-incremental",
+          "roblox"
+        ]
+      }
+    },
+    "cost": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "description": "Implementation cost for a small team."
+    },
+    "why_transferable": {
+      "type": "string"
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "producer": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "psychology": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "transfer": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "market": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        }
+      }
+    },
+    "debate_note": {
+      "type": "string",
+      "description": "Summary of the review panel disagreement/resolution."
+    }
   }
 }

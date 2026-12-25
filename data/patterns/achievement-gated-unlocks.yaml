@@ -1,0 +1,53 @@
+id: achievement-gated-unlocks
+name: Achievement-gated unlocks
+ko: 도전 과제로 해금
+kinds:
+- challenge
+- discovery
+- submission
+tier: core
+description: New characters, loadouts or items unlock by completing stated challenges, achievements can feed a permanent multiplier, and hidden achievements reward silly or mundane curiosity.
+why_transferable: Challenge-based unlocks turn a content list into a goal list and work in any game with a roster or item pool.
+how_to_apply:
+- List locked items with their unlock condition visible.
+- Write conditions that push players into new behaviours or hidden places.
+- Make the unlocked item relate to the challenge that earned it.
+- Offer sets of 3 small tasks that rotate.
+- List mundane interactions players are likely to try.
+- Write each condition to teach a playstyle the player hasn't tried.
+pitfalls:
+- Grindy conditions (kill 10.
+- 000) feel like chores.
+- Unlocking power behind skill walls can lock weaker players out of variety.
+keywords:
+- achievement-gated unlocks
+- achievements and missions feed power
+- hidden achievements for curiosity
+- unlock by challenge
+- achievement gated loadouts
+- achievements as multiplier
+- mission multiplier progress
+- mundane curiosity achievements
+- cookie clicker
+- into the breach
+- 도전 과제로 해금
+- 업적이 힘이 되는 구조
+- 호기심을 칭찬하는 숨은 업적
+related:
+- single-undo-per-encounter
+- protect-the-bystanders
+- one-verb-interface
+- multiplicative-scoring-engine
+fits_categories:
+- roguelite
+- strategy-tactics
+- cozy-sim
+- mobile-casual-competitive
+- idle-incremental
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: Merged achievements and missions feed power, hidden achievements for curiosity here because they deliver the same mechanic and feeling.

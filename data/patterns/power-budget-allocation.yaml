@@ -1,0 +1,33 @@
+id: power-budget-allocation
+name: Power budget allocation
+ko: 동력 배분
+kinds:
+- challenge
+tier: signature
+description: 'A fixed pool of energy bars dragged between systems (shields, weapons, engines) during play, making priorities a live decision. For example, in FTL: Faster Than Light: cutaway ship view with rooms (shields, engines, weapons, oxygen, medbay, piloting).'
+why_transferable: A tactile, readable trade-off that works in any game with multiple abilities.
+how_to_apply:
+- Show a small integer pool (e.g. 8 bars) and per-system slots.
+- Make enemy attacks disable systems so reallocation is needed mid-fight.
+- Give each system a visible effect when powered up or down.
+pitfalls:
+- Too many systems turns it into busywork.
+- Mid-fight reallocation can overwhelm new players.
+keywords:
+- power budget allocation
+- ftl faster than light
+- 동력 배분
+related:
+- build-gated-event-options
+- command-not-control
+- ai-storyteller-director
+- advancing-doom-front
+fits_categories:
+- strategy-tactics
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 4
+  market: 1
+debate_note: Market (1) called it narrow; kept because live priority routing between systems is tactile and covered nowhere else.

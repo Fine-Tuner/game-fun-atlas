@@ -1,0 +1,111 @@
+id: gossip-harbor
+title: "Gossip Harbor: Merge & Story"
+ko_title: 가십 하버
+category: mobile-casual-competitive
+year: 2022
+developer: Microfun
+genres: [ puzzle, merge-2, casual, narrative ]
+platforms: [ ios, android ]
+summary: A merge-2 kitchen board wrapped in a soap-opera mystery. Every merged order earns coins whose only real use is to unlock the next story beat and restore the restaurant.
+unique_hook: A drama-first merge game. The protagonist Quinn, a divorced single mother and amateur detective, rebuilds her burned restaurant while investigating a scandal, and the single-purpose coin economy makes merging the way you turn the page.
+audience: Older millennial women (reported ~79% female, average age ~32) who like story, romance and decorating as well as relaxing sorting.
+first_minutes: A melodramatic opening (fire, betrayal, gossip) is followed by a board where tapping generators produces ingredients that merge into dishes for waiting customers. Early levels are generous, and the player reaches player level 10 within about two sessions while the next highlighted story beat is always one coin purchase away.
+
+core_loop:
+  - Tap generators (costs energy) to spawn items onto the kitchen board
+  - Merge two identical items into the next tier, managing limited board space
+  - Fill customer orders shown at the top of the board for coins and event points
+  - Spend coins to unlock the next story scene and pick one of three decor designs for the restaurant
+  - Unlock new generators and item chains with player level
+  - Advance several concurrent events (season pass, dice-board event, coin races) with the same orders
+
+fun_factors:
+  - kind: narrative
+    mechanic: Coins have almost one purpose, advancing a linear drama (mystery, romance, family conflict) and restoring the restaurant; the next story beat is highlighted at the start of each session.
+    why_it_works: The merge chore becomes a page-turner. A curiosity gap ("what happens next with the scandal?") gives every order a reason, and the lack of competing coin sinks removes decision fatigue so spending feels like progress, not choice.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Finding Genre Success: the Case of Gossip Harbor (Deconstructor of Fun)"
+        url: https://www.deconstructoroffun.com/blog/2024/8/19/finding-genre-success-the-case-of-gossip-harbor
+        needs_verification: false
+      - type: article
+        title: "Gossip Harbor's meteoric rise in merge (Naavik)"
+        url: https://naavik.co/digest/gossip-harbors-meteoric-rise-in-merge/
+        needs_verification: false
+        note: Describes Quinn's backstory and audience-focused narrative.
+    patterns: [ story-as-currency-sink ]
+  - kind: submission
+    mechanic: Merge-2 board where two identical items fuse into one higher-tier item; a free tree generator always produces something to merge without energy.
+    why_it_works: Tidying a cluttered grid into fewer, better objects is calming and gives continuous micro-completion. A free generator means there is always a small satisfying action even when energy is out.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Finding Genre Success: the Case of Gossip Harbor (Deconstructor of Fun)"
+        url: https://www.deconstructoroffun.com/blog/2024/8/19/finding-genre-success-the-case-of-gossip-harbor
+        needs_verification: false
+    patterns: [ duplicate-merge-ladder, offline-progress-return-gift ]
+  - kind: challenge
+    mechanic: Limited board slots and energy force planning of what to keep, sell or merge; orders refresh on a cooldown so a session can end with hard orders and the next starts with easy ones.
+    why_it_works: Light spatial planning gives an optimisation itch without failure states. Ending on unfinished hard orders creates a Zeigarnik-style pull to return, while opening with easy wins makes re-entry pleasant.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Finding Genre Success: the Case of Gossip Harbor (Deconstructor of Fun)"
+        url: https://www.deconstructoroffun.com/blog/2024/8/19/finding-genre-success-the-case-of-gossip-harbor
+        needs_verification: false
+    patterns: [ duplicate-merge-ladder, offline-progress-return-gift ]
+  - kind: expression
+    mechanic: Each restaurant decoration offers three designs with free switching at any time.
+    why_it_works: Low-stakes personal choice gives ownership of the space without punishing taste experiments, which suits an audience that enjoys home-makeover fantasy.
+    patterns: [ pick-one-of-few, free-revision ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Gossip Harbor's meteoric rise in merge (Naavik)"
+        url: https://naavik.co/digest/gossip-harbors-meteoric-rise-in-merge/
+        needs_verification: false
+  - kind: fellowship
+    mechanic: About twice as many concurrent events as rival Travel Town, including a monthly season pass, Lucky Larks (a Monopoly GO-style dice board), and competitive coin races, all fed by ordinary order completion on the main board.
+    why_it_works: Events add time pressure and light competition without pulling players away from the core verb, so every merge counts several times and there is always a reason to log in.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Gossip Harbor's meteoric rise in merge (Naavik)"
+        url: https://naavik.co/digest/gossip-harbors-meteoric-rise-in-merge/
+        needs_verification: false
+        note: 41 vs 32 sessions and 186 vs 128 minutes per week compared with Travel Town.
+    patterns: [ rotating-setting-same-rules, familiar-ruleset-as-onboarding ]
+
+hooks: [ short_session, free_updates ]
+
+success_signals:
+  - signal: Became the top-grossing merge game around late 2024; over $100M worldwide revenue by end of May 2025
+    evidence:
+      type: article
+      title: "Gossip Harbor's meteoric rise in merge (Naavik)"
+      url: https://naavik.co/digest/gossip-harbors-meteoric-rise-in-merge/
+      needs_verification: false
+  - signal: Reported ~$62M monthly IAP revenue in October 2025, a record for merge-2
+    evidence:
+      type: data
+      title: Mobidictum report on Gossip Harbor live ops
+      url: https://mobidictum.com/gossip-harbors-liveops/
+      needs_verification: true
+
+monetization: Hybrid. IAP for energy, gems and themed bundles (energy refills escalate in price, offers drop in price after non-conversion), plus rewarded video for energy and timers estimated at 15-20% of revenue; the free ad energy chest disappears after a first purchase. Energy is the throttle on story progress, so curiosity about the plot drives spending.
+
+criticisms:
+  - Energy walls arrive quickly after the generous opening.
+  - Decoration order quests can take weeks (one estimate was 43 days) because of strict generator caps.
+  - Heavy dependence on paid user acquisition (over 78% of downloads) raises sustainability questions.
+  - Story ads promise more drama and choice than the linear story delivers.
+
+lessons:
+  - Give a soft currency one emotional purpose (the next scene) and players will grind for it without decision fatigue.
+  - Pair a relaxing tidy-up verb with a high-drama frame; the contrast makes both stronger.
+  - End sessions on unfinished goals and start them on easy wins.
+  - Build every event on the core action so live ops add pressure without adding chores.
+
+status: draft
+contributors: [ atlas-research-agent ]

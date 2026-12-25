@@ -1,12 +1,44 @@
 id: route-choice-map
 name: Route choice map
 ko: 경로 선택 지도
-kinds: [challenge, expression]
-description: A branching map where node types are visible so players plan risk vs. reward routes.
+kinds:
+- challenge
+- expression
+- discovery
+tier: core
+description: A branching map where node types are visible so players plan risk vs. reward routes; abilities earned across runs can open new branches.
+why_transferable: Visible branching routes add planning to any run-based or campaign structure.
 how_to_apply:
-  - Show node types (fight, elite, shop, rest, event) ahead of time.
-  - Make high-risk nodes give unique rewards that change a run.
+- Show node types (fight, elite, shop, rest, event) ahead of time.
+- Make high-risk nodes give unique rewards that change a run.
+- Let players see several nodes ahead to plan.
+- Design branch exits that visibly require an ability.
+- Include safe and risky paths to the same destination.
 pitfalls:
-  - If one route is always optimal, the map is a formality.
-keywords: [map, branching path, node, route, 갈림길, 지도, 루트]
-related: [telegraphed-intent]
+- If one route is always optimal, the map is a formality.
+- Too many node types confuse new players.
+keywords:
+- route choice map
+- ability-gated run routes
+- parallel run routes
+- ability gated run routes
+- hades
+- hades ii
+- against the storm
+- 경로 선택 지도
+- 능력으로 열리는 런 경로
+related:
+- death-advances-story
+- visible-assist-options
+- themed-power-sources
+- advancing-doom-front
+fits_categories:
+- roguelite
+- strategy-tactics
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: Merged ability-gated run routes here because they deliver the same mechanic and feeling.

@@ -50,3 +50,17 @@ confidence_levels:
   high: Stated by the developers or backed by public data.
   medium: Consistent with multiple independent analyses or player-review patterns.
   low: Plausible hypothesis by a contributor; needs evidence.
+
+# Game categories used by games, patterns and playbooks.
+categories:
+  roguelite: { name: Roguelite & run-based, ko: 로그라이트·런 기반 }
+  coop-social: { name: Co-op, party & social, ko: 협동·파티·소셜 }
+  survival-sandbox: { name: Survival, sandbox & automation, ko: 생존·샌드박스·자동화 }
+  cozy-sim: { name: Cozy & life/job sim, ko: 코지·생활·직업 시뮬 }
+  action-platformer: { name: Action, metroidvania & platformer, ko: 액션·메트로배니아·플랫포머 }
+  narrative-puzzle: { name: Narrative, mystery & puzzle, ko: 서사·미스터리·퍼즐 }
+  strategy-tactics: { name: Strategy, tactics & tower defense, ko: 전략·전술·디펜스 }
+  mobile-rpg-idle: { name: Mobile RPG, idle RPG & gacha, ko: 모바일 RPG·방치형·수집형 }
+  mobile-casual-competitive: { name: Mobile casual & competitive, ko: 모바일 캐주얼·경쟁 }
+  idle-incremental: { name: Idle, incremental & desktop, ko: 방치·증분·데스크톱 }
+  roblox: { name: Roblox experiences, ko: 로블록스 }

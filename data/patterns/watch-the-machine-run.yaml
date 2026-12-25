@@ -1,0 +1,49 @@
+id: watch-the-machine-run
+name: Watch the machine run
+ko: 콤보가 한 단계씩 터지는 연출
+kinds:
+- sensation
+- expression
+- challenge
+tier: signature
+description: 'After the player commits, resolve the result step by step: each contributor visibly adds its value with rising audio, and the exact outcome is not previewed, so the payoff is watched rather than read. Works for a single hand (Balatro) or a long build-up that plays out as a commentated event.'
+why_transferable: Any system where the player builds an engine benefits from making the engine's operation visible and dramatic.
+how_to_apply:
+- Order contributors deterministically (cards, then modifiers by slot).
+- Animate each addition or multiplication with a pop, sound pitch rise and color code by type.
+- Escalate visual effects (fire, shake) at thresholds.
+- Show enough information to estimate but not a calculated result.
+- Simulate the result visibly with commentary.
+- Accelerate the ticks and raise pitch per step; cap total animation at about 2 s with a skip.
+pitfalls:
+- Long animations slow experts; needs fast-forward.
+- Without readable color coding the sequence becomes noise.
+keywords:
+- watch the machine run
+- hidden outcome reveal
+- build, then watch it resolve
+- watch the verdict payoff
+- build then watch autobattle
+- balatro
+- vampire survivors
+- kingdom two crowns
+- 콤보가 한 단계씩 터지는 연출
+- 결과를 숨긴 채 공개
+- 짜고 나서 지켜보기
+related:
+- shop-between-waves
+- spatial-inventory-as-build
+- push-your-luck-training
+- interest-on-savings
+fits_categories:
+- roguelite
+- idle-incremental
+- strategy-tactics
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 4
+debate_note: Merged hidden outcome reveal, build, then watch it resolve here because they deliver the same mechanic and feeling.

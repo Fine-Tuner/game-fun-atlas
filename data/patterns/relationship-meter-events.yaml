@@ -1,12 +1,51 @@
 id: relationship-meter-events
 name: Relationship meter events
 ko: 호감도 이벤트
-kinds: [narrative, fantasy]
-description: Each character has a relationship meter; thresholds unlock personal scenes.
+kinds:
+- narrative
+- fantasy
+tier: situational
+description: Each character has a relationship meter whose thresholds unlock personal scenes, delivered as events or texts in a fake phone messenger, around a trusted low-ego protagonist everyone relies on.
+why_transferable: Threshold-gated personal scenes give any character-driven game a long-term emotional goal.
 how_to_apply:
-  - Write short, character-specific scenes per threshold.
-  - Let gifts/actions reflect knowing the character (likes/dislikes).
+- Write short, character-specific scenes per threshold.
+- Let gifts/actions reflect knowing the character (likes/dislikes).
+- Show the meter and the next threshold so players know a scene is close.
+- Write short chats per character, gated by bond level.
+- Keep the protagonist mostly silent or neutral so players project onto them.
 pitfalls:
-  - Generic scenes make the meter feel like a grind.
-keywords: [friendship, romance, affinity, npc, dating, 호감도, 연애, 우정]
-related: [low-stakes-cozy]
+- Generic scenes make the meter feel like a grind.
+- Gift spam as the only way to raise the meter feels transactional.
+keywords:
+- relationship meter events
+- in-game messenger intimacy
+- trusted glue protagonist
+- relationship gift unlocks
+- in game messenger intimacy
+- trusted mentor player role
+- everyman glue protagonist
+- hades
+- hades ii
+- stardew valley
+- 호감도 이벤트
+- 게임 속 메신저 친밀감
+- 모두를 잇는 주인공 자리
+related:
+- visible-assist-options
+- genre-shift-reveal
+- counter-property-enemies
+- care-builds-attachment
+fits_categories:
+- roguelite
+- cozy-sim
+- action-platformer
+- narrative-puzzle
+- mobile-rpg-idle
+- mobile-casual-competitive
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: Merged in-game messenger intimacy, trusted glue protagonist here because they deliver the same mechanic and feeling.

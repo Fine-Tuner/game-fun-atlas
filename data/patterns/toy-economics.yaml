@@ -1,0 +1,44 @@
+id: toy-economics
+name: Toy economics
+ko: 장난감 같은 경제 시뮬
+kinds:
+- challenge
+- discovery
+- fellowship
+tier: situational
+description: A small but real economic model (fluctuating prices, speculation) sits at the centre, and different prices across players' worlds make visiting and trading worthwhile.
+why_transferable: A reactive mini-economy adds depth to any shop, tycoon or idle game.
+how_to_apply:
+- Model demand as a simple function of price and marketing.
+- Let input costs fluctuate visibly on a timer.
+- Show sales rate and margin live so changes have immediate feedback.
+- Randomise sell prices per save or per server, changing on a schedule.
+- Add one speculative instrument (stocks.
+- Futures) for risk-takers.
+pitfalls:
+- Opaque formulas make prices feel random.
+- A single optimal price kills the toy.
+keywords:
+- toy economics
+- asymmetric prices drive social trade
+- idle with real decisions
+- animal crossing new horizons
+- supermarket simulator
+- universal paperclips
+- 장난감 같은 경제 시뮬
+- 세계마다 다른 가격으로 교류 유도
+related:
+- satisfying-visible-cleanup
+- daily-cycle-pacing
+- finite-idle-with-ending
+- escalating-scale-reveal
+fits_categories:
+- cozy-sim
+- idle-incremental
+cost: medium
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 4
+  market: 3
+debate_note: Merged asymmetric prices drive social trade here because they deliver the same mechanic and feeling.

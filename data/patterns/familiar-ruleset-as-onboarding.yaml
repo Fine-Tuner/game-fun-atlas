@@ -1,0 +1,58 @@
+id: familiar-ruleset-as-onboarding
+name: Borrow what players already know
+ko: 이미 아는 규칙 빌려 오기
+kinds:
+- challenge
+- fantasy
+- submission
+tier: core
+description: Build on something the audience already understands (poker hands, Breakout, a beloved old game, a viral meme, real places) so the first minutes need no teaching and all novelty goes into one new layer. Shrinking an established ruleset to a few minutes, or putting a known loop in an unused setting, are variants.
+why_transferable: Removing the learning wall broadens the audience of any systemic game.
+how_to_apply:
+- Pick a widely known game or real-world system with clear vocabulary.
+- Keep its surface terms even if rules diverge.
+- Spend novelty on the layer you add on top.
+- List the top loops on your platform.
+- Keep the original map order, music and iconic bosses as progression milestones.
+- Change the setting and one rule only; resist adding a second twist before the first is fun.
+pitfalls:
+- Purists notice where rules deviate.
+- Theme may carry baggage (e.g. gambling ratings).
+- Licensing cost; or copying too closely without adding value.
+keywords:
+- borrow what players already know
+- familiar ruleset as onboarding
+- familiar loop, fresh setting or mash-up
+- idle remake of a beloved game or grind
+- ride a living meme
+- radical rules shrink
+- real-world reference content
+- familiar structure as scaffold
+- familiar loop fresh skin
+- genre mashup of proven loops
+- 이미 아는 규칙 빌려 오기
+- 익숙한 규칙으로 온보딩
+- 검증된 루프에 새 배경
+- 추억의 게임을 방치형으로
+- 살아 있는 밈 타기
+- 복잡한 규칙 과감히 줄이기
+related:
+- collection-checklist
+- desktop-strip-ui
+- collectibles-as-workforce
+- meta-unlocks
+fits_categories:
+- roguelite
+- mobile-casual-competitive
+- idle-incremental
+- survival-sandbox
+- roblox
+- mobile-rpg-idle
+- strategy-tactics
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 3
+  market: 4
+debate_note: Psychology and transfer saw fresh-setting and meme riding as marketing heuristics; merged because all share one mechanism, an audience that arrives already trained.

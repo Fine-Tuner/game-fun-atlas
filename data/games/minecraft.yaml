@@ -1,0 +1,118 @@
+id: minecraft
+title: Minecraft
+ko_title: 마인크래프트
+category: survival-sandbox
+year: 2009
+developer: Mojang Studios
+genres: [ sandbox, survival, crafting, open-world ]
+platforms: [ pc, console, mobile ]
+links:
+  official: https://www.minecraft.net/
+summary: A procedurally generated world made entirely of breakable, placeable one-metre blocks, where the first night's monsters force you to build, and building never stops being possible.
+unique_hook: Every single thing in the world, terrain included, is the same editable unit (a block you can mine and re-place), so the whole planet is both resource and building material at once.
+audience: Extremely broad, from age 6 to adults; builders, explorers, redstone engineers, server communities, YouTube and streaming audiences.
+first_minutes: You spawn with nothing and no tutorial text. Punching a tree yields wood; the crafting grid turns wood into planks, a table and a pickaxe within about two minutes. The sun moves visibly across a 20-minute day, and the dawning realisation that night (about 10 minutes in) brings zombies, skeletons and creepers turns idle tinkering into an urgent scramble to dig into a hillside or wall up a hut. Surviving that first night is the first self-authored story.
+
+core_loop:
+  - Punch or mine blocks to collect raw materials (wood, stone, coal, iron)
+  - Craft better tools on a 3x3 grid, each tier mining faster and unlocking the next material tier
+  - Place blocks to build shelter before nightfall, then light it to stop monsters spawning
+  - Explore caves and biomes for rarer ores (iron, gold, diamond) under increasing danger
+  - Use diamonds, enchanting and the Nether to reach and defeat the Ender Dragon (an optional, soft ending)
+  - Switch to self-set long-term goals - megabuilds, farms, redstone machines, shared servers
+
+fun_factors:
+  - kind: expression
+    mechanic: The world is a uniform voxel grid; any block can be broken and placed back at one-block resolution, in Survival (with gathered resources) or Creative (unlimited, flying).
+    why_it_works: A single, universally understood verb pair (break/place) gives near-infinite expressive range with almost no rules to learn. Because blocks are coarse, ambition is bounded by imagination rather than art skill, so a child's house and an architect's cathedral feel equally "yours". Ownership of the world is total, which is why players stay for years.
+    confidence: high
+    evidence:
+      - type: article
+        title: Learning from Minecraft (Game Developer)
+        url: https://gamedeveloper.com/design/learning-from-minecraft
+        needs_verification: false
+        note: Argues players define their own goals and progression; satisfaction comes from self-set goals.
+    patterns: []
+  - kind: challenge
+    mechanic: A visible 20-minute day/night cycle; hostile mobs spawn in darkness (light level based), so torches and walls directly control danger. Creepers silently approach and explode, destroying blocks.
+    why_it_works: Night is a predictable, recurring deadline that gives a goalless sandbox urgency and rhythm. Light as safety is legible (you can see the danger zone), and the creeper attacks the thing you care about most - your build - creating loss aversion that motivates fortifying, which is itself more building.
+    patterns: [ daily-cycle-pacing, tension-calm-alternation, growth-generates-threat ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Learning from Minecraft (Game Developer)
+        url: https://gamedeveloper.com/design/learning-from-minecraft
+        needs_verification: false
+        note: Describes the first night lesson as build shelter or die.
+      - type: article
+        title: Sean Duncan, Minecraft analysis (CMU ETC Press paper)
+        needs_verification: true
+        note: Frames the core tension as default survival mode versus creative building.
+  - kind: discovery
+    mechanic: Crafting recipes are spatial patterns on a 3x3 grid (a pickaxe looks like a pickaxe), originally undocumented in game; the material ladder wood -> stone -> iron -> diamond -> netherite gates where you can dig.
+    why_it_works: Recipes are guessable from shape, so discovering them feels like insight rather than lookup. Their original obscurity pushed players to wikis and friends, turning knowledge into social currency. Each tier is a clear, short-term goal with an immediate felt payoff (faster mining, deeper access).
+    confidence: medium
+    evidence:
+      - type: article
+        title: Learning from Minecraft (Game Developer)
+        url: https://gamedeveloper.com/design/learning-from-minecraft
+        needs_verification: false
+        note: Crafting from bare hands upward as the progression spine; no tutorial pushes knowledge sharing.
+    patterns: [ hidden-combo-discovery, material-tier-ladder ]
+  - kind: discovery
+    mechanic: Effectively infinite procedurally generated terrain with biomes, cave systems, villages and structures; ore distribution by depth.
+    why_it_works: The curiosity gap of "what is over that hill / at the bottom of this ravine" never closes. Caves are a tension/release space - darkness, sounds of mobs, then the jolt of spotting diamonds.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: World generation and depth-based ore distribution
+    patterns: [ anomaly-as-hook, depth-as-progression ]
+  - kind: fellowship
+    mechanic: Player-hosted servers and Realms, shared worlds, plus open modding and data/resource packs; the game is the most-watched building block of YouTube gaming culture.
+    why_it_works: Shared persistent worlds turn individual builds into social display and collaboration; let's-play videos teach the undocumented game and create aspirational goals ("I want to build that").
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Server, Realms and mod ecosystem
+    patterns: [ shareable-creations ]
+  - kind: submission
+    mechanic: Mining and farming are rhythmic, low-stakes repetitive actions with constant small item pickups (pop sound, item flying into inventory).
+    why_it_works: Once threat is managed, the loop becomes meditative - steady micro-rewards with no fail state, which many players use to unwind.
+    patterns: [ juicy-core-verb, satisfying-visible-cleanup ]
+    confidence: low
+    evidence:
+      - type: observation
+        title: Mining loop feel
+
+hooks: [ word_of_mouth, streamer_friendly, free_updates, co_op, low_price, early_access_iteration ]
+
+success_signals:
+  - signal: Best-selling video game of all time; 350 million units sold as of April 2025 per Guinness World Records
+    evidence:
+      type: data
+      title: Guinness World Records - Best-selling videogame
+      url: https://www.guinnessworldrecords.com/world-records/best-selling-video-game
+      needs_verification: true
+  - signal: Microsoft acquired Mojang for 2.5 billion USD in 2014
+    evidence:
+      type: article
+      title: Widely reported acquisition
+      needs_verification: true
+
+monetization: Premium one-time purchase with free updates; Bedrock edition adds a Marketplace (skins, maps) and Realms subscription for hosted servers, which monetise expression and sharing without touching core fun.
+
+criticisms:
+  - Very little onboarding; new players without a guide or friend can be lost about what to do and how to craft.
+  - Combat is shallow and the Ender Dragon "ending" is unclear, so goal-driven players drift away.
+  - Long-time update cadence focuses on new biomes and mobs while some systems (combat, villagers) feel unfinished to veterans.
+  - Java/Bedrock split fragments the community and mods.
+
+lessons:
+  - Make the world itself your resource and canvas - one consistent unit of interaction multiplies emergent possibilities.
+  - A recurring, predictable threat (night) gives an open sandbox urgency without imposing goals.
+  - Let threats damage what the player built; loss aversion around their creations motivates more creation.
+  - Coarse fidelity can widen the audience by making creation feel achievable to anyone.
+  - Obscure-but-guessable systems create community knowledge sharing and content.
+
+status: draft
+contributors: [ atlas-research-agent ]

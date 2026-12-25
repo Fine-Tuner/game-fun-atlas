@@ -1,0 +1,51 @@
+id: three-word-rules
+name: Sayable in three words
+ko: 세 단어로 말하는 규칙
+kinds:
+- challenge
+- fellowship
+tier: core
+description: Every premise, round or mode can be explained in about three words (run a shop, steal the brainrot, find the anomaly), so strangers can play instantly and the title or thumbnail already carries the pitch.
+why_transferable: Instant readability is key for party games, streams and casual audiences.
+how_to_apply:
+- Write the three-word pitch first; cut any mechanic that does not fit.
+- Show the phrase on the round intro screen.
+- Test the rules by explaining them to someone in one sentence before building.
+- Choose an everyday activity with zero explanation needed.
+- Verb plus object naming.
+- Pick a job with a built-in comedic failure (shoplifters, mess) and make that failure visible.
+pitfalls:
+- Simplicity can mean shallow; rely on variety across rounds.
+- Rules that are too simple may lack replay depth.
+keywords:
+- sayable in three words
+- three-word rules
+- readable mundane premise
+- title is the pitch
+- three word rules
+- one rule micro game
+- readable mundane for streams
+- mundane job roleplay
+- grow a garden
+- steal an egg
+- 세 단어로 말하는 규칙
+- 세 단어로 설명되는 규칙
+- 누구나 아는 평범한 일
+- 제목이 곧 설명
+related:
+- stealable-income-engine
+- satisfying-visible-cleanup
+- streak-reset-tension
+- learn-the-baseline
+fits_categories:
+- coop-social
+- narrative-puzzle
+- cozy-sim
+- roblox
+cost: low
+scores:
+  producer: 5
+  psychology: 3
+  transfer: 2
+  market: 5
+debate_note: Psychology and transfer called title-is-the-pitch naming strategy; merged with readable mundane premises because all are the same "instantly sayable" rule.

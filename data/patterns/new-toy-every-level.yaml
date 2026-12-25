@@ -1,0 +1,47 @@
+id: new-toy-every-level
+name: New toy every level
+ko: 매 판 새 장난감
+kinds:
+- discovery
+- sensation
+tier: core
+description: Award a new unit, tool or twist after nearly every level so the campaign never repeats itself. The bold version introduces a mechanic per chapter, uses it fully, and then discards it (It Takes Two).
+why_transferable: Steady novelty sustains long campaigns.
+how_to_apply:
+- Plan the unlock order so each new tool answers a new threat.
+- Present the unlock with a ceremony (seed packet, almanac entry).
+- Plan a schedule of new verbs or minigames across the game's length.
+- Pick one core verb pair that stays constant.
+- Pick mechanics that riff on the chapter's setting so novelty also tells the story.
+- Gate each behind a time-limited mission that uses the existing loop.
+pitfalls:
+- Content cost; later unlocks must stay meaningful.
+- Shallow one-off minigames feel like padding.
+- Unlocks arriving at the wrong time can overwhelm; playtest the order.
+keywords:
+- new toy every level
+- chapter mechanic, then discard
+- mechanic drip feed
+- mechanic per chapter
+- retire before stale
+- plants vs zombies
+- dave the diver
+- it takes two
+- 매 판 새 장난감
+- 챕터마다 새 기믹, 쓰고 버리기
+related:
+- single-undo-per-encounter
+- protect-the-bystanders
+- interlocking-abilities
+- tension-calm-alternation
+fits_categories:
+- cozy-sim
+- strategy-tactics
+- coop-social
+cost: medium
+scores:
+  producer: 2
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: The rebuttal wanted chapter-mechanic-then-discard kept apart and producer scored it 1; merged here as the bold variant because both deliver the same feeling of constant novelty, with retire-the-verb listed as a step.

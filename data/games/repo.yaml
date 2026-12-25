@@ -1,0 +1,111 @@
+id: repo
+title: R.E.P.O.
+ko_title: 레포
+year: 2025
+developer: Semiwork
+category: coop-social
+genres: [ co-op, horror, extraction, physics ]
+platforms: [ pc ]
+links:
+  steam: https://store.steampowered.com/app/3241660/
+  wikipedia: https://en.wikipedia.org/wiki/R.E.P.O.
+summary: Up to six robots haul fragile, physics-simulated valuables out of haunted levels to fill an extraction quota; every bump costs money and every noise draws monsters.
+unique_hook: Loot is a physics object whose value drops each time it hits something, so the extraction game becomes a slapstick moving-company job - two friends carrying a piano down stairs while a monster listens.
+audience: Friend groups of 3-6 who enjoyed Lethal Company and want more physical comedy, streamers, players who like co-op chaos more than hard horror.
+first_minutes: You spawn at a truck, grab a vase with the physics beam, and immediately clip it on a door frame - the dollar value ticks down on screen. A friend's robot mouth flaps wildly as they shout, a monster turns towards the noise, and the group learns in one minute that care, quiet and teamwork are the whole game.
+
+core_loop:
+  - Enter a randomised modular level from the truck
+  - Find valuables and lift them with a physics grab beam (heavy items need several players)
+  - Carry them to an extraction point without bumping, dropping or alerting sound-hunting monsters
+  - Fill each extraction point's quota, then return to the truck
+  - Spend shared SURPLUS money at the Service Station on upgrades, weapons, health and tools
+  - Next level with higher quotas and nastier monsters; dead players can be revived by carrying their head to extraction
+
+fun_factors:
+  - kind: sensation
+    mechanic: All valuables are physics objects with a visible price tag that drops every time they collide with something; large items like pianos need several players lifting together with grab beams.
+    why_it_works: Loss aversion is made physical and visible - the number ticking down when a friend slams a vase into a wall is both painful and hilarious. Shared carrying forces coordination ("left, LEFT!") and produces slapstick that no scripted joke could.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: R.E.P.O. - Wikipedia (valuables lose value when damaged)
+        url: https://en.wikipedia.org/wiki/R.E.P.O.
+        needs_verification: false
+    patterns: [ co-carry-physics ]
+  - kind: fellowship
+    mechanic: Proximity voice chat where the robot's mouth/jaw opens with mic volume; monsters hunt by sound, so shouting, dropping items and opening doors lure them.
+    why_it_works: Your voice is both your comedy and your danger. Players visibly scream through a flapping robot face and then get punished for it, which makes panic itself the joke; whispering creates intimacy and tension.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Silence is key - New co-op horror game uses proximity chat and noise-reactive enemies (Notebookcheck)
+        url: https://www.notebookcheck.net/Silence-is-key-New-co-op-horror-game-on-Steam-uses-proximity-chat-and-noise-reactive-enemies.970595.0.html
+        needs_verification: false
+      - type: article
+        title: Developer comments on jaw-volume proximity chat (Yahoo/press)
+        needs_verification: true
+    patterns: [ noise-attracts-threat ]
+  - kind: challenge
+    mechanic: Extraction quotas per point; taking more valuables pays more but raises risk of losing them or meeting monsters.
+    why_it_works: Greed vs safety tension; the group negotiates whether to push for one more heavy item. The quota gives a clear shared goal for a chaotic six-player crowd.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: R.E.P.O. - Wikipedia (extraction and quota)
+        url: https://en.wikipedia.org/wiki/R.E.P.O.
+        needs_verification: false
+    patterns: [ extract-or-lose-it, rising-quota-pressure ]
+  - kind: expression
+    mechanic: Between levels, shared money buys permanent upgrades (strength, stamina, health, grab range), weapons, explosives and tools at the Service Station.
+    why_it_works: Adds a light roguelite progression arc to a session and creates shopping debates; upgrades visibly change what the group can lift and survive, giving a sense of growth across a run.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: R.E.P.O. - Wikipedia (Service Station)
+        url: https://en.wikipedia.org/wiki/R.E.P.O.
+        needs_verification: false
+    patterns: [ meta-unlocks ]
+  - kind: narrative
+    mechanic: Physics also applies to players and monsters - bodies ragdoll, monsters can be hit with objects, and dead players leave a head that teammates can carry back to revive them.
+    why_it_works: Systemic physics produces unique stories every run (killing a monster with a thrown toilet, carrying a friend's head to safety), and revival-by-carrying keeps the dead invested instead of bored.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Head-carry revive and ragdoll physics
+        needs_verification: true
+    patterns: [ rescue-is-a-mechanic, clumsy-body-comedy ]
+
+hooks: [ low_price, streamer_friendly, word_of_mouth, early_access_iteration, co_op ]
+
+success_signals:
+  - signal: Steam's highest-grossing paid game for the week of 11-18 March 2025 and second overall behind Counter-Strike 2; reportedly about 230k peak concurrents in its first weeks
+    evidence:
+      type: wiki
+      title: R.E.P.O. - Wikipedia
+      url: https://en.wikipedia.org/wiki/R.E.P.O.
+      needs_verification: false
+      note: Peak CCU claim is marked citation needed on Wikipedia.
+  - signal: Golden Joystick Award for Best Early Access Game 2025
+    evidence:
+      type: wiki
+      title: R.E.P.O. - Wikipedia (reception)
+      url: https://en.wikipedia.org/wiki/R.E.P.O.
+      needs_verification: false
+
+monetization: Premium early access at about US$10; a cosmetic system was added later. Low price suits buying as a friend group.
+
+criticisms:
+  - No public matchmaking at launch; you needed a friend group (developer later asked the community how to design lobbies).
+  - Content runs thin after a few sessions; monster and level variety is limited in early access.
+  - Physics jank and bugs can feel unfair (items breaking through no fault of the player).
+  - Heavy similarity to Lethal Company invited copycat criticism.
+
+lessons:
+  - Put a visible number on loss and attach it to a physical action; players will both care and laugh.
+  - Objects that need several people to move force spontaneous coordination and comedy.
+  - Make the player's own voice a game input with consequences.
+  - Give the dead a way back that requires teammates to take a risk for them.
+
+status: draft
+contributors: [ atlas-research-agent ]

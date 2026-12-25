@@ -1,0 +1,374 @@
+# Devil's-advocate rebuttal to the four panel reviews (producer, psychology, transfer, market).
+# panel_lean = majority verdict of the four reviewers; on a 2-2 tie it names the side this rebuttal argues against.
+# Each argument makes the case AGAINST the panel's lean; `recommended` is the advocate's final call after weighing it.
+# Group A: signature hooks the panel would drop or rate low, where the opposite case is that the library must keep them.
+- id: clockwork-world-schedule
+  panel_lean: drop
+  argument: >-
+    Producer (1) and market (2) score the Outer Wilds implementation, not the hook. The hook is
+    "the world keeps a timetable whether or not you watch, so knowing when becomes the puzzle". Outer Wilds
+    makes that its whole progression: the 22-minute loop resets everything except knowledge, while Ash Twin
+    sand flows and Brittle Hollow falls apart on schedule (data/games/outer-wilds.yaml). It scales down well:
+    a single mansion with four NPCs on a 5-minute loop is a jam-sized heist or murder mystery. No other cluster
+    covers deterministic world timing (knowledge-as-progression is the payoff, not the mechanism). Dropping it
+    removes one of the very few hooks in the atlas that turns repetition into investigation.
+  recommended: keep
+- id: skills-as-inner-voices
+  panel_lean: drop
+  argument: >-
+    The 1 and 2 scores price Disco Elysium's 24 voiced skills as if that were the minimum. The transferable
+    idea is that stats speak as characters, so a build becomes a personality. Disco Elysium's unique_hook says so
+    directly: "skills are characters" that interrupt, argue and lie (data/games/disco-elysium.yaml). Three or four
+    voices with a dozen lines each would already change how a small dialogue or dating game feels, and the
+    reactive-dialogue-priority-queue cluster already gives the delivery system. It is the clearest example in the
+    library of a stat system working as narrative, and it is exactly the kind of memorable hook this library exists to keep.
+  recommended: keep
+- id: escape-room-meta-progression
+  panel_lean: keep
+  argument: >-
+    The panel keeps it on paper, but the scores (2, 3, 5, 1) show it as an expensive one-off, and the easy fix
+    of folding it into meta-unlocks would erase it. The opposite case: it is the most distinctive answer in the
+    atlas to "what goes between runs", where every roguelite currently puts a stat shop. In Inscryption, the cabin
+    puzzles around the card table hand out permanent items and progress toward escaping
+    (data/games/inscryption.yaml), so the hub itself becomes a mystery. Two or three hand-made puzzles around any
+    run loop give a small game a "this is more than it looks" moment that meta-unlocks can never produce.
+  recommended: keep
+- id: frozen-moment-investigation
+  panel_lean: keep
+  argument: >-
+    Market (1) calls it "Obra Dinn specific" and producer (2) calls it content-heavy. But a frozen tableau
+    is cheaper than a cutscene: one static scene plus a few seconds of audio, with no animation. It replaces
+    cutscenes with play and is the core of Return of the Obra Dinn's deduction loop. No other cluster covers
+    stepping inside a moment to gather clues. With evidence-elimination it already makes a full mystery game.
+    Keep it, and stop letting the cost estimate push it down the list.
+  recommended: keep
+- id: beliefs-as-equipment
+  panel_lean: keep
+  argument: >-
+    Producer and market (2, 2) treat the Thought Cabinet as part of the Disco Elysium writing load and would
+    let it disappear into skills-as-inner-voices. They are different mechanics. In the Thought Cabinet, ideas
+    picked up in conversation take limited slots and pay off after in-game time passes, with both bonuses and
+    drawbacks (data/games/disco-elysium.yaml). That makes it a slot-budget loadout of opinions with a delayed
+    reveal, and it carries over to non-narrative builds too (research a "philosophy" that changes your deck).
+    Keep it separate from skills-as-inner-voices.
+  recommended: keep
+- id: rules-as-objects
+  panel_lean: keep
+  argument: >-
+    Market's 2 and "drop: Baba Is You unique" is the textbook error this rebuttal exists to catch. In Baba
+    Is You, pushable word blocks that form NOUN IS PROPERTY rules are the whole game, and the transfer reviewer
+    is right that scoped versions fit platformers, card games and tactics, for example a single rule card
+    you can rewrite once per level. One-of-a-kind evidence is the reason to keep a hook, not a reason to drop it.
+  recommended: keep
+- id: tug-of-war-health
+  panel_lean: keep
+  argument: >-
+    Market gives it 1 as an "Inscryption detail". But one shared scale in place of two HP bars rewires every
+    decision: each point of damage is both offence and defence, and overkill carries over. It costs one UI
+    element and works in any duel game (cards, rhythm battles, fighting). It is one of the cheapest
+    signature twists in the library, so a 1 is a mistake.
+  recommended: keep
+- id: out-of-turn-ultimate
+  panel_lean: keep
+  argument: >-
+    Market gives it 1 as a "Honkai: Star Rail combat detail". That understates it: an ultimate you can
+    fire during enemy turns puts timing and reaction into a turn-based system with one rule. That makes turn-based
+    combat watchable and gives the player a panic button, a cheap graft for any turn-based tactics or card game.
+  recommended: keep
+- id: power-budget-allocation
+  panel_lean: keep
+  argument: >-
+    Market gives it 1 as "FTL power bars; narrow". FTL's ship, built from cutaway rooms (shields, engines,
+    weapons, oxygen) with bars dragged between them, is what made it memorable. Moving priority in real
+    time is a tactile decision with no other cluster covering it. It suits mech, ship, base-defence and even
+    cooking games, so it should not lose to its single source game.
+  recommended: keep
+- id: logistics-restriction-creates-journeys
+  panel_lean: keep
+  argument: >-
+    Market gives it 1. But Valheim's single rule (metal cannot pass through portals) turns a fast-travel
+    game into planned cart and boat trips that players remember. It is the cheapest way to make adventures
+    happen in any open-world or survival game: subtract one convenience. A design move this cheap and this
+    distinctive should rank high, not near the bottom.
+  recommended: keep
+- id: attack-as-characterisation
+  panel_lean: keep
+  argument: >-
+    Market drops it as an "Undertale craft detail". In Undertale, each enemy's bullet pattern expresses its
+    personality, and mixed groups combine patterns, so fights tell the story. The idea works beyond bullet-hell
+    in any game that has enemy patterns, and it is the reason Undertale's bosses are remembered by name.
+    It belongs in the library.
+  recommended: keep
+- id: chapter-mechanic-then-discard
+  panel_lean: keep
+  argument: >-
+    Producer gives it 1, the lowest score possible. But It Takes Two won game-of-the-year awards with this
+    structure, and it scales down: a 5-level game where each level introduces and then retires one verb is
+    jam-sized and avoids the "level 4 feels like level 1" problem. Of the levers in the library, it is the one most
+    directly about novelty. Its cost scales with the number of chapters, which the designer controls.
+  recommended: keep
+- id: interlocking-abilities
+  panel_lean: keep
+  argument: >-
+    Producer's 1 scores a full It Takes Two campaign. Portal 2 co-op shows the minimal form: two players and
+    one shared portal verb, with puzzles that need both. A two-player game where one character can only freeze
+    and the other only push is a weekend prototype. Dropping or down-ranking it would remove the clearest pattern
+    for co-op that is actually co-operative.
+  recommended: keep
+- id: nested-secret-layers
+  panel_lean: keep
+  argument: >-
+    Producer gives it 1 as "infeasible". There are two opposite risks. First, it overlaps
+    the-game-keeps-getting-bigger, since Animal Well is a source of both. Second, the producer's cost argument
+    ignores that a single hidden layer (one secret ending reachable from the same map) costs little. The two
+    clusters differ in discoverability: the-game-keeps-getting-bigger is a signposted unlock tree (Isaac, Hades),
+    while nested-secret-layers is hidden and found by the community (Animal Well, DOORS). Keep both, with that
+    boundary written into the descriptions.
+  recommended: keep
+- id: voice-as-input
+  panel_lean: keep
+  argument: >-
+    Market wants to merge it into noise-attracts-threat, and producer drops it. Both are wrong.
+    noise-attracts-threat is about loudness. In Phasmophobia, the Spirit Box and the ghost respond to spoken
+    keywords, which is meaning, not volume. Speaking a ghost's name aloud is one of the most clipped moments in
+    co-op horror. Modern on-device speech recognition makes a 10-keyword vocabulary cheap. Keep it as its own
+    signature hook.
+  recommended: keep
+- id: tiny-hidden-role-round
+  panel_lean: merge
+  argument: >-
+    Producer and transfer fold it into licensed-betrayal, but the hook is different. licensed-betrayal is
+    long-form social deduction (talking, alibis, votes). Murder Mystery 2 and Forsaken run a 2-4 minute round with
+    three fixed roles that kids understand without a tutorial, plus a rare-role lottery each round, which is
+    the reason to queue again. Market's 5 reflects years of Roblox popularity. It is a format for playground-scale
+    multiplayer, not a variant of betrayal.
+  recommended: keep
+- id: micro-wave-structure
+  panel_lean: merge
+  argument: >-
+    The opposite case: Brotato's 20-second first wave is a pacing tool in its own right. Short waves keep the
+    first minutes dense with decisions and let difficulty correct itself, and wave length can be tuned without
+    any shop (data/games/brotato.yaml notes "wave 1 lasts only 20 seconds"). Producer's 5 sees that. Still, the
+    only source pairs short waves with the shop every time, and no game in the atlas uses micro-waves without
+    one. Merge, but carry the wave-length guidance into shop-between-waves' how_to_apply.
+  recommended: merge_into:shop-between-waves
+- id: flawless-bonus-offer
+  panel_lean: merge
+  argument: >-
+    Transfer and market merge it into power-with-a-drawback because Archero's devil deal costs max HP
+    (data/games/archero.yaml). But the distinctive part is the gate: the offer appears only after a no-hit boss,
+    and a hit gives a consolation spin instead. That makes a skill dare on top of a draft and turns every boss into
+    an optional mastery test with a visible reward. power-with-a-drawback covers the price but not the dare. Keep it
+    separate.
+  recommended: keep
+- id: hidden-outcome-reveal
+  panel_lean: merge
+  argument: >-
+    The panel is unanimous. The opposite case: "no score preview" is a deliberate design choice that
+    conflicts with telegraphed-intent and with the instinct to add damage previews (Into the Breach shows
+    exact results; Balatro deliberately does not). A designer needs that choice laid out, and burying it under
+    watch-the-machine-run hides the trade-off. Weighed fairly, the evidence is one game and the payoff is the same
+    reveal, so merge, but add "preview or withhold" as an explicit decision in watch-the-machine-run.
+  recommended: merge_into:watch-the-machine-run
+- id: preview-enemy-roster-before-loadout
+  panel_lean: merge
+  argument: >-
+    The panel picks the wrong target. telegraphed-intent (Into the Breach) shows what an enemy does next turn
+    during play. Plants vs. Zombies shows the roster on the seed-selection screen, before a limited slot
+    loadout is locked in, so the decision it feeds is the loadout, not dodging. It belongs with slot-budget-loadout,
+    where it is the missing "inform the budget" step.
+  recommended: merge_into:slot-budget-loadout
+- id: perk-and-drawback-roles
+  panel_lean: merge
+  argument: >-
+    The panel cannot agree on a target (character-as-ruleset x2, friend-squad-roles x1, keep x1). The
+    distinctive part of Don't Starve Together is interdependence: Wickerbottom crafts, Wigfrid fights, Warly
+    cooks, and dead players are ghosts who must be revived. That is co-op role division, which friend-squad-roles
+    covers. character-as-ruleset is about one player's rule tweak in a solo game. Merge into friend-squad-roles,
+    with DST as the "assigned by character" variant.
+  recommended: merge_into:friend-squad-roles
+- id: streak-reset-tension
+  panel_lean: keep
+  argument: >-
+    Producer wants to merge it into streak-at-risk. They are opposite structures. Royal Match's streak is a bonus
+    layer on top of normal progress, built on loss aversion. The Exit 8's 0-to-8 counter is the only progress
+    there is, and one wrong call sets it back to zero, so every loop is a full-attention test. One is a retention
+    nudge and the other is a complete game format. Keep both.
+  recommended: keep
+# Group B: duplicates, platitudes and conventions the panel keeps without question, where the opposite case is merge or drop.
+- id: one-more-run
+  panel_lean: keep
+  argument: >-
+    It has 22 source games and three scores of 4-5, but it names an outcome, not a mechanic. The description's
+    own example is about Balatro's unlock collection, which belongs to meta-unlocks. The concrete levers it stands
+    for already exist as separate clusters: instant-restart, near-miss-progress-display, meta-unlocks and
+    compressed-match-arc. Keeping it inflates the library with a goal statement that a designer cannot build.
+    Move its 22 sources into those clusters and drop the umbrella.
+  recommended: drop
+- id: low-stakes-cozy
+  panel_lean: keep
+  argument: >-
+    "Failure is mild or absent" defines a genre, not a hook, and the example sentence (Adopt Me pets following
+    you) is off-topic. Its working parts are already clusters: needs-as-buffs, care-builds-attachment,
+    no-scarcity-sandbox, free-revision and soft-presentation-of-dark-themes. Transfer's 2 is right. As a cluster
+    it tells a designer nothing they can add to a game.
+  recommended: drop
+- id: juicy-reward-feedback
+  panel_lean: keep
+  argument: >-
+    Twenty-three sources and generic advice ("particles, counters"). The example sentence is about Archero's
+    damage numbers and room length, not reward feedback. juicy-core-verb already covers the more useful version
+    (freeze frames, shake and sound on the repeated action), and ritualized-reveal covers the slot-style reveal.
+    Two juice clusters split one idea. Merge into juicy-core-verb and broaden it to "verb and reward feel".
+  recommended: merge_into:juicy-core-verb
+- id: collection-checklist
+  panel_lean: keep
+  argument: >-
+    Thirty-one sources, and the description example is Adopt Me's trade window, which belongs to
+    player-trading-economy. As written, it is a convention with a wrong illustration. The genuinely hook-like
+    versions (variant-and-mutation-collection, tradeable-collection-album, collectibles-as-workforce) are elsewhere.
+    Keep it as the basic "grid of blanks", but the example must be rewritten. The keep only holds if the description is fixed.
+  recommended: keep
+- id: raise-the-world-not-nerf-the-hero
+  panel_lean: keep
+  argument: >-
+    Scores of 2, 3, 2 and 2 and one source (Silksong). It is a tuning principle for keeping the power fantasy intact, so
+    it is the matching half of power-fantasy-escalation: let the hero grow, and grow the enemies' patterns
+    rather than cutting the hero's power. On its own it is too weak to survive. Merged in, it adds a useful pitfall.
+  recommended: merge_into:power-fantasy-escalation
+- id: optional-pressure-layer
+  panel_lean: keep
+  argument: >-
+    Market already flagged it. The idea is the same as opt-in-challenge-layers: tune the main path for relaxed
+    players and add optional score, hard mode and leaderboards for strategists. Dorfromantik and PowerWash are
+    simply the cozy-genre examples. Two clusters for one audience-splitting idea weaken both. a-la-carte-difficulty-modifiers
+    is different (a self-built heat menu) and stays.
+  recommended: merge_into:opt-in-challenge-layers
+- id: input-never-waits
+  panel_lean: keep
+  argument: >-
+    All four reviewers call it polish, not a pattern. It is the same feel-hygiene family as forgiving-input
+    (accept the input the player meant, when they meant it): input buffering during cascades in Royal Match is
+    jump buffering applied to match-3. As one "responsive input" cluster it is stronger, and the library loses a
+    near-duplicate.
+  recommended: merge_into:forgiving-input
+- id: timed-boss-wall
+  panel_lean: keep
+  argument: >-
+    Transfer calls it an "idle-game gating convention". Like arena-lock-boss-beat (Survivor.io), it is a boss
+    checkpoint that gives a long, flat run its act structure. The only difference is the genre (idle and horde).
+    Two single-source boss-gate clusters should be one, with the countdown as a variant.
+  recommended: merge_into:arena-lock-boss-beat
+- id: familiar-loop-fresh-setting
+  panel_lean: keep
+  argument: >-
+    Psychology and transfer (3, 3) note that the hook is the setting, a marketing heuristic. The mechanism
+    (players arrive already trained, so all novelty goes into one layer) is exactly familiar-ruleset-as-onboarding.
+    Ninety-nine Nights, Dead Rails and Palworld are the "known loop" version of Balatro's "known ruleset". Merge, with
+    reskin and mash-up as a second application.
+  recommended: merge_into:familiar-ruleset-as-onboarding
+- id: drafted-toolset
+  panel_lean: keep
+  argument: >-
+    Transfer's 5 is the outlier. Against the Storm's blueprint draft is pick-one-of-few applied to a building
+    catalogue, and pick-one-of-few already absorbed exploration-yields-recipe-choices on the same logic. The only
+    added idea, that the full catalogue is never available, fits in one how_to_apply line.
+  recommended: merge_into:pick-one-of-few
+- id: character-roster-as-product
+  panel_lean: keep
+  argument: >-
+    Scores of 1 to 5 show the panel disagreeing about what it is. Transfer and producer are right that it is a hero-game
+    business model (every hero is a marketing beat and a skin line). The fun part, a "main" whose kit breaks one
+    assumption, is character-as-ruleset. Keep the identity part and move the monetisation cadence to market notes.
+  recommended: merge_into:character-as-ruleset
+- id: near-miss-progress-display
+  panel_lean: keep
+  argument: >-
+    Psychology asked for a split and was outvoted. The cluster combines an honest feedback device (Cuphead's
+    death-screen progress line, which turns a loss into measured progress) with engineered near-miss tuning used to
+    sell continues in Royal Match and Candy Crush. Kept together, the library recommends a dark pattern under a
+    neutral name. Split them so builders can take the first and knowingly avoid the second.
+  recommended: split:death-screen-progress-line,engineered-near-miss-tuning
+# Group C: studio process, marketing and monetisation entries that the market reviewer keeps alive, where the opposite case is that they are not fun elements.
+- id: build-in-public
+  panel_lean: keep
+  argument: >-
+    Market's 5 carries it. Producer and psychology both call it "business practice" or "studio process", and transfer drops it.
+    Nothing happens on screen. This is a fun-element library, so early-access devlogs belong in a separate
+    go-to-market list.
+  recommended: drop
+- id: predictable-update-cadence
+  panel_lean: keep
+  argument: >-
+    Releasing every Saturday at 5pm is release operations. The player-facing part, a countdown that brings the
+    community online together, is already scheduled-community-ritual. Keeping both double-counts live-ops.
+  recommended: merge_into:scheduled-community-ritual
+- id: dev-live-presence
+  panel_lean: keep
+  argument: >-
+    The opposite case to "just marketing": in Grow a Garden and 99 Nights, the developer appears and
+    triggers rare weather and spawns for everyone online. In-game, that is a server-wide jackpot event with a
+    scheduled human trigger. It is player-facing, but not distinct. Merge it into world-jackpot-event as the
+    "hand-triggered" variant.
+  recommended: merge_into:world-jackpot-event
+- id: friend-pass
+  panel_lean: keep
+  argument: >-
+    Only market rates it above 3. It is a storefront licensing feature (It Takes Two's Friend's Pass, a free
+    claim window for Content Warning). It has no in-game mechanic.
+  recommended: drop
+- id: title-is-the-pitch
+  panel_lean: keep
+  argument: >-
+    Psychology and transfer (2, 2) call it naming strategy. What is worth keeping, that the whole loop can be
+    said in a few words, is three-word-rules (Fall Guys, The Exit 8). A verb-noun title is that rule applied to
+    the store page.
+  recommended: merge_into:three-word-rules
+- id: pick-rate-telemetry
+  panel_lean: keep
+  argument: >-
+    Psychology says it plainly: it is a development process that creates no feeling. Logging offered versus
+    picked options is good practice for Mega Crit and King, but it is a balancing workflow and belongs with the
+    balance-qa tooling, not in the fun atlas.
+  recommended: drop
+- id: designed-for-conversation
+  panel_lean: keep
+  argument: >-
+    It is an evaluation lens ("is it fun to talk about?"), and producer already pointed at instantly-readable-clip.
+    Palworld's provocative juxtapositions and Schedule I's details are the long-form version of a readable
+    5-second moment. One cluster is enough.
+  recommended: merge_into:instantly-readable-clip
+- id: ruthless-curation
+  panel_lean: keep
+  argument: >-
+    Market drops it as process advice. The opposite case is that it has a real player-facing effect: Animal Well
+    cut more than 500 encounters to 256, so players learn that every detail means something and explore more
+    carefully. That effect is the promise of small-dense-world (a small area packed with reasons to revisit). Keep
+    the effect and merge the process into it.
+  recommended: merge_into:small-dense-world
+- id: exploit-becomes-variant-level
+  panel_lean: keep
+  argument: >-
+    Market drops it as a dev practice, but players do play the result: Baba Is You's near-identical sibling
+    levels that block the previous trick. What it actually enforces is one-insight-per-puzzle (Baba Is You, Portal 2),
+    where an intended solution is protected. It is a technique for that cluster, not a standalone fun element.
+  recommended: merge_into:one-insight-per-puzzle
+- id: play-fills-the-purchase
+  panel_lean: keep
+  argument: >-
+    The panel splits 2-2, and the keep votes come from producer ("not fun") and market ("converts well").
+    Egg, Inc.'s Piggy Bank grows during play but opens only for money. That is a monetisation device that
+    psychology says creates teasing and regret. No reviewer argues it is fun.
+  recommended: drop
+- id: toy-as-marketing-funnel
+  panel_lean: keep
+  argument: >-
+    Another 2-2 split. Bongo Cat as a wishlist funnel is a studio go-to-market move. The parts of Bongo Cat that
+    players feel (ambient-input-as-play, desktop-strip-ui) are already separate clusters.
+  recommended: drop
+- id: discord-gated-codes
+  panel_lean: keep
+  argument: >-
+    Another 2-2 split, with producer's keep reading "community ops, not fun". Per-user codes that expire
+    in 15 minutes inside a Discord server are a growth funnel with age-limit problems for young players. Not a fun element.
+  recommended: drop

@@ -1,0 +1,33 @@
+id: failure-is-content
+name: Failure is content
+ko: 실패도 콘텐츠
+kinds:
+- narrative
+tier: signature
+description: 'Visible-odds checks where failure produces fully written, often funnier or more revealing outcomes instead of a dead end. For example, in Disco Elysium: visible active checks show the odds before you choose.'
+why_transferable: Removes save-scumming incentive and encourages bold play in any game with probabilistic checks.
+how_to_apply:
+- Show odds before choosing.
+- Write a distinct, interesting failure branch for each important check.
+- Avoid hard locks; failure redirects rather than blocks.
+pitfalls:
+- Doubles writing cost per check.
+- Players may save-scum to avoid failure even if it is well written.
+keywords:
+- failure is content
+- visible odds checks
+- disco elysium
+- 실패도 콘텐츠
+related:
+- beliefs-as-equipment
+- skills-as-inner-voices
+- small-dense-world
+- knowledge-as-progression
+fits_categories:
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 2
+  psychology: 4
+  transfer: 4
+  market: 3

@@ -1,0 +1,100 @@
+id: subway-surfers
+title: Subway Surfers
+ko_title: 서브웨이 서퍼
+category: mobile-casual-competitive
+year: 2012
+developer: SYBO (with Kiloo)
+genres: [ endless-runner, casual, arcade ]
+platforms: [ ios, android ]
+summary: A three-lane endless runner where a graffiti kid flees an inspector and his dog over trains, using swipes to jump, roll and change lanes, with hoverboards, power-ups and a city that changes every few weeks.
+unique_hook: A near-perfect swipe runner kept fresh for 14 years by a rotating "World Tour" setting, with around half of its ~4.9 billion downloads being reinstalls from people who return to it on every new phone.
+audience: Everyone, especially children and teens, but spanning young to old; a TikTok and meme-culture staple.
+first_minutes: The chase starts instantly with a bright cartoon world and an inspector in pursuit. Swiping is intuitive (up to jump, down to roll, left/right to switch lanes), the first crash comes within a minute, the restart is instant, and coins and missions immediately show what to aim for next.
+
+core_loop:
+  - Swipe left/right/up/down to dodge trains, barriers and tunnels in three lanes as speed increases
+  - Collect coins and power-ups (jetpack, super sneakers, coin magnet, 2x multiplier)
+  - Use a hoverboard to absorb one crash; spend keys to revive
+  - Complete mission sets to raise the permanent score multiplier
+  - Spend coins on characters, boards and power-up durations
+  - Return for daily challenges and each new World Tour city
+
+fun_factors:
+  - kind: sensation
+    mechanic: Four-direction swipe controls mapped to three lanes, with steadily rising speed, smooth animations and a cartoon chase (inspector and dog).
+    why_it_works: The input-to-action mapping is so direct that the game is learnable in seconds by any age; rising speed creates flow, and narrowly dodging a train delivers a constant stream of micro-thrills.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: "SYBO's Mathias Gredal Nørvig on 15 years of Subway Surfers (PocketGamer.biz)"
+        url: https://www.pocketgamer.biz/sybo-mathias-gredal-norvig-subway-surfers-15-years/
+        needs_verification: false
+        note: CEO credits the craftsmanship of the core design for longevity.
+    patterns: [ one-verb-interface ]
+  - kind: challenge
+    mechanic: Instant restart after a crash, with a single-number high score and friend leaderboards.
+    why_it_works: Failure costs only seconds, so the "one more go" urge almost never meets friction; beating a personal best is a simple, self-set goal.
+    patterns: [ one-more-run, instant-restart ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Restart flow and score screen
+  - kind: challenge
+    mechanic: Mission sets of three tasks (e.g. collect coins, jump on trains) that raise a permanent score multiplier when completed.
+    why_it_works: Missions give each run a mini-objective beyond survival and link short runs to long-term progress, so even bad runs can count.
+    patterns: [ meta-unlocks, achievement-gated-unlocks ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Missions and score multiplier system
+  - kind: discovery
+    mechanic: World Tour updates move the setting to a new real-world city every few weeks with new visuals, characters, boards and collectibles.
+    why_it_works: Cheap environmental novelty refreshes a familiar loop without changing the rules, giving lapsed players a reason to return and keeping the game current.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: "SYBO's Mathias Gredal Nørvig on 15 years of Subway Surfers (PocketGamer.biz)"
+        url: https://www.pocketgamer.biz/sybo-mathias-gredal-norvig-subway-surfers-15-years/
+        needs_verification: false
+        note: CEO credits the live ops team alongside core design and art.
+    patterns: [ rotating-setting-same-rules ]
+  - kind: expression
+    mechanic: Collectible characters, outfits and hoverboards with special abilities, bought with coins or event tokens.
+    why_it_works: Lets players personalise an otherwise identical run and gives coins a desirable purpose; characters double as social and meme currency.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Character and board shop
+    patterns: [ character-as-ruleset ]
+
+hooks: [ short_session, word_of_mouth, free_updates ]
+
+success_signals:
+  - signal: Around 4.8-4.9 billion lifetime downloads (about half reinstalls), still ~1M new installs per day nearly 15 years in
+    evidence:
+      type: interview
+      title: "SYBO's Mathias Gredal Nørvig on 15 years of Subway Surfers (PocketGamer.biz)"
+      url: https://www.pocketgamer.biz/sybo-mathias-gredal-norvig-subway-surfers-15-years/
+      needs_verification: false
+  - signal: First game to pass 1 billion downloads on Google Play (2018)
+    evidence:
+      type: wiki
+      title: Subway Surfers (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Subway_Surfers
+      needs_verification: true
+
+monetization: About 90% of revenue from ads (rewarded video for revives, keys and boosts) with light IAP for coins, keys and characters. The model depends on virality and huge engagement because the most engaged players spend little; downloads came almost entirely without paid UA.
+
+criticisms:
+  - Very shallow mechanically; long-term goals are mostly cosmetic.
+  - Ad frequency and reward-ad revives interrupt runs.
+  - The sequel attempt (Subway Surfers City) was too similar to the original and needed a pivot.
+
+lessons:
+  - Map each gesture to exactly one action so anyone can play in seconds.
+  - Keep retry instant and the goal a single number.
+  - Refresh the setting, not the rules, to keep a classic alive for years.
+  - Do not "fix" a classic core; build around it.
+
+status: draft
+contributors: [ atlas-research-agent ]

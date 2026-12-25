@@ -1,12 +1,49 @@
 id: telegraphed-intent
 name: Telegraphed intent
 ko: 적 의도 공개
-kinds: [challenge]
-description: Show what enemies (or the system) will do next so players can plan instead of guess.
+kinds:
+- challenge
+tier: core
+description: Show what enemies (or the system) will do next, including targets and resolution order, so each turn is a solvable puzzle; a short fixed turn count with bonus objectives keeps it tight.
+why_transferable: Showing the next threat turns luck into planning in any combat system.
 how_to_apply:
-  - Display the next action and its magnitude in a compact icon.
-  - Use the information to create dilemmas (block now vs. attack now).
+- Display the next action and its magnitude in a compact icon.
+- Use the information to create dilemmas (block now vs. attack now).
+- Let some intents be hidden or uncertain at higher difficulties for tension.
+- Display each enemy's next attack as a tile or arrow overlay with damage numbers.
+- Set a fixed turn count per battle.
 pitfalls:
-  - Full information can make puzzles solvable and dry; keep some randomness in draws or rewards.
-keywords: [intent, telegraph, enemy action, readable, 의도 표시, 예고, 텔레그래프]
-related: [route-choice-map]
+- Full information can make puzzles solvable and dry; keep some randomness in draws or rewards.
+- Icons must be learnable; too many symbols become noise.
+keywords:
+- telegraphed intent
+- perfect-information puzzle combat
+- fixed-turn survival clock
+- perfect information puzzle combat
+- clarity over cool
+- fixed turn survival clock
+- plants vs zombies
+- bloons td 6
+- slay the spire
+- 적 의도 공개
+- 모든 정보 공개 퍼즐 전투
+- 정해진 턴만 버티기
+related:
+- counter-property-enemies
+- single-undo-per-encounter
+- protect-the-bystanders
+- incremental-difficulty-ladder
+fits_categories:
+- roguelite
+- coop-social
+- action-platformer
+- strategy-tactics
+- mobile-rpg-idle
+- roblox
+cost: low
+scores:
+  producer: 4
+  psychology: 5
+  transfer: 4
+  market: 3
+debate_note: Merged perfect-information puzzle combat, fixed-turn survival clock here because they deliver the same mechanic and feeling.

@@ -1,0 +1,54 @@
+id: slot-budget-loadout
+name: Slot-budget loadout
+ko: 슬롯 예산 로드아웃
+kinds:
+- expression
+- challenge
+tier: core
+description: Passive modifiers, cards or gear cost slots from a small, expandable budget, so a build is a set of trade-offs and the player's identity comes from what they equip. Tiny decks (8 cards) make every slot weighty; previewing the coming enemies before the loadout locks turns it into a planning puzzle.
+why_transferable: A budget makes small content pieces strategic in any build system.
+how_to_apply:
+- Give 3 slots early, expand slowly to ~10.
+- Price modifiers 1-5 slots by power.
+- Allow overcharging past the limit at a heavy cost.
+- Define 3-5 playstyle families and make gear the only switch between them.
+- Limit loadout to 4-8 slots.
+- Start with 3 slots and 8 perks; expand slots as a reward.
+pitfalls:
+- One dominant build collapses the choice; rotate encounter demands.
+- Optimal loadouts get solved; keep enough variety.
+keywords:
+- slot-budget loadout
+- gear-defined class and moveset
+- tiny deck, big identity
+- preview enemy roster before loadout
+- notch budget loadout
+- budgeted meta loadout
+- gear defined class
+- moveset swapping loadout
+- tiny deck big identity
+- limited loadout slots
+- 슬롯 예산 로드아웃
+- 슬롯 예산 장착
+- 장비가 정하는 직업
+- 작은 덱, 큰 개성
+- 적 목록 보고 장비 고르기
+related:
+- offense-funds-healing
+- the-game-keeps-getting-bigger
+- single-fixed-defender
+- shared-resource-clock
+fits_categories:
+- roguelite
+- action-platformer
+- idle-incremental
+- survival-sandbox
+- mobile-casual-competitive
+- strategy-tactics
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: Merged gear-defined class and moveset, tiny deck, big identity, preview enemy roster before loadout here because they deliver the same mechanic and feeling.

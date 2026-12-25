@@ -1,0 +1,47 @@
+id: rescue-is-a-mechanic
+name: Rescue is a mechanic
+ko: 구조가 곧 메커니즘
+kinds:
+- fellowship
+- sensation
+tier: situational
+description: Core traversal or survival depends on teammates physically helping (grab a hand, boost, revive), and when the designated defender falls anyone can pick up their key item and become the hero.
+why_transferable: Last-second saves are among the strongest co-op emotions and cost little to implement.
+how_to_apply:
+- Add hand-grab, boost and revive actions that work only with another player.
+- Create failure states (exhaustion, unconsciousness) that only a teammate can reverse within a short window.
+- Let fallen players come back through a teammate action (carrying.
+- Make the item visible on the map.
+- A parry.
+- A ghost revive).
+pitfalls:
+- Solo play becomes miserable; scale or provide alternatives.
+- Repeated rescues of the same player can create resentment.
+keywords:
+- rescue is a mechanic
+- hero hand-off
+- carry the fallen revive
+- hero handoff
+- cuphead
+- dont starve together
+- peak
+- 구조가 곧 메커니즘
+- 영웅 바통 터치
+related:
+- interlocking-survival-meters
+- co-carry-physics
+- proximity-voice-as-mechanic
+- shared-daily-seed
+fits_categories:
+- roguelite
+- coop-social
+- survival-sandbox
+- action-platformer
+- roblox
+cost: low
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 4
+debate_note: Merged hero hand-off here because they deliver the same mechanic and feeling.

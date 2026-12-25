@@ -1,0 +1,139 @@
+id: hollow-knight
+title: Hollow Knight
+ko_title: 할로우 나이트
+year: 2017
+developer: Team Cherry
+category: action-platformer
+genres: [ metroidvania, action-platformer, soulslike, exploration ]
+platforms: [ pc, switch, playstation, xbox ]
+links:
+  steam: https://store.steampowered.com/app/367520/
+  wikipedia: https://en.wikipedia.org/wiki/Hollow_Knight
+summary: A hand-drawn metroidvania that makes getting lost the content - you buy partial maps from a cartographer you must first find, heal by spending the same resource you earn by hitting, and drop your money where you die.
+unique_hook: Navigation is a resource you must earn inside the world (find Cornifer to buy an incomplete map, buy a quill to draw on it, and the map only updates when you rest at a bench), so orientation itself becomes a discovery reward.
+audience: Core players who enjoy Souls-style difficulty, slow-burn environmental storytelling and 30-60 hour exploration; completionists and boss-rush challenge seekers.
+first_minutes: You drop into a nearly silent ruined town with no tutorial text beyond a few signposts, descend a well into the Forgotten Crossroads with no map, learn the nail pogo off spikes and the Focus heal under pressure, and within ~20 minutes hit the False Knight, a large telegraphed boss that teaches read-then-punish. The hook is the feeling that the world is vast, unexplained and not designed around you.
+
+core_loop:
+  - Fight small bugs with a short-range nail swing that also fills the Soul meter
+  - Spend Soul to Focus-heal (hold, ~1 second, vulnerable) or cast spells - the same resource for offense and survival
+  - Push into unmapped rooms, read chalk bench signs and Cornifer's humming to orient yourself
+  - Rest at a bench to save, swap charms in limited notches and have new exploration drawn onto your map
+  - Beat a boss or find a movement ability that reopens earlier dead ends
+  - Die, lose all Geo to a Shade at the death spot, and run back to reclaim it
+  - Over 30-60 hours, fill the map, unlock fast travel, and pursue optional bosses, multiple endings and the free DLC challenges
+
+fun_factors:
+  - kind: discovery
+    mechanic: No map on entering a new area. Cornifer the cartographer sits somewhere in each region and sells a rough fog-of-war map; the quill (bought in Dirtmouth) lets you fill it in, and new exploration is only committed to the map when you sit at a bench. The compass charm, which shows your own position, costs a charm notch.
+    why_it_works: Orientation becomes a scarce good, so the moment you find Cornifer (by following his humming or his paper trail) is a genuine relief spike. Because the map is partial and updated only at rest, players carry a mental model of the space, which makes the world feel real and makes every shortcut back to a known bench a small eureka.
+    confidence: high
+    evidence:
+      - type: article
+        title: Getting Lost (by Design) in Hollow Knight - Super Jump Magazine
+        url: https://www.superjumpmagazine.com/getting-lost-by-design-in-hollow-knight/
+        needs_verification: false
+        note: Describes Cornifer map purchase, quill, chalk bench signs, map updating on save, and the deliberate refusal to spoon-feed navigation.
+      - type: interview
+        title: How the Hollow Knight devs mapped out their metroidvania - Game Developer
+        url: https://gamedeveloper.com/design/how-the-i-hollow-knight-i-devs-mapped-out-their-metroidvania-
+        needs_verification: false
+        note: Ari Gibson says scale and room design were built around exploration and discovery; layout built by intuition outward from interesting places.
+    patterns: []
+  - kind: challenge
+    mechanic: Soul is earned only by landing nail hits and spent either to Focus-heal one mask (33 Soul, a stationary ~1 second channel) or to cast spells. Healing mid-fight must be squeezed into a boss's recovery window.
+    why_it_works: Tying healing to aggression flips the usual defensive instinct; you must hit to survive, and every heal is a risk-reward bet against the boss's pattern. Fights become a rhythm of earn, find the gap, cash in, which feels like mastery when it works and clearly your fault when it fails.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Hollow Knight - Wikipedia (gameplay section)
+        url: https://en.wikipedia.org/wiki/Hollow_Knight
+        needs_verification: false
+        note: Confirms Soul is gained by striking enemies and spent to Focus and regenerate masks; exact 33-Soul cost is from player knowledge.
+    patterns: [ offense-funds-healing ]
+  - kind: challenge
+    mechanic: On death you lose all Geo and a Shade of yourself appears where you died; beating it returns the Geo. Dying again before reclaiming it deletes that Geo forever.
+    why_it_works: Loss aversion turns a run-back into a tense second attempt with something concrete at stake, and recovering the Shade is a mini-victory. Map progress and abilities are never lost, so the punishment stings without erasing hours.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Hollow Knight - Wikipedia (gameplay section)
+        url: https://en.wikipedia.org/wiki/Hollow_Knight
+        needs_verification: false
+      - type: article
+        title: Getting Lost (by Design) in Hollow Knight - Super Jump Magazine
+        url: https://www.superjumpmagazine.com/getting-lost-by-design-in-hollow-knight/
+        needs_verification: false
+        note: Calls the keep-map-lose-money split a stick-and-carrot balance.
+    patterns: [ extract-or-lose-it ]
+  - kind: expression
+    mechanic: Charms equip into a limited number of notches (starting at 3, expandable to 11); each charm costs 1-5 notches and can be overcharmed at the cost of taking double damage. Charms change heal speed, spell damage, nail range, summons, and more.
+    why_it_works: A tight budget forces trade-offs, so a loadout reads as a personal answer to a specific boss or area. Returning to a wall with a new charm set gives a fresh angle on the same problem without grinding stats.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Hollow Knight - Wikipedia (gameplay section)
+        url: https://en.wikipedia.org/wiki/Hollow_Knight
+        needs_verification: false
+        note: Confirms charms occupy limited notches; specific numbers are from player knowledge.
+    patterns: [ slot-budget-loadout ]
+  - kind: narrative
+    mechanic: Lore is delivered through sparse NPC dialogue, ruined architecture, lore tablets and dream-nail whispers read from enemies; nothing is explained up front.
+    why_it_works: The curiosity gap pulls players forward and spills into community theorising; piecing together Hallownest's fall feels like detective work rather than being told.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Story is environmental and fragmentary; community lore videos are a large genre
+        needs_verification: true
+    patterns: [ environmental-lore-fragments ]
+  - kind: challenge
+    mechanic: Over 40 bosses with clear wind-up animations and fixed movesets, plus optional harder variants and boss-rush pantheons added in free DLC (Godmaster).
+    why_it_works: Readable patterns make each death a lesson, so the retry loop feels like learning a song; the optional tiers let experts keep climbing without blocking ordinary players.
+    patterns: [ telegraphed-intent, incremental-difficulty-ladder, opt-in-challenge-layers ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Hollow Knight - Wikipedia (free DLC list)
+        url: https://en.wikipedia.org/wiki/Hollow_Knight
+        needs_verification: false
+        note: Lists four free DLCs including Godmaster.
+
+hooks: [ low_price, word_of_mouth, free_updates, genre_revival, streamer_friendly ]
+
+success_signals:
+  - signal: More than 15 million copies sold as of August 2025 (up from about 2.8 million in February 2019)
+    evidence:
+      type: wiki
+      title: Hollow Knight - Wikipedia
+      url: https://en.wikipedia.org/wiki/Hollow_Knight
+      needs_verification: false
+  - signal: Kickstarter in 2014 raised more than A$57,000 from 2,158 backers against an A$35,000 goal - a tiny start for a long-tail hit
+    evidence:
+      type: wiki
+      title: Hollow Knight - Wikipedia
+      url: https://en.wikipedia.org/wiki/Hollow_Knight
+      needs_verification: false
+  - signal: Metacritic 85-90 across platforms; 97% OpenCritic recommendation; PC Gamer Best Platformer 2017
+    evidence:
+      type: wiki
+      title: Hollow Knight - Wikipedia
+      url: https://en.wikipedia.org/wiki/Hollow_Knight
+      needs_verification: false
+
+monetization: Premium at about US$15 with four free content updates; the free DLC cadence kept word of mouth alive for years.
+
+criticisms:
+  - Difficulty and run-backs to bosses frustrate some players; Eurogamer called it occasionally unfair.
+  - Early hours can feel aimless before the map and movement abilities click; some reviewers said it only clicked later.
+  - Currency loss on death is seen as derivative of Dark Souls.
+  - Late-game backtracking to complete the map and find the last items can drag.
+
+lessons:
+  - Make navigation a reward the player earns inside the world rather than a free UI service; finding the map vendor becomes an event.
+  - Tie healing to offense so aggression and survival share one resource; every heal becomes a decision.
+  - Punish death by taking something recoverable, never by deleting long-term progress.
+  - A tight loadout budget (notches) makes cheap content (small modifiers) feel strategic.
+  - Generous free updates to a low-priced premium game can sustain a decade-long tail.
+
+status: draft
+contributors: [ atlas-research-agent ]

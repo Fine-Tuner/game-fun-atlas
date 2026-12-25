@@ -1,0 +1,96 @@
+id: rustys-retirement
+title: Rusty's Retirement
+ko_title: 러스티의 은퇴 생활
+category: idle-incremental
+year: 2024
+developer: Mister Morris Games (Jordan Morris)
+genres: [ idle, farming-sim, desktop-companion ]
+platforms: [ pc, mac ]
+links:
+  steam: https://store.steampowered.com/app/2666510/Rustys_Retirement/
+  wikipedia: https://en.wikipedia.org/wiki/Rusty%27s_Retirement
+summary: A Stardew-style pixel farm squeezed into a thin strip along the bottom of your desktop. Robots plant, water and harvest while you work; you glance down, spend biofuel and parts, and watch the farm creep sideways.
+unique_hook: A whole farming sim lives in a narrow always-on-top bar (or a vertical side strip) over your real desktop, so the game is designed to be seen in peripheral vision for hours rather than played in focus.
+audience: Cozy and Stardew Valley fans, remote/office workers and students who want company while working, streamers (Twitch chat commands).
+first_minutes: Launch and a tiny pixel plot appears under your other windows. Rusty plants and harvests by himself; within minutes you have enough to buy a helper bot, and each bot instantly takes over a chore so the farm visibly speeds up. The player learns the whole interface in one glance because there is only one row.
+core_loop:
+  - Choose which crops to plant on each plot (the main player input)
+  - Rusty and helper bots water and harvest automatically while you do other things
+  - Convert crops into biofuel, which becomes spare parts
+  - Spend parts on new bots, buildings, decorations and land expansions (swamp, desert, forest biomes with crop modifiers)
+  - Upgrade bots with specialised roles (building, showing stats, upgrading other bots) and unlock animals and new crops
+fun_factors:
+  - kind: submission
+    mechanic: The game is a narrow horizontal bar at the bottom of the screen (or a vertical strip on the side), always visible over other apps, with zoom and a focus mode.
+    why_it_works: It gives the cozy satisfaction of a farm without demanding attention - progress happens in peripheral vision while you work, so play time never feels "wasted". Reviewers praised exactly this multitasking quality.
+    patterns: [ desktop-strip-ui ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Rusty's Retirement (Wikipedia) - narrow bar overlay; inspired by Microcivilization's thin strip UI
+        url: https://en.wikipedia.org/wiki/Rusty%27s_Retirement
+        needs_verification: false
+      - type: store_page
+        title: Steam store page - sits at the bottom of your screen; vertical mode; focus mode
+        url: https://store.steampowered.com/app/2666510/Rustys_Retirement/
+        needs_verification: false
+  - kind: fantasy
+    mechanic: Each new robot automates one visible chore (planting, watering, harvesting) and has its own little animation; bots can be customised and upgraded.
+    why_it_works: Automation is shown, not stated - you literally see a new worker take over a job. It sells a gentle "retired and supported by friendly robots" fantasy and makes upgrades legible at a glance.
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Steam store page - robots help with planting, watering, harvesting
+        url: https://store.steampowered.com/app/2666510/Rustys_Retirement/
+        needs_verification: false
+    patterns: [ earned-automation ]
+  - kind: discovery
+    mechanic: Horizontal land expansion into new biomes (swamp, desert, forest) with different crop modifiers, plus new crops and animals.
+    why_it_works: Growth is spatial - the farm literally widens across your screen, so long-term progress is felt as territory. New biomes reopen "what grows best here" decisions.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Rusty's Retirement (Wikipedia) - terrain types with crop-production modifiers
+        url: https://en.wikipedia.org/wiki/Rusty%27s_Retirement
+        needs_verification: false
+    patterns: [ desktop-strip-ui ]
+  - kind: sensation
+    mechanic: Stardew-like pixel art, small sound cues and decorations in a few pixels of height.
+    why_it_works: A recognisable cozy aesthetic signals "safe and pleasant" immediately; decorations give light self-expression in a space players see all day.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Visual style comparisons to Stardew Valley in press coverage
+        needs_verification: true
+    patterns: [ familiar-ruleset-as-onboarding ]
+hooks: [ low_price, word_of_mouth, streamer_friendly ]
+success_signals:
+  - signal: Over 100,000 copies in the first week; about 550,000 by July 2025 (developer figure)
+    evidence:
+      type: wiki
+      title: Rusty's Retirement (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Rusty%27s_Retirement
+      needs_verification: false
+  - signal: Overwhelmingly Positive on Steam (97% of about 6,700 English reviews); Metacritic 81
+    evidence:
+      type: store_page
+      title: Steam store page
+      url: https://store.steampowered.com/app/2666510/Rustys_Retirement/
+      needs_verification: false
+  - signal: Credited by GamesRadar with a desktop idle "genre renaissance" that inspired an idle-themed Steam Next Fest in 2025
+    evidence:
+      type: wiki
+      title: Rusty's Retirement (Wikipedia) reception
+      url: https://en.wikipedia.org/wiki/Rusty%27s_Retirement
+      needs_verification: false
+monetization: Premium impulse price (single-digit dollars), no microtransactions.
+criticisms:
+  - Shallow decision space - once fully automated there is little to do.
+  - Content runs out after tens of hours; endgame goals are thin.
+  - Works best on wide monitors; less useful on laptops or single small screens.
+lessons:
+  - Design for peripheral vision - a game that coexists with work earns hours of "screen time" without demanding focus.
+  - Show automation as characters doing visible jobs; it makes every upgrade readable without UI.
+  - Borrow a well-loved genre's comfort aesthetic and compress it into a new form factor.
+status: draft
+contributors: [ atlas-research-agent ]

@@ -1,0 +1,115 @@
+id: katana-zero
+title: Katana Zero
+ko_title: 카타나 제로
+year: 2019
+developer: Askiisoft (Justin Stander)
+category: action-platformer
+genres: [ action-platformer, hack-and-slash, neo-noir ]
+platforms: [ pc, mac, switch, xbox, mobile ]
+links:
+  steam: https://store.steampowered.com/app/460950/
+  wikipedia: https://en.wikipedia.org/wiki/Katana_Zero
+summary: A one-hit-kill neo-noir slasher that frames every death as a failed precognitive plan and every clear as a VHS replay of the plan that worked, wrapped around a story where you can interrupt anyone mid-sentence.
+unique_hook: Death and restart are written into the fiction - the drug Chronos lets Zero foresee outcomes, so dying is just a plan that won't work, and the real-time replay after each clear plays back the one timeline that did.
+audience: Fans of Hotline Miami-style execution games who also want a strong, twisty story; players who like short, stylish, replayable action.
+first_minutes: A tutorial-as-mission teaches slash, roll, slow motion and bullet deflection with your katana. You clear a room, and a VHS-styled replay shows your run at full speed with the slow-mo stripped out, making you look superhuman. Then a therapist session lets you interrupt his lines, which first reveals the dialogue system.
+
+core_loop:
+  - Enter a room; you and nearly every enemy die in one hit
+  - Slash, roll, throw objects and deflect bullets, using a slowly refilling Chronos meter to slow time
+  - Die and instantly rewind to the room start ('No, that won't work')
+  - Clear the room and watch a full-speed VHS replay of your successful run
+  - Between missions, make dialogue choices or interrupt characters; choices alter scenes and unlock a secret boss
+  - Finish the roughly 5-hour story, then replay for alternate branches and speedruns
+
+fun_factors:
+  - kind: fantasy
+    mechanic: After each cleared room the game plays back your run in real time without the slow-motion you used, styled as a VHS tape.
+    why_it_works: The replay shows the player an edited, cinematic version of themselves - fluid, superhuman, no hesitation - so the power fantasy is delivered after the fact, and the stuttering, slowed attempts are retroactively hidden. It reframes trial-and-error as a highlight reel.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "Defined Design: Katana Zero's surprising story - VGChartz"
+        url: https://www.vgchartz.com/article/444421/defined-design-katana-zeros-surprising-story/
+        needs_verification: true
+        note: Describes the full-speed replay without the player's slowdown.
+    patterns: [ post-clear-highlight-replay ]
+  - kind: narrative
+    mechanic: Death is diegetic - the Chronos drug lets Zero see possible futures, so each death is presented as a rejected plan and the restart as returning to the present.
+    why_it_works: Ludonarrative harmony removes the jarring break of a game-over screen; dying feels like part of being a precognitive assassin, and the drug's dependency themes slowly become the story.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Katana Zero - Wikipedia
+        url: https://en.wikipedia.org/wiki/Katana_Zero
+        needs_verification: false
+        note: Chronos lets Zero slow time and predict; story about the drug.
+      - type: interview
+        title: Katana Zero developer Justin Stander interview - Red Bull
+        url: https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview
+        needs_verification: false
+        note: Stander wanted to show the drug's downsides; drug fits remove player control.
+    patterns: [ death-advances-story ]
+  - kind: expression
+    mechanic: NPC dialogue can be interrupted at any time with a timed red option; interrupting has social consequences (characters react to rudeness), and small choices add up to scene changes and a secret boss.
+    why_it_works: Interrupting fits the impatient action-player mindset and the assassin's character, so even skipping text is a role-playing choice; consequences make players curious about what they missed, driving replays.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Katana Zero developer Justin Stander interview - Red Bull
+        url: https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview
+        needs_verification: false
+        note: Any line can be cut off; people don't like being interrupted; speedrunning through text was meant to carry consequences.
+    patterns: []
+  - kind: challenge
+    mechanic: One-hit-kill rooms with a katana that deflects bullets back at shooters when timed; a slowly refilling slow-motion meter; small rooms with environmental kills (doors, thrown items, lasers).
+    why_it_works: Deflecting a bullet back is a high-skill, high-payoff moment that looks spectacular, and the limited slow-mo meter makes time control a resource to plan around rather than a crutch.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Katana Zero - Wikipedia (gameplay)
+        url: https://en.wikipedia.org/wiki/Katana_Zero
+        needs_verification: false
+    patterns: [ one-hit-choreography ]
+  - kind: sensation
+    mechanic: Neon pixel art, VHS glitch effects, a synthwave soundtrack by Bill Kiley and Thijs Lodewijk (LudoWic), and a music player Zero switches on at the start of each level.
+    why_it_works: Turning on your own walkman before a mission ritualises the start of each level and binds the soundtrack to the character's fantasy, while glitch effects reinforce the unreliable-reality theme.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Headphone/music ritual at level start; VHS presentation
+        needs_verification: true
+    patterns: [ distinctive-constrained-art-style ]
+
+hooks: [ streamer_friendly, word_of_mouth, short_session ]
+
+success_signals:
+  - signal: 500,000 copies in under a year, about US$5 million revenue on a roughly US$60,000 budget
+    evidence:
+      type: wiki
+      title: Katana Zero - Wikipedia
+      url: https://en.wikipedia.org/wiki/Katana_Zero
+      needs_verification: false
+  - signal: Devolver's most pre-ordered Switch game at the time; over 100,000 copies in the first week; Metacritic 83; nominated for The Game Awards Best Independent Game
+    evidence:
+      type: wiki
+      title: Katana Zero - Wikipedia
+      url: https://en.wikipedia.org/wiki/Katana_Zero
+      needs_verification: false
+
+monetization: Premium at about US$15; mobile version distributed via Netflix subscription.
+
+criticisms:
+  - Story ends abruptly on an unresolved cliffhanger; long-promised free DLC was delayed for years.
+  - Abilities are static over the game; Polygon felt the puzzle-like room design restricted expression.
+  - Visual glitch effects can cause headaches for some players.
+  - Enemies resetting on every death annoyed some reviewers; short length divided opinion.
+
+lessons:
+  - Write retry into the fiction so restarting never breaks immersion.
+  - A post-success replay without the player's hesitations turns trial-and-error into a self-made highlight reel.
+  - Let impatient players skip text, but make the act of skipping meaningful.
+  - Meter your time-slowing power so it stays a resource, not a permanent crutch.
+
+status: draft
+contributors: [ atlas-research-agent ]

@@ -1,0 +1,129 @@
+id: cookie-clicker
+title: Cookie Clicker
+ko_title: 쿠키 클리커
+category: idle-incremental
+year: 2013
+developer: Orteil (Julien Thiennot) / DashNet
+genres: [ idle, incremental, clicker ]
+platforms: [ web, pc, mobile, console ]
+links:
+  web: https://orteil.dashnet.org/cookieclicker/
+  steam: https://store.steampowered.com/app/1454400/Cookie_Clicker/
+  wikipedia: https://en.wikipedia.org/wiki/Cookie_Clicker
+summary: A one-click joke that codified the modern idle game. Exponential building costs, random golden-cookie windows, a deadpan news ticker that turns sinister, and a prestige reset make watching a number grow feel like an unfolding story.
+unique_hook: The absurd premise is played straight and escalated into cosmic horror (grandmas turning into an eldritch hive mind) purely through flavour text, building art and a news ticker, so the number going up doubles as a narrative.
+audience: Office and school browser players, completionists and spreadsheet optimizers; broad, non-gamer friendly. Long-tail Steam audience of idle fans.
+first_minutes: A giant cookie and one obvious verb. Within 30 seconds you can afford a Cursor, within 2 minutes a Grandma, and each new building tier visibly doubles your rate. The first golden cookie usually appears within the first 5-15 minutes and teaches that paying attention pays. The news ticker starts mundane and sprinkles hints that something is off.
+core_loop:
+  - Click the big cookie (early) to earn cookies
+  - Buy buildings (Cursor, Grandma, Farm, Mine ... about 20 tiers) whose price rises about 15% per copy
+  - Buy upgrades that multiply specific buildings or clicking
+  - Click golden cookies the moment they appear and stack buffs into combos
+  - Unlock achievements, which raise milk, which kittens upgrades turn into global multipliers
+  - Ascend to convert lifetime cookies into heavenly chips and prestige levels, buy heavenly upgrades, restart faster
+  - Long-term, grow sugar lumps on a real-time clock to level buildings and unlock minigames (garden, stock market, grimoire, pantheon)
+fun_factors:
+  - kind: challenge
+    mechanic: Each building costs about 1.15x the previous copy while upgrades multiply output, so the next purchase is always a small ROI puzzle (cheap Cursor now vs. save for a Factory).
+    why_it_works: There is always a visible, reachable next goal a few seconds to minutes away. The geometric cost curve guarantees diminishing returns per building, which pushes players to diversify and rediscover the decision every few minutes; the feeling is of steady, earned competence with almost no failure.
+    patterns: [ low-input-high-output, geometric-cost-curve ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Cookie Clicker (Wikipedia) - building costs rise about 15% per purchase
+        url: https://en.wikipedia.org/wiki/Cookie_Clicker
+        needs_verification: false
+      - type: article
+        title: The Recipe Behind Cookie Clicker (Game Developer, Tino van der Kraan, 2013)
+        url: https://www.gamedeveloper.com/design/the-recipe-behind-cookie-clicker
+        needs_verification: false
+        note: Argues almost every action is positively reinforced and the game rarely takes cookies away; early rewards are dense, later rewards are scarcer and replaced by accomplishment.
+  - kind: sensation
+    mechanic: Golden cookies spawn at random intervals (roughly every 5-15 minutes), stay on screen for only a few seconds, and grant buffs such as Frenzy (x7 production) or Click Frenzy (x777 click power) that can be stacked into combos.
+    why_it_works: A variable-ratio reward inside an otherwise deterministic economy. It converts passive watching into vigilance and creates rare jackpot moments players remember and share; combo hunting gives experts a skill expression layer on top of an idle game.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Cookie Clicker (Wikipedia) - golden cookies are random, temporary, must be clicked in time
+        url: https://en.wikipedia.org/wiki/Cookie_Clicker
+        needs_verification: false
+      - type: observation
+        title: Buff multipliers and spawn timings from play and the community wiki
+        needs_verification: true
+    patterns: [ random-golden-window ]
+  - kind: narrative
+    mechanic: A scrolling news ticker and building descriptions comment on your output; researching certain grandma upgrades triggers the Grandmapocalypse, where grandmas mutate, the background turns red and wrinklers latch onto the cookie (popping one returns more than it ate).
+    why_it_works: Turns raw scale into dark comedy and a mystery. Players keep going partly to see what absurd thing the world says next; the Grandmapocalypse is an opt-in moral choice with a mechanical trade-off (wrinkler payout vs. wrath cookies), giving the number a story without cutscenes.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Cookie Clicker (Wikipedia) - Grandmapocalypse storyline triggered by a research upgrade
+        url: https://en.wikipedia.org/wiki/Cookie_Clicker
+        needs_verification: false
+      - type: article
+        title: The Recipe Behind Cookie Clicker (Game Developer) - fictional news feed reinforces theme
+        url: https://www.gamedeveloper.com/design/the-recipe-behind-cookie-clicker
+        needs_verification: false
+    patterns: [ escalating-scale-reveal ]
+  - kind: discovery
+    mechanic: Ascension resets cookies and buildings for heavenly chips; each prestige level gives +1% production and chips buy a branching heavenly-upgrade tree that changes how the next run plays.
+    why_it_works: Prestige reframes stagnation as a choice. The player gives up a big number for a faster restart, and the second run blazes through what took hours, which is a strong felt proof of growth. Commentators credit Cookie Clicker with popularizing this reset structure across the genre.
+    patterns: [ meta-unlocks, prestige-reset ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Cookie Clicker (Wikipedia) - ascension, heavenly chips, +1% per level, cubic level cost
+        url: https://en.wikipedia.org/wiki/Cookie_Clicker
+        needs_verification: false
+  - kind: discovery
+    mechanic: 500+ achievements (including hidden "shadow" ones) and 600+ upgrades; achievements raise "milk", which kitten upgrades turn into a production multiplier.
+    why_it_works: Collecting is folded back into power, so completionism is never wasted effort. Hidden achievements reward poking at odd behaviour (e.g. clicking the news ticker), creating curiosity and wiki sharing.
+    patterns: [ collection-checklist, hidden-combo-discovery, achievement-gated-unlocks ]
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Steam store page - over 600 upgrades, over 500 achievements, minigames, pet dragon
+        url: https://store.steampowered.com/app/1454400/Cookie_Clicker/
+        needs_verification: false
+  - kind: submission
+    mechanic: Production continues while the tab is open (and partially offline after a heavenly upgrade); sugar lumps ripen on a real-time 24-hour clock.
+    why_it_works: Lets the game live in a background tab during work or study. Players dip in for a minute, feel instant progress, and leave; real-time sugar lumps add a gentle daily return reason without punishing absence.
+    patterns: [ daily-cycle-pacing, offline-progress-return-gift ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: The Recipe Behind Cookie Clicker (Game Developer) - progress continues while the tab stays open
+        url: https://www.gamedeveloper.com/design/the-recipe-behind-cookie-clicker
+        needs_verification: false
+hooks: [ low_price, word_of_mouth, free_updates, short_session ]
+success_signals:
+  - signal: 50,000 players within hours of a 4chan link; 1.5 million hits in one day in August 2013
+    evidence:
+      type: wiki
+      title: Cookie Clicker (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Cookie_Clicker
+      needs_verification: false
+  - signal: Steam release (2021) peaked over 60,000 concurrent players; Overwhelmingly Positive, 96% of about 55,700 English reviews
+    evidence:
+      type: store_page
+      title: Steam store page
+      url: https://store.steampowered.com/app/1454400/Cookie_Clicker/
+      needs_verification: false
+  - signal: IGN and others credit it as one of the games that established the idle/incremental genre
+    evidence:
+      type: wiki
+      title: Cookie Clicker (Wikipedia) reception section
+      url: https://en.wikipedia.org/wiki/Cookie_Clicker
+      needs_verification: false
+monetization: Free on web with no microtransactions (creator avoided them; Patreon for support); premium about $5 on Steam/console with a paid soundtrack. Fun is not gated by money.
+criticisms:
+  - Critics (e.g. Destructoid) call it an illusion of progress; late game becomes waiting and spreadsheet min-maxing.
+  - Ian Bogost framed it as a game for a computer to play while a human watches; many players eventually use auto-clickers.
+  - Optimal play (combo stacking, garden/stock exploits) relies on external wikis and calculators, opaque to casual players.
+lessons:
+  - Write the escalation into flavour text; a ticker and item descriptions can turn a spreadsheet into a story at almost zero cost.
+  - Put a random, time-limited bonus on top of a deterministic economy to reward attention without punishing absence.
+  - Make the reset feel like a gift - the first minutes of run two should demonstrate how much stronger the player is.
+  - Feed collection back into power so completionists and optimizers pursue the same goal.
+status: draft
+contributors: [ atlas-research-agent ]

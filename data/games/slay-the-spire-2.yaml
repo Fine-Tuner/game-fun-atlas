@@ -1,0 +1,130 @@
+id: slay-the-spire-2
+title: Slay the Spire 2
+ko_title: 슬레이 더 스파이어 2
+year: 2026
+developer: Mega Crit
+genres: [ roguelite, deckbuilder, turn-based, co-op ]
+category: roguelite
+platforms: [ pc ]
+links:
+  steam: https://store.steampowered.com/app/2868840/
+summary: The sequel keeps the intent-driven deckbuilding core and adds Ancients who offer act-opening boons, card Enchantments, two new characters, alternate acts and up-to-4-player co-op with team-synergy cards.
+unique_hook: Co-op deckbuilding for up to four players where each player runs their own deck in a shared fight, with multiplayer-only cards built around team synergies; plus Ancients who replace boss relics with non-skippable, trade-off-heavy act-start boons.
+audience: The original's large fanbase plus newcomers (about 39% of Steam buyers had not played the first game on Steam) and friend groups wanting a co-op strategy game.
+first_minutes: >-
+  It deliberately feels like coming home: Neow greets you, the familiar map and intent icons appear and an Ironclad starter deck plays the same way. Novelty is seeded quickly—a new character like the Necrobinder fights alongside a summoned hand, Osty, and Doom marks enemies for execution—and the first act may be one of two alternate zones. Veterans are hooked by recognition; newcomers get the proven onboarding of the first game.
+
+core_loop:
+  - Meet an Ancient at the start of an act; choose one of its offered boons (heals you toward full)
+  - Route through a branching act map of fights, elites, events, shops and rest sites
+  - Play intent-telegraphed card combat (solo, or alongside up to three friends' decks in co-op)
+  - Pick 1 of 3 card rewards, gain relics, and apply Enchantments that modify individual cards
+  - Defeat the act boss; continue through three acts with alternate act variants
+  - End the run and progress the Timeline, unlocking characters and content
+
+fun_factors:
+  - kind: challenge
+    mechanic: >-
+      The original's intent icons, 3-energy turns and pick-1-of-3 rewards carry over almost unchanged; one critic beat the game with a deck strategy from the first game.
+    why_it_works: >-
+      The fully-informed combat puzzle remains the central pleasure; the familiarity gave players instant competence and trust, which the developer likened to comforting chicken noodle soup.
+    patterns: [ telegraphed-intent, pick-one-of-few ]
+    confidence: medium
+    evidence:
+      - type: interview
+        title: PC Gamer – Slay the Spire 2 dev compared it to unexciting chicken noodle soup
+        url: https://www.pcgamer.com/games/card-games/slay-the-spire-2-dev-compared-it-to-unexciting-chicken-noodle-soup-before-its-extraordinary-launch-but-it-turns-out-people-really-really-like-their-soup
+        needs_verification: false
+      - type: review_analysis
+        title: PC Gamer – After beating Slay the Spire 2 with an 8 year old deck
+        url: https://www.pcgamer.com/games/roguelike/after-beating-slay-the-spire-2-with-an-8-year-old-deck-im-starting-to-feel-like-this-is-more-of-a-remake-than-a-sequel
+        needs_verification: true
+        note: Only the headline was readable.
+  - kind: expression
+    mechanic: >-
+      Ancients appear at each act's entrance (Neow in Act 1; pools of three for Acts 2 and 3, plus a rare wanderer) and offer boons that replace boss relics. The choice cannot be skipped, and many boons carry costs, e.g. Tezcatara can collapse the next act's map to a single path, grant four Wax Relics that melt after three combats each, or make Strikes cheaper but unremovable.
+    why_it_works: >-
+      A forced, characterful trade-off at the start of each act creates a run-defining decision and a fresh mini-identity every act, while the act-pool randomness keeps the set of temptations varied.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Slay the Spire Wiki – Ancient
+        url: https://slaythespire.wiki.gg/wiki/Ancient
+        needs_verification: false
+      - type: article
+        title: PCGamesN – Slay the Spire 2's Ancients can totally transform your run
+        url: https://www.pcgamesn.com/slay-the-spire-2/ancients
+        needs_verification: false
+    patterns: [ pick-one-of-few, power-with-a-drawback ]
+  - kind: expression
+    mechanic: >-
+      Enchantments are modifiers attached to individual cards (e.g. more damage at a cost of max HP), mainly granted by Ancients and rare events, layering a second axis of customization onto upgrades.
+    why_it_works: >-
+      Personalizing specific cards makes the deck feel uniquely yours and multiplies combinatorics without adding new cards to learn.
+    confidence: low
+    evidence:
+      - type: wiki
+        title: Slay the Spire Wiki – Ancient (main source of Enchantments)
+        url: https://slaythespire.wiki.gg/wiki/Ancient
+        needs_verification: false
+    patterns: [ power-with-a-drawback ]
+  - kind: fellowship
+    mechanic: >-
+      Online co-op for up to 4 players via Steam friend invites; each player has their own deck, co-op-only cards create team synergies, and a fallen player returns at 1 HP after the fight if a teammate survives.
+    why_it_works: >-
+      Turns a solitary puzzle into a shared one: players discuss turns, sacrifice for each other and celebrate combos together, and the revive rule keeps everyone in the session.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Notebookcheck – Slay the Spire 2 gameplay, co-op and early access guide
+        url: https://www.notebookcheck.net/Slay-the-Spire-2-gameplay-co-op-and-early-access-guide.1456105.0.html
+        needs_verification: false
+      - type: store_page
+        title: Steam store page – co-op with multiplayer-specific cards and team synergies
+        url: https://store.steampowered.com/app/2868840/
+        needs_verification: false
+    patterns: [ rescue-is-a-mechanic ]
+  - kind: discovery
+    mechanic: >-
+      Two new characters with new resources: the Necrobinder fights alongside Osty, a reanimated hand, and uses Doom to execute enemies once Doom equals their HP; the Regent banks Stars across turns and forges the Sovereign Blade. Alternate acts and Timeline unlocks pace content.
+    why_it_works: >-
+      New resource economies change what a 'good turn' is, so veterans get a fresh puzzle inside a familiar frame.
+    patterns: [ meta-unlocks, character-as-ruleset ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Notebookcheck – Slay the Spire 2 guide (characters)
+        url: https://www.notebookcheck.net/Slay-the-Spire-2-gameplay-co-op-and-early-access-guide.1456105.0.html
+        needs_verification: false
+
+hooks: [ early_access_iteration, word_of_mouth, streamer_friendly, co_op ]
+
+success_signals:
+  - signal: Sold 3 million copies in its first week (25 million runs); Alinea estimated 4.6M copies and $92M+ Steam revenue within two weeks
+    evidence:
+      type: data
+      title: Alinea Analytics – Slay the Spire 2, one of the best indie Steam launches of all time
+      url: https://alineaanalytics.substack.com/p/slay-the-spire-2-one-of-the-best
+      needs_verification: false
+  - signal: Concurrent Steam peak reported between 430,000 and 575,000, many times the original's lifetime peak; Steam reviews Very Positive (93%)
+    evidence:
+      type: store_page
+      title: Steam store page review summary
+      url: https://store.steampowered.com/app/2868840/
+      needs_verification: false
+
+monetization: Premium early access purchase ($24.99) with a planned price increase at 1.0; no microtransactions.
+
+criticisms:
+  - Core gameplay is close to the first game; some critics call it more a remake than a sequel.
+  - Co-op is seen as needing more co-op-specific cards and relics, and has no public matchmaking.
+  - Early access balance swings and an unfinished true ending.
+
+lessons:
+  - In a sequel to a beloved system, keep the core verbs identical and innovate at the edges (characters, act-start choices, co-op).
+  - Make big boons cost something and refuse the skip button; forced trade-offs create stories.
+  - Co-op can work for turn-based puzzles if each player keeps ownership of their own build.
+  - Early access with telemetry and an in-game feedback tool can work even at blockbuster scale.
+
+status: draft
+contributors: [ atlas-research-agent ]

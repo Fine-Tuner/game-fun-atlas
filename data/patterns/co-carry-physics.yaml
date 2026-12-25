@@ -1,0 +1,42 @@
+id: co-carry-physics
+name: Co-carry physics
+ko: 함께 들어 나르기
+kinds:
+- fellowship
+- sensation
+- challenge
+tier: signature
+description: Objects too heavy for one player must be carried together, and fragile loot loses value on every bump, forcing spontaneous coordination and comedy.
+why_transferable: Shared physical tasks are the simplest way to force talk and create slapstick in co-op.
+how_to_apply:
+- Give items weights that require 2+ players at full speed.
+- Let each player's grab point affect rotation so communication is needed.
+- Add awkward geometry (stairs.
+- Show a floating value tag that ticks down with an audio cue on each hit.
+- Doors) that forces coordination.
+pitfalls:
+- Frustrating if network desync makes the object jitter.
+- Solo players cannot progress without alternatives.
+keywords:
+- co-carry physics
+- fragile loot with visible value decay
+- co carry physics
+- fragile loot value decay
+- peak
+- repo
+- 함께 들어 나르기
+- 부딪히면 값이 떨어지는 전리품
+related:
+- proximity-voice-as-mechanic
+- shared-daily-seed
+- rescue-is-a-mechanic
+- noise-attracts-threat
+fits_categories:
+- coop-social
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 4
+debate_note: Merged fragile loot with visible value decay here as the reviewers suggested.

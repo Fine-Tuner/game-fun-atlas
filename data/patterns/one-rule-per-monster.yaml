@@ -1,0 +1,44 @@
+id: one-rule-per-monster
+name: One rule per monster
+ko: 괴물마다 규칙 하나
+kinds:
+- challenge
+- discovery
+- fantasy
+tier: situational
+description: Every threat has one clear telegraph and one counter-action (hide, look away, stay still, run) and one memorable, kid-safe silhouette.
+why_transferable: Fair, learnable danger is the core of mastery in any action game; knowledge becomes progression.
+how_to_apply:
+- Give each enemy a unique audio or visual tell.
+- Map each to exactly one counter.
+- Kill the player on first encounter but show a hint on death.
+- Pick one uncanny trait (stance.
+- Mix rules late to test recall.
+pitfalls:
+- Tells too subtle on mobile audio.
+- Too many rules at once.
+keywords:
+- one rule per monster
+- iconic kid-safe monster
+- one rule monsters
+- iconic kid safe monster
+- 99 nights in the forest
+- lethal company
+- doors
+- 괴물마다 규칙 하나
+- 아이도 괜찮은 상징 괴물
+related:
+- friend-squad-roles
+- tiny-hidden-role-round
+- asymmetric-1-vs-many
+- the-game-keeps-getting-bigger
+fits_categories:
+- coop-social
+- roblox
+cost: low
+scores:
+  producer: 5
+  psychology: 4
+  transfer: 4
+  market: 4
+debate_note: Merged iconic kid-safe monster here because they deliver the same mechanic and feeling.

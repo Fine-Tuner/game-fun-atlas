@@ -1,0 +1,456 @@
+# Candidate patterns from the action-platformer category
+# (Hollow Knight, Silksong, Celeste, Cuphead, Hotline Miami, Katana Zero, Neon White,
+#  Getting Over It, Animal Well, Ori and the Blind Forest)
+
+- slug: invisible-input-forgiveness
+  name: Invisible input forgiveness
+  kinds: [challenge, sensation]
+  description: Silently widen timing and positioning windows (coyote time, jump buffering, corner correction, generous wall-jump distance) so near-misses count as successes while the game still reads as hard.
+  how_to_apply:
+    - Allow a jump for ~5-6 frames after leaving a ledge (coyote time).
+    - Buffer jump/attack presses made ~4-6 frames before they become legal and fire them on the first legal frame.
+    - Nudge the player around corners they clip by a few pixels on jumps and dashes.
+    - Make hitboxes for hazards slightly smaller than their sprites and pickups slightly larger.
+    - Playtest by logging near-miss failures and widening the windows that cause them.
+  pitfalls:
+    - Too much forgiveness makes movement feel floaty or unreadable to experts.
+    - Inconsistent windows across moves break muscle memory.
+    - Telling players about it removes the credit they give themselves; keep it invisible.
+  fits_genres: [platformer, action, fighting, rhythm, shooter]
+  source_games: [celeste]
+  why_transferable: Every real-time input game suffers from human timing variance; fudging in the player's favor raises perceived fairness at almost no content cost.
+  implementation_cost: low
+
+- slug: instant-restart
+  name: Instant restart
+  kinds: [challenge, submission]
+  description: Death returns the player to the start of a short challenge in about a second with one button and no menus or lives.
+  how_to_apply:
+    - Keep challenge units short (one screen, one room, a 20-60 second level).
+    - Bind restart to a single key and skip all death animations after a brief beat.
+    - Preserve the player's learned information (layout) but reset the state fully.
+  pitfalls:
+    - Long run-backs to restart points quietly destroy this benefit (a common Silksong complaint).
+    - Without short challenge units the restart just becomes a long repeat.
+  fits_genres: [platformer, top-down-action, puzzle, racing, shooter]
+  source_games: [celeste, hotline-miami, katana-zero, neon-white]
+  why_transferable: When failure costs a second, players experiment and enter flow; the same holds for puzzles, racing and even UI tutorials.
+  implementation_cost: low
+
+- slug: symmetric-one-hit-lethality
+  name: Symmetric one-hit lethality
+  kinds: [challenge]
+  description: The player and almost every enemy die in one hit, turning encounters into split-second puzzles where every death is clearly the player's fault.
+  how_to_apply:
+    - Give enemies readable patrols or wind-ups so lethality stays fair.
+    - Pair with instant restart and small encounter units.
+    - Add a few tools (thrown objects, doors, reflected bullets) so there are many valid solutions.
+  pitfalls:
+    - Off-screen or unreadable threats make it feel cheap.
+    - Bosses that break the rule can feel arbitrary (Hotline Miami critique).
+  fits_genres: [top-down-shooter, stealth, action-platformer, tactics]
+  source_games: [hotline-miami, katana-zero]
+  why_transferable: Equal stakes create instant tension and legible fairness in any real-time combat game.
+  implementation_cost: low
+
+- slug: diegetic-death-and-retry
+  name: Diegetic death and retry
+  kinds: [narrative]
+  description: Write failure and restart into the fiction (precognition, memory replay, simulation) so retries never break immersion.
+  how_to_apply:
+    - Choose a premise where trying again makes sense (foresight drug, time loop, simulation, dream).
+    - Replace the game-over screen with an in-fiction line or effect.
+    - Let the premise pay off narratively later (the cost of the power).
+  pitfalls:
+    - A gimmick framing without narrative payoff feels like a skin.
+  fits_genres: [action, narrative, roguelite, puzzle]
+  source_games: [katana-zero]
+  why_transferable: Any game with retries can reframe them; it turns a mechanical necessity into theme.
+  implementation_cost: low
+
+- slug: post-clear-highlight-replay
+  name: Post-clear highlight replay
+  kinds: [fantasy, sensation]
+  description: After a successful clear, replay the player's run at real speed with hesitations, slow-motion or failed attempts edited out, presenting them as a flawless expert.
+  how_to_apply:
+    - Record inputs or positions per attempt; keep only the successful one.
+    - Play it back at full speed with a stylised filter (VHS, film).
+    - Make it skippable and optionally shareable as a clip.
+  pitfalls:
+    - Long replays after every room become tedious; keep them short or skippable.
+  fits_genres: [action, sports, racing, puzzle, stealth]
+  source_games: [katana-zero]
+  why_transferable: Showing players an idealised version of their own performance is a cheap, powerful power fantasy and a natural share hook.
+  implementation_cost: medium
+
+- slug: death-progress-meter
+  name: Death progress meter
+  kinds: [challenge]
+  description: When the player loses, show exactly how far they got (a progress line with phase markers) so every defeat reads as measurable progress.
+  how_to_apply:
+    - Show a bar on the defeat screen with markers for phases or checkpoints.
+    - Highlight personal best compared with this attempt.
+    - Keep it on screen briefly next to a one-button retry.
+  pitfalls:
+    - If progress stalls for many attempts, the meter amplifies frustration; pair with optional help.
+  fits_genres: [boss-fight, runner, roguelite, rhythm, puzzle]
+  source_games: [cuphead]
+  why_transferable: Near-miss information is a strong retry motivator in any fail-and-retry structure.
+  implementation_cost: low
+
+- slug: hide-hp-to-focus-on-tells
+  name: Hide boss HP to keep eyes on tells
+  kinds: [challenge, sensation]
+  description: Omit a boss health bar during the fight so players watch animations and wind-ups instead of a DPS meter.
+  how_to_apply:
+    - Communicate damage through boss visuals (cracks, phase transitions).
+    - Make every attack readable from the animation alone.
+    - Compensate with a post-defeat progress meter.
+  pitfalls:
+    - Players feel lost without any progress signal; never hide both bar and progress.
+  fits_genres: [boss-fight, action, bullet-hell]
+  source_games: [cuphead]
+  why_transferable: Moving attention from UI to the world improves readability and immersion in any combat game.
+  implementation_cost: low
+
+- slug: offense-funds-healing
+  name: Offense funds healing
+  kinds: [challenge]
+  description: The resource used to heal is earned only by hitting enemies, so survival requires aggression.
+  how_to_apply:
+    - Fill a meter on successful hits.
+    - Spend the meter on a heal that takes time and leaves the player vulnerable.
+    - Optionally share the meter with offensive spells to create a spend dilemma.
+  pitfalls:
+    - If heals are too slow, cautious players are locked out; tune the channel time to boss gaps.
+  fits_genres: [action, soulslike, metroidvania, brawler]
+  source_games: [hollow-knight, hollow-knight-silksong]
+  why_transferable: Coupling defense to offense removes turtling and makes every encounter a rhythm of earning and cashing in.
+  implementation_cost: low
+
+- slug: burst-heal-on-full-meter
+  name: Burst heal on full meter
+  kinds: [challenge, sensation]
+  description: Healing only triggers from a full meter and restores a large chunk at once, creating sharp tension and release.
+  how_to_apply:
+    - Require a full gauge, heal e.g. 3 HP at once.
+    - Make the heal fast but interruptible so window-finding matters.
+  pitfalls:
+    - Combined with high damage, it can feel too swingy; tune alongside enemy damage.
+  fits_genres: [action, metroidvania, shooter]
+  source_games: [hollow-knight-silksong]
+  why_transferable: Lumpy recovery creates comeback moments in any HP-based game.
+  implementation_cost: low
+
+- slug: earned-map
+  name: Earned map
+  kinds: [discovery]
+  description: The map is not free - the player must find an in-world vendor or item to get it, and it fills in only through exploration or resting.
+  how_to_apply:
+    - Hide a map seller or map item somewhere in each region, with audio or visual breadcrumbs leading to it.
+    - Give an incomplete map that the player completes by visiting.
+    - Commit new exploration to the map only at rest points.
+  pitfalls:
+    - Without breadcrumbs players feel lost rather than curious; early hours can feel aimless.
+    - Map tools that cannot be annotated frustrate completionists.
+  fits_genres: [metroidvania, exploration, rpg, survival]
+  source_games: [hollow-knight, hollow-knight-silksong]
+  why_transferable: Turning orientation into a reward makes exploration itself the content in any open-world or dungeon game.
+  implementation_cost: low
+
+- slug: corpse-run-recovery
+  name: Corpse-run recovery
+  kinds: [challenge]
+  description: On death the player drops their currency at the death spot and can reclaim it if they return without dying again.
+  how_to_apply:
+    - Drop soft currency, never permanent progress.
+    - Mark the drop clearly on the map.
+    - Make the retrieval a mini-encounter (shade to beat, cocoon to break).
+  pitfalls:
+    - Long run-backs to bosses make it tedious; place benches near bosses.
+  fits_genres: [soulslike, metroidvania, roguelite, survival]
+  source_games: [hollow-knight, hollow-knight-silksong]
+  why_transferable: Loss aversion plus a chance to recover creates a tense second attempt in any game with currency.
+  implementation_cost: low
+
+- slug: notch-budget-loadout
+  name: Notch-budget loadout
+  kinds: [expression]
+  description: Passive modifiers cost slots from a small, expandable budget, forcing trade-offs and personal builds.
+  how_to_apply:
+    - Give 3 slots early, expand slowly to ~10.
+    - Price modifiers 1-5 slots by power.
+    - Allow overcharging past the limit at a heavy cost.
+  pitfalls:
+    - One dominant build collapses the choice; rotate encounter demands.
+  fits_genres: [action, rpg, roguelite, card-game]
+  source_games: [hollow-knight, hollow-knight-silksong]
+  why_transferable: A budget makes small content pieces strategic in any build system.
+  implementation_cost: low
+
+- slug: raise-the-world-not-nerf-the-hero
+  name: Raise the world, not nerf the hero
+  kinds: [fantasy, challenge]
+  description: When the protagonist is very capable, make enemies equally sophisticated instead of weakening the hero, keeping the power fantasy intact.
+  how_to_apply:
+    - Give basic enemies multi-move patterns, feints and pursuit.
+    - Separate enemy complexity from punishment (damage, run-backs) and tune those down if needed.
+  pitfalls:
+    - Raising both complexity and punishment walls out average players.
+  fits_genres: [action, metroidvania, shooter, fighting]
+  source_games: [hollow-knight-silksong]
+  why_transferable: Preserves the feel of being skilled while keeping challenge, in any action sequel or late-game design.
+  implementation_cost: medium
+
+- slug: opt-in-challenge-layers
+  name: Opt-in challenge layers
+  kinds: [challenge, expression]
+  description: Keep the main path tuned for the median player and put harder content in optional collectibles, remixed levels and deathless challenges.
+  how_to_apply:
+    - Place optional collectibles behind harder detours.
+    - Unlock remixed hard versions of levels via hidden items.
+    - Add a no-death meta collectible for the top tier.
+  pitfalls:
+    - If optional rewards affect power, players feel forced to grind them.
+  fits_genres: [platformer, puzzle, action, rhythm]
+  source_games: [celeste, cuphead]
+  why_transferable: Lets one game serve casual and expert players without a global difficulty menu.
+  implementation_cost: medium
+
+- slug: nonjudgmental-assist-mode
+  name: Non-judgmental assist mode
+  kinds: [expression]
+  description: Offer granular assists (game speed, infinite stamina, invincibility) framed as a valid way to play, not a cheat, without locking content.
+  how_to_apply:
+    - Name it Assist, never Easy or Cheat.
+    - Make assists granular toggles.
+    - Do not gate story, achievements or endings behind not using it.
+  pitfalls:
+    - Designers may feel it breaks intent; that's acceptable if the default remains tuned.
+    - Gating content (Cuphead's simple mode) undermines the goal.
+  fits_genres: [platformer, action, narrative, puzzle]
+  source_games: [celeste]
+  why_transferable: Expands audience at low cost in any skill-based game.
+  implementation_cost: low
+
+- slug: worthless-bragging-collectible
+  name: Worthless bragging collectible
+  kinds: [challenge, expression]
+  description: An optional collectible that grants no power, only bragging rights, so collecting is a pure self-chosen challenge.
+  how_to_apply:
+    - Put it behind harder optional routes.
+    - State openly that it does nothing.
+    - Count it on a visible tally.
+  pitfalls:
+    - Completionists may still feel compelled; keep it obviously optional.
+  fits_genres: [platformer, exploration, puzzle]
+  source_games: [celeste]
+  why_transferable: Separates challenge from power so balance is untouched while experts get goals.
+  implementation_cost: low
+
+- slug: dual-use-resource
+  name: Dual-use resource (shoot or discard)
+  kinds: [challenge, expression]
+  description: Each pickup can be used for one of two purposes, e.g., fire as a weapon or consume for a movement burst, so every item poses a dilemma.
+  how_to_apply:
+    - Pair each offensive item with a single-use mobility effect consumed on use.
+    - Design levels where the fastest route needs sacrificing the item.
+    - Keep the alternate effects few and simple so decisions are instant.
+  pitfalls:
+    - Too many clever effects turns action into slow puzzle-solving (Neon White cut many).
+  fits_genres: [fps, platformer, roguelite, card-game, racing]
+  source_games: [neon-white]
+  why_transferable: One resource with two uses doubles decision density without adding content.
+  implementation_cost: medium
+
+- slug: obvious-path-is-a-decoy
+  name: Obvious path is a decoy
+  kinds: [discovery, challenge]
+  description: The clear first-run path is intentionally slower than a visible but non-obvious shortcut, making replays feel like uncovering secrets.
+  how_to_apply:
+    - Ensure a clear first path so nobody gets lost.
+    - Guarantee at least one non-hidden shortcut using only available tools.
+    - Reveal shortcut hints only after the player tries to improve.
+  pitfalls:
+    - If shortcuts need obscure tech, average players never find them.
+  fits_genres: [platformer, racing, speedrun, puzzle, fps]
+  source_games: [neon-white]
+  why_transferable: Any replayable level gains depth when mastery means seeing the level differently.
+  implementation_cost: low
+
+- slug: beat-the-dev-time
+  name: Beat the developer's time
+  kinds: [challenge, fellowship]
+  description: Tiered medal targets plus a hidden top medal for beating the developer's own record, alongside friend leaderboards.
+  how_to_apply:
+    - Set Bronze to Gold times reachable by most, an Ace for experts.
+    - Hide a dev-time medal revealed after Ace.
+    - Show the nearest friend score just above yours.
+  pitfalls:
+    - Developer times that are too tight demoralise; publish them only after Ace.
+  fits_genres: [racing, puzzle, platformer, arcade]
+  source_games: [neon-white]
+  why_transferable: Near-miss targets and a human benchmark give every short level a long tail.
+  implementation_cost: low
+
+- slug: losable-physical-progress
+  name: Losable physical progress
+  kinds: [challenge, narrative]
+  description: Progress is position in a single continuous world, with no checkpoints, so a mistake can cost minutes or hours.
+  how_to_apply:
+    - Build one continuous vertical or horizontal course.
+    - Use deterministic controls so all loss is attributable.
+    - Make falls spectacular and legible to viewers.
+  pitfalls:
+    - Without deterministic controls, it becomes rage bait and mass quitting.
+    - Narrow audience; best for short, premium or streaming-focused games.
+  fits_genres: [rage-game, climber, physics, streaming]
+  source_games: [getting-over-it]
+  why_transferable: Extreme stakes create unforgettable moments and spectator drama in any game that can afford a small audience.
+  implementation_cost: medium
+
+- slug: designer-voice-narration
+  name: Designer-voice narration on failure
+  kinds: [narrative]
+  description: A human narrator responds to failures with encouragement, reflection or a slight tease, turning frustration into a shared experience.
+  how_to_apply:
+    - Trigger lines on significant failures (big falls, many deaths).
+    - Default to encouragement with a little wit; avoid pure mockery.
+    - Avoid repeating lines too often.
+  pitfalls:
+    - Sarcasm reads as cruelty once players are frustrated.
+  fits_genres: [rage-game, puzzle, narrative, platformer]
+  source_games: [getting-over-it]
+  why_transferable: A voice gives meaning to failure in any hard game and adds personality cheaply.
+  implementation_cost: medium
+
+- slug: nested-secret-layers
+  name: Nested secret layers
+  kinds: [discovery, fellowship]
+  description: Hide a second and third game under the first - the credits roll, but the same map holds deeper puzzles and secrets.
+  how_to_apply:
+    - Design the base game to be complete and satisfying.
+    - Seed odd details early that only make sense in later layers.
+    - Make the deepest layer require community collaboration.
+  pitfalls:
+    - Deep layers are expensive and invisible to most players; budget accordingly.
+  fits_genres: [metroidvania, puzzle, exploration, adventure]
+  source_games: [animal-well]
+  why_transferable: The 'there is more' realisation is one of the strongest word-of-mouth triggers in any medium.
+  implementation_cost: high
+
+- slug: multi-use-tools-unexplained
+  name: Multi-use tools, unexplained
+  kinds: [discovery, expression]
+  description: Tools have several emergent uses the game never documents, so discovering a second use feels like an invention.
+  how_to_apply:
+    - Build tools as physical objects with general behaviours, not single key functions.
+    - Explain only the most basic use.
+    - Place puzzles that require a non-obvious use later.
+  pitfalls:
+    - Players stuck without the insight need gentle environmental hints.
+  fits_genres: [metroidvania, puzzle, sandbox, adventure]
+  source_games: [animal-well]
+  why_transferable: Self-discovered uses produce aha moments in any game with tools or abilities.
+  implementation_cost: medium
+
+- slug: community-scale-puzzle
+  name: Community-scale puzzle
+  kinds: [fellowship, discovery]
+  description: A puzzle designed so its solution is split across many players, forcing collective solving online.
+  how_to_apply:
+    - Give each player a partial clue (seeded per save or per platform).
+    - Make the final reveal impressive and shareable.
+  pitfalls:
+    - If solved in hours, the effect is brief; time the reveal with launch buzz.
+  fits_genres: [puzzle, adventure, mystery, arg]
+  source_games: [animal-well]
+  why_transferable: Turns a single-player product into a community event and marketing engine.
+  implementation_cost: high
+
+- slug: enemies-as-platforms
+  name: Enemies as platforms
+  kinds: [sensation, challenge]
+  description: Let the player grab enemies and projectiles to launch off them (flinging them the other way), merging traversal and combat into one verb.
+  how_to_apply:
+    - Freeze or slow time while aiming the launch.
+    - Fling the target opposite the launch so it can hit switches or other enemies.
+    - Build rooms where enemy fire is the only path upward.
+  pitfalls:
+    - Aiming freeze can break flow if overused.
+  fits_genres: [platformer, metroidvania, action]
+  source_games: [ori-and-the-blind-forest]
+  why_transferable: Reusing threats as tools creates reversal satisfaction in any action game.
+  implementation_cost: medium
+
+- slug: player-placed-checkpoints
+  name: Player-placed checkpoints costing resources
+  kinds: [challenge]
+  description: The player creates their own save points by spending a scarce resource that is also used for other things.
+  how_to_apply:
+    - Charge one unit of a shared resource per save.
+    - Keep auto-checkpoints as a safety net for forgetful players.
+  pitfalls:
+    - Forgetful players lose progress (Ori dropped it in the sequel).
+  fits_genres: [platformer, survival, roguelite]
+  source_games: [ori-and-the-blind-forest]
+  why_transferable: Makes saving a risk-reward decision in any game with checkpoints.
+  implementation_cost: low
+
+- slug: phase-reveal-as-reward
+  name: Phase reveal as reward
+  kinds: [sensation, discovery]
+  description: Each boss phase transforms into a new spectacle, so seeing the next phase is the reward for surviving the last.
+  how_to_apply:
+    - Give each phase a dramatic visual transformation.
+    - Keep phases short so reveals come quickly.
+    - Do not make the final phase the longest.
+  pitfalls:
+    - Art cost is high; scope the number of bosses.
+  fits_genres: [boss-fight, action, shmup]
+  source_games: [cuphead]
+  why_transferable: Curiosity about what comes next motivates retries in any staged encounter.
+  implementation_cost: high
+
+- slug: interrupt-as-choice
+  name: Interrupt as choice
+  kinds: [narrative, expression]
+  description: Let players cut off dialogue at any moment, and make interrupting itself a character choice with consequences.
+  how_to_apply:
+    - Show a timed interrupt option during NPC lines.
+    - Have characters react to rudeness and branch scenes.
+    - Hide a reward behind patient or impatient behaviour.
+  pitfalls:
+    - Consequences that are too punishing discourage the impatient players it was meant for.
+  fits_genres: [narrative, action, rpg]
+  source_games: [katana-zero]
+  why_transferable: Converts skipping text into role-play in any game with dialogue.
+  implementation_cost: medium
+
+- slug: music-drop-on-completion
+  name: Music drop on completion
+  kinds: [sensation, narrative]
+  description: Pounding music during action cuts to silence or ambient sound when the objective is complete, creating release and reflection.
+  how_to_apply:
+    - Tie tempo-heavy tracks to combat state.
+    - Cut abruptly on final kill and make the player walk back through the scene.
+  pitfalls:
+    - Overused, it loses impact.
+  fits_genres: [action, shooter, horror, narrative]
+  source_games: [hotline-miami]
+  why_transferable: Audio state changes punctuate any encounter and can carry theme cheaply.
+  implementation_cost: low
+
+- slug: character-as-resource-ui
+  name: Character as resource UI
+  kinds: [sensation]
+  description: Show a critical resource state on the character model (e.g., hair color for dash availability) instead of in a HUD.
+  how_to_apply:
+    - Pick one critical binary or small-count resource.
+    - Map it to a highly visible part of the character.
+  pitfalls:
+    - Colorblind players need a second cue (shape, particles).
+  fits_genres: [platformer, action, fighting]
+  source_games: [celeste]
+  why_transferable: Keeps eyes on the action in any fast game.
+  implementation_cost: low

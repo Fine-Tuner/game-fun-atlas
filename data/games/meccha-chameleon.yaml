@@ -1,0 +1,118 @@
+id: meccha-chameleon
+title: MECCHA CHAMELEON
+year: 2026
+developer: lemorion_1224
+category: coop-social
+genres: [ party, hide-and-seek, multiplayer ]
+platforms: [ pc, switch-2 ]
+links:
+  steam: https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/
+summary: A 2-10 player hide-and-seek game where Hiders paint their plain white bodies with an eyedropper and brush, pick a pose, and freeze in plain sight while Seekers scan the stage for broken patterns before the timer ends.
+unique_hook: Camouflage is a drawing skill - instead of turning into a prop (Prop Hunt), you paint your own body to match the wall, light and texture, so hiding becomes an art challenge and getting found is a critique of your painting.
+audience: Friend groups and streamer communities (including viewer-joinable servers), casual players who like party games; people who enjoy drawing and spot-the-difference puzzles.
+first_minutes: You spawn as a blank white figure, open the paint menu, sample the wall colour with the eyedropper, brush yourself in, add shading, choose a pose and freeze against a painting. Seekers walk past you, inches away. Either the adrenaline of not being seen or the laugh of being spotted with a badly painted arm hooks you in the first round.
+
+core_loop:
+  - Players are split into Hiders and Seekers each round
+  - Prep phase - Hiders pick a spot, sample colours with the eyedropper, paint body (with metallic/roughness sliders) and choose a pose
+  - Hide phase - Hiders freeze; Seekers sweep the stage looking for silhouette, shadow and pattern errors
+  - Round ends when all Hiders are tagged (Seekers win) or the timer expires with one survivor (Hiders win)
+  - Tagged Hiders spectate with a free camera and whistle taunts; roles rotate; Workshop maps add new stages
+
+fun_factors:
+  - kind: expression
+    mechanic: Hiders start as white characters and use a brush, eyedropper and metallic/roughness sliders to paint themselves to match the stage, then choose a pose to complete the illusion.
+    why_it_works: Hiding becomes a creative act with visible craft - shading the lit side lighter, matching a texture - so a good hide feels like an artwork and gives pride of authorship. Low floor (paint one colour) and high ceiling (light-aware shading) suit both casual and dedicated players.
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: MECCHA CHAMELEON Steam store page
+        url: https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/
+        needs_verification: false
+        note: Hiders survive through hiding spot, pose and artistic skill.
+      - type: article
+        title: How to play Meccha Chameleon (All Things How)
+        url: https://allthings.how/how-to-play-meccha-chameleon-on-steam-june-2026/
+        needs_verification: false
+        note: Eyedropper, paint menu, metallic and roughness sliders, pose menu.
+    patterns: [ camouflage-and-perceptual-hunt ]
+  - kind: challenge
+    mechanic: Seekers must find every Hider before the timer runs out by scanning for pattern breaks, silhouettes, tonal shifts and shadows that do not match the light source.
+    why_it_works: Seeking is a spot-the-difference perceptual puzzle with a ticking clock; the "found you!" moment of noticing a misaligned pattern is a strong aha, and near-misses (walking past a hider) create screams on both sides.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Tips every beginner should know for Meccha Chameleon (Notebookcheck)
+        url: https://www.notebookcheck.net/Steam-Friendslop-game-goes-viral-Tips-every-beginner-should-know-for-Meccha-Chameleon.1324373.0.html
+        needs_verification: false
+    patterns: [ camouflage-and-perceptual-hunt ]
+  - kind: fellowship
+    mechanic: Asymmetric roles that rotate each round; tagged Hiders become free-camera spectators with whistle taunts; proximity voice; servers can be opened to stream viewers.
+    why_it_works: Being hunted by friends and hunting them in turn is a childhood game everybody knows, so no explanation is needed. Spectators watching Seekers walk past a hider build dramatic irony and keep the eliminated engaged.
+    confidence: medium
+    evidence:
+      - type: article
+        title: How to play Meccha Chameleon (All Things How)
+        url: https://allthings.how/how-to-play-meccha-chameleon-on-steam-june-2026/
+        needs_verification: false
+    patterns: [ dead-chat-commentary ]
+  - kind: sensation
+    mechanic: Clip-ready reveal moments - a seeker discovering a perfectly painted hider centimetres away, or a terribly painted one in plain view.
+    why_it_works: The before/after image of a camouflage is instantly readable to viewers who do not play, which made it spread via short-form video and streams.
+    confidence: medium
+    evidence:
+      - type: article
+        title: 15 million copies sold in one month - What's behind the Meccha Chameleon hype (Notebookcheck)
+        url: https://www.notebookcheck.net/15-million-copies-sold-in-one-month-What-s-behind-the-Meccha-Chameleon-hype.1335728.0.html
+        needs_verification: false
+        note: Cites Reddit discussion - accessible concept, streaming appeal, low price.
+    patterns: [ instantly-readable-clip ]
+  - kind: discovery
+    mechanic: Steam Workshop custom maps (including Minecraft-style stages) and host settings such as hiding-time length.
+    why_it_works: New stages are new camouflage puzzles; community maps keep the game fresh at no cost to the solo developer.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Meccha Chameleon is a hide-and-seek body painting game taking over Steam (GamingOnLinux)
+        url: https://www.gamingonlinux.com/2026/06/meccha-chameleon-is-a-hide-and-seek-body-painting-game-taking-over-steam/page=1/
+        needs_verification: false
+    patterns: [ shareable-creations, host-tunable-ruleset ]
+
+hooks: [ low_price, short_session, streamer_friendly, word_of_mouth, co_op ]
+
+success_signals:
+  - signal: Steam announced 7 million copies sold and a peak of about 340,000 concurrent players within weeks of the June 2026 launch
+    evidence:
+      type: article
+      title: GamingOnLinux coverage
+      url: https://www.gamingonlinux.com/2026/06/meccha-chameleon-is-a-hide-and-seek-body-painting-game-taking-over-steam/page=1/
+      needs_verification: false
+  - signal: Developer thanked players for 15 million copies within one month (self-reported, unverified)
+    evidence:
+      type: article
+      title: Notebookcheck on 15 million sales
+      url: https://www.notebookcheck.net/15-million-copies-sold-in-one-month-What-s-behind-the-Meccha-Chameleon-hype.1335728.0.html
+      needs_verification: true
+  - signal: Steam reviews Very Positive overall (about 91% of 52k English reviews) and Overwhelmingly Positive recently
+    evidence:
+      type: store_page
+      title: Steam store page
+      url: https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/
+      needs_verification: false
+
+monetization: Premium, about US$6; impulse price for groups. No known microtransactions.
+
+criticisms:
+  - Unstable public servers that sometimes close mid-game.
+  - Cheaters making themselves nearly impossible to find.
+  - Workshop maps raised security concerns about embedded code.
+  - Depth beyond the core hide-and-seek loop is limited; copycats appeared quickly.
+
+lessons:
+  - Turn a familiar playground game into a craft skill and you get instant onboarding plus a mastery ceiling.
+  - Make the defence a creative act - players invest more in being found or not when they made the disguise.
+  - Design for the before/after reveal; a single image that non-players understand spreads on short video.
+  - Let eliminated players spectate with taunts so they enjoy the dramatic irony.
+
+status: draft
+contributors: [ atlas-research-agent ]

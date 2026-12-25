@@ -1,0 +1,425 @@
+# Candidate patterns from Roblox simulators, social/role-play, tycoon, collecting/trading and creative hits.
+# Source games: grow-a-garden, steal-a-brainrot, adopt-me, brookhaven-rp, dress-to-impress,
+# pet-simulator-99, fisch, steal-an-egg, fish-it.
+
+- slug: offline-progress-return-gift
+  name: Offline progress as a return gift
+  kinds: [submission]
+  description: The world keeps producing while the player is away (crops grow, pets earn), so logging back in always reveals a pile of progress to collect.
+  how_to_apply:
+    - Pick one visible thing that grows on real time (plants, eggs, a pen of earners)
+    - Cap offline accumulation (e.g. 8-12 hours) so daily return is optimal
+    - Make the return moment physical and juicy (walk to it, harvest it, numbers pop)
+  pitfalls:
+    - Uncapped offline gains make active play pointless
+    - If nothing visibly changed, the return feels empty
+  fits_genres: [farming, idle, tycoon, pet-sim, cozy]
+  source_games: [grow-a-garden, steal-an-egg]
+  why_transferable: Rewarding absence instead of punishing it works in any session-based game and builds a daily habit without stress.
+  implementation_cost: low
+
+- slug: shared-restock-timer
+  name: Shared restock timer
+  kinds: [fellowship, discovery]
+  description: A shop whose random stock is the same for everyone in the server and refreshes on a short visible countdown (Grow a Garden uses 5 minutes).
+  how_to_apply:
+    - Show the countdown on screen at all times
+    - Make rare stock appear rarely and sell out per player or per server
+    - Announce rare stock to the server so players call it out together
+  pitfalls:
+    - Too short a timer makes it noise; too long removes the heartbeat
+    - Paid restock skips can feel unfair if rare items are only practically reachable with money
+  fits_genres: [farming, simulator, survival, idle, mmo]
+  source_games: [grow-a-garden]
+  why_transferable: A shared clock turns solo shopping into a group event and creates appointment play in short slices.
+  implementation_cost: low
+
+- slug: shared-world-jackpot-event
+  name: Shared world jackpot event
+  kinds: [discovery, fellowship]
+  description: A random world event (weather, rare spawn, boss) hits the whole server at once and grants chances at rare mutated rewards.
+  how_to_apply:
+    - Schedule or randomise a few weather or spawn events per hour
+    - Give them a distinct look and sound so everyone notices
+    - Tie them to a multiplier on things players already own (mutating crops, rare fish)
+  pitfalls:
+    - If rewards only go to the fastest player, it feels like a race, not a party
+    - Overuse dulls the spectacle
+  fits_genres: [farming, fishing, survival, mmo, sandbox]
+  source_games: [grow-a-garden, fisch]
+  why_transferable: A shared lucky moment creates conversation and stories in any multiplayer space.
+  implementation_cost: medium
+
+- slug: mutation-multiplier
+  name: Mutation multiplier
+  kinds: [discovery]
+  description: Collectibles can randomly gain visible mutations (glowing, frozen, giant) that multiply their value, layered on a predictable base loop.
+  how_to_apply:
+    - Keep the base item yield predictable
+    - Add 2-5 mutation types with clear visuals and stacking multipliers
+    - Tie some mutations to conditions (weather, night, incubator) players can partly plan around
+  pitfalls:
+    - Too many invisible multipliers confuse young players
+    - Mutation duplication bugs can wreck a trading economy
+  fits_genres: [farming, pet-sim, fishing, crafting, collecting]
+  source_games: [grow-a-garden, steal-an-egg, fisch]
+  why_transferable: Adds jackpot excitement without making the core loop feel like gambling you can lose.
+  implementation_cost: low
+
+- slug: walkable-progress-showcase
+  name: Walkable progress showcase
+  kinds: [expression, fellowship]
+  description: Player progress lives in shared space (plots side by side, pets following you) where others can walk up and see it, instead of in a menu.
+  how_to_apply:
+    - Place player bases or plots in one shared map
+    - Render rare items with oversized or glowing visuals
+    - Let visitors inspect or react (like, emote) to another player's display
+  pitfalls:
+    - Visible wealth gaps can discourage new players; give newcomers a quick early showpiece
+  fits_genres: [farming, tycoon, pet-sim, housing, mmo]
+  source_games: [grow-a-garden, pet-simulator-99, steal-a-brainrot]
+  why_transferable: Naavik notes Roblox hits must make menu systems walkable, visible and shareable; the same holds for any social game.
+  implementation_cost: medium
+
+- slug: stealable-income-engine
+  name: Stealable income engine
+  kinds: [challenge, fellowship]
+  description: The assets that generate a player's income are physically in their base and can be carried away by other players.
+  how_to_apply:
+    - Make each earner a visible object worth stealing, with its value displayed
+    - Let thieves carry it slowly back home so owners can chase
+    - Give owners a simple timed defence (lock, shield) and recovery
+  pitfalls:
+    - Young players can be upset by repeated losses; cap losses or add protection for newcomers
+    - Paid defences make it pay-to-win quickly
+    - Scripts and exploits target theft first
+  fits_genres: [tycoon, idle, party, capture-the-flag]
+  source_games: [steal-a-brainrot, steal-an-egg]
+  why_transferable: Loss aversion plus revenge gives any idle game active tension and stories.
+  implementation_cost: medium
+
+- slug: timed-base-shield
+  name: Timed base shield
+  kinds: [challenge]
+  description: A button that locks your base for a short time, then must be re-pressed, creating a rhythm of returning home.
+  how_to_apply:
+    - Shield lasts a short visible duration (tens of seconds to a few minutes)
+    - Show the countdown to both owner and potential thieves
+    - Make the gap between shields the main window for theft
+  pitfalls:
+    - Too long a shield removes tension; too short is a chore
+  fits_genres: [tycoon, base-defence, party]
+  source_games: [steal-a-brainrot]
+  why_transferable: A timed defence converts constant anxiety into a readable rhythm players can master.
+  implementation_cost: low
+
+- slug: shared-loot-conveyor
+  name: Shared loot conveyor
+  kinds: [discovery, fellowship]
+  description: Random items of different rarities travel past everyone on a single visible belt, purchasable by whoever acts first.
+  how_to_apply:
+    - Show rarity and price clearly on each item
+    - Make rare items appear briefly and announce them
+    - Connect the belt to the main economy (they become income or loot)
+  pitfalls:
+    - Fastest-clicker wins can feel unfair; consider per-player claims for some items
+  fits_genres: [tycoon, party, idle, shop-sim]
+  source_games: [steal-a-brainrot]
+  why_transferable: A shared slot-reel stream gives every player the same reason to watch, race and talk.
+  implementation_cost: low
+
+- slug: scheduled-live-admin-event
+  name: Scheduled live admin event
+  kinds: [fellowship, discovery]
+  description: The developer announces a time, then appears in servers and triggers rare weather, giveaways or exclusive spawns for everyone online.
+  how_to_apply:
+    - Announce date and time days ahead on social channels and in-game
+    - Make rewards exclusive to attendees but not required for progress
+    - Scale servers and economy for a multiple of normal concurrency
+  pitfalls:
+    - Exclusive drops inflate trade values and fuel FOMO for minors
+    - Crashes during the event damage reputation
+  fits_genres: [any live multiplayer game]
+  source_games: [grow-a-garden, steal-a-brainrot]
+  why_transferable: Concentrating the audience into one hour multiplies concurrency, clips and press, as the 47m-CCU Roblox weekend showed.
+  implementation_cost: medium
+
+- slug: rival-crossover-event
+  name: Rival crossover event
+  kinds: [fellowship]
+  description: Two games stage a friendly 'war' or crossover at the same time so audiences cheer for their side and visit both.
+  how_to_apply:
+    - Pick a partner with an overlapping audience
+    - Run events simultaneously with mirrored rewards
+    - Frame it as a competition with a public score (CCU, votes)
+  pitfalls:
+    - If one side clearly loses, its players may feel slighted
+  fits_genres: [live-service, roblox, ugc-platforms]
+  source_games: [grow-a-garden, steal-a-brainrot]
+  why_transferable: Rivalry framing turns marketing into play and lends each game the other's audience.
+  implementation_cost: medium
+
+- slug: four-to-one-fusion-ladder
+  name: Four-to-one fusion ladder
+  kinds: [challenge, discovery]
+  description: Combine several identical maxed items into one visibly upgraded version, and repeat at the next tier (Adopt Me 4 to Neon, 4 Neons to Mega-Neon).
+  how_to_apply:
+    - Require exact copies so duplicates become progress
+    - Give each tier a strong visual change (glow, rainbow)
+    - Let players trade to find copies
+  pitfalls:
+    - 16x requirements at tier two can feel impossible without trading or spending
+  fits_genres: [pet-sim, gacha, collecting, merge]
+  source_games: [adopt-me, pet-simulator-99]
+  why_transferable: Turns the frustration of duplicates into a goal and creates natural trade demand.
+  implementation_cost: low
+
+- slug: permanent-retirement-scarcity
+  name: Permanent retirement scarcity
+  kinds: [fellowship, discovery]
+  description: Event and egg items are retired forever, so they appreciate over time and become status symbols in a trading economy.
+  how_to_apply:
+    - Announce the retirement date in advance
+    - Never re-release retired items (or re-release only as clearly marked variants)
+    - Provide in-game trading so value can be realised
+  pitfalls:
+    - Breaking the no-return promise destroys trust
+    - Real-money grey markets and scams follow value
+  fits_genres: [collecting, pet-sim, mmo, card-games]
+  source_games: [adopt-me, pet-simulator-99]
+  why_transferable: Gives veterans a reason to stay for years and makes every new event feel like an investment.
+  implementation_cost: low
+
+- slug: player-run-trade-economy
+  name: Player-run trade economy
+  kinds: [fellowship, challenge]
+  description: Players negotiate item trades directly or via an auction board, with community value lists turning the economy into a meta-game.
+  how_to_apply:
+    - Two-sided trade window with confirmations and visible item values
+    - Trade licences or age gates for high-value items
+    - Plan sinks and watch for duplication exploits
+  pitfalls:
+    - Scams on young players; real-money trading; a single exploit can collapse the game
+  fits_genres: [mmo, collecting, pet-sim, sandbox]
+  source_games: [adopt-me, pet-simulator-99, grow-a-garden]
+  why_transferable: Trading converts content into a social market that can outlive the content itself.
+  implementation_cost: high
+
+- slug: public-jackpot-announcement
+  name: Public jackpot announcement
+  kinds: [sensation, fellowship]
+  description: Ultra-rare results are broadcast to the server (chat banner or cutscene) so luck becomes public status.
+  how_to_apply:
+    - Tier announcements by rarity (chat line, banner, full cutscene)
+    - Name the lucky player and the odds
+    - Let others react or emote
+  pitfalls:
+    - Overuse makes rares feel common; can pressure spending
+  fits_genres: [gacha, pet-sim, fishing, loot]
+  source_games: [pet-simulator-99, fish-it]
+  why_transferable: A jackpot others witness is worth more emotionally and advertises the chase to everyone.
+  implementation_cost: low
+
+- slug: show-the-odds
+  name: Show the odds
+  kinds: [discovery]
+  description: Display rarity as '1 in X' on every catch or hatch so players can quantify and brag about luck.
+  how_to_apply:
+    - Show odds on result screens and in the collection log
+    - Let players share a card with the odds
+  pitfalls:
+    - Exposes how unlikely paid targets are; be honest
+  fits_genres: [fishing, gacha, rng, collecting]
+  source_games: [fish-it]
+  why_transferable: Numbers make luck legible and shareable, and honesty builds trust.
+  implementation_cost: low
+
+- slug: combinatorial-variant-collection
+  name: Combinatorial variant collection
+  kinds: [discovery]
+  description: A moderate base list multiplied by size, weight, colour and mutation so each catch can be unique (Fisch claims 400,000+ variations per some fish).
+  how_to_apply:
+    - Start with a modest species list
+    - Add 2-4 independent modifiers with visible effects
+    - Track 'personal bests' per species
+  pitfalls:
+    - Variants that are not visible feel meaningless
+  fits_genres: [fishing, farming, creature-collector, crafting]
+  source_games: [fisch, fish-it]
+  why_transferable: Makes a small content budget feel endless.
+  implementation_cost: low
+
+- slug: skill-gated-catch-minigame
+  name: Skill-gated catch minigame
+  kinds: [challenge]
+  description: A short timing or tracking minigame decides whether you land a reward; harder rarities move faster and gear eases the minigame.
+  how_to_apply:
+    - Keep it under 10 seconds
+    - Scale difficulty with rarity
+    - Let upgrades widen the success window
+  pitfalls:
+    - Repetitive at volume; offer an auto option for common catches
+  fits_genres: [fishing, gathering, crafting, cozy]
+  source_games: [fisch]
+  why_transferable: Makes rewards feel earned and gear feel meaningful without full combat.
+  implementation_cost: low
+
+- slug: auto-mode-unlock
+  name: Auto mode unlock
+  kinds: [submission]
+  description: After early manual play, an unlock automates the core action so progress continues while the player watches or does other things.
+  how_to_apply:
+    - Require some manual play first so players learn the loop
+    - Make auto slightly less efficient than skilled manual play
+  pitfalls:
+    - Can inflate playtime metrics and invite AFK bots; may hollow out engagement
+  fits_genres: [idle, fishing, gathering, mobile-rpg]
+  source_games: [fish-it]
+  why_transferable: Respects players' time and supports long, low-attention sessions.
+  implementation_cost: low
+
+- slug: timed-themed-creation-round
+  name: Timed themed creation round
+  kinds: [expression, challenge]
+  description: Everyone creates something (outfit, build, drawing) under a random theme and short timer with a resource cap.
+  how_to_apply:
+    - Announce a theme; give 3-6 minutes
+    - Cap items or pieces to force choices
+    - End with a showcase
+  pitfalls:
+    - Themes too vague or too narrow stall creativity
+  fits_genres: [party, creative, fashion, building]
+  source_games: [dress-to-impress]
+  why_transferable: Constraints turn an open sandbox into a game with a clear end and shareable output.
+  implementation_cost: low
+
+- slug: peer-vote-showcase
+  name: Peer-vote showcase
+  kinds: [fellowship, expression]
+  description: Each creation is presented one by one (runway, gallery) and players rate each other, ending in a podium.
+  how_to_apply:
+    - Present each entry for a few seconds with a pose or spotlight
+    - Use a simple 1-5 vote; show top three
+    - Weight or hide outlier votes to reduce spite voting
+  pitfalls:
+    - Spite and tactical voting; popularity over quality
+  fits_genres: [party, creative, fashion, building]
+  source_games: [dress-to-impress]
+  why_transferable: Peer judging creates instant social stakes and doubles as entertainment for spectators.
+  implementation_cost: medium
+
+- slug: embrace-the-jank
+  name: Embrace the jank
+  kinds: [sensation]
+  description: Keep low-fidelity, funny glitches and poses that create memes instead of polishing them away.
+  how_to_apply:
+    - Identify 'bugs' players love sharing and keep them as features
+    - Add silly poses and emotes for showcase moments
+  pitfalls:
+    - Real bugs that block progress are not charming
+  fits_genres: [party, social, physics, creative]
+  source_games: [dress-to-impress]
+  why_transferable: Comedy lowers the stakes of failure and spreads on short-video platforms.
+  implementation_cost: low
+
+- slug: props-not-progression
+  name: Props, not progression
+  kinds: [expression, fellowship]
+  description: Give every player all the tools (houses, cars, jobs) for free at once so the game is a stage for improvised stories.
+  how_to_apply:
+    - Spawnable props and roles in a menu from second one
+    - Familiar real-world locations as sets
+    - Sell prestige versions, not access
+  pitfalls:
+    - Needs a critical mass of players; empty servers kill it
+    - Moderation load is high
+  fits_genres: [role-play, social, sandbox]
+  source_games: [brookhaven-rp]
+  why_transferable: For audiences who want to pretend together, removing gates beats adding goals.
+  implementation_cost: medium
+
+- slug: status-not-power-monetisation
+  name: Status, not power, monetisation
+  kinds: [expression]
+  description: Paid items change how you look in other players' eyes (mansions, jets, chat tags, outfits) but never the outcome of play.
+  how_to_apply:
+    - Mark paid items visually (star, tag)
+    - Keep all functional tools free
+  pitfalls:
+    - Pressure to add power later after acquisition or investment
+  fits_genres: [social, role-play, party, creative]
+  source_games: [brookhaven-rp, dress-to-impress]
+  why_transferable: Keeps free players welcome while giving spenders social reasons to buy.
+  implementation_cost: low
+
+- slug: social-space-first-then-collect
+  name: Social space first, then collect
+  kinds: [fellowship, discovery]
+  description: Build a hangout people enjoy, then add a collectible layer on top (Adopt Me added pets to a family role-play game in 2019).
+  how_to_apply:
+    - Start with a place and roles that make hanging out easy
+    - Add collectibles that are visible in the social space
+  pitfalls:
+    - Collectibles can crowd out the social play that made the game work
+  fits_genres: [social, role-play, mmo]
+  source_games: [adopt-me]
+  why_transferable: A social base gives collectibles an audience; collectibles give the social base a goal.
+  implementation_cost: medium
+
+- slug: ride-a-living-meme
+  name: Ride a living meme
+  kinds: [fantasy]
+  description: Build collectibles or themes around a meme already viral among the target audience so they arrive pre-loved.
+  how_to_apply:
+    - Track short-video trends your audience shares
+    - Ship fast while the meme is alive and add characters as new ones trend
+    - Secure rights where characters have owners
+  pitfalls:
+    - Memes die and licensing disputes can remove headline content
+  fits_genres: [casual, collecting, party]
+  source_games: [steal-a-brainrot]
+  why_transferable: Borrowed familiarity cuts the cost of making players care.
+  implementation_cost: low
+
+- slug: title-is-the-pitch
+  name: Title is the pitch
+  kinds: [fellowship]
+  description: The game's name states the whole loop (Steal a Brainrot, Grow a Garden, Steal An Egg) so a thumbnail or a friend's sentence is enough.
+  how_to_apply:
+    - Verb plus object naming
+    - Make the first minute match the name exactly
+  pitfalls:
+    - Easy to clone; brand recognition is weak
+  fits_genres: [casual, roblox, mobile, ugc-platforms]
+  source_games: [steal-a-brainrot, steal-an-egg, grow-a-garden]
+  why_transferable: On discovery-driven stores, instantly understood names raise click and play-through rates.
+  implementation_cost: low
+
+- slug: fixed-weekly-update-slot
+  name: Fixed weekly update slot
+  kinds: [submission, fellowship]
+  description: Ship updates at the same weekday and hour every week (Pet Simulator 99 Saturdays 5pm GMT; Brookhaven weekly on Fridays).
+  how_to_apply:
+    - Pick a slot when your audience is free (weekend for kids)
+    - Show a countdown in-game and on the game title or thumbnail
+    - Keep each update small but reliable
+  pitfalls:
+    - Team burnout; quality dips if scope is not controlled
+  fits_genres: [live-service, roblox, mobile]
+  source_games: [pet-simulator-99, brookhaven-rp, grow-a-garden]
+  why_transferable: Reliable cadence builds a ritual and spikes concurrency predictably.
+  implementation_cost: medium
+
+- slug: upgrade-is-the-key
+  name: Upgrade is the key
+  kinds: [challenge]
+  description: The main purchasable stat (e.g. speed) both improves the current loop and unlocks access to the next area.
+  how_to_apply:
+    - Tie area gates to a stat threshold shown on the gate
+    - Make the stat felt immediately in the core action
+  pitfalls:
+    - Paid stat boosts become pay-to-skip content
+  fits_genres: [simulator, obby, tycoon, idle]
+  source_games: [steal-an-egg]
+  why_transferable: Every purchase gives an instant feel and a visible new goal.
+  implementation_cost: low

@@ -1,0 +1,41 @@
+id: distinctive-constrained-art-style
+name: Distinctive constrained art style
+ko: 제약에서 나온 독특한 화풍
+kinds:
+- sensation
+tier: core
+description: Pick one strong visual constraint or period style (1-bit dither, 1930s rubber hose, metro-map flat design, neon VHS) and apply it to every screen, so the game is recognisable from one frame. The constraint also limits art scope.
+why_transferable: A distinctive look is the cheapest way to stand out in a crowded store, in any genre.
+how_to_apply:
+- Choose a style that a small team can produce consistently.
+- Write 3-5 hard rules (palette.
+- Line.
+- Pick the constraint before the first sprite and write it as a one-page rule sheet.
+- Texture) and apply them to UI too.
+- Make readability the first test of every asset.
+pitfalls:
+- Labour-intensive styles (hand-drawn animation) can explode the schedule.
+- Style over clarity hurts gameplay readability.
+keywords:
+- distinctive constrained art style
+- constraint as art style
+- distinctive period art style
+- cuphead
+- mini metro
+- katana zero
+- 제약에서 나온 독특한 화풍
+related:
+- scarce-connectors
+- frozen-moment-investigation
+- free-revision
+- instant-restart
+fits_categories:
+- action-platformer
+- narrative-puzzle
+- strategy-tactics
+cost: medium
+scores:
+  producer: 5
+  psychology: 3
+  transfer: 3
+  market: 4

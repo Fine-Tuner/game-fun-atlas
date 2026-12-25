@@ -1,0 +1,90 @@
+id: clicker-heroes
+title: Clicker Heroes
+ko_title: 클리커 히어로즈
+category: idle-incremental
+year: 2014
+developer: Playsaurus
+genres: [ idle, clicker, rpg ]
+platforms: [ web, pc, mobile, console ]
+links:
+  steam: https://store.steampowered.com/app/363970/Clicker_Heroes/
+  wikipedia: https://en.wikipedia.org/wiki/Clicker_Heroes
+summary: Click monsters for gold, hire heroes who deal damage automatically, and push through zones with timed bosses. Ascensions convert progress into hero souls spent on Ancients that define idle or active playstyles.
+unique_hook: Wrapped the idle formula in a fantasy RPG frame with zone-by-zone monster fights and timed boss walls, and let the prestige upgrades (Ancients) split players into deliberate idle vs. active-clicking builds.
+audience: Browser and Steam players who want an RPG-flavoured idle game; office distraction seekers; optimizers who read guides.
+first_minutes: Click a monster, gold pops out, hire Cid and then a second hero; damage numbers rise and monsters fall faster. Every fifth zone a boss appears with a countdown timer, and failing teaches you to level heroes before trying again. Within 10 minutes multiple heroes are attacking automatically.
+core_loop:
+  - Click monsters (10 kills per zone) to earn gold; heroes deal DPS automatically
+  - Level and upgrade heroes; hero damage multiplies at level milestones
+  - Beat a timed boss every 5 zones; if too weak, farm and retry
+  - Collect gilds and rubies from random clickables and achievements
+  - Ascend to reset for hero souls; buy and level Ancients that boost idle or clicking play
+  - Long-term, Transcend to trade souls and Ancients for Outsiders that power future ascensions
+fun_factors:
+  - kind: challenge
+    mechanic: Every fifth zone is a boss with a countdown timer; failing sends you back to farm.
+    why_it_works: A soft, clear wall that turns passive accumulation into a goal - "can I beat this boss yet?" - with a satisfying breakthrough when the numbers finally beat the clock.
+    patterns: [ incremental-difficulty-ladder, arena-lock-boss-beat ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Clicker Heroes (Wikipedia) - ten kills per level, every fifth level a timed boss
+        url: https://en.wikipedia.org/wiki/Clicker_Heroes
+        needs_verification: false
+  - kind: expression
+    mechanic: Ancients bought with hero souls favour different styles - some boost damage while idle, others boost clicking and combos - so players commit to idle or active builds.
+    why_it_works: Lets the player choose their relationship with the game (leave it running vs. click hard for bursts), giving identity and replanning at every ascension.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Clicker Heroes (Wikipedia) - hero souls buy Ancients with differing benefits
+        url: https://en.wikipedia.org/wiki/Clicker_Heroes
+        needs_verification: false
+      - type: observation
+        title: Community idle vs active build guides
+        needs_verification: true
+    patterns: [ prestige-reset ]
+  - kind: discovery
+    mechanic: Ascension resets progress for hero souls from primal bosses; Transcension is a second-layer reset into Outsiders.
+    why_it_works: Two nested prestige layers keep long-term goals open for hundreds of hours and make each reset faster, the core long-tail retention engine of the genre.
+    patterns: [ meta-unlocks, prestige-reset ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Clicker Heroes (Wikipedia) - ascension, hero souls, primal bosses
+        url: https://en.wikipedia.org/wiki/Clicker_Heroes
+        needs_verification: false
+  - kind: fantasy
+    mechanic: A roster of named fantasy heroes, monsters per zone and RPG-style bosses on top of the numbers.
+    why_it_works: A familiar hero-party fantasy gives context to raw DPS and makes each new hero a character unlock rather than a stat.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Presentation observed in play
+        needs_verification: true
+    patterns: [ familiar-ruleset-as-onboarding ]
+hooks: [ word_of_mouth, free_updates ]
+success_signals:
+  - signal: Game of the Year on Armor Games; its Steam popularity helped spur other incremental games on Steam
+    evidence:
+      type: wiki
+      title: Clicker Heroes (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Clicker_Heroes
+      needs_verification: false
+  - signal: Developer said F2P worked too well - some players spent many thousands of dollars on rubies, leading them to make the sequel premium
+    evidence:
+      type: article
+      title: PC Gamer - Clicker Heroes 2 drops free-to-play over ethical concerns
+      url: https://www.pcgamer.com/clicker-heroes-2-drops-free-to-play-model-over-developers-ethical-concerns
+      needs_verification: false
+monetization: Free-to-play with ruby premium currency (never required to progress, but later systems orbit it). The studio later said a few players spent thousands, and chose a premium model for Clicker Heroes 2 for ethical reasons.
+criticisms:
+  - Becomes a waiting game; later progress relies on guides and math.
+  - Unlimited ruby spending enabled very high individual spending, which the developer itself regretted.
+  - The premium sequel changed too much and underperformed, showing the audience valued the F2P formula.
+lessons:
+  - Put clear, timed walls into an idle economy to create goals and breakthrough moments.
+  - Let prestige choices define playstyle (idle vs. active) so the reset is a strategic decision.
+  - Cap or watch high-spend paths; uncapped premium currency in a compulsive loop can harm players and reputation.
+status: draft
+contributors: [ atlas-research-agent ]

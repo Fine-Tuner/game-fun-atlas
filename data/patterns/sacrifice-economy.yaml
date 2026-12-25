@@ -1,0 +1,36 @@
+id: sacrifice-economy
+name: Sacrifice economy
+ko: 희생으로 내는 비용
+kinds:
+- challenge
+- expression
+tier: signature
+description: Powerful cards or units are paid for by sacrificing your own creatures on the board, often cheap fodder. Every play destroys something to create something stronger.
+why_transferable: Sacrifice costs add a memorable resource twist to any card or summoning game.
+how_to_apply:
+- Make strong pieces cost sacrifices instead of mana.
+- Provide cheap fodder units.
+- Add effects that trigger on being sacrificed.
+- Show sacrifice prompts tactilely.
+pitfalls:
+- Fodder supply balance is delicate.
+- Can feel grim if theme does not fit.
+keywords:
+- sacrifice economy
+- sacrifice as cost
+- inscryption
+- 희생으로 내는 비용
+related:
+- tug-of-war-health
+- escape-room-meta-progression
+- legacy-from-past-runs
+- skills-as-inner-voices
+fits_categories:
+- narrative-puzzle
+cost: low
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 4
+  market: 2
+debate_note: Market scored it 2 against producer's 4, market wanted to drop it; kept as signature because it is a memorable hook a small team can build at small scale.

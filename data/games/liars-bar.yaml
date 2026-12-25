@@ -1,0 +1,100 @@
+id: liars-bar
+title: Liar's Bar
+ko_title: 라이어스 바
+year: 2024
+developer: Curve Animation
+category: coop-social
+genres: [ party, bluffing, card-game, multiplayer ]
+platforms: [ pc, android ]
+links:
+  wikipedia: https://en.wikipedia.org/wiki/Liar%27s_Bar
+summary: Four animal misfits sit around a dingy bar table playing bluffing games (Liar's Deck, Liar's Dice); anyone caught lying, or who wrongly calls a lie, must pull the trigger of a revolver or drink from a poison jar.
+unique_hook: Attaches a lethal physical consequence (revolver roulette with one bullet in six chambers) to a classic bluffing card game, so each called bluff becomes a tense, watchable execution moment in first person.
+audience: Friend groups on voice chat, streamers (especially group streams), players who like Cheat/Bullshit and poker-face games.
+first_minutes: You sit as a pig, fox, dog or buffalo at a table, the table card is announced (King), and you play two cards face down claiming they are Kings. Someone calls "Liar!", the cards flip, and the loser lifts a revolver to their head while everyone watches. Within one round you understand the rules and the stakes.
+
+core_loop:
+  - A table card (Ace, King or Queen) is declared for the round
+  - Players take turns playing 1-3 face-down cards claiming they match
+  - The next player may call Liar; cards are revealed
+  - The liar, or the wrong accuser, spins the revolver and pulls the trigger (chance grows as chambers are used)
+  - Survivors continue; last player alive wins; other modes swap the roulette for poison drinks or special cards
+
+fun_factors:
+  - kind: fellowship
+    mechanic: Bluffing card game (based on Cheat/Bullshit) where claims are verbal and face-down, played over proximity voice with expressive animal avatars.
+    why_it_works: Reading friends' voices and bluffing to their faces is a licensed social transgression; the table framing makes conversation, table talk and trash talk the game itself.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Liar's Bar - Wikipedia (modes)
+        url: https://en.wikipedia.org/wiki/Liar%27s_Bar
+        needs_verification: false
+    patterns: [ licensed-betrayal ]
+  - kind: challenge
+    mechanic: Losing a challenge means Russian roulette with a six-chamber revolver holding one bullet; survivors keep playing with worse odds next time.
+    why_it_works: Escalating punishment gives each challenge real weight and a dramatic reveal; the accuser also risks the gun, so calling a lie is itself a bet. The trigger pull is a shared breath-holding moment for the table and viewers.
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Liar's Bar - Wikipedia (Liar's Deck rules)
+        url: https://en.wikipedia.org/wiki/Liar%27s_Bar
+        needs_verification: false
+    patterns: [ escalating-consequence-roulette ]
+  - kind: sensation
+    mechanic: First-person seat at a grimy bar table, animal characters, the revolver raised to the head, a poison jar in Liar's Dice.
+    why_it_works: Embodied presentation turns an abstract card game into a scene; the ritual of the gun is memorable and clip-friendly.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Liar's Bar peaks at over 100k CCU (Game World Observer)
+        url: https://gameworldobserver.com/2024/10/21/liars-bar-100k-ccu-steam-curve-animation-turkey-success
+        needs_verification: false
+    patterns: [ escalating-consequence-roulette ]
+  - kind: fellowship
+    mechanic: Streamer-driven spread - streams and YouTube videos with group play created a steadily rising player curve from about 2,000 to 113,000 concurrent players in three weeks.
+    why_it_works: Viewers instantly understand bluffing and the gun, can see each player's reaction, and enjoy betrayal between familiar streamers; critics noted it is often more fun to watch than to play.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Liar's Bar peaks at over 100k CCU (Game World Observer)
+        url: https://gameworldobserver.com/2024/10/21/liars-bar-100k-ccu-steam-curve-animation-turkey-success
+        needs_verification: false
+      - type: review_analysis
+        title: The Zootopia Russian Roulette game is kind of a bummer to play, but it's fun to watch (PC Gamer)
+        url: https://www.pcgamer.com/games/card-games/the-zootopia-russian-roulette-game-is-kind-of-a-bummer-to-play-but-its-fun-to-watch
+        needs_verification: true
+    patterns: [ instantly-readable-clip ]
+
+hooks: [ low_price, short_session, streamer_friendly, word_of_mouth, early_access_iteration ]
+
+success_signals:
+  - signal: Peaked at about 113,800 concurrent players on Steam in October 2024, three weeks after a 2,000-CCU launch; Very Positive reviews
+    evidence:
+      type: data
+      title: Game World Observer
+      url: https://gameworldobserver.com/2024/10/21/liars-bar-100k-ccu-steam-curve-animation-turkey-success
+      needs_verification: false
+  - signal: Won the 2024 Steam Award for Most Innovative Gameplay
+    evidence:
+      type: wiki
+      title: Liar's Bar - Wikipedia
+      url: https://en.wikipedia.org/wiki/Liar%27s_Bar
+      needs_verification: false
+
+monetization: Low-price premium early access (about US$7) with planned in-game cosmetics monetization at 1.0.
+
+criticisms:
+  - Elimination leaves players waiting with little to do; rounds can feel short and samey.
+  - Cheaters and toxic public lobbies.
+  - Critics argued it is more fun to watch than to play and popularity faded quickly.
+  - Very thin content beyond two core modes.
+
+lessons:
+  - Attach a dramatic, escalating consequence to an old social game to make it new.
+  - Make the accuser share the risk so calling a bluff is itself a gamble.
+  - Embodied table presentation turns abstract rules into a watchable scene.
+  - Plan for eliminated players; waiting kills retention in party games.
+
+status: draft
+contributors: [ atlas-research-agent ]

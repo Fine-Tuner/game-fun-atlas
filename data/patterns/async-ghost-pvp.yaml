@@ -1,0 +1,38 @@
+id: async-ghost-pvp
+name: Asynchronous PvP and raids
+ko: 비동기 대전과 습격
+kinds:
+- fellowship
+tier: signature
+description: 'Players fight recorded snapshots of other players'' builds at the same progress point. For example, in Backpack Battles: asynchronous PvP - you fight recorded builds of real players at the same round, so you plan at your own pace and never interact directly.'
+why_transferable: PvP freshness without matchmaking cost, toxicity or time pressure; cheap for small teams.
+how_to_apply:
+- Save builds per round/stage; match against stored snapshots.
+- Show opponent name and build after the fight.
+- Match snapshots by progress point (round.
+- Upload builds to a simple key-value store keyed by round; fall back to bots when empty.
+- Trophies) so fights are fair.
+pitfalls:
+- No live adaptation; meta can stagnate without updates.
+- Players may suspect bots if opponents feel artificial.
+keywords:
+- asynchronous pvp and raids
+- async ghost pvp
+- playful asynchronous raid
+- backpack battles
+- monopoly go
+- 비동기 대전과 습격
+related:
+- spatial-inventory-as-build
+- tactile-desk-ui
+- shop-between-waves
+- watch-the-machine-run
+fits_categories:
+- strategy-tactics
+- mobile-casual-competitive
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 4

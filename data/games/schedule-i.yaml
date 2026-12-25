@@ -1,0 +1,115 @@
+id: schedule-i
+title: Schedule I
+ko_title: 스케줄 1
+category: survival-sandbox
+year: 2025
+developer: TVGS
+genres: [ business-sim, crafting, automation, co-op, first-person ]
+platforms: [ pc ]
+links:
+  steam: https://store.steampowered.com/app/3164500/Schedule_I
+summary: A first-person, cartoony crime-business sim where you grow, mix and deliver drugs by hand in tactile minigames, then hire dealers and employees to automate an empire across a small town - solo or in co-op.
+unique_hook: Every production step is a hands-on physical minigame (watering, trimming, packaging, mixing by dragging ingredients) that you later delegate to hired workers, so you personally feel the labour before you automate it.
+audience: Young adult PC players and friend groups drawn by the taboo "Breaking Bad simulator" premise, streamers, and fans of job-simulator style games.
+first_minutes: You arrive in the town of Hyland Point with almost nothing, follow a phone-based quest to set up a grow tent in a run-down motel room, plant seeds, water with a can and harvest by snipping buds. Packaging into baggies is a drag-and-drop action. The first customer texts you, you walk to meet them while watching for police, and the cash payoff plus a new contact unlocks the loop in under ten minutes.
+
+core_loop:
+  - Grow or cook product by hand in first-person minigames
+  - Mix product with store-bought ingredients to add effects that raise its value
+  - Sell to customers via phone texts, matching their preferences and avoiding police
+  - Use profit to buy properties, equipment and hire dealers, botanists, chemists and handlers
+  - Unlock new regions, customers and product types through reputation
+  - Scale and automate the empire; play with friends in co-op
+
+fun_factors:
+  - kind: sensation
+    mechanic: Production steps are tactile first-person minigames - pouring soil, watering with a visible pour, snipping buds, dragging product into baggies or jars, adding ingredients at a mixing station.
+    why_it_works: Turning crafting menus into physical actions makes labour feel satisfying (the job-simulator pleasure), and doing it by hand first makes later automation feel like a real earned relief.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Schedule 1 is great because it knows crafting sucks unless you turn everything into a fun minigame (PC Gamer)
+        url: https://pcgamer.com/games/sim/schedule-1-is-great-because-it-knows-crafting-sucks-unless-you-turn-everything-into-a-fun-minigame
+        needs_verification: true
+        note: Only headline and subtitle retrieved; search summary indicates the author sees customer management as its own minigame.
+    patterns: [ earned-automation, micro-skill-inside-routine ]
+  - kind: discovery
+    mechanic: Mixing adds effects to product (e.g. Energizing, Calming); stacking ingredients changes and replaces effects in non-obvious ways, and each effect multiplies sale value.
+    why_it_works: An experimental recipe space creates hidden-combo discovery and a strong variable reward when a mix's price jumps. Players share recipes, turning discovery into community content.
+    patterns: [ hidden-combo-discovery ]
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Schedule I Steam page
+        url: https://store.steampowered.com/app/3164500/Schedule_I
+        needs_verification: false
+        note: Lists discovering special recipes that combine into new mixes with special effects.
+      - type: article
+        title: Best Schedule 1 mixing station recipes (PC Gamer)
+        url: https://www.pcgamer.com/games/sim/best-schedule-1-mixing-recipes-guide
+        needs_verification: true
+  - kind: fantasy
+    mechanic: Rise from motel-room grower to kingpin with multiple properties, a fleet of dealers and employees, in a goofy cartoon town with police patrols and curfews.
+    why_it_works: A taboo, widely recognised fantasy (Breaking Bad) sold with cartoony, non-gritty presentation is both transgressive and approachable; the rags-to-riches arc gives clear aspirational progression.
+    patterns: [ power-fantasy-escalation, soft-presentation-of-dark-themes ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Walter White simulator Schedule I becomes Steam's most popular indie game of 2025 (80 Level)
+        url: https://80.lv/articles/walter-white-simulator-schedule-i-becomes-steam-s-most-popular-indie-game-of-2025
+        needs_verification: false
+  - kind: submission
+    mechanic: Hiring dealers and employees (botanists, chemists, handlers, cleaners) who take over production and sales for a daily wage; more properties unlock more parallel production.
+    why_it_works: Delegation turns micro-tasks into management, giving a satisfying "empire runs itself" feeling and a long-term goal for profit; it also mirrors the automation pleasure of Factorio in a friendlier wrapper.
+    confidence: medium
+    evidence:
+      - type: store_page
+        title: Schedule I Steam page
+        url: https://store.steampowered.com/app/3164500/Schedule_I
+        needs_verification: false
+        note: Hire dealers to distribute and employees to scale operations; 10+ properties.
+    patterns: [ earned-automation ]
+  - kind: fellowship
+    mechanic: Online co-op where friends split growing, mixing and delivery roles in the same town.
+    why_it_works: Co-op chaos (police chases, botched deals) is entertaining to share and to stream, a major driver of the viral launch.
+    confidence: low
+    evidence:
+      - type: store_page
+        title: Schedule I Steam page
+        url: https://store.steampowered.com/app/3164500/Schedule_I
+        needs_verification: false
+        note: Online co-op listed as a feature.
+    patterns: [ friend-squad-roles ]
+
+hooks: [ co_op, streamer_friendly, word_of_mouth, low_price, early_access_iteration ]
+
+success_signals:
+  - signal: About 414,000 peak concurrent players in its first weekend (later reported 459,000), the biggest solo-developer launch on Steam
+    evidence:
+      type: article
+      title: Walter White simulator Schedule I becomes Steam's most popular indie game of 2025 (80 Level)
+      url: https://80.lv/articles/walter-white-simulator-schedule-i-becomes-steam-s-most-popular-indie-game-of-2025
+      needs_verification: false
+  - signal: Overwhelmingly Positive - 97% of over 200,000 English Steam reviews; Gamalytic estimated 1.8-2 million copies in the first weeks
+    evidence:
+      type: store_page
+      title: Schedule I Steam page
+      url: https://store.steampowered.com/app/3164500/Schedule_I
+      needs_verification: false
+
+monetization: Premium Early Access at a low price (about 20 USD), with a free demo ("Free Sample"); price may rise after Early Access.
+
+criticisms:
+  - Repetitive deliveries and walking can become tedious before automation is unlocked.
+  - Early Access bugs and worker pathing issues.
+  - Once mixing is solved via guides, discovery fun drops.
+  - The drug-dealing premise is off-putting or controversial for some audiences and platforms.
+
+lessons:
+  - Make crafting physical and tactile; then let players automate what they have done by hand.
+  - A recipe space with stacking/replacing effects creates discovery and community-shared knowledge.
+  - Soft, cartoony presentation can make a taboo fantasy broadly approachable.
+  - Co-op chaos sells a game through streams.
+
+status: draft
+contributors: [ atlas-research-agent ]

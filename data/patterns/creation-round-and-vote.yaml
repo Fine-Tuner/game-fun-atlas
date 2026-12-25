@@ -1,0 +1,36 @@
+id: creation-round-and-vote
+name: Timed creation round and peer vote
+ko: 제한 시간 창작과 투표
+kinds:
+- expression
+- challenge
+- fellowship
+tier: signature
+description: Everyone creates something (outfit, build, drawing) under a random theme and short timer with a resource cap. Each creation is presented one by one (runway, gallery) and players rate each other, ending in a podium.
+why_transferable: Constraints turn an open sandbox into a game with a clear end and shareable output.
+how_to_apply:
+- Announce a theme; give 3-6 minutes.
+- Cap items or pieces to force choices.
+- End with a showcase.
+pitfalls:
+- Themes too vague or too narrow stall creativity.
+- Spite and tactical voting; popularity over quality.
+keywords:
+- timed creation round and peer vote
+- timed themed creation round
+- peer vote showcase
+- dress to impress
+- 제한 시간 창작과 투표
+related:
+- visible-status-in-shared-spaces
+- clumsy-body-comedy
+- familiar-ruleset-as-onboarding
+- collection-checklist
+fits_categories:
+- roblox
+cost: low
+scores:
+  producer: 3
+  psychology: 3
+  transfer: 4
+  market: 5

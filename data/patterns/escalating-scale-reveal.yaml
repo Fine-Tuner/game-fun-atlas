@@ -1,0 +1,44 @@
+id: escalating-scale-reveal
+name: Absurd escalating scale
+ko: 점점 황당해지는 규모
+kinds:
+- discovery
+- fantasy
+- narrative
+tier: situational
+description: Each new tier carries a funny escalating name and look, and flavor text (news tickers, item descriptions) comments on the player's growing output, making curiosity about the next tier a reward in itself.
+why_transferable: Cheap content that makes number tiers feel like new places.
+how_to_apply:
+- Write a ladder of 10-20 tier names that escalate in scale and absurdity.
+- Show the next tier as a silhouette or teaser.
+- Change the visuals or a mechanic at each tier so the joke has substance.
+- Write ticker lines keyed to milestones and building counts.
+pitfalls:
+- Running out of ideas mid-ladder.
+- Jokes wear thin if mechanics do not change.
+keywords:
+- absurd escalating scale
+- flavor text escalation
+- absurd escalating tiers
+- exponential scale reveal
+- ticker storytelling
+- cookie clicker
+- egg inc
+- satisfactory
+- 점점 황당해지는 규모
+- 점점 변하는 설명 문구
+related:
+- random-golden-window
+- geometric-cost-curve
+- prestige-reset
+- self-revealing-bottlenecks
+fits_categories:
+- idle-incremental
+- survival-sandbox
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: Merged flavor text escalation here because they deliver the same mechanic and feeling.

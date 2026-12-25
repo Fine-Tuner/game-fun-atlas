@@ -1,0 +1,36 @@
+id: tactile-desk-ui
+name: Tactile desk UI
+ko: 손으로 만지는 책상 UI
+kinds:
+- sensation
+- challenge
+tier: signature
+description: 'Documents and tools are physical objects on a desk to drag, overlap and stamp, with an inspect mode to link two mismatched fields. For example, in Papers, Please: physical desk interface; drag documents, place side by side, enter inspect mode to click two matching fields and highlight a discrepancy, then interrogate.'
+why_transferable: Physical manipulation makes paperwork-style tasks satisfying in any investigation or management game.
+how_to_apply:
+- Make each item draggable with weight and limited desk space.
+- Use a click-two-fields mechanic to formally flag a discrepancy.
+- Add satisfying stamp and paper sounds.
+pitfalls:
+- Small screens and controllers struggle with crowded desks.
+- Drag-heavy interfaces slow experienced players.
+keywords:
+- tactile desk ui
+- spot the discrepancy
+- backpack battles
+- papers please
+- 손으로 만지는 책상 UI
+related:
+- spatial-inventory-as-build
+- daily-rule-bulletin
+- async-ghost-pvp
+- shop-between-waves
+fits_categories:
+- narrative-puzzle
+- strategy-tactics
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3

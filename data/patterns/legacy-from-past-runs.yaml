@@ -1,0 +1,41 @@
+id: legacy-from-past-runs
+name: Legacy from past runs
+ko: 지난 판이 다음 판에 남기는 유산
+kinds:
+- expression
+- challenge
+tier: signature
+description: When the player loses, they author a persistent artifact (a card, a ghost, a note) built from their run that appears in future runs. Finished runs become parents that pass random traits into future runs, so every run contributes to the next.
+why_transferable: Turns losses into authorship and softens the sting of failure in any run-based game.
+how_to_apply:
+- On death, let players combine traits from their current build into one item.
+- Feed it into the future loot pool.
+- Roll inheritable traits at run end.
+- Store a ghost or a named card with the player's run stats; show it in the next run's first room.
+- Let the legacy carry the player's name or face so it feels authored, and cap power so it stays sentimental.
+- Show the inherited artifact appearing in the next run early, so the loss pays off emotionally while it is still fresh.
+pitfalls:
+- Can trivialise difficulty if too strong.
+- Excessive grind to roll ideal traits.
+- 'Ethics: In gacha contexts, inheritance can deepen pay pressure; keep it skill-earned.'
+keywords:
+- legacy from past runs
+- death leaves artifact
+- inherited legacy bonuses
+- inscryption
+- umamusume pretty derby
+- 지난 판이 다음 판에 남기는 유산
+related:
+- tug-of-war-health
+- sacrifice-economy
+- push-your-luck-training
+- escape-room-meta-progression
+fits_categories:
+- narrative-puzzle
+- mobile-rpg-idle
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 5
+  market: 3

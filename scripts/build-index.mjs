@@ -1,10 +1,8 @@
 // Builds token-cheap derived files:
 //   dist/atlas.json                       full data with reverse links (for tools/apps)
 //   dist/INDEX.md                         compact markdown index (for agents / llms.txt)
-//   skills/game-fun-atlas/references/*    copies for the Claude Skill
-import { mkdirSync, writeFileSync, copyFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import YAML from "yaml";
 import { ROOT, buildAtlas } from "../lib/load.mjs";
 
 const atlas = buildAtlas();
@@ -34,11 +32,4 @@ const index = lines.join("\n");
 writeFileSync(join(dist, "INDEX.md"), index);
 writeFileSync(join(ROOT, "llms.txt"), index);
 
-// Skill references: compact index + one combined YAML per type so the skill works offline.
-const ref = join(ROOT, "skills", "game-fun-atlas", "references");
-mkdirSync(ref, { recursive: true });
-copyFileSync(join(dist, "INDEX.md"), join(ref, "INDEX.md"));
-writeFileSync(join(ref, "games.yaml"), YAML.stringify(atlas.games));
-writeFileSync(join(ref, "patterns.yaml"), YAML.stringify(atlas.patterns));
-
-console.log(`✓ built dist/atlas.json, dist/INDEX.md, llms.txt, skill references (${index.length} chars index)`);
+console.log(`✓ built dist/atlas.json, dist/INDEX.md, llms.txt (${index.length} chars index)`);

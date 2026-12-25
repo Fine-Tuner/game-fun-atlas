@@ -1,0 +1,114 @@
+id: honkai-star-rail
+title: "Honkai: Star Rail"
+ko_title: "붕괴: 스타레일"
+category: mobile-rpg-idle
+year: 2023
+developer: miHoYo (HoYoverse)
+genres: [ turn-based-rpg, gacha, roguelite ]
+platforms: [ android, ios, pc, playstation ]
+links:
+  naavik: https://naavik.co/deep-dives/how-honkai-star-rail-reveals-cracks-in-the-hoyoverse/
+summary: A space-fantasy turn-based gacha RPG that moves at action-game speed — ultimates fire outside turn order, a shared skill-point pool forces trade-offs, and toughness bars reward hitting weaknesses — with auto/2x for farming.
+unique_hook: Ultimates can be triggered at any moment without using a turn, so you interrupt the enemy timeline like a fighting-game super while still planning a turn-based fight.
+audience: Players who want gacha character collecting with strategic combat but slow reflexes or mobile-friendly sessions; Genshin audience (66% of HSR streamers had streamed Genshin).
+first_minutes: A cinematic attack on a space station, then two 5-star characters in your first fights; you learn to break a toughness shield by hitting its element icon, and when the ultimate charges, the portrait glows and you tap it mid-enemy-turn for a flashy cut-in. Relics and complex systems are deferred until level 14.
+
+core_loop:
+  - Explore compact hand-crafted maps; open technique attacks on enemies to start fights with an advantage
+  - "Turn-based battles: basic attack (+1 skill point) or skill (-1 point), shared pool; ultimates when energy is full"
+  - Break toughness bars with weakness elements to delay and stun enemies
+  - Spend Trailblaze Power on material calyxes, bosses and relic caverns
+  - Level characters, traces (skill trees), light cones and relics
+  - Pull limited banners; push Memory of Chaos, Pure Fiction and Simulated Universe end-game
+
+fun_factors:
+  - kind: challenge
+    mechanic: Ultimates usable at any time outside the turn order (once energy is full), including during enemy turns.
+    why_it_works: The developers say this lets players use it immediately or save it for the right moment; it adds a real-time decision layer and punchy timing to turn-based play, keeping combat fast.
+    confidence: high
+    evidence:
+      - type: interview
+        title: TechRadar interview with lead designer Chengnan An
+        url: https://www.techradar.com/gaming/how-honkai-star-rail-rejuvenated-turn-based-rpgs-with-the-feel-of-action-games
+        needs_verification: false
+      - type: article
+        title: Naavik — ultimates without consuming a turn as the key innovation
+        url: https://naavik.co/deep-dives/how-honkai-star-rail-reveals-cracks-in-the-hoyoverse/
+        needs_verification: false
+    patterns: [ out-of-turn-ultimate ]
+  - kind: challenge
+    mechanic: Team-wide shared skill point pool (max 5) — basics generate points, skills spend them — and toughness bars with displayed weakness elements that, when broken, delay enemies and trigger break effects.
+    why_it_works: Every turn becomes a small economy decision (who gets the skill), and visible weaknesses make the optimal target readable, so strategy is easy to see but hard to optimise.
+    patterns: [ telegraphed-intent ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Core combat UI shows skill points, toughness bars and weakness icons
+  - kind: submission
+    mechanic: Auto-battle and 2x speed for farming, short battles; turn-based format chosen to be friendly to players with slow hands.
+    why_it_works: Lets players switch from strategic engagement to relaxed farming; the developers say the format serves both slow-handed players and strategy fans.
+    patterns: [ low-input-high-output ]
+    confidence: high
+    evidence:
+      - type: interview
+        title: DualShockers — HoYoverse on going turn-based
+        url: https://www.dualshockers.com/how-genshin-devs-hoyoverse-went-from-action-to-turn-based-honkai-star-rail/
+        needs_verification: false
+  - kind: expression
+    mechanic: Simulated Universe — a roguelite mode where you pick blessings from Paths (pick 1 of 3) to build a run with your team.
+    why_it_works: Gives the collection a replayable sandbox; random blessings create builds that standard content never allows.
+    patterns: [ pick-one-of-few, one-more-run ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Naavik — endgame Simulated Universe and Forgotten Hall
+        url: https://naavik.co/deep-dives/how-honkai-star-rail-reveals-cracks-in-the-hoyoverse/
+        needs_verification: false
+  - kind: narrative
+    mechanic: Character-driven story with humour, and an in-game phone messaging system where you text characters you own.
+    why_it_works: Messaging creates intimacy between missions; because only owned characters can be messaged, attachment is tied to collection.
+    patterns: [ relationship-meter-events ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: Naavik — narrative and in-game messaging tied to gacha
+        url: https://naavik.co/deep-dives/how-honkai-star-rail-reveals-cracks-in-the-hoyoverse/
+        needs_verification: false
+
+hooks: [ free_updates, streamer_friendly, word_of_mouth ]
+
+success_signals:
+  - signal: About US$500M publicly reported in first three months; Naavik estimates over US$1B across platforms
+    evidence:
+      type: data
+      title: Naavik HSR deep dive
+      url: https://naavik.co/deep-dives/how-honkai-star-rail-reveals-cracks-in-the-hoyoverse/
+      needs_verification: false
+  - signal: About 17M launch-day downloads, 10M pre-registrations
+    evidence:
+      type: data
+      title: Naavik HSR deep dive
+      url: https://naavik.co/deep-dives/how-honkai-star-rail-reveals-cracks-in-the-hoyoverse/
+      needs_verification: false
+  - signal: The Game Awards 2023 Best Mobile Game and Apple iPhone Game of the Year 2023
+    evidence:
+      type: article
+      title: Award coverage
+      needs_verification: true
+
+monetization: Character and light-cone gacha with the same pricing and 90-pull pity as Genshin but more generous novice (5-star guaranteed at 50) and standard banners; monthly card, battle pass. Limited banners averaged about US$22M each on China iOS early on.
+
+criticisms:
+  - Low long-term retention (iOS US D30 about 4%) and thin endgame on weekly resets.
+  - Fewer gameplay events than Genshin, limiting use of new characters.
+  - Cannibalised Genshin's audience rather than adding much portfolio revenue.
+  - Some players found turn-based too slow; heavy power creep in later versions.
+
+lessons:
+  - Add one real-time decision (an interrupt) to a turn-based system to keep it lively.
+  - Shared resource pools across a team turn every turn into a meaningful trade-off.
+  - Offer auto and speed-up for repeated content so strategy is reserved for new challenges.
+  - Messaging with characters is a cheap way to deepen attachment between missions.
+
+status: draft
+contributors: [ atlas-research-agent ]

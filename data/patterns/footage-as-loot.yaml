@@ -1,0 +1,35 @@
+id: footage-as-loot
+name: Footage as loot
+ko: 촬영 영상이 전리품
+kinds:
+- expression
+- fellowship
+tier: signature
+description: 'The collectible is a recording; scoring rewards dangerous, well-framed shots, so players move towards risk for the content. For example, in Content Warning: one shared camera records footage; SpookTube views depend on monster danger, screen prominence and player interactions.'
+why_transferable: Inverting the goal (seek danger instead of avoiding it) refreshes any threat-based game.
+how_to_apply:
+- Give one shared camera with limited film.
+- Score clips on proximity, danger and interactions.
+- Replay the clip to the group after the session.
+- Score shots on proximity and framing so players invent risky plans.
+pitfalls:
+- Recording and replaying cost memory and bandwidth; keep resolution low.
+- Rewarding danger too strongly encourages reckless play that ends runs.
+keywords:
+- footage as loot
+- reward the risky shot
+- content warning
+- 촬영 영상이 전리품
+related:
+- post-clear-highlight-replay
+- rising-quota-pressure
+- clumsy-body-comedy
+fits_categories:
+- coop-social
+cost: high
+scores:
+  producer: 2
+  psychology: 3
+  transfer: 5
+  market: 4
+debate_note: Producer scored it 2 against transfer's 5; kept as signature because it is a memorable hook a small team can build at small scale.

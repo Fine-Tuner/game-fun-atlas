@@ -1,0 +1,51 @@
+id: show-the-odds
+name: Show the odds, broadcast the luck
+ko: 확률 공개와 행운 자랑
+kinds:
+- discovery
+- challenge
+- sensation
+tier: situational
+description: Display rarity as "1 in X" on every catch or hatch and broadcast ultra-rare results to the whole server, so players can quantify luck and it becomes public status.
+why_transferable: Numbers make luck legible and shareable, and honesty builds trust.
+how_to_apply:
+- Show odds on result screens and in the collection log.
+- Let players share a card with the odds.
+- Automate tests of outcome distributions against published tables.
+- Tier announcements by rarity (chat line, banner, full cutscene).
+- Announce any fix publicly.
+pitfalls:
+- Exposes how unlikely paid targets are; be honest.
+- MapleStory Idle RPG ended up refunding all payments after an undisclosed odds bug.
+- Bot farming, gambling concerns.
+- 'Ethics: Publish exact rates and pity; this is a compliance requirement, not only a feature.'
+keywords:
+- show the odds, broadcast the luck
+- show the odds
+- public jackpot announcement
+- visible capture odds
+- shareable rare drop
+- palworld
+- pet simulator 99
+- maplestory idle
+- 확률 공개와 행운 자랑
+- 확률을 보여 줘라
+- 대박을 서버에 알리기
+related:
+- low-input-high-output
+- movement-as-currency
+- collection-checklist
+- player-trading-economy
+fits_categories:
+- survival-sandbox
+- mobile-rpg-idle
+- idle-incremental
+- roblox
+- cozy-sim
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 2
+  market: 5
+debate_note: Transfer scored it 2 against market's 5; kept as situational because it is strong in the genres it fits, even if narrow; merged public jackpot announcement here because they deliver the same mechanic and feeling.

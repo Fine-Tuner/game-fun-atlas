@@ -1,0 +1,50 @@
+id: small-dense-world
+name: Small, dense world
+ko: 작지만 촘촘한 세계
+kinds:
+- discovery
+- narrative
+- submission
+tier: situational
+description: Instead of a large map, a small hand-made area is packed with meaning and reasons to revisit; cut anything that does not teach or mean something, and shuffle spawns or layouts so the same space stays fresh.
+why_transferable: Density beats size for small teams in any exploration or RPG game.
+how_to_apply:
+- Limit the map to what you can fill densely.
+- Change NPC availability and dialogue with time and progress.
+- Use a quest board to send players back to known places with new purpose.
+- Build a compact area with fixed landmarks.
+- Give each room 1-3 explicit purposes.
+- Make new abilities reveal new interactions in old places.
+pitfalls:
+- Backtracking without new reveals feels like padding.
+- Small maps can feel claustrophobic.
+keywords:
+- small, dense world
+- closed but changing space
+- ruthless content curation
+- small dense world
+- quest board backtracking
+- ruthless room curation
+- every detail means something
+- dave the diver
+- hollow knight silksong
+- disco elysium
+- 작지만 촘촘한 세계
+- 좁지만 매번 바뀌는 공간
+- 과감하게 잘라 내기
+related:
+- failure-is-content
+- beliefs-as-equipment
+- no-combat-keeps-fear
+- the-game-keeps-getting-bigger
+fits_categories:
+- action-platformer
+- narrative-puzzle
+- cozy-sim
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 3
+debate_note: Merged closed but changing space, ruthless content curation here because they deliver the same mechanic and feeling.

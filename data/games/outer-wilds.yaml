@@ -1,0 +1,137 @@
+id: outer-wilds
+title: Outer Wilds
+ko_title: 아우터 와일즈
+category: narrative-puzzle
+year: 2019
+developer: Mobius Digital
+genres: [ exploration, mystery, adventure, time-loop ]
+platforms: [ pc, console ]
+links:
+  steam: https://store.steampowered.com/app/753640/
+  wikipedia: https://en.wikipedia.org/wiki/Outer_Wilds
+summary: A hand-built solar system that resets every 22 minutes, where the only thing you keep is what you learned, so curiosity and understanding are the entire progression system.
+unique_hook: Zero avatar progression. No upgrades, keys or collectibles; every door was technically open from minute one, and the game is beaten by knowing, not by owning.
+audience: Patient, curious players who enjoy self-directed exploration and "aha" deduction; fans of Myst-likes and space sims who tolerate getting lost and dying often.
+first_minutes: You wake by a campfire, roast a marshmallow, and walk through a village whose residents explain the ship, the translator and the signalscope. You get launch codes and fly freely; within the first loop the sun explodes without warning, you wake at the campfire again, and the game has revealed its premise by doing rather than telling.
+
+core_loop:
+  - Pick a planet or open question from the ship log and fly there with fully physics-driven flight
+  - Explore a hand-made location, reading Nomai text and noticing things that do not fit
+  - Get a partial answer plus a new question that points to another planet
+  - Die (sun, hazard, misjudged physics) or reach the 22-minute supernova; loop resets to the campfire
+  - Ship log updates its rumor map with photos (seen) and question marks (heard about)
+  - Chain several pieces of knowledge from different planets to reach a previously "locked" place
+  - Assemble the whole story and use that understanding to reach the ending
+
+fun_factors:
+  - kind: discovery
+    mechanic: Knowledge is the only thing carried across loops; collectibles, upgrades and tangible progression were deliberately removed so curiosity is the sole reason to explore.
+    why_it_works: Every breakthrough happens in the player's head, so the "aha" belongs to them alone. Because nothing is handed out, a realization (where a hidden path is, when a sand tower drains) feels like a personal superpower, and it is irreversible in the best way.
+    patterns: [ hidden-combo-discovery, knowledge-as-progression ]
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Live, die, repeat: How Outer Wilds piques curiosity in an ambivalent solar system (Game Developer)"
+        url: https://www.gamedeveloper.com/design/live-die-repeat-how-i-outer-wilds-i-piques-curiosity-in-an-ambivalent-solar-system
+        needs_verification: false
+        note: Alex Beachum says memories are the only thing you bring back, and the team cut upgrades/collectibles so curiosity was the only reason to explore.
+  - kind: discovery
+    mechanic: The world runs on its own physics clock every loop (Ash Twin sand flows, Brittle Hollow crumbles into a black hole, Giant's Deep islands get flung by cyclones) whether the player is there or not.
+    why_it_works: A clockwork world rewards timing knowledge ("be at X at minute 14") and makes the place feel indifferent and real rather than staged for you. Seeing the same event from a new vantage point is itself a discovery, turning repetition into a lens.
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Live, die, repeat (Game Developer)"
+        url: https://www.gamedeveloper.com/design/live-die-repeat-how-i-outer-wilds-i-piques-curiosity-in-an-ambivalent-solar-system
+        needs_verification: false
+        note: Beachum says the world should not revolve around the player and runs on its own physics-based clock.
+    patterns: [ clockwork-world-schedule ]
+  - kind: discovery
+    mechanic: Ship log "rumor mode" visualises knowledge as a graph; visited entries are photographs, only-heard-of entries are question marks, with lines linking clues across planets.
+    why_it_works: It externalises the curiosity gap. Players see exactly what they do not yet know without being told where to go, so the log nudges without becoming a quest marker and preserves self-direction.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Learning Design Insights from Outer Wilds
+        url: https://rigdern.github.io/a/learning-about-learning/learning-design-insights-from-outer-wilds/
+        needs_verification: false
+        note: Describes photo vs question-mark entries and the intended web of 3 clues per curiosity on different planets.
+      - type: wiki
+        title: Outer Wilds (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Outer_Wilds
+        needs_verification: false
+        note: The ship computer's record is the only data that carries over between loops.
+    patterns: [ knowledge-as-progression ]
+  - kind: discovery
+    mechanic: Curiosity is provoked with four repeated devices; a visible distant object, repeated mentions of a place (the Quantum Moon), a pattern with one exception, and contradicting records (a failed launch next to a screen saying it succeeded).
+    why_it_works: These create specific, nameable questions instead of vague wonder. A concrete question ("why is that one different?") is far more motivating than a waypoint because the reward is closure of an itch the player chose to scratch.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Learning Design Insights from Outer Wilds
+        url: https://rigdern.github.io/a/learning-about-learning/learning-design-insights-from-outer-wilds/
+        needs_verification: false
+    patterns: [ anomaly-as-hook ]
+  - kind: narrative
+    mechanic: Story is delivered almost entirely through found Nomai conversations whose writers faced the same situations the player faces; each text contains usable knowledge, not just lore.
+    why_it_works: Reading is never homework because every log might be the key. Playtesting showed players care more about text when the characters face the player's own predicament, so narrative and puzzle merge, and the emotional ending lands because the player reconstructed it.
+    confidence: high
+    evidence:
+      - type: interview
+        title: "Live, die, repeat (Game Developer)"
+        url: https://www.gamedeveloper.com/design/live-die-repeat-how-i-outer-wilds-i-piques-curiosity-in-an-ambivalent-solar-system
+        needs_verification: false
+        note: Loan Verneau on playtesting text engagement.
+      - type: talk
+        title: "Independent Games Summit: Sparking Curiosity-Driven Exploration Through Narrative in Outer Wilds (Kelsey Beachum, GDC 2021)"
+        url: https://gdcvault.com/play/1027008/Independent-Games-Summit-Sparking-Curiosity
+        needs_verification: true
+    patterns: [ knowledge-as-progression, environmental-lore-fragments ]
+  - kind: sensation
+    mechanic: Newtonian ship flight with momentum, gravity wells, a fragile ship and a match-velocity autopilot; landings are hard and crashes are funny.
+    why_it_works: Physical clumsiness adds slapstick and real stakes to travel, and gives a skill layer to an otherwise cerebral game. It also makes every location feel physically far, increasing the wonder on arrival.
+    confidence: low
+    evidence:
+      - type: observation
+        title: Flight model is the first system taught at the launch tower
+    patterns: [ clumsy-body-comedy ]
+
+hooks: [ word_of_mouth, streamer_friendly ]
+
+success_signals:
+  - signal: Estimated 2 million+ copies sold by August 2021
+    evidence:
+      type: wiki
+      title: Outer Wilds (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Outer_Wilds
+      needs_verification: false
+  - signal: BAFTA Games Awards 2020 Best Game, Game Design and Original Property; IGF 2015 Seumas McNally Grand Prize
+    evidence:
+      type: wiki
+      title: Outer Wilds (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Outer_Wilds
+      needs_verification: false
+  - signal: Began in 2012 as Alex Beachum's USC master's thesis; Echoes of the Eye DLC followed in 2021
+    evidence:
+      type: wiki
+      title: Outer Wilds (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Outer_Wilds
+      needs_verification: false
+
+monetization: Premium one-time purchase plus one paid expansion (Echoes of the Eye); spoilers are the real currency, so it relies on players protecting each other's first playthrough.
+
+criticisms:
+  - Some players are uncomfortable with no assigned objective; the team added a curator question about your plan to soften this.
+  - Physics flight and dying to timing can frustrate players who just want to read and think.
+  - Some clue chains are messier than intended and certain clues lead nowhere, causing aimless wandering.
+  - Entirely spoiler-fragile; one-time experience with near-zero replay value once solved.
+
+lessons:
+  - If you remove all material rewards, the player's own understanding becomes the reward; protect it by never handing over the answer.
+  - Show the shape of what is unknown (question marks, links) instead of marking the destination.
+  - A world that runs on its own schedule turns repetition into investigation.
+  - Make every piece of lore mechanically useful so reading is never filler.
+  - Players can only be curious about anomalies against a background they already know; teach the normal first.
+
+status: draft
+contributors: [ atlas-research-agent ]

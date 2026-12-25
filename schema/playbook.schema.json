@@ -1,0 +1,163 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Category playbook",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "ko",
+    "player_promise",
+    "core_loop_archetypes",
+    "must_have_patterns",
+    "signature_patterns",
+    "first_10_minutes",
+    "session_and_retention",
+    "common_failures",
+    "checklist",
+    "reference_games"
+  ],
+  "properties": {
+    "id": {
+      "enum": [
+        "roguelite",
+        "coop-social",
+        "survival-sandbox",
+        "cozy-sim",
+        "action-platformer",
+        "narrative-puzzle",
+        "strategy-tactics",
+        "mobile-rpg-idle",
+        "mobile-casual-competitive",
+        "idle-incremental",
+        "roblox"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "ko": {
+      "type": "string"
+    },
+    "player_promise": {
+      "type": "string",
+      "description": "What players of this category come for, in one paragraph."
+    },
+    "core_loop_archetypes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "loop",
+          "examples"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "loop": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "when_to_use": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "must_have_patterns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "signature_patterns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "combos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "patterns",
+          "effect"
+        ],
+        "properties": {
+          "patterns": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "effect": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "first_10_minutes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "session_and_retention": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "monetization": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "virality": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "common_failures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "checklist": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "fresh_twists": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Unexplored combinations / ways to stand out in this category."
+    },
+    "reference_games": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

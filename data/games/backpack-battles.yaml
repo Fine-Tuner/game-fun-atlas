@@ -1,0 +1,123 @@
+id: backpack-battles
+title: Backpack Battles
+ko_title: 백팩 배틀
+year: 2024
+developer: PlayWithFurcifer
+category: strategy-tactics
+genres: [ autobattler, inventory-management, asynchronous-pvp, roguelite ]
+platforms: [ pc ]
+links:
+  steam: https://store.steampowered.com/app/2427700/
+summary: An asynchronous PvP autobattler where your build is a grid backpack - you buy oddly shaped items from a shop, fit and arrange them for adjacency bonuses and recipes, then watch your bag fight another player's recorded bag.
+unique_hook: Spatial inventory Tetris is the build system - item shape, placement and adjacency (stars and recipes) decide combat power, so organising a backpack becomes the deck-building.
+audience: Autobattler and deckbuilder fans, players who love inventory management (Diablo, Backpack Hero), and people who want PvP without real-time pressure or toxic contact.
+first_minutes: You pick a class, get a small bag and a handful of gold, and the shop offers a wooden sword, a banana and a stone. You drag them into the grid, see a star highlight where items synergise, then watch an auto-fight against another player's bag. Within a few rounds you combine two items into a stronger recipe.
+
+core_loop:
+  - Buy items and bags from a small shop each round; reroll or reserve items with gold
+  - Fit items into the backpack grid; bags expand space; arrange for adjacency (star) effects
+  - Combine recipe items placed together into upgraded items in the next shop phase
+  - Watch an automatic fight against another player's snapshot from the same round; stamina, cooldowns and status effects resolve
+  - Win to progress toward 10 wins; losses cost lives (5 losses ends the run)
+  - Unlock recipes and climb ranked; try other classes and subclasses
+
+fun_factors:
+  - kind: expression
+    mechanic: Items have physical shapes on a grid backpack; many items buff neighbours or specific item types marked by stars; bags themselves add slots and some grant effects to items inside.
+    why_it_works: Spatial optimisation taps the satisfying "everything fits" feeling of packing, while adjacency makes every placement a decision; finding a layout that triggers many stars produces the pleasure of solving a jigsaw and building a combo at once.
+    confidence: medium
+    evidence:
+      - type: article
+        title: Backpack Battles developer interview (Automaton Media, Japanese)
+        url: https://automaton-media.com/articles/interviewsjp/20240308-285166/
+        needs_verification: false
+        note: Item management influenced by Backpack Hero and Diablo 2; item combining by Dota 2.
+      - type: observation
+        title: Star icons show adjacency requirements on hover
+    patterns: [ spatial-inventory-as-build ]
+  - kind: discovery
+    mechanic: Recipe combinations (e.g. a weapon next to a whetstone) merge into new items; discovered recipes are saved to a recipe book for future runs.
+    why_it_works: Hidden recipes reward experimentation and create a collection to fill; the merge moment is a mini jackpot because it upgrades power and frees space.
+    patterns: [ hidden-combo-discovery, collection-checklist ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Backpack Battles community wiki and guides (search summary)
+        url: https://backpackbattles.wiki.gg/wiki/Game_Mechanics
+        needs_verification: true
+        note: Recipes form when the right items sit together; result appears next shop phase; recipes saved.
+  - kind: fellowship
+    mechanic: Asynchronous PvP - you fight recorded builds of real players at the same round, so you plan at your own pace and never interact directly.
+    why_it_works: Real opponents keep the meta alive and surprising, while removing time pressure and toxic contact makes PvP comfortable for players who avoid live competition. The developers credit async play as a major reason for the demo's success.
+    confidence: high
+    evidence:
+      - type: interview
+        title: Backpack Battles developer interview (Automaton Media, Japanese)
+        url: https://automaton-media.com/articles/interviewsjp/20240308-285166/
+        needs_verification: false
+        note: Async lets players think during matches and avoid negative interactions; Super Auto Pets named as biggest inspiration.
+    patterns: [ async-ghost-pvp ]
+  - kind: challenge
+    mechanic: Shop with gold economy, rerolls and reservation; developers describe buying as low-risk because items can be sold back; let-the-shop-decide builds are viable.
+    why_it_works: Low cost of trying items encourages experimentation and adaptive builds, and players can pivot around what the shop offers - the autobattler draft tension with a forgiving floor.
+    patterns: [ pick-one-of-few, shop-between-waves ]
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Backpack Battles developer interview (Automaton Media, Japanese)
+        url: https://automaton-media.com/articles/interviewsjp/20240308-285166/
+        needs_verification: false
+  - kind: challenge
+    mechanic: Auto-combat resolves item cooldowns, stamina (weapons cost stamina per hit; too many weapons drain it) and status effects like poison, regeneration and luck.
+    why_it_works: Watching your bag fight is the payoff and the debugging session - you see which item underperformed and fix it next round, a tight build-test loop.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Backpack Battles developer interview (Automaton Media, Japanese)
+        url: https://automaton-media.com/articles/interviewsjp/20240308-285166/
+        needs_verification: false
+        note: Developers warn too many weapons can make them unusable for attacking.
+    patterns: [ watch-the-machine-run ]
+  - kind: sensation
+    mechanic: Tactile objects you pick up and drag with Hearthstone-inspired visuals and sound; anime-influenced art.
+    why_it_works: Items feel like physical things you handle, making shopping and arranging satisfying in itself.
+    confidence: medium
+    evidence:
+      - type: interview
+        title: Backpack Battles developer interview (Automaton Media, Japanese)
+        url: https://automaton-media.com/articles/interviewsjp/20240308-285166/
+        needs_verification: false
+        note: Hearthstone inspired the idea of objects you can touch and move.
+    patterns: [ tactile-desk-ui ]
+
+hooks: [ early_access_iteration, streamer_friendly, word_of_mouth, low_price, short_session ]
+
+success_signals:
+  - signal: Sold over 100,000 copies in two days of Early Access (March 2024)
+    evidence:
+      type: article
+      title: Steam's latest big hit is a little game about stuffing a huge backpack (PC Gamer)
+      url: https://www.pcgamer.com/games/action/steams-latest-breakout-indie-hit-is-a-fantasy-autobattler-about-how-many-magic-items-you-can-fit-in-your-backpack
+      needs_verification: false
+  - signal: Free demo peaked at about 18,000 concurrent players; 171,000 demo downloads in Germany and 168,000 in Japan
+    evidence:
+      type: interview
+      title: Backpack Battles developer interview (Automaton Media, Japanese)
+      url: https://automaton-media.com/articles/interviewsjp/20240308-285166/
+      needs_verification: false
+
+monetization: Premium (about $13) Early Access, no microtransactions; frequent free class and item updates.
+
+criticisms:
+  - Balance swings - dominant builds and luck in shop rolls or matchups decide many runs.
+  - Asynchronous ghosts mean no adaptation from the opponent and limited counterplay, which some find less satisfying than live PvP.
+  - Complex item text and many interactions overwhelm new players.
+
+lessons:
+  - Spatial arrangement can replace card lists as a build system; shape and adjacency add a second dimension to choice.
+  - Asynchronous ghost opponents give PvP freshness without PvP stress.
+  - Make shop experimentation cheap so players pivot rather than lock in early.
+  - A free demo plus streamer-friendly visuals can build momentum before launch.
+
+status: draft
+contributors: [ atlas-research-agent ]

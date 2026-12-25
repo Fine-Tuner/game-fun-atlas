@@ -1,0 +1,35 @@
+id: asymmetric-1-vs-many
+name: Asymmetric 1 vs many
+ko: 1대 다수 비대칭
+kinds:
+- challenge
+- fellowship
+tier: signature
+description: 'One powerful player hunts a group of weaker ones with different goals, giving two games in one. For example, in Forsaken: 8v1 asymmetric rounds with generators, stamina and per-character abilities.'
+why_transferable: Asymmetry creates varied experiences from one map and strong spectating appeal.
+how_to_apply:
+- Give the group an objective (generators) and the hunter a timer.
+- Give each side distinct abilities.
+- Rotate the hunter role.
+pitfalls:
+- Balance swings.
+- Queue imbalance for the hunter role.
+keywords:
+- asymmetric 1 vs many
+- murder mystery 2
+- forsaken
+- 1대 다수 비대칭
+related:
+- tiny-hidden-role-round
+- one-rule-per-monster
+- rescue-is-a-mechanic
+- collection-checklist
+fits_categories:
+- roblox
+cost: medium
+scores:
+  producer: 2
+  psychology: 4
+  transfer: 3
+  market: 5
+debate_note: Producer scored it 2 against market's 5; kept as signature because it is a memorable hook a small team can build at small scale.

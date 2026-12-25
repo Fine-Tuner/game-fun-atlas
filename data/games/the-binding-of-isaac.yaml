@@ -1,0 +1,145 @@
+id: the-binding-of-isaac
+title: "The Binding of Isaac: Rebirth"
+ko_title: 아이작의 번제 리버스
+year: 2014
+developer: Nicalis / Edmund McMillen
+genres: [ roguelite, twin-stick-shooter, dungeon-crawler ]
+category: roguelite
+platforms: [ pc, console, mobile ]
+links:
+  steam: https://store.steampowered.com/app/250900/
+  wikipedia: https://en.wikipedia.org/wiki/The_Binding_of_Isaac:_Rebirth
+summary: A Zelda-style dungeon crawler turned roguelike where hundreds of stacking passive items visibly mutate Isaac and his tears, and a deep web of secrets, characters and endings keeps unlocking for hundreds of hours.
+unique_hook: Over 700 items whose effects stack and interact (often undocumented) and visibly change your character's sprite and projectiles, creating absurd emergent combinations, wrapped in a layered unlock tree of secret characters, floors and endings.
+audience: Action-roguelike veterans and completionists who enjoy dark humour and grotesque imagery; very long-tail players (hundreds of hours).
+first_minutes: >-
+  You start in a basement room with tears as a twin-stick shot and Zelda-like rooms and doors. Within the first floor you find a treasure room item that changes your look and your tears (e.g. bigger, homing, or splitting), and a boss room. The first unlock pops up quickly after a death or a boss, signalling that the game will keep giving you new things. Runs of 20-40 minutes keep restarts cheap.
+
+core_loop:
+  - Clear rooms of enemies with tears while managing hearts, keys, bombs and coins
+  - Find the treasure room, shop, secret rooms and boss on each procedurally generated floor
+  - Pick up items (usually without description) and discover what they do and how they stack with others
+  - Gamble via devil and angel deals, arcades, curse rooms and sacrifice rooms
+  - Beat the floor boss and descend through chapters toward different endings
+  - Die or win, unlock items, characters, challenges and new floors; repeat
+
+fun_factors:
+  - kind: discovery
+    mechanic: >-
+      Items stack without restriction and interact (e.g. tear modifiers combining homing, piercing, lasers and size), each visibly altering Isaac's sprite and projectiles. Original item text was deliberately vague to force experimentation.
+    why_it_works: >-
+      Every pickup is a surprise with an immediately visible result, a variable reward; emergent combos create stories players retell and share, recreating the original Zelda feeling of figuring things out with friends.
+    patterns: [ hidden-combo-discovery, power-fantasy-escalation ]
+    confidence: high
+    evidence:
+      - type: postmortem
+        title: Game Developer – Postmortem, McMillen and Himsl's The Binding of Isaac
+        url: https://www.gamedeveloper.com/business/postmortem-mcmillen-and-himsl-s-i-the-binding-of-isaac-i-
+        needs_verification: false
+        note: Randomness and mystery aimed at Zelda-style discovery and sharing findings with friends.
+      - type: article
+        title: "Game Maker's Toolkit – Balatro's 'Cursed' Design Problem (Isaac parallel)"
+        url: https://gmtk.substack.com/p/balatros-cursed-design-problem
+        needs_verification: false
+        note: Isaac hid item descriptions to preserve mystery; players moved to wikis.
+  - kind: discovery
+    mechanic: >-
+      A layered unlock tree. Beating Mom reveals a new chapter; beating chapters with each character unlocks items, characters, challenges and endings; Rebirth and its expansions push the total past 700 items and dozens of endings.
+    why_it_works: >-
+      Each victory reveals that the game is bigger than you thought, a repeated curiosity gap that sustains hundreds of hours.
+    patterns: [ meta-unlocks, collection-checklist, one-more-run, the-game-keeps-getting-bigger ]
+    confidence: high
+    evidence:
+      - type: postmortem
+        title: Game Developer – Postmortem (secrets and unlocks)
+        url: https://www.gamedeveloper.com/business/postmortem-mcmillen-and-himsl-s-i-the-binding-of-isaac-i-
+        needs_verification: false
+      - type: article
+        title: Vice – 10 years after release Edmund McMillen can't stop working on Binding of Isaac
+        url: https://vice.com/en/article/10-years-after-release-edmund-mcmillen-cant-stop-working-on-binding-of-isaac
+        needs_verification: false
+        note: Repentance pushes the item count past 700.
+  - kind: challenge
+    mechanic: >-
+      Devil deals trade max heart containers for powerful items; angel rooms appear if you avoid devil deals; sacrifice rooms, curse rooms and arcades let you spend health or coins on gambles.
+    why_it_works: >-
+      Push-your-luck choices with your own life as currency create memorable high-stakes moments and moral-flavoured temptation.
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Devil/angel rooms appear after floor bosses
+        needs_verification: true
+    patterns: [ power-with-a-drawback ]
+  - kind: challenge
+    mechanic: >-
+      Zelda dungeon skeleton (rooms, doors, keys, bombs, coins, hearts) gives instantly readable structure; the original used adaptive difficulty instead of settings; twin-stick tears with tight room-clearing combat.
+    why_it_works: >-
+      Familiar structure lowers cognitive load so the randomness reads as variety, not chaos; resource management (bomb a secret wall or save it) adds constant small decisions.
+    confidence: high
+    evidence:
+      - type: postmortem
+        title: Game Developer – Postmortem (Zelda + roguelike)
+        url: https://www.gamedeveloper.com/business/postmortem-mcmillen-and-himsl-s-i-the-binding-of-isaac-i-
+        needs_verification: false
+    patterns: [ familiar-ruleset-as-onboarding ]
+  - kind: narrative
+    mechanic: >-
+      Dark satirical fairy-tale of a child fleeing his religious mother, told in cutscenes and endings unlocked over many runs, with grotesque humour in every item.
+    why_it_works: >-
+      A distinctive tone makes the game memorable and shareable; piecing together the story across endings is a long-term mystery.
+    confidence: medium
+    evidence:
+      - type: postmortem
+        title: Game Developer – Postmortem (theme helped it stand out)
+        url: https://www.gamedeveloper.com/business/postmortem-mcmillen-and-himsl-s-i-the-binding-of-isaac-i-
+        needs_verification: false
+    patterns: [ the-game-keeps-getting-bigger ]
+  - kind: fellowship
+    mechanic: >-
+      Shareable seeds, Afterbirth+ mod support, a fan expansion (Antibirth) absorbed into the official Repentance, and Repentance+ online co-op.
+    why_it_works: >-
+      Community creation extends content and keeps the player base invested; seeds let friends compare runs on identical layouts.
+    confidence: high
+    evidence:
+      - type: article
+        title: Vice – McMillen and Antibirth/Repentance
+        url: https://vice.com/en/article/10-years-after-release-edmund-mcmillen-cant-stop-working-on-binding-of-isaac
+        needs_verification: false
+      - type: wiki
+        title: "The Binding of Isaac: Rebirth (Wikipedia)"
+        url: https://en.wikipedia.org/wiki/The_Binding_of_Isaac:_Rebirth
+        needs_verification: false
+    patterns: [ shareable-creations ]
+
+hooks: [ low_price, word_of_mouth, streamer_friendly, co_op ]
+
+success_signals:
+  - signal: Rebirth and the original had sold over 5 million copies combined by July 2015; the original passed 1 million in its first year on Steam
+    evidence:
+      type: wiki
+      title: "The Binding of Isaac: Rebirth (Wikipedia)"
+      url: https://en.wikipedia.org/wiki/The_Binding_of_Isaac:_Rebirth
+      needs_verification: false
+  - signal: Metacritic 86 (PC) / 88 (PS4); a decade of paid expansions (Afterbirth, Afterbirth+, Repentance, Repentance+)
+    evidence:
+      type: wiki
+      title: "The Binding of Isaac: Rebirth (Wikipedia)"
+      url: https://en.wikipedia.org/wiki/The_Binding_of_Isaac:_Rebirth
+      needs_verification: false
+
+monetization: Low-priced premium base game with several paid expansions that each add large amounts of content.
+
+criticisms:
+  - Undocumented items push most players to external wikis, which McMillen himself disliked.
+  - Expansions raised difficulty and complexity sharply; some unlocks are grindy or obscure.
+  - Grotesque and religious imagery limits audience and caused rating issues.
+  - Some runs are decided by item luck (no good treasure room items).
+
+lessons:
+  - Make every item visibly change the player's character or attacks so new power is felt instantly.
+  - Let effects stack freely; emergent absurd combos are content the designer didn't have to author.
+  - Reveal that the game is bigger than it looks after the first 'ending'.
+  - Borrow a familiar structure (Zelda rooms) to make random generation readable.
+
+status: draft
+contributors: [ atlas-research-agent ]

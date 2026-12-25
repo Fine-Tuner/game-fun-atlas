@@ -1,0 +1,52 @@
+id: world-jackpot-event
+name: Server-wide event moment
+ko: 서버 전체 이벤트
+kinds:
+- discovery
+- fellowship
+- submission
+tier: situational
+description: A random or scheduled event (weather, rare spawn, boss, a developer appearing) hits the whole server at once with boosted rewards, bringing the community online together.
+why_transferable: A shared lucky moment creates conversation and stories in any multiplayer space.
+how_to_apply:
+- Schedule or randomise a few weather or spawn events per hour.
+- Give them a distinct look and sound so everyone notices.
+- Tie them to a multiplier on things players already own (mutating crops, rare fish).
+- Pick a slot when your audience is free (weekend for kids).
+- Announce date and time days ahead on social channels and in-game.
+pitfalls:
+- If rewards only go to the fastest player, it feels like a race, not a party.
+- Overuse dulls the spectacle.
+- Campers and bots farming spawns.
+keywords:
+- server-wide event moment
+- world jackpot event
+- predictable update cadence
+- developer live presence
+- scheduled community ritual
+- shared world jackpot event
+- world spawned jackpot
+- fixed weekly update slot
+- appointment update countdown
+- scheduled live admin event
+- 서버 전체 이벤트
+- 서버 전체 잭팟 이벤트
+- 예측 가능한 업데이트 주기
+- 개발자가 직접 등장하는 라이브 이벤트
+- 정기 커뮤니티 의식
+related:
+- shared-restock-shop
+- visible-status-in-shared-spaces
+- player-trading-economy
+- variant-and-mutation-collection
+fits_categories:
+- roblox
+- mobile-rpg-idle
+- mobile-casual-competitive
+cost: medium
+scores:
+  producer: 2
+  psychology: 3
+  transfer: 2
+  market: 4
+debate_note: The rebuttal merged dev-live-presence here and predictable update cadence into the scheduled ritual; both now live here as the random or scheduled server-wide moment.

@@ -1,0 +1,121 @@
+id: bloons-td-6
+title: Bloons TD 6
+ko_title: 블룬스 TD 6
+year: 2018
+developer: Ninja Kiwi
+category: strategy-tactics
+genres: [ tower-defense, strategy, co-op ]
+platforms: [ mobile, pc, console ]
+links:
+  steam: https://store.steampowered.com/app/960090/
+  wikipedia: https://en.wikipedia.org/wiki/Bloons_TD_6
+summary: A cartoon tower defense where monkeys pop waves of balloons; every tower has three upgrade paths of five tiers with a crosspath limit, so a small cast of towers becomes hundreds of builds, refreshed by years of free updates and live events.
+unique_hook: Depth through upgrade combinatorics instead of tower count - each tower's 3 paths x 5 tiers with one path to tier 5 and another to tier 2 make every tower a mini build puzzle, crowned by expensive tier-5 and Paragon spikes.
+audience: Broad - kids and casual mobile players for the bright popping, and hardcore strategy players for CHIMPS mode, races and optimisation; a strong co-op and creator community.
+first_minutes: A simple track, a Dart Monkey, and red balloons that pop with a satisfying sound; within minutes you buy your first upgrade, see the monkey visibly change, and press fast-forward. By round 20 camo or lead balloons force you to buy a different tower, teaching that coverage matters.
+
+core_loop:
+  - Place monkey towers and a hero beside the track; balloons follow the path in rounds
+  - Pop balloons to earn cash; upgrade towers along chosen paths and crosspaths
+  - Adapt to balloon properties (camo, lead, purple, ceramic, regrow, MOAB-class blimps)
+  - Survive to the round target (40/60/80/100) on a difficulty and mode
+  - Earn XP, Monkey Money and Monkey Knowledge points; unlock upgrades and maps
+  - Play events - daily challenges, races, boss events, odysseys, contested territory, community maps
+
+fun_factors:
+  - kind: expression
+    mechanic: Every tower has three upgrade paths with five tiers; you can upgrade one path to tier 5 and a second path up to tier 2 (crosspathing), with each path changing behaviour, not just stats.
+    why_it_works: Players feel clever choosing a crosspath (e.g. a 0-2-5 vs 2-0-5) for a specific threat, and each tower holds multiple identities. Fifteen upgrades per tower versus eight in BTD5 made existing towers deeper rather than adding more towers to learn.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Bloons TD 6 (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Bloons_TD_6
+        needs_verification: false
+        note: Towers can be upgraded five times on one path and two on another.
+      - type: review_analysis
+        title: r/gamedesign thread - The genius behind Bloons TD 6's upgrade design (search summary)
+        needs_verification: true
+        note: Players argue every tower is viable with multiple paths and the crosspath choice is often interesting.
+    patterns: [ interface-as-progression ]
+  - kind: sensation
+    mechanic: Balloons pop with crisp sounds and layer-peeling colour changes (red-blue-green-yellow-pink), cash ticks up per pop, tier-5 upgrades produce dramatic visual transformations, fast-forward speeds play.
+    why_it_works: Hundreds of tiny satisfying pops per round give constant micro-rewards; watching a wave melt against your defence is a cathartic power fantasy.
+    patterns: [ juicy-core-verb, power-fantasy-escalation ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Balloon layer system and pop feedback visible in any round
+  - kind: challenge
+    mechanic: Balloon properties require specific counters - camo needs detection, lead needs explosive or sharp-enough damage, purple is immune to magic, MOAB-class blimps need heavy damage; boss Bloons appear every 20 rounds from round 40 in boss events.
+    why_it_works: Rock-paper-scissors threats force diverse builds and telegraph upcoming needs, so planning ahead pays off; failing to a camo wave teaches a lesson rather than feeling random.
+    patterns: [ telegraphed-intent, counter-property-enemies ]
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Bloons TD 6 (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Bloons_TD_6
+        needs_verification: false
+        note: Boss Events - a boss Bloon every 20 rounds from round 40.
+  - kind: challenge
+    mechanic: Dense mode ladder - Easy/Medium/Hard plus modes like Primary Only, Half Cash, Impoppable and CHIMPS (no continues, income, selling or powers); medals per map per mode.
+    why_it_works: Players self-select difficulty; the medal grid gives completionists hundreds of goals, and CHIMPS gives experts pure skill tests.
+    patterns: [ incremental-difficulty-ladder, collection-checklist ]
+    confidence: medium
+    evidence:
+      - type: observation
+        title: Map select shows medals per difficulty and mode
+  - kind: fellowship
+    mechanic: Four-player co-op with split cash, plus a map and challenge editor; race events and leaderboards.
+    why_it_works: Shared defence lets friends divide roles, and the creator tools turn players into content makers, sustaining a community long after launch.
+    confidence: medium
+    evidence:
+      - type: wiki
+        title: Bloons TD 6 (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Bloons_TD_6
+        needs_verification: false
+        note: Co-op for up to four players.
+    patterns: [ shareable-creations ]
+  - kind: discovery
+    mechanic: Heroes that level up during a match, Monkey Knowledge skill tree, and Paragons that fuse three tier-5s of a tower into one; frequent free updates add towers, heroes, maps and paragons.
+    why_it_works: Long-term progression and regular new toys bring lapsed players back; the Paragon creates an aspirational, expensive late-game spike.
+    patterns: [ meta-unlocks, hidden-combo-discovery ]
+    confidence: high
+    evidence:
+      - type: wiki
+        title: Bloons TD 6 (Wikipedia)
+        url: https://en.wikipedia.org/wiki/Bloons_TD_6
+        needs_verification: false
+        note: Paragons require a tier 5 of each path and replace other towers of that type.
+
+hooks: [ free_updates, co_op, low_price, streamer_friendly ]
+
+success_signals:
+  - signal: Reportedly the world's most-bought paid app in 2018; averages over 10,000 concurrent players on Steam
+    evidence:
+      type: wiki
+      title: Bloons TD 6 (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Bloons_TD_6
+      needs_verification: false
+  - signal: Credited as a main driver of New Zealand game revenue surpassing Australia's in 2019
+    evidence:
+      type: wiki
+      title: Bloons TD 6 (Wikipedia) citing Kotaku
+      url: https://en.wikipedia.org/wiki/Bloons_TD_6
+      needs_verification: false
+
+monetization: Paid app (a few dollars on mobile, around $14 on PC) plus optional IAP - Monkey Money, powers, insta monkeys, double cash, hero skins - and paid DLC (Rogue Legends). Premium price funds goodwill; IAP rides on progression and convenience, which some critics call freemium-like.
+
+criticisms:
+  - Monetization criticised as freemium-like on a paid game (double cash, powers, Monkey Money).
+  - Some critics found limited replayability or too much reliance on older series mechanics.
+  - Late-game rounds (100+) can become a slog against blimp spam and laggy performance.
+
+lessons:
+  - Deepen a small cast with branching upgrade paths rather than adding more units.
+  - Give enemies properties that demand specific counters so composition matters.
+  - Offer a wide mode and medal grid so every skill level finds a goal.
+  - Ship creator tools and regular free updates to sustain a multi-year community.
+
+status: draft
+contributors: [ atlas-research-agent ]

@@ -1,0 +1,45 @@
+id: licensed-betrayal
+name: Licensed betrayal
+ko: 허락된 배신
+kinds:
+- fellowship
+- challenge
+tier: signature
+description: A secret role or bluffing rule gives players permission to lie to friends' faces. Structure it as an action phase that silently produces alibis and a short talk phase, with players identified by sayable colours or shapes.
+why_transferable: Breaking a social norm in a protected space is a universal pleasure; any group game can add a hidden-claim layer.
+how_to_apply:
+- Assign a hidden role or require hidden claims (face-down cards, alibis).
+- Make the lie verifiable later (ejection reveal, card flip) so there is a payoff moment.
+- Keep rounds short so grudges stay playful.
+- Give players spatial busywork that spreads them out and makes their positions observable.
+- Give each player one distinct colour or symbol shown everywhere.
+- Make tasks spatial so positions become alibis.
+pitfalls:
+- Public lobbies with strangers lack the social stakes; it works best among people who know each other.
+- Lies with no reveal leave players unsatisfied.
+keywords:
+- licensed betrayal
+- alibi-generating phase plus argument phase
+- sayable identities
+- hidden role asymmetry
+- evidence generating phase
+- busywork as alibi
+- among us
+- liars bar
+- 허락된 배신
+- 알리바이 만들기와 토론 단계
+- 부르기 쉬운 정체성
+related:
+- host-tunable-ruleset
+- escalating-consequence-roulette
+- instantly-readable-clip
+- dead-chat-commentary
+fits_categories:
+- coop-social
+cost: low
+scores:
+  producer: 3
+  psychology: 5
+  transfer: 4
+  market: 5
+debate_note: Alibi-and-argument phases scored higher (3555) but describe the same permission-to-lie fun; merged as the structure of the pattern.

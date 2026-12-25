@@ -1,0 +1,132 @@
+id: maplestory-idle
+title: "MapleStory: Idle RPG"
+ko_title: 메이플 키우기
+category: mobile-rpg-idle
+year: 2025
+developer: Able Games (published by Nexon)
+genres: [ idle-rpg, mmorpg-lite, gacha ]
+platforms: [ android, ios ]
+links:
+  app_store_kr: https://apps.apple.com/kr/app/%EB%A9%94%EC%9D%B4%ED%94%8C-%ED%82%A4%EC%9A%B0%EA%B8%B0/id6739616715
+summary: Rebuilt 20-year-old MapleStory as an auto-hunting idle RPG that walks the original map route and bosses, so lapsed 30-something fans get the nostalgia of "playing Maple" while the phone grinds for them offline.
+unique_hook: The idle loop is dressed as a faithful MMORPG replay (Maple Island → Henesys → Ellinia → Perion → Kerning, Mushmom and Balrog), plus guilds, party quests, town visits and live chat, so an idle game feels like a social MMO you used to play.
+audience: Korean 30-40s who played MapleStory in the 2000s and no longer have time for an MMORPG; secondarily light idle-RPG players. Revenue-heavy whales via high-tier offers.
+first_minutes: You start on Maple Island with the original pixel art and BGM, auto-hunt snails and mushrooms, and within minutes get summon tickets and cheap "hot deal" pop-ups (1,500-3,000 KRW) that hand you top-grade weapons. Level-ups, gear pops and the familiar town names arrive every few seconds, so the first session is a dense nostalgia montage with constant power gain.
+
+core_loop:
+  - Character auto-hunts the current field; kills give EXP and drops even while offline (energy-saving mode on device, AFK rewards off device)
+  - Spend summon tickets and red diamonds on gear, weapon and companion gacha; equip better, dismantle the rest
+  - Dismantle → summon level-up → better summon odds → stronger hunting (the "hunt, dismantle, summon level" cycle)
+  - Push the stage/boss gate (Mushmom, Zakum-style bosses); when stuck, use the in-game spec-up guide to pick which of 6+ growth tracks to raise
+  - Clear daily dungeons, world boss, arena and guild content on key/ticket limits
+  - Join a guild for raids, guild wars and party quests; show off cosmetics in towns
+  - Seasonal leaderboards and new events reset short-term goals
+
+fun_factors:
+  - kind: fantasy
+    mechanic: The campaign follows the original MapleStory route and towns, reuses classic sprites, sounds and bosses (Mushmom, Balrog), and the avatar uses Maple-style hair and outfit customization visible in shared towns.
+    why_it_works: Nostalgia does the onboarding. Players already know what each place and boss means, so progress reads as reliving a personal memory, not grinding an unknown number. Reviewers report that after an hour it feels like playing the original.
+    confidence: high
+    evidence:
+      - type: article
+        title: 아이뉴스24 메이플 키우기 출시 분석 (원작 동선, 보스, 커뮤니티 기능)
+        url: https://www.inews24.com/view/1912291
+        needs_verification: false
+      - type: article
+        title: Google Play Best of 2026 Korea — cited pixel art, sound, avatar decoration, boss raids plus offline growth
+        url: https://www.wikitree.co.kr/articles/1175705
+        needs_verification: true
+    patterns: [ familiar-ruleset-as-onboarding ]
+  - kind: submission
+    mechanic: Auto-combat plus offline growth plus a semi-auto mode (manual skills, jump button) for those who want to touch it; sessions are claim-and-upgrade check-ins rather than play sessions.
+    why_it_works: Removes the time cost that made lapsed fans quit the MMO while keeping the identity of their character. The guilt-free "it grows while I work" loop suits office workers' snack-time play and lowers payment stress compared to the original.
+    patterns: [ low-input-high-output, offline-progress-return-gift ]
+    confidence: medium
+    evidence:
+      - type: article
+        title: ZDNet Korea — old IP returns as idle games to lower entry barriers (3040 office worker demand)
+        url: https://zdnet.co.kr/view/?no=20260803105811
+        needs_verification: false
+      - type: article
+        title: "AppMagic: MapleStory Idle RPG — Old IP, New Heights"
+        url: https://appmagic.rocks/blog/MapleStory-Idle-RPG-Success
+        needs_verification: false
+  - kind: challenge
+    mechanic: Many parallel growth tracks (level, gear, weapon, companions, "hero power", enhancement, ability rerolls) with a built-in spec-up guide that tells you which one to raise when a stage wall appears.
+    why_it_works: A stage wall turns into a small optimisation puzzle with an obvious next step; there is always one cheap upgrade that pushes the number past the wall, giving a steady drip of "solved it" moments without real difficulty.
+    confidence: medium
+    evidence:
+      - type: article
+        title: 아이뉴스24 — growth elements and spec-up guide
+        url: https://www.inews24.com/view/1912291
+        needs_verification: false
+    patterns: [ geometric-cost-curve ]
+  - kind: fellowship
+    mechanic: Guilds unlock extra progression, raids and boss fights; seasonal leaderboards inside and between guilds; party stages, town visits and real-time chat; premium cosmetics are visible to everyone in shared spaces.
+    why_it_works: An idle game normally has no audience. Here other players see your outfit and your guild rank, so power and style become status, and guild obligations add a light social reason to log in daily.
+    confidence: medium
+    evidence:
+      - type: article
+        title: "AppMagic: MapleStory Idle RPG — guild-driven progression and cosmetics as status"
+        url: https://appmagic.rocks/blog/MapleStory-Idle-RPG-Success
+        needs_verification: false
+    patterns: [ pooled-co-op-goal, visible-status-in-shared-spaces ]
+  - kind: sensation
+    mechanic: Early "hot deal" packs at 1,500-3,000 KRW that drop top-grade weapons and armor, plus progress-triggered limited offers at level milestones.
+    why_it_works: A tiny first purchase produces a huge, immediately visible jump in kill speed. The offer is framed as a reward for progress, so the first payment feels like a smart bargain rather than a cost, which converts players early.
+    confidence: medium
+    evidence:
+      - type: article
+        title: 아이뉴스24 — early hot deals; ~10,000 KRW gets you to upper-tier gear
+        url: https://www.inews24.com/view/1912291
+        needs_verification: false
+      - type: article
+        title: AppMagic — progress-based hot deals and dual payment (currency or cash)
+        url: https://appmagic.rocks/blog/MapleStory-Idle-RPG-Success
+        needs_verification: false
+    patterns: []
+
+hooks: [ short_session, free_updates ]
+
+success_signals:
+  - signal: Passed US$100M cumulative revenue about 45 days after the 6 Nov 2025 launch (Sensor Tower); highest-grossing idle RPG launched in 2025
+    evidence:
+      type: data
+      title: 디지털데일리 — 메이플 키우기 45일 만에 매출 1억 달러
+      url: https://www.ddaily.co.kr/page/view/2025122915552586908
+      needs_verification: false
+  - signal: "#1 grossing on both Google Play and App Store Korea for 3+ weeks after launch, ahead of Aion 2"
+    evidence:
+      type: article
+      title: 아이뉴스24 출시 분석
+      url: https://www.inews24.com/view/1912291
+      needs_verification: false
+  - signal: AppMagic reports US$164M IAP and 7.6M installs in the first months; monthly revenue peaked at about US$44M in month four while downloads fell
+    evidence:
+      type: data
+      title: AppMagic blog
+      url: https://appmagic.rocks/blog/MapleStory-Idle-RPG-Success
+      needs_verification: false
+  - signal: Google Play Korea "Best Game of 2026"
+    evidence:
+      type: article
+      title: Google Play Best of 2026 coverage (MobileGamer.biz, Wikitree)
+      url: https://mobilegamer.biz/google-plays-best-of-2026-arknights-endfield-subway-surfers-city-and-zenless-zone-zero-among-winners/
+      needs_verification: true
+
+monetization: F2P idle gacha. Cheap early hot deals hook first payment; summon tickets, monthly membership (~US$8.69) and passes for retention; cosmetics sold for status; offers above US$99 make up roughly 40% of revenue (AppMagic). The power you buy is shown off in guild and town spaces, which is what gives it value.
+
+criticisms:
+  - "Ability system probability failure: max option values did not appear as advertised from 6 Nov to 2 Dec 2025 and were silently patched; Nexon's CEOs apologised and refunded all payments made up to 29 Jan 2026 (accounts of refunded players restricted). Lesson: displayed odds must be exactly the odds."
+  - Content is consumed very fast, as in most idle games, so players demanded new content within weeks.
+  - Heavy device heat during long sessions; the game wants to stay open, which fights the idle promise.
+  - Revenue concentrated in very high-priced packs (US$100-220), making competitive ranks pay-heavy.
+
+lessons:
+  - A beloved IP can be converted into an idle game by keeping its route, sounds and bosses intact; nostalgia replaces tutorial text.
+  - Give idle players an audience (towns, guild ranks, visible cosmetics) so progress has social meaning.
+  - When a stage wall appears, point to the one cheapest upgrade that clears it; walls should feel like small puzzles, not dead ends.
+  - Any reroll or gacha system must match its published odds exactly; a single silent fix can cost all revenue.
+
+status: draft
+contributors: [ atlas-research-agent ]
