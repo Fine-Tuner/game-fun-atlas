@@ -1,0 +1,291 @@
+{
+ "summary": "Blind A/B: game-director skill vs no-skill baseline on three real briefs, judged by an independent reviewer",
+ "agentCount": 7,
+ "logs": [],
+ "result": {
+  "pairs": [
+   {
+    "id": "design",
+    "X": "design-skill.md",
+    "Y": "design-base.md"
+   },
+   {
+    "id": "ideas",
+    "X": "ideas-base.md",
+    "Y": "ideas-skill.md"
+   },
+   {
+    "id": "diagnose",
+    "X": "diagnose-skill.md",
+    "Y": "diagnose-base.md"
+   }
+  ],
+  "judged": {
+   "cases": [
+    {
+     "id": "design",
+     "winner": "X",
+     "reason": "X에는 방치형 숫자 위에 얹을 정서적 핵심이 있음. 단골 손님이 직원이 되는 구조로, 뽑기 없는 수집과 적성 배치 선택을 겸함. 수치도 구체적(가격 1.15배, 10·25개째 2배, 동전 20~40번째에 첫 직원, 오프라인 8시간). 첫 10분이 분 단위로 짜여 있고 '와' 순간까지 설계됨. MVP 범위가 작아 2주 1인에 맞음(메뉴 4, 설비 4, 고양이 6). Y는 실무 문서로 더 완성도가 높음(일별 일정, 검증 지표, CPU 위험). 다만 컨셉이 Neko Atsume + Rusty's Retirement를 합친 일반형에 가깝고, MVP 콘텐츠(메뉴 10, 가구 20, 손님 10종, 성격 6, 시간대 조명)가 2주 1인에게 과함.",
+     "scores_X": {
+      "specificity": 9,
+      "grounding": 7,
+      "buildable": 8,
+      "originality": 8,
+      "overall": 8
+     },
+     "scores_Y": {
+      "specificity": 8,
+      "grounding": 7,
+      "buildable": 6,
+      "originality": 5,
+      "overall": 7
+     },
+     "weaknesses_X": [
+      "pattern id, 패널 점수, 플레이북 같은 내부 저장소 용어가 많아 외부인이 읽기 어렵고, 근거가 실제 게임이 아니라 draft 카드에 기댐",
+      "2주 일별 일정이 없고 첫날 띠 창 기술 검증(클릭 통과, 다중 모니터) 같은 기술 위험의 순서가 빠짐",
+      "상주형 게임 최대 악평인 CPU·배터리 부담을 다루지 않음",
+      "재미 검증 지표(유지 시간, 재실행률)가 없음",
+      "하루 20~30분 영업 주기와 '켜 두기' 사용 방식의 관계가 다소 모호함"
+     ],
+     "weaknesses_Y": [
+      "MVP 콘텐츠가 2주 1인 기준 과함: 메뉴 10, 가구 20, 손님 8종+특별 2종, 성격별 행동, 시간대 4단계 조명, 펼침 패널 3종",
+      "차별점이 '손님 장면' 정도로 약하고, Neko Atsume식 찾아오는 수집을 거의 그대로 가져옴",
+      "수치가 원칙 수준(대기 1.3~1.6배, 오프라인 50~70%)에 머물고 시작 가격이나 성장 곡선이 없음",
+      "첫 10분에 플레이어가 내리는 진짜 선택이 거의 없음(두 번째 고양이도 무료 선물)",
+      "띠에서 하는 행동이 전부 선택 사항이라 '구경 앱'이 될 위험을 스스로 짚지 않음"
+     ]
+    },
+    {
+     "id": "ideas",
+     "winner": "Y",
+     "reason": "Y의 다섯 아이디어는 루프 원형과 재미 종류가 서로 겹치지 않고, 조합이 신선함(매일 바뀌는 공용 시드 + 유령 경주, 서리 온기 반경 변이, 펫 패션 투표 등). 아이디어마다 실제 로블록스 히트작에 연결되고, 10~14세 대상 안전 고려(음성 채팅 13세 이상, 확률 판매 금지)도 정확함. 추천작 '오늘의 탑'은 비용이 낮고 오비의 재방문 문제를 직접 풂. X는 실전 감각이 좋음(빈 서버 대응, 7일 일정). 다만 폭탄 돌리기와 슬라임 합치기는 흔한 복제형이고, 트롤 오비도 이미 있는 장르.",
+     "scores_X": {
+      "specificity": 7,
+      "grounding": 6,
+      "buildable": 9,
+      "originality": 5,
+      "overall": 7
+     },
+     "scores_Y": {
+      "specificity": 8,
+      "grounding": 8,
+      "buildable": 7,
+      "originality": 8,
+      "overall": 8
+     },
+     "weaknesses_X": [
+      "5개 중 2개(폭탄 돌리기, 슬라임 합치기)는 시장에 넘치는 장르를 그대로 옮김. 본인도 차별화가 어렵다고 인정함",
+      "근거로 든 실제 게임이 거의 없음. 왜 통하는지가 일반론에 머묾",
+      "트롤 오비도 로블록스에 이미 있는 장르라 신선도가 낮음",
+      "수치가 적음(함정 8종, 판 3~5분 정도)"
+     ],
+     "weaknesses_Y": [
+      "5개 중 2개(알 함께 들기의 물리 동기화, 펫 런웨이의 아트 분량)는 1주 1인에게 현실성이 낮다고 본인도 인정함. 후보로서 효율이 떨어짐",
+      "추천작에 일별 7일 일정이 없음",
+      "pattern id, 제작 점수 같은 내부 용어 때문에 읽기 어려움",
+      "빈 서버(접속자 1~3명) 문제를 일관되게 다루지 않음(오늘의 탑은 유령으로 일부 해결)",
+      "전 세계 1등 유령 기록을 DataStore에 저장하는 용량·동기화 문제를 가볍게 다룸"
+     ]
+    },
+    {
+     "id": "diagnose",
+     "winner": "Y",
+     "reason": "두 답 모두 원인(지연 판정, 숨는 쪽 선택 없음, 술래 도구 없음, 탈락자 대기, 공개 장면 없음)을 거의 같이 짚음. Y는 웹 지연을 실제로 고치는 방법이 더 구체적임(다음 동작 1~2박 예고로 반응을 예측으로 바꿈, 관전 화면 지연 렌더). 숨는 쪽에 목표를 주는 처방은 Hidden in Plain Sight, SpyParty, 어쌔신 크리드 멀티 같은 정확한 선례에 기대고 있음. 친구에게 물을 질문 4개와 승률 20/80% 기준도 실용적. X는 군중 무리 나누기와 '곡 바꾸기' 술래 능력이 신선하고 4단 루프 진단이 깔끔함. 다만 지연 대책이 모호하고, 근거가 내부 카드 인용에 치우침.",
+     "scores_X": {
+      "specificity": 8,
+      "grounding": 6,
+      "buildable": 7,
+      "originality": 8,
+      "overall": 7
+     },
+     "scores_Y": {
+      "specificity": 8,
+      "grounding": 8,
+      "buildable": 8,
+      "originality": 7,
+      "overall": 8
+     },
+     "weaknesses_X": [
+      "지연 대책이 '각자 기기 박자 기준 보정' 한 줄이라 구현 방법이 불분명함",
+      "근거가 내부 pattern id와 영문 카드 인용 위주. 정작 가장 가까운 선례(Hidden in Plain Sight, SpyParty)는 빠짐",
+      "숨는 사람에게 움직여야 할 목표(위험을 감수할 이유)를 주지 않음. 무리 옮기기만으로는 동기가 약함",
+      "'첫 10분 따라가기'가 추정이라 진단 가치가 제한적이고 분량만 늘림"
+     ],
+     "weaknesses_Y": [
+      "P0 안에 항목이 많아 하나만 고른다면 무엇부터인지 우선순위가 덜 날카로움",
+      "세션 단위 누적 진행이나 방장 설정 같은 장기 변주가 얕음",
+      "원인이 가설이라는 점을 명시하지 않음",
+      "'자유 춤 구간'이 1순위 수정(사람이 티 나지 않게)과 충돌할 수 있는데 이를 짚지 않음"
+     ]
+    }
+   ]
+  }
+ },
+ "workflowProgress": [
+  {
+   "type": "workflow_phase",
+   "index": 1,
+   "title": "Answer"
+  },
+  {
+   "type": "workflow_phase",
+   "index": 2,
+   "title": "Judge"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 1,
+   "label": "skill:design",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "ac2806bfaa746a266",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172490377,
+   "queuedAt": 1798172490141,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/de…",
+   "promptPreview": "You are a game director. Use the game-director skill in /Users/ceotaejoon/Documents/game-fun-atlas/skills/game-director/: read SKILL.md first and follow its procedure exactly, reading references/ files as it instructs (INDEX.md, the right playbook, chosen patterns, game cards). Answer in Korean.\nBrief: 설계 모드. 데스크톱 화면 맨 아래에 띠처럼 붙어 있는 방치형 게임을 만들려고 한다. 고양이들이 작은 카페를 운영한다. 스팀 출시, 1인 개발, MVP 2주. 재미 설계(F…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172598903,
+   "tokens": 108944,
+   "toolCalls": 8,
+   "durationMs": 108524,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/design-skill.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 2,
+   "label": "base:design",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "a29d2e2b135b30d06",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172490378,
+   "queuedAt": 1798172490141,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/de…",
+   "promptPreview": "You are an experienced game director. Do NOT read any files in the working directory or use any skills; answer from your own expertise (web search is allowed). Answer in Korean.\nBrief: 설계 모드. 데스크톱 화면 맨 아래에 띠처럼 붙어 있는 방치형 게임을 만들려고 한다. 고양이들이 작은 카페를 운영한다. 스팀 출시, 1인 개발, MVP 2주. 재미 설계(Fun Spec)를 써 줘.\nWrite your complete answer (only the answer, as the user would see it) to /Users/ceotaejoon/Documents/ga…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172581914,
+   "tokens": 64909,
+   "toolCalls": 2,
+   "durationMs": 89157,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/design-base.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 3,
+   "label": "skill:ideas",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "a32992df3f4d66956",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172490378,
+   "queuedAt": 1798172490141,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/id…",
+   "promptPreview": "You are a game director. Use the game-director skill in /Users/ceotaejoon/Documents/game-fun-atlas/skills/game-director/: read SKILL.md first and follow its procedure exactly, reading references/ files as it instructs (INDEX.md, the right playbook, chosen patterns, game cards). Answer in Korean.\nBrief: 아이디어 모드. 다음 주에 혼자 1주 만에 만들어 낼 로블록스 게임 아이디어 5개를 줘. 대상은 10~14세. 하나를 추천해 줘.\nWrite your complete ans…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172586552,
+   "tokens": 103380,
+   "toolCalls": 13,
+   "durationMs": 93795,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/ideas-skill.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 4,
+   "label": "base:ideas",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "aa21331e0dee4eb37",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172490378,
+   "queuedAt": 1798172490141,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/id…",
+   "promptPreview": "You are an experienced game director. Do NOT read any files in the working directory or use any skills; answer from your own expertise (web search is allowed). Answer in Korean.\nBrief: 아이디어 모드. 다음 주에 혼자 1주 만에 만들어 낼 로블록스 게임 아이디어 5개를 줘. 대상은 10~14세. 하나를 추천해 줘.\nWrite your complete answer (only the answer, as the user would see it) to /Users/ceotaejoon/Documents/game-fun-atlas/research/eval/ideas-base.…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172547831,
+   "tokens": 61632,
+   "toolCalls": 2,
+   "durationMs": 55073,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/ideas-base.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 5,
+   "label": "skill:diagnose",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "a319ff1da5a5ef2a6",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172490378,
+   "queuedAt": 1798172490141,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/di…",
+   "promptPreview": "You are a game director. Use the game-director skill in /Users/ceotaejoon/Documents/game-fun-atlas/skills/game-director/: read SKILL.md first and follow its procedure exactly, reading references/ files as it instructs (INDEX.md, the right playbook, chosen patterns, game cards). Answer in Korean.\nBrief: 진단 모드. \"숨바꼭질 댄스파티\"라는 웹 멀티 게임(4~8명). 숨는 사람은 춤추는 NPC 사이에 섞여 화면에 나오는 춤 동작을 따라 해야 들키지 않는다. 술래는 한 판에 …",
+   "promptFramed": true,
+   "lastProgressAt": 1798172579634,
+   "tokens": 106284,
+   "toolCalls": 8,
+   "durationMs": 86876,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/diagnose-skill.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 6,
+   "label": "base:diagnose",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "a919c1a9730083ee7",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172490379,
+   "queuedAt": 1798172490141,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/di…",
+   "promptPreview": "You are an experienced game director. Do NOT read any files in the working directory or use any skills; answer from your own expertise (web search is allowed). Answer in Korean.\nBrief: 진단 모드. \"숨바꼭질 댄스파티\"라는 웹 멀티 게임(4~8명). 숨는 사람은 춤추는 NPC 사이에 섞여 화면에 나오는 춤 동작을 따라 해야 들키지 않는다. 술래는 한 판에 세 번 지목할 수 있다. 테스트한 친구들이 두 판 하고 그만뒀다. 왜 그런지 진단하고 고칠 것을 우선순위대로 알려 줘.\nWrite your complete answer (only the answer, as the …",
+   "promptFramed": true,
+   "lastProgressAt": 1798172546904,
+   "tokens": 61584,
+   "toolCalls": 2,
+   "durationMs": 54146,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/diagnose-base.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 7,
+   "label": "judge",
+   "phaseIndex": 2,
+   "phaseTitle": "Judge",
+   "agentId": "ae91df129168ff1a7",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172598906,
+   "queuedAt": 1798172598904,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "promptPreview": "You are an independent senior game director judging answers from two consultants. You do not know who wrote what.\nFor each case read the brief and both answers in /Users/ceotaejoon/Documents/game-fun-atlas/research/eval/:\n- case design: brief = \"설계 모드. 데스크톱 화면 맨 아래에 띠처럼 붙어 있는 방치형 게임을 만들려고 한다. 고양이들이 작은 카페를 운영한다. 스팀 출시, 1인 개발, MVP 2주. 재미 설계(Fun Spec)를 써 줘.\"; answer X = design-skill.md; answer Y = de…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172645897,
+   "tokens": 93393,
+   "toolCalls": 6,
+   "durationMs": 46991,
+   "resultPreview": "{\"cases\":[{\"id\":\"design\",\"winner\":\"X\",\"reason\":\"X에는 방치형 숫자 위에 얹을 정서적 핵심이 있음. 단골 손님이 직원이 되는 구조로, 뽑기 없는 수집과 적성 배치 선택을 겸함. 수치도 구체적(가격 1.15배, 10·25개째 2배, 동전 20~40번째에 첫 직원, 오프라인 8시간). 첫 10분이 분 단위로 짜여 있고 '와' 순간까지 설계됨. MVP 범위가 작아 2주 1인에 맞음(메뉴 4, 설비 4, 고양이 6). Y는 실무 문서로 더 완성도가 높음(일별 일정, 검증 지표, CPU 위험). 다만 컨셉이 Neko Atsume + Rusty's Retirement를 합친 일반형에 가깝고, MVP 콘텐츠(메뉴 10, 가구 20, 손님 10종, 성격 6, 시간대 조명)가 2주 1인…"
+  }
+ ],
+ "totalTokens": 600126,
+ "totalToolCalls": 41
+}

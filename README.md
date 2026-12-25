@@ -6,9 +6,12 @@
 
 Every game developer now asks their agent "what should my game have?" — and every agent re-researches the same hit games from scratch, burning tokens and producing unsourced guesses. Game Fun Atlas does that research **once, in the open**:
 
-- **Games** → core loop, fun factors (what mechanic, which kind of fun, why it works), evidence + confidence, market hooks, lessons
-- **Patterns** → reusable design patterns distilled across games, with how-to-apply steps, pitfalls and example games
-- **One taxonomy** → [LeBlanc's 8 Kinds of Fun](data/taxonomy.yaml), so agents can filter and compare consistently
+- **121 games** across 11 categories — Steam hits, breakout indies, top-grossing and most-downloaded mobile games, and the biggest Roblox experiences (2016–2026). Each has its unique hook, first 10 minutes, core loop, 4–7 fun factors (concrete mechanic, kind of fun, the player psychology behind it), monetization, criticisms and lessons. 651 fun factors, ~76% of cited sources opened and checked by the researcher.
+- **190 patterns** — reusable fun elements distilled from those games, deduplicated and scored by a four-lens review panel (rapid-indie producer, player psychology, cross-genre transfer, market), then challenged by a devil's advocate before a final cut. Each has how-to-apply steps, a cross-genre example, pitfalls (incl. ethical warnings) and the games that use it.
+- **11 category playbooks** — what players of each category come for, core-loop archetypes, must-have vs signature patterns, combos, first 10 minutes, retention, monetization, virality, common failures, fresh twists and a director checklist.
+- **One taxonomy** → [LeBlanc's 8 Kinds of Fun](data/taxonomy.yaml), so agents can filter and compare consistently.
+
+Categories: roguelite · co-op/social · survival/sandbox · cozy sim · action/platformer · narrative/puzzle · strategy/tactics · mobile RPG/idle/gacha · mobile casual/competitive · idle/incremental · Roblox.
 
 ## Use it
 
@@ -34,11 +37,13 @@ Tools:
 | `get_game` | Full breakdown, or `detail: "lessons"` for the shortest form |
 | `list_patterns` | All patterns, optionally by fun kind |
 | `get_pattern` | How to apply, pitfalls, concrete examples from games |
-| `suggest_patterns` | Concept (any language) + desired fun kinds → ranked patterns |
+| `list_categories` | Categories with game counts |
+| `get_playbook` | The design playbook for a category |
+| `suggest_patterns` | Concept (any language) + desired fun kinds/category → ranked patterns |
 
-### 2. Claude Skill (no server)
+### 2. `game-director` Claude Skill (no server)
 
-Copy `skills/game-fun-atlas/` into `~/.claude/skills/`. The skill reads a ~5 KB index first and opens single entries only when needed.
+Copy or symlink `skills/game-director/` into `~/.claude/skills/`. It turns Claude into a game director with three modes — **design** (writes a one-page Fun Spec: player promise, 4-layer loop, chosen core/signature/cross-genre patterns with source games, first 10 minutes, risks, 1–2 week MVP scope), **ideas** (combines a category loop × signature pattern × cross-genre pattern × theme) and **diagnose** (finds empty loop layers, missing genre basics and pitfalls in an existing game). It reads a small index first and opens single pattern/game files only when needed. The skill text is in Korean; the data is in English.
 
 ### 3. Plain files
 
@@ -56,7 +61,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: copy `templates/game.yaml
 
 ## Status
 
-v0.1 seed: 3 games, 14 patterns. All entries are `draft`.
+v0.2: 121 games, 190 patterns, 11 playbooks. All game entries are `draft` until a human verifies the sources marked `needs_verification`. Research was done by AI research agents reading developer talks, interviews, postmortems and published analyses; treat "why it works" claims as well-argued hypotheses.
 
 ## Releasing (maintainers)
 

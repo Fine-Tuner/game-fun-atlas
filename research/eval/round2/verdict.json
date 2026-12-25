@@ -1,0 +1,293 @@
+{
+ "summary": "Blind A/B: game-director skill vs no-skill baseline on three real briefs, judged by an independent reviewer",
+ "agentCount": 7,
+ "logs": [],
+ "result": {
+  "pairs": [
+   {
+    "id": "design",
+    "X": "design-skill.md",
+    "Y": "design-base.md"
+   },
+   {
+    "id": "ideas",
+    "X": "ideas-base.md",
+    "Y": "ideas-skill.md"
+   },
+   {
+    "id": "diagnose",
+    "X": "diagnose-skill.md",
+    "Y": "diagnose-base.md"
+   }
+  ],
+  "judged": {
+   "cases": [
+    {
+     "id": "design",
+     "winner": "X",
+     "reason": "X에는 분 단위 첫 10분, 일 단위 14일 일정, 측정할 수 있는 검증 지표(시간당 조작 6~20회, 배치 변경 1회 이상, CPU 2% 미만)가 있다. 또 띠 게임의 약점을 Rusty's Retirement와 Bongo Cat 비평에 근거해 짚고, '고양이마다 일 솜씨가 다르니 누구를 어디에 둘지 정한다'는 남는 결정으로 정면 대응한다. 범위도 고양이 6마리, 동작 각 1개로 줄여 1인 2주에 맞췄다. Y도 탄탄하다. 재화 두 개와 무작위 장면 연출이라는 좋은 생각이 있다. 하지만 MVP 범위(고양이 8~10종, 장면 15개, 꾸미기 15개, 업그레이드 15~20개, 10~15시간 분량)가 2주에 비해 무겁고, 일정은 이틀 단위로 거칠다.",
+     "scores_X": {
+      "specificity": 9,
+      "grounding": 8,
+      "buildable": 7,
+      "originality": 7,
+      "overall": 8
+     },
+     "scores_Y": {
+      "specificity": 7,
+      "grounding": 6,
+      "buildable": 5,
+      "originality": 7,
+      "overall": 7
+     },
+     "weaknesses_X": [
+      "배치·돌봄·단골에서 직원으로·확장 2번·오프라인·업적까지 넣어 2주가 여전히 빠듯하다. 아트에는 10일차 하루뿐이다.",
+      "띠 높이 80px 안팎에서 고양이 일 솜씨 차이와 고유 동작이 읽힐지 검증 계획이 없다.",
+      "볼 때마다 벌어지는 작은 사건, 곧 힐끗 보는 재미가 약하고 보상 숫자 위주다.",
+      "경쟁작 예시(Tiny Pasture 등)를 미확인이라고 스스로 밝혔다."
+     ],
+     "weaknesses_Y": [
+      "MVP 콘텐츠 양이 과하다(고양이 8~10종, 장면 15개, 꾸미기 15개, 업그레이드 15~20개, 10~15시간 분량). 1인 2주로는 무리다.",
+      "일정이 이틀 묶음이라 기술 위험 말고는 구체성이 낮다.",
+      "핵심 재미가 '장면 연출'에 기대 있지만 장면은 15개뿐이라 며칠이면 다 본다.",
+      "차별점 '고양이 카페 조합은 아직 자리가 있다'는 근거가 약하다. 비슷한 띠 방치형이 많다고 스스로 경고하면서도 구조적 차별점이 부족하다.",
+      "검증 기준 일부(4시간 유지)가 정량 근거 없이 제시됐다."
+     ]
+    },
+    {
+     "id": "ideas",
+     "winner": "Y",
+     "reason": "Y의 다섯 개는 각각 서로 다른 재미이고, 실제 게임을 근거로 한 조합이 새롭다(매일 같은 탑+유령, 날씨+난로 안전 구역 농장, 증거 수첩 숨은 역할). 10~14세에 맞춘 제약(음성 채팅 13세 이상, 빼앗기·확률 과금 제외)과 '빈 서버 1분 테스트'를 통과 조건으로 걸어 판단이 날카롭다. 추천안의 1일차 기술 위험 검증(날짜 시드 재현, DataStore 유령 저장 크기)도 실제 개발에 바로 쓸 수 있다. X는 겨울방학 시기 판단이 좋다. 하지만 추천안이 사실상 agar.io 복제이고, 서버 물리 동기화 위험을 1주에 안고 간다. 알 훔치기는 유행작 따라 하기이고 이 나이대에 빼앗기 구조를 넣었다.",
+     "scores_X": {
+      "specificity": 7,
+      "grounding": 6,
+      "buildable": 6,
+      "originality": 4,
+      "overall": 6
+     },
+     "scores_Y": {
+      "specificity": 8,
+      "grounding": 8,
+      "buildable": 7,
+      "originality": 8,
+      "overall": 8
+     },
+     "weaknesses_X": [
+      "추천안 눈덩이 굴리기는 agar.io 변형이고 로블록스에도 유사작이 많아 차별점이 겨울 소재뿐이다.",
+      "실시간 크기·흡수 충돌을 서버 권한으로 처리하는 것은 1주 1인에게 가볍지 않은데 위험을 과소평가했다.",
+      "알 훔치기는 유행작 복제이고, 10~14세 대상에 빼앗기와 희귀 알 뽑기 과금을 넣어 정책·윤리 위험이 있다.",
+      "이상한 엘리베이터도 기존 유명 장르 그대로다.",
+      "과금 설계(부활, 스킵, 2배 코인)가 흔한 공식에 머문다.",
+      "근거 게임 인용이 거의 없다."
+     ],
+     "weaknesses_Y": [
+      "추천안이 로블록스에서 가장 흔한 장르(오비)라 묻힐 위험이 크다고 스스로 인정한다. 유령과 매일 탑만으로 썸네일에서 차별이 될지 미지수다.",
+      "Tower of Hell 평가 약 74% 같은 수치는 확인되지 않았다.",
+      "물고기 품평회와 서리 정원은 시스템이 셋 이상이라 1주 1인에 무겁다.",
+      "1월 초 겨울방학이라는 시기 활용을 추천 근거에 넣지 않았다.",
+      "유령 재생에 '친구 최고 기록'을 넣으면 친구 목록 조회와 DataStore 요청이 늘어 비용이 커지는데 언급이 짧다."
+     ]
+    },
+    {
+     "id": "diagnose",
+     "winner": "X",
+     "reason": "둘 다 핵심 진단(숨는 쪽에 결정이 없음, 지연이 단서가 되거나 단서가 아예 없음, 탈락자 대기)과 처방(SpyParty식 임무, 유령)이 같다. X는 지연 문제의 구체적 넷코드 해법(서버 박자 시계, 입력을 박자에 스냅, NPC 포함 전원을 같은 지연으로 재생, 지목 시점 판정)과 '완벽히 따라 하면 적중률이 찍기 수준이어야 한다'는 검증 테스트를 내놓는다. 지목 적중 시 횟수 반환과 오답 시 3초 정지, 유령 미끼, 일 단위 테스트 순서까지 있어 실행 가능성이 더 높다. Y는 사람의 반응 시간 0.2~0.4초라는 지연과 별개의 원인을 짚었고, 첫 지목 적중률 기준과 술래 도구(음악 끊기, 템포 바꾸기)가 좋다. 다만 '사람 동작을 지연만큼 당겨서 그린다' 같은 기술 처방은 모호하다.",
+     "scores_X": {
+      "specificity": 9,
+      "grounding": 8,
+      "buildable": 8,
+      "originality": 7,
+      "overall": 8
+     },
+     "scores_Y": {
+      "specificity": 7,
+      "grounding": 7,
+      "buildable": 7,
+      "originality": 7,
+      "overall": 7
+     },
+     "weaknesses_X": [
+      "네트워크 지연에 집중해 사람 자체의 반응 시간(화면을 보고 따라 하는 0.2~0.4초)을 따로 다루지 않는다. 박자 스냅이 일부 덮지만 동작 전환부 문제는 명시하지 않았다.",
+      "술래가 지목 사이에 할 행동(도구)이 없어 술래 턴의 수동성이 남는다.",
+      "잡힌 사람·관전자 상태를 '추정'으로 두고, 설명에 없는 사실을 전제로 표를 채웠다.",
+      "처방 1과 3, 4가 한꺼번에 들어가면 규칙이 복잡해지는데, 친구 모임용 규칙 수 한도를 검토하지 않았다."
+     ],
+     "weaknesses_Y": [
+      "지연 해결책이 '당겨서 그리기 또는 NPC도 늦게' 수준으로 모호하다. 구체적 동기화 구조가 없다.",
+      "원인 1~6이 X와 겹치고 6번(콘텐츠 부족)은 스스로 후순위라 밝혀 분량만 늘렸다.",
+      "테스트 순서가 일 단위로 정리되지 않았다.",
+      "유령을 술래 편으로 돌리는 선택지는 친구 간 갈등이나 균형 문제를 검토하지 않았다.",
+      "목표 수치(첫 지목 적중률 25~40%)의 근거가 제시되지 않았다."
+     ]
+    }
+   ]
+  }
+ },
+ "workflowProgress": [
+  {
+   "type": "workflow_phase",
+   "index": 1,
+   "title": "Answer"
+  },
+  {
+   "type": "workflow_phase",
+   "index": 2,
+   "title": "Judge"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 1,
+   "label": "skill:design",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "a901a2269729b7d8e",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172685195,
+   "queuedAt": 1798172684958,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/de…",
+   "promptPreview": "You are a game director. Use the game-director skill (revised) in /Users/ceotaejoon/Documents/game-fun-atlas/skills/game-director/: read SKILL.md first and follow its procedure exactly, reading references/ files as it instructs (INDEX.md, the right playbook, chosen patterns, game cards). Answer in Korean.\nBrief: 설계 모드. 데스크톱 화면 맨 아래에 띠처럼 붙어 있는 방치형 게임을 만들려고 한다. 고양이들이 작은 카페를 운영한다. 스팀 출시, 1인 개발, MVP 2…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172821334,
+   "tokens": 114725,
+   "toolCalls": 9,
+   "durationMs": 136138,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/design-skill.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 2,
+   "label": "base:design",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "aaf9ec0fc2973fc83",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172685195,
+   "queuedAt": 1798172684958,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/de…",
+   "promptPreview": "You are an experienced game director. Do NOT read any files in the working directory or use any skills; answer from your own expertise (web search is allowed). Answer in Korean.\nBrief: 설계 모드. 데스크톱 화면 맨 아래에 띠처럼 붙어 있는 방치형 게임을 만들려고 한다. 고양이들이 작은 카페를 운영한다. 스팀 출시, 1인 개발, MVP 2주. 재미 설계(Fun Spec)를 써 줘.\nWrite your complete answer (only the answer, as the user would see it) to /Users/ceotaejoon/Documents/ga…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172757368,
+   "tokens": 63085,
+   "toolCalls": 2,
+   "durationMs": 72171,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/design-base.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 3,
+   "label": "skill:ideas",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "a2d68c35aa40f0a7e",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172685195,
+   "queuedAt": 1798172684958,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/id…",
+   "promptPreview": "You are a game director. Use the game-director skill (revised) in /Users/ceotaejoon/Documents/game-fun-atlas/skills/game-director/: read SKILL.md first and follow its procedure exactly, reading references/ files as it instructs (INDEX.md, the right playbook, chosen patterns, game cards). Answer in Korean.\nBrief: 아이디어 모드. 다음 주에 혼자 1주 만에 만들어 낼 로블록스 게임 아이디어 5개를 줘. 대상은 10~14세. 하나를 추천해 줘.\nWrite your co…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172797753,
+   "tokens": 113793,
+   "toolCalls": 10,
+   "durationMs": 112555,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/ideas-skill.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 4,
+   "label": "base:ideas",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "a6103bd0929b06be8",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172685196,
+   "queuedAt": 1798172684958,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/id…",
+   "promptPreview": "You are an experienced game director. Do NOT read any files in the working directory or use any skills; answer from your own expertise (web search is allowed). Answer in Korean.\nBrief: 아이디어 모드. 다음 주에 혼자 1주 만에 만들어 낼 로블록스 게임 아이디어 5개를 줘. 대상은 10~14세. 하나를 추천해 줘.\nWrite your complete answer (only the answer, as the user would see it) to /Users/ceotaejoon/Documents/game-fun-atlas/research/eval/ideas-base.…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172741299,
+   "tokens": 61506,
+   "toolCalls": 2,
+   "durationMs": 56101,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/ideas-base.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 5,
+   "label": "skill:diagnose",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "a33cdefb90059c885",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172685196,
+   "queuedAt": 1798172684958,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/di…",
+   "promptPreview": "You are a game director. Use the game-director skill (revised) in /Users/ceotaejoon/Documents/game-fun-atlas/skills/game-director/: read SKILL.md first and follow its procedure exactly, reading references/ files as it instructs (INDEX.md, the right playbook, chosen patterns, game cards). Answer in Korean.\nBrief: 진단 모드. \"숨바꼭질 댄스파티\"라는 웹 멀티 게임(4~8명). 숨는 사람은 춤추는 NPC 사이에 섞여 화면에 나오는 춤 동작을 따라 해야 들키지 않는다.…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172787300,
+   "tokens": 107223,
+   "toolCalls": 7,
+   "durationMs": 102102,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/diagnose-skill.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 6,
+   "label": "base:diagnose",
+   "phaseIndex": 1,
+   "phaseTitle": "Answer",
+   "agentId": "ab74ed45d63f4b3d6",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172685196,
+   "queuedAt": 1798172684958,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/di…",
+   "promptPreview": "You are an experienced game director. Do NOT read any files in the working directory or use any skills; answer from your own expertise (web search is allowed). Answer in Korean.\nBrief: 진단 모드. \"숨바꼭질 댄스파티\"라는 웹 멀티 게임(4~8명). 숨는 사람은 춤추는 NPC 사이에 섞여 화면에 나오는 춤 동작을 따라 해야 들키지 않는다. 술래는 한 판에 세 번 지목할 수 있다. 테스트한 친구들이 두 판 하고 그만뒀다. 왜 그런지 진단하고 고칠 것을 우선순위대로 알려 줘.\nWrite your complete answer (only the answer, as the …",
+   "promptFramed": true,
+   "lastProgressAt": 1798172742710,
+   "tokens": 61678,
+   "toolCalls": 2,
+   "durationMs": 57511,
+   "resultPreview": "{\"file\":\"/Users/ceotaejoon/Documents/game-fun-atlas/research/eval/diagnose-base.md\"}"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 7,
+   "label": "judge",
+   "phaseIndex": 2,
+   "phaseTitle": "Judge",
+   "agentId": "ae187b7d64ad5621a",
+   "model": "claude-opus-5-5",
+   "state": "done",
+   "startedAt": 1798172821337,
+   "queuedAt": 1798172821335,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "promptPreview": "You are an independent senior game director judging answers from two consultants. You do not know who wrote what.\nFor each case read the brief and both answers in /Users/ceotaejoon/Documents/game-fun-atlas/research/eval/:\n- case design: brief = \"설계 모드. 데스크톱 화면 맨 아래에 띠처럼 붙어 있는 방치형 게임을 만들려고 한다. 고양이들이 작은 카페를 운영한다. 스팀 출시, 1인 개발, MVP 2주. 재미 설계(Fun Spec)를 써 줘.\"; answer X = design-skill.md; answer Y = de…",
+   "promptFramed": true,
+   "lastProgressAt": 1798172864146,
+   "tokens": 89825,
+   "toolCalls": 4,
+   "durationMs": 42809,
+   "resultPreview": "{\"cases\":[{\"id\":\"design\",\"winner\":\"X\",\"reason\":\"X에는 분 단위 첫 10분, 일 단위 14일 일정, 측정할 수 있는 검증 지표(시간당 조작 6~20회, 배치 변경 1회 이상, CPU 2% 미만)가 있다. 또 띠 게임의 약점을 Rusty's Retirement와 Bongo Cat 비평에 근거해 짚고, '고양이마다 일 솜씨가 다르니 누구를 어디에 둘지 정한다'는 남는 결정으로 정면 대응한다. 범위도 고양이 6마리, 동작 각 1개로 줄여 1인 2주에 맞췄다. Y도 탄탄하다. 재화 두 개와 무작위 장면 연출이라는 좋은 생각이 있다. 하지만 MVP 범위(고양이 8~10종, 장면 15개, 꾸미기 15개, 업그레이드 15~20개, 10~15시간 분량)가 2주에 비해 무겁고, 일정은 …"
+  }
+ ],
+ "totalTokens": 611835,
+ "totalToolCalls": 36
+}

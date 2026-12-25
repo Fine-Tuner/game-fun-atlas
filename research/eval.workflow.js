@@ -18,7 +18,7 @@ const DONE = { type: 'object', properties: { file: { type: 'string' } }, require
 phase('Answer')
 const answers = await parallel(CASES.flatMap((c) => [
   () => agent(
-`You are a game director. Use the game-director skill in ${ROOT}/skills/game-director/: read SKILL.md first and follow its procedure exactly, reading references/ files as it instructs (INDEX.md, the right playbook, chosen patterns, game cards). Answer in Korean.
+`You are a game director. Use the game-director skill (revised) in ${ROOT}/skills/game-director/: read SKILL.md first and follow its procedure exactly, reading references/ files as it instructs (INDEX.md, the right playbook, chosen patterns, game cards). Answer in Korean.
 Brief: ${c.brief}
 Write your complete answer (only the answer, as the user would see it) to ${OUT}/${c.id}-skill.md. Return the file path.`,
     { label: `skill:${c.id}`, phase: 'Answer', schema: DONE }),

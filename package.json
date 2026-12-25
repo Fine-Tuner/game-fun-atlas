@@ -1,6 +1,6 @@
 {
   "name": "game-fun-atlas",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Evidence-tagged data on WHY successful games are fun, as an MCP server and Claude skill for game-dev agents.",
   "mcpName": "io.github.Fine-Tuner/game-fun-atlas",
   "type": "module",
