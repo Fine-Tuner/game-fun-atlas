@@ -21,6 +21,8 @@ Categories: roguelite · co-op/social · survival/sandbox · cozy sim · action/
 claude mcp add game-fun-atlas -- npx -y game-fun-atlas
 ```
 
+Claude Desktop: download `game-fun-atlas.mcpb` from the [latest release](https://github.com/Fine-Tuner/game-fun-atlas/releases/latest) and open it (one-click install).
+
 Other clients (`mcpServers` JSON config):
 
 ```json
@@ -70,7 +72,7 @@ npm version patch   # bumps package.json + server.json, commits, tags
 git push --follow-tags
 ```
 
-The `publish` workflow publishes to npm (needs the `NPM_TOKEN` secret) and then to the MCP Registry via GitHub OIDC.
+The `release` workflow validates and tests, attaches an MCP Bundle (`.mcpb`) to the GitHub Release, publishes to npm when the `NPM_TOKEN` secret exists, and registers the server in the MCP Registry via GitHub OIDC.
 
 ## License
 

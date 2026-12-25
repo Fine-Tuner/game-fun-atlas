@@ -1,0 +1,80 @@
+{
+  "manifest_version": "0.2",
+  "name": "game-fun-atlas",
+  "display_name": "Game Fun Atlas",
+  "version": "0.2.0",
+  "description": "Evidence-tagged data on why successful games are fun: 121 analysed hit games, 190 reusable fun patterns and 11 genre playbooks for game design.",
+  "long_description": "Game Fun Atlas gives your assistant a game director's reference library: Steam hits, breakout indies, top mobile games and Roblox experiences broken down into core loops, fun factors (mechanic, kind of fun, player psychology), criticisms and lessons; 190 deduplicated design patterns with how-to-apply steps and pitfalls; and per-category playbooks. Read-only, offline, no API keys.",
+  "author": {
+    "name": "Fine-Tuner",
+    "url": "https://github.com/Fine-Tuner"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Fine-Tuner/game-fun-atlas"
+  },
+  "homepage": "https://github.com/Fine-Tuner/game-fun-atlas",
+  "documentation": "https://github.com/Fine-Tuner/game-fun-atlas#readme",
+  "support": "https://github.com/Fine-Tuner/game-fun-atlas/issues",
+  "server": {
+    "type": "node",
+    "entry_point": "mcp/server.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/mcp/server.mjs"
+      ],
+      "env": {}
+    }
+  },
+  "tools": [
+    {
+      "name": "search_games",
+      "description": "Find analysed games by text, genre, category, fun kind or pattern"
+    },
+    {
+      "name": "get_game",
+      "description": "Full breakdown of one game"
+    },
+    {
+      "name": "list_patterns",
+      "description": "List reusable fun patterns"
+    },
+    {
+      "name": "get_pattern",
+      "description": "One pattern with how-to-apply steps, pitfalls and examples"
+    },
+    {
+      "name": "list_categories",
+      "description": "Game categories with counts"
+    },
+    {
+      "name": "get_playbook",
+      "description": "Design playbook for a game category"
+    },
+    {
+      "name": "suggest_patterns",
+      "description": "Suggest patterns for a game concept"
+    }
+  ],
+  "keywords": [
+    "game-design",
+    "gamedev",
+    "game-mechanics",
+    "fun",
+    "playbook",
+    "roblox",
+    "indie"
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}

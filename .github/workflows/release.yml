@@ -1,0 +1,106 @@
+# Release: bump with `npm version minor` (updates package.json + server.json), then `git push --follow-tags`.
+# 1. validates data and tests the MCP server
+# 2. builds the MCP Bundle and attaches it to a GitHub Release (one-click install in Claude Desktop)
+# 3. publishes to npm when the NPM_TOKEN secret exists
+# 4. registers the server in the official MCP Registry via GitHub OIDC (no secret needed)
+# Based on https://modelcontextprotocol.io/registry/github-actions
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write   # MCP Registry login via GitHub OIDC
+      contents: write   # create the GitHub Release
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.28
+      NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "lts/*"
+          registry-url: "https://registry.npmjs.org"
+
+      - run: npm ci
+
+      - name: Tag matches package.json and server.json
+        run: |
+          node --input-type=module <<'JS'
+          import { readFileSync } from 'node:fs'
+          const tag = process.env.GITHUB_REF_NAME.replace(/^v/, '')
+          const pkg = JSON.parse(readFileSync('package.json', 'utf8'))
+          const server = JSON.parse(readFileSync('server.json', 'utf8'))
+          if (pkg.version !== tag || server.version !== tag) throw Error(`tag ${tag} vs package ${pkg.version} / server ${server.version}`)
+          if (server.name !== pkg.mcpName) throw Error('server.json name must equal package.json mcpName')
+          JS
+
+      - run: npm run check
+      - run: npm test
+
+      - name: Build MCP Bundle
+        id: mcpb
+        run: |
+          npm run pack:mcpb
+          echo "sha=$(sha256sum dist-mcpb/game-fun-atlas.mcpb | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "url=https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/game-fun-atlas.mcpb" >> "$GITHUB_OUTPUT"
+
+      - name: GitHub Release with the bundle
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist-mcpb/game-fun-atlas.mcpb --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dist-mcpb/game-fun-atlas.mcpb --title "$GITHUB_REF_NAME" --generate-notes
+          fi
+
+      - name: Publish to npm (only when NPM_TOKEN is set)
+        id: npm
+        run: |
+          if [ -n "$NPM_TOKEN" ]; then
+            npm publish --access public
+            echo "published=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "NPM_TOKEN not set; skipping npm"
+            echo "published=false" >> "$GITHUB_OUTPUT"
+          fi
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: Wait for npm to serve the version
+        if: steps.npm.outputs.published == 'true'
+        timeout-minutes: 10
+        run: |
+          V=$(node -p "require('./package.json').version")
+          until curl -sf "https://registry.npmjs.org/game-fun-atlas/$V" >/dev/null; do echo waiting; sleep 15; done
+
+      - name: server.json for the registry
+        run: node scripts/registry-server-json.mjs "${{ steps.mcpb.outputs.url }}" "${{ steps.mcpb.outputs.sha }}" "${{ steps.npm.outputs.published }}"
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+
+      - name: Register in the MCP Registry
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

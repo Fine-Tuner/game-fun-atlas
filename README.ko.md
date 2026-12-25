@@ -17,6 +17,8 @@
 claude mcp add game-fun-atlas -- npx -y game-fun-atlas
 ```
 
+Claude Desktop은 [최신 릴리스](https://github.com/Fine-Tuner/game-fun-atlas/releases/latest)에서 `game-fun-atlas.mcpb`를 받아 열면 바로 설치됩니다.
+
 다른 클라이언트는 `mcpServers` 설정에 `{"command": "npx", "args": ["-y", "game-fun-atlas"]}`를 넣으면 됩니다. [공식 MCP Registry](https://registry.modelcontextprotocol.io)에는 `io.github.Fine-Tuner/game-fun-atlas`로 등록됩니다.
 
 도구: `search_games`, `get_game`, `list_patterns`, `get_pattern`, `list_categories`, `get_playbook`, `suggest_patterns`. `suggest_patterns`는 한국어 컨셉도 패턴 키워드로 매칭합니다.
