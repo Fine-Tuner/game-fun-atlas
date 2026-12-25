@@ -39,7 +39,7 @@ fun_factors:
         url: https://gamedeveloper.com/design/how-the-i-hollow-knight-i-devs-mapped-out-their-metroidvania-
         needs_verification: false
         note: Ari Gibson says scale and room design were built around exploration and discovery; layout built by intuition outward from interesting places.
-    patterns: []
+    patterns: [ earned-map ]
   - kind: challenge
     mechanic: Soul is earned only by landing nail hits and spent either to Focus-heal one mask (33 Soul, a stationary ~1 second channel) or to cast spells. Healing mid-fight must be squeezed into a boss's recovery window.
     why_it_works: Tying healing to aggression flips the usual defensive instinct; you must hit to survive, and every heal is a risk-reward bet against the boss's pattern. Fights become a rhythm of earn, find the gap, cash in, which feels like mastery when it works and clearly your fault when it fails.
@@ -76,7 +76,7 @@ fun_factors:
         url: https://en.wikipedia.org/wiki/Hollow_Knight
         needs_verification: false
         note: Confirms charms occupy limited notches; specific numbers are from player knowledge.
-    patterns: [ slot-budget-loadout ]
+    patterns: [ slot-budget-loadout, power-with-a-drawback ]
   - kind: narrative
     mechanic: Lore is delivered through sparse NPC dialogue, ruined architecture, lore tablets and dream-nail whispers read from enemies; nothing is explained up front.
     why_it_works: The curiosity gap pulls players forward and spills into community theorising; piecing together Hallownest's fall feels like detective work rather than being told.
@@ -89,7 +89,7 @@ fun_factors:
   - kind: challenge
     mechanic: Over 40 bosses with clear wind-up animations and fixed movesets, plus optional harder variants and boss-rush pantheons added in free DLC (Godmaster).
     why_it_works: Readable patterns make each death a lesson, so the retry loop feels like learning a song; the optional tiers let experts keep climbing without blocking ordinary players.
-    patterns: [ telegraphed-intent, incremental-difficulty-ladder, opt-in-challenge-layers ]
+    patterns: [ telegraphed-intent, opt-in-challenge-layers ]
     confidence: medium
     evidence:
       - type: wiki

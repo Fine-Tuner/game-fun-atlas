@@ -6,34 +6,37 @@ kinds:
 - submission
 - challenge
 tier: core
-description: A mundane action (spraying dirt, stacking shelves, mining) instantly and visibly changes the world, and large jobs are split into named parts that each ping with a sound and flash on completion.
+description: A mundane action - spraying dirt, stacking a shelf, breaking a block - instantly and visibly changes the world, and big jobs are split into named parts that each ping with a sound and flash on completion. Cause and effect are direct and there is no fail pressure, so players call it 'satisfying' and play it to unwind.
 why_transferable: Visible before/after change is satisfying in any game with chores, crafting or gathering.
 how_to_apply:
-- Make each unit of work leave an immediate visible mark (clean stripe.
-- Placed item.
-- Block gone).
-- Divide objects or levels into sub-parts with their own progress.
-- Look for a verb in another genre (dungeon looting, gardening) that could leave a visible trace per unit.
-- Ship it with a reveal tool for the last parts, or the final percent turns satisfaction into frustration.
+- "Make each unit of work leave an immediate visible trace: a clean stripe under the cursor, an item on a shelf, a block gone with a pop."
+- Vary the material's toughness (grime, moss, graffiti) so it calls for different tools and the verb deepens without new buttons.
+- Divide each job into named sub-parts with their own percentage and play a pop and chime when each reaches 100%.
+- Show an overall progress bar climbing to 100% and a before/after view at the end.
+- Add a reveal tool that highlights what is left for the last few percent, so the finish is not a pixel hunt.
+- Keep fail states out of this layer; put any pressure elsewhere (time, threats) or nowhere.
 pitfalls:
-- Without variety in surfaces or objects the rhythm turns into a chore.
-- Slow tools at the start can feel tedious.
+- Without a reveal tool, hunting for the last 1% turns satisfaction into frustration.
+- Once the novelty fades, repetition becomes tedium unless new materials or tools arrive.
+- With no longer goal above the job, sessions end when the job does.
+twist_example: In a dungeon crawler, clearing a room repaints it from cursed purple back to warm torchlit stone tile by tile, with a chime for each fully restored wall.
 keywords:
 - satisfying visible transformation
+- satisfying cleanup
+- instant visual feedback
 - part-by-part completion pings
-- instant visible transformation
 - tactile mundane tasks
-- part by part completion pings
-- minecraft
 - powerwash simulator
-- supermarket simulator
 - 바로 보이는 정리·변화의 쾌감
+- 청소 게임
 - 부분마다 완료 알림
+- 만족감
 related:
-- depth-as-progression
+- juicy-core-verb
+- micro-skill-inside-routine
 - three-word-rules
-- toy-economics
-- growth-generates-threat
+- collection-checklist
+- earned-automation
 fits_categories:
 - survival-sandbox
 - cozy-sim

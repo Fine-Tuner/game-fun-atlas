@@ -6,38 +6,37 @@ kinds:
 - sensation
 - discovery
 tier: core
-description: Start the session weak and end it overwhelmingly strong, with every item visibly changing the character or projectiles so power is seen, not read. When the hero is very capable, grow enemy sophistication instead of nerfing the hero.
+description: "Start a session fragile and end it overwhelmingly strong, with every upgrade visibly changing the character, projectiles or screen so power is seen rather than read. Variants: unlimited visible item stacking (The Binding of Isaac, Risk of Rain 2), compounding growth in builders (Factorio), and, for an already capable hero, raising enemy sophistication instead of nerfing her (Hollow Knight: Silksong)."
 why_transferable: Ending a session overpowered is a universal reward that works in any action or build game.
 how_to_apply:
-- Make the first minutes feel fragile so later power is noticeable.
-- Let player power scale super-linearly in the last third while enemy count (not difficulty) keeps rising.
-- Make the power visible on screen (area coverage, effects), not only in numbers.
-- Give each item a visual layer on the avatar or its attacks.
-- Give basic enemies multi-move patterns, feints and pursuit.
-- Use projectile color/size/trail changes rather than character sprites.
+- Make the first minutes feel fragile (few attacks, slow kills) so later power is noticed.
+- Give each upgrade a visible layer on the avatar or its attacks (sprite change, extra projectiles, bigger area).
+- Let player power scale super-linearly in the last third while enemy count, not enemy toughness, keeps rising, so the screen fills with kills.
+- Allow stacking and combinations that 'break' the game late in a run, and treat discovering them as a reward rather than a bug.
+- Punctuate dominance with dense spikes (elite waves, bosses) so the run alternates ease and tension.
+- "If the hero starts capable, scale the world up instead: enemies with feints, multi-move patterns and harder hits."
 pitfalls:
-- Escalating difficulty at the same rate as power cancels out the fantasy.
-- Visual noise can hide threats and make deaths feel unfair.
-- Visual noise and balance blowouts.
+- Late game becomes trivial and boring once nothing can threaten the player.
+- Screen-filling effects become unreadable.
+- The capable-hero variant walls out players with lower execution (a Silksong complaint).
+twist_example: In a gardening sim, the first sprouts are tiny and slow, but by season's end one watering can sets off chain blooms across the whole valley.
 keywords:
 - power fantasy escalation
+- weak to overpowered
 - visible item stacking
-- raise the world, not nerf the hero
-- unlimited stacking
-- visible build on avatar
+- broken builds
+- bullet heaven
 - raise the world not nerf the hero
-- capable protagonist fantasy
-- balatro
-- vampire survivors
-- bloons td 6
 - 파워 판타지 상승 곡선
+- 약하게 시작해 강하게
 - 아이템이 몸에 보이는 빌드
 - 영웅을 깎지 말고 세계를 올려라
 related:
-- hidden-combo-discovery
-- one-more-run
-- collection-checklist
 - multiplicative-scoring-engine
+- hidden-combo-discovery
+- juicy-core-verb
+- sawtooth-difficulty-pacing
+- low-input-high-output
 fits_categories:
 - roguelite
 - survival-sandbox

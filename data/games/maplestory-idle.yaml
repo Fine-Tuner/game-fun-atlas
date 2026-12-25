@@ -70,7 +70,7 @@ fun_factors:
         title: "AppMagic: MapleStory Idle RPG — guild-driven progression and cosmetics as status"
         url: https://appmagic.rocks/blog/MapleStory-Idle-RPG-Success
         needs_verification: false
-    patterns: [ pooled-co-op-goal, visible-status-in-shared-spaces ]
+    patterns: [ visible-status-in-shared-spaces ]
   - kind: sensation
     mechanic: Early "hot deal" packs at 1,500-3,000 KRW that drop top-grade weapons and armor, plus progress-triggered limited offers at level milestones.
     why_it_works: A tiny first purchase produces a huge, immediately visible jump in kill speed. The offer is framed as a reward for progress, so the first payment feels like a smart bargain rather than a cost, which converts players early.

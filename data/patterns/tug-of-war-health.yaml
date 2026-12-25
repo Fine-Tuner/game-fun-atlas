@@ -4,26 +4,35 @@ ko: 줄다리기식 체력
 kinds:
 - challenge
 tier: signature
-description: Instead of separate health bars, both sides push a single scale; overkill damage tips it further, and a win comes at a set margin. Every point of damage is both offence and defence.
+description: Instead of separate health bars, both sides push a single scale and a win comes at a set margin, so every point of damage is both offence and defence. Comebacks and near-disasters are visible at a glance.
 why_transferable: A single shared scale simplifies duels and creates swingy drama in any card or combat game.
 how_to_apply:
-- Replace HP bars with one shared scale.
-- Carry overkill damage onto the scale.
-- Set the win margin (for example 5).
-- Visualise the scale physically.
+- Replace both health bars with one shared scale starting at zero.
+- Move the scale by every point of damage dealt, and carry overkill damage onto the scale.
+- Set the win margin (e.g. 5) and tune it so a comeback stays plausible, usually between 4 and 6.
+- Show the scale physically (weights, a tipping balance) with clear numbers.
+- Add a few effects that move the scale directly so big swings can happen.
 pitfalls:
 - Comebacks can feel impossible at big margins.
 - Players used to HP may find it confusing.
+- When both sides block well, duels stall with the scale near zero.
+twist_example: "In a cooking duel, the judges' approval is one shared dial: each great dish tilts it toward you, and the first chef to push it five notches wins."
 keywords:
-- tug-of-war health scale
-- tug of war scale
+- tug of war health
+- shared health bar
+- damage scale
+- overkill
+- win margin
 - inscryption
 - 줄다리기식 체력
+- 공유 체력
+- 저울
+- 승리 격차
 related:
 - sacrifice-economy
-- escape-room-meta-progression
-- legacy-from-past-runs
-- skills-as-inner-voices
+- telegraphed-intent
+- single-number-to-beat
+- tactile-desk-ui
 fits_categories:
 - narrative-puzzle
 cost: low

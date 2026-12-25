@@ -23,7 +23,7 @@ fun_factors:
   - kind: challenge
     mechanic: Three nested economies - in-run cash (temporary), coins for permanent workshop stats, and labs that take real hours or days; costs grow exponentially so priority choices matter.
     why_it_works: Every session has a short goal (beat last wave count) and a long goal (finish a lab, afford a workshop level). The player constantly theorycrafts the best allocation, which feels like mastery even though combat is automatic.
-    patterns: [ meta-unlocks, prestige-reset ]
+    patterns: [ single-fixed-defender, meta-unlocks, geometric-cost-curve ]
     confidence: medium
     evidence:
       - type: article

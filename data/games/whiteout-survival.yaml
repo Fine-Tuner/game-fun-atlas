@@ -39,11 +39,11 @@ fun_factors:
         title: "4X evolution: Whiteout Survival (Naavik)"
         url: https://naavik.co/deep-dives/four-x-evolution-2/
         needs_verification: false
-    patterns: [ genre-shift-reveal, interface-as-progression ]
+    patterns: [ interface-as-progression ]
   - kind: fellowship
     mechanic: Alliances with a Help button that shortens members' timers, shared tech bonuses, an alliance shop, shared loot from rallies, territory bonuses and peace treaties.
     why_it_works: Tiny reciprocal acts (one tap of help) build obligation and belonging; the group becomes the main reason to log in and the main source of status.
-    patterns: [ relationship-meter-events, pooled-co-op-goal ]
+    patterns: [ pooled-co-op-goal ]
     confidence: medium
     evidence:
       - type: article
@@ -70,7 +70,7 @@ fun_factors:
         title: "4X evolution: Whiteout Survival (Naavik)"
         url: https://naavik.co/deep-dives/four-x-evolution-2/
         needs_verification: false
-    patterns: [ rotating-setting-same-rules ]
+    patterns: [ micro-skill-inside-routine ]
 
 hooks: [ short_session, free_updates ]
 

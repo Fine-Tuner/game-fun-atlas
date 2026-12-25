@@ -66,7 +66,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Health system with body parts
-    patterns: [ mood-ledger-thoughts ]
+    patterns: []
   - kind: expression
     mechanic: Deep official mod support (Steam Workshop, Harmony) plus paid expansions (Royalty, Ideology, Biotech, Anomaly) that add ideologies and colony identities.
     why_it_works: Players shape what kind of story the game tells - a cannibal cult, a noble court - and mods let the community expand the story space indefinitely.
@@ -74,7 +74,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Workshop and Ideology expansion
-    patterns: [ irreversible-moral-tradeoffs ]
+    patterns: []
 
 hooks: [ word_of_mouth, early_access_iteration, streamer_friendly ]
 

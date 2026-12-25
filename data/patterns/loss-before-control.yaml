@@ -1,0 +1,44 @@
+id: loss-before-control
+name: Loss before control
+ko: 조작 전에 겪는 상실
+kinds:
+- narrative
+- fantasy
+tier: situational
+description: Before the player gets control, a short, usually wordless prologue shows a bond and then its loss, so the player starts with a personal motive and every later piece of art and music carries meaning (Ori's Naru prologue). Front-loading emotion is rare in action games and often becomes the scene everyone remembers.
+why_transferable: Any game with a light story can make its whole journey feel personal with a few minutes of authored emotion at the start.
+how_to_apply:
+- Show a warm relationship in a few short, wordless scenes so it reads across languages.
+- Take it away clearly and quickly, ideally through something the world's systems will later echo (famine, a storm).
+- Use music and a recurring visual motif that return at key beats later.
+- Hand control over right after the loss, with the first goal tied to the motive.
+pitfalls:
+- Long unskippable prologues annoy replaying players; make them skippable on repeat.
+- Melodrama without a light touch feels manipulative.
+- A motive the game never returns to wastes the setup.
+twist_example: A cozy shop sim opens with the player's grandmother teaching them to bake, then a quiet funeral, and the first task is reopening her shuttered bakery.
+keywords:
+- prologue
+- emotional opening
+- wordless intro
+- motive
+- cold open
+- 프롤로그
+- 감정적 도입
+- 상실
+related:
+- mechanics-as-metaphor
+- soft-presentation-of-dark-themes
+- care-builds-attachment
+- environmental-lore-fragments
+fits_categories:
+- action-platformer
+- narrative-puzzle
+- cozy-sim
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: 'Added after retag review: Ori''s wordless loss prologue had no narrative pattern; emotional cold opens are cheap and transferable.'

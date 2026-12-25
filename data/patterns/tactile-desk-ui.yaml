@@ -5,26 +5,34 @@ kinds:
 - sensation
 - challenge
 tier: signature
-description: 'Documents and tools are physical objects on a desk to drag, overlap and stamp, with an inspect mode to link two mismatched fields. For example, in Papers, Please: physical desk interface; drag documents, place side by side, enter inspect mode to click two matching fields and highlight a discrepancy, then interrogate.'
+description: Documents, items and tools are physical objects on a limited desk or board that the player drags, overlaps, stacks and stamps instead of clicking through menus. Handling them is satisfying in itself, and a formal inspect mode (click two fields to flag a mismatch, as in Papers, Please) turns each check into a tiny detective win repeated dozens of times a day.
 why_transferable: Physical manipulation makes paperwork-style tasks satisfying in any investigation or management game.
 how_to_apply:
-- Make each item draggable with weight and limited desk space.
-- Use a click-two-fields mechanic to formally flag a discrepancy.
-- Add satisfying stamp and paper sounds.
+- Represent each document or item as a draggable object with a visible size, and give the desk limited space so arranging matters.
+- Let objects overlap and be placed side by side so comparison happens physically.
+- Add a formal action to commit a judgement (an inspect mode that links two mismatched fields, a stamp, a slot to drop the item into).
+- Give every pick-up, drop and stamp a crisp sound and a small motion.
+- Add shortcuts for experienced players (auto-arrange, hotkeys) once the manual version has been learned.
 pitfalls:
 - Small screens and controllers struggle with crowded desks.
-- Drag-heavy interfaces slow experienced players.
+- Drag-heavy interfaces slow experienced players down.
+- Physical clutter can hide information; keep key fields legible when overlapped.
+twist_example: In a fantasy RPG, the quest board is a physical cork board where the player pins, overlaps and stamps contracts, spotting forged guild seals by comparing them side by side.
 keywords:
 - tactile desk ui
+- drag and drop documents
 - spot the discrepancy
-- backpack battles
+- physical interface
 - papers please
 - 손으로 만지는 책상 UI
+- 서류 대조
+- 끌어 놓기 UI
 related:
+- diegetic-minimal-ui
 - spatial-inventory-as-build
 - daily-rule-bulletin
-- async-ghost-pvp
-- shop-between-waves
+- evidence-elimination
+- juicy-core-verb
 fits_categories:
 - narrative-puzzle
 - strategy-tactics

@@ -4,25 +4,33 @@ ko: 같은 속도로 차는 자원
 kinds:
 - challenge
 tier: situational
-description: 'Both sides regenerate the same resource at the same rate, so advantage comes only from efficient trades. For example, in Clash Royale: elixir economy. Both players regenerate the same elixir.'
+description: Both sides regenerate the same spending resource at the same fixed rate (Clash Royale's elixir), so any advantage comes from trading efficiently, answering an expensive play with a cheaper counter. Every placement becomes a visible, fair trade, and out-trading the opponent feels like outthinking them.
 why_transferable: Makes skill legible and fair in any real-time competitive game.
 how_to_apply:
-- Use a single visible regenerating resource with a cap.
-- Give every action a cost and clear counters.
-- Accelerate regen in a final phase for a climax.
+- Use one visible regenerating resource with a cap (for example 1 point every 2-3 seconds up to 10), identical for both sides.
+- Give every action a cost and at least one cheaper counter, so trades can be won or lost by a few points.
+- Make overflow wasteful (regen stops at the cap) so players must keep spending rather than hoard.
+- Show the result of each trade quickly so players learn the economy through feel.
+- Speed up regeneration in a final phase (double elixir in the last minute) to force a climax.
 pitfalls:
-- Few viable cost curves can collapse the meta into a few decks.
-- New players may not understand resource trading and lose to cheap counters.
+- Few viable cost curves can collapse the meta into a handful of decks.
+- New players do not understand resource trading and lose to cheap counters; teach a trade in the tutorial.
+- Stat upgrades bought outside the match break the fairness the shared clock promises (a Clash Royale pay-to-win complaint).
+twist_example: In a two-player cooking duel, both chefs' stoves heat at the same rate, and serving a cheap dish that cancels the rival's expensive order banks heat for your signature course.
 keywords:
 - shared resource clock
+- elixir economy
+- regenerating mana
 - cost counter trade
 - clash royale
 - 같은 속도로 차는 자원
+- 엘릭서 경제
+- 효율 교환
 related:
-- known-odds-hidden-order
-- visible-ladder-map
 - compressed-match-arc
-- pooled-co-op-goal
+- tug-of-war-health
+- slot-budget-loadout
+- known-odds-hidden-order
 fits_categories:
 - mobile-casual-competitive
 cost: medium

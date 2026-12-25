@@ -69,7 +69,7 @@ fun_factors:
   - kind: challenge
     mechanic: Rebirth resets your base for permanent stat and income multipliers and access to higher tiers.
     why_it_works: Classic incremental prestige; it restarts the satisfying early climb with more power and gives long-term goals beyond the current server.
-    patterns: [ meta-unlocks, prestige-reset ]
+    patterns: [ prestige-reset ]
     confidence: medium
     evidence:
       - type: article

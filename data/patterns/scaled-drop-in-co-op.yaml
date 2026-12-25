@@ -1,0 +1,45 @@
+id: scaled-drop-in-co-op
+name: Drop-in co-op that scales
+ko: 들어오면 맞춰지는 협동
+kinds:
+- fellowship
+tier: core
+description: Friends can join and leave a shared world or run at any time, characters travel with them, and difficulty and rewards adjust to how many players are nearby. The world becomes a standing hangout the group returns to, rather than a session that must be scheduled. Variants are portable characters between hosted worlds (Valheim, Terraria) and shared chests plus revives in a run that scales with player count (Risk of Rain 2).
+why_transferable: Groups rarely have the same free time; letting anyone join without breaking balance keeps a friend group playing for months.
+how_to_apply:
+- Let players join an ongoing world or run from a code or friend list without restarting it.
+- Scale enemy health or count with the number of players near the fight, not the number online, so a solo trip stays fair.
+- Keep characters and inventories portable so a visitor's progress is never wasted.
+- Decide what is shared (chests, base, boss kills) and make sharing visible, so loot and pace become light group negotiations.
+- Let fallen players rejoin at the next checkpoint or stage so dying never sends someone home.
+pitfalls:
+- Global scaling by players online punishes whoever wanders off alone.
+- Shared loot without clear rules causes fights.
+- Host-only worlds stall when the host is away; consider dedicated servers.
+twist_example: In a cozy island-building game, a friend who drops in raises the tide's monster count slightly but also doubles the driftwood, so visiting always helps.
+keywords:
+- drop-in co-op
+- player-count scaling
+- shared world
+- portable characters
+- hangout world
+- 드롭인 협동
+- 인원수 난이도
+- 공유 세계
+related:
+- friend-squad-roles
+- shared-fragile-base
+- pooled-co-op-goal
+- activity-as-social-excuse
+fits_categories:
+- survival-sandbox
+- roguelite
+- coop-social
+- roblox
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 5
+  market: 4
+debate_note: 'Added after retag review: Valheim, Terraria and Risk of Rain 2 co-op factors only had loose fits; join-anytime scaling is its own reusable pattern.'

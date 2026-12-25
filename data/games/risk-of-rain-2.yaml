@@ -40,7 +40,7 @@ fun_factors:
         title: Risk of Rain 2 (Wikipedia) – difficulty rises with time
         url: https://en.wikipedia.org/wiki/Risk_of_Rain_2
         needs_verification: false
-    patterns: [ greed-vs-tempo ]
+    patterns: [ advancing-doom-front, greed-vs-tempo ]
   - kind: fantasy
     mechanic: >-
       Items stack without limit (linear, hyperbolic or exponential scaling depending on item), so late loops produce dozens of procs per shot and screen-wide chain reactions.
@@ -76,13 +76,13 @@ fun_factors:
         title: Game Developer – Risk of Rain 2 design (multiplayer scaling and balance)
         url: https://www.gamedeveloper.com/disciplines/how-moving-from-2d-to-3d-shaped-the-design-of-i-risk-of-rain-2-i-
         needs_verification: false
-    patterns: []
+    patterns: [ scaled-drop-in-co-op ]
   - kind: expression
     mechanic: >-
       Items designed to give choices, not raw stats (e.g. Monster Tooth orbs collected when you choose); Lunar items offer big power with harsh drawbacks; printers let you convert unwanted items into a chosen one.
     why_it_works: >-
       Gives players agency to steer random loot into a build and to take memorable risks.
-    patterns: [ hidden-combo-discovery, power-with-a-drawback ]
+    patterns: [ power-with-a-drawback ]
     confidence: medium
     evidence:
       - type: interview
@@ -94,7 +94,7 @@ fun_factors:
       Survivors, alternate skills and items unlock via achievements (e.g. reach a hidden area, beat a stage without taking damage); environment logs and secret stages.
     why_it_works: >-
       Achievement-based unlocks double as challenge prompts and teach players to explore systems they might ignore.
-    patterns: [ meta-unlocks, achievement-gated-unlocks ]
+    patterns: [ achievement-gated-unlocks, meta-unlocks ]
     confidence: medium
     evidence:
       - type: observation

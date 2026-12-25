@@ -6,41 +6,36 @@ kinds:
 - fantasy
 - submission
 tier: core
-description: Build on something the audience already understands (poker hands, Breakout, a beloved old game, a viral meme, real places) so the first minutes need no teaching and all novelty goes into one new layer. Shrinking an established ruleset to a few minutes, or putting a known loop in an unused setting, are variants.
+description: Build on something the audience already understands (poker hands, a Zelda dungeon, a beloved old MMO, a viral meme, real cities) so the first minutes need no teaching and all novelty goes into one new layer. Variants include shrinking an established ruleset to a few minutes, remaking a nostalgic game as an idle game, riding a living meme, and putting a proven loop in an unused setting.
 why_transferable: Removing the learning wall broadens the audience of any systemic game.
 how_to_apply:
-- Pick a widely known game or real-world system with clear vocabulary.
-- Keep its surface terms even if rules diverge.
-- Spend novelty on the layer you add on top.
-- List the top loops on your platform.
-- Keep the original map order, music and iconic bosses as progression milestones.
-- Change the setting and one rule only; resist adding a second twist before the first is fun.
+- Pick a source your target audience knows by heart (a card game, a classic game, a platform's top loop, a meme, a real place) and list its vocabulary and landmarks.
+- Keep the surface terms, icons and milestones (hand names, map order, iconic bosses) even where the underlying rules diverge.
+- Cut everything that does not serve your session length (Pokemon TCG Pocket went from 60 to 20 cards and 6 to 3 points).
+- Add exactly one new layer (an exponential scoring engine, a live catwalk vote, idle automation) and make sure it is fun before adding a second.
+- Test with a player who knows the source and one who does not; both should make a first decision within 30 seconds.
 pitfalls:
-- Purists notice where rules deviate.
-- Theme may carry baggage (e.g. gambling ratings).
-- Licensing cost; or copying too closely without adding value.
+- Purists notice and complain where rules deviate.
+- Borrowed themes carry baggage, for example poker imagery and gambling ratings.
+- Licensing cost, or copying so closely that nothing new is added.
+- Memes die fast; a game built only on a trend needs a loop that outlives it.
+twist_example: In a factory-automation game, use everyday kitchen recipes (bread from flour, water and heat) as the crafting tree so the first production chain needs no tutorial and the novelty is the logistics.
 keywords:
-- borrow what players already know
-- familiar ruleset as onboarding
-- familiar loop, fresh setting or mash-up
-- idle remake of a beloved game or grind
-- ride a living meme
-- radical rules shrink
-- real-world reference content
-- familiar structure as scaffold
-- familiar loop fresh skin
-- genre mashup of proven loops
-- 이미 아는 규칙 빌려 오기
-- 익숙한 규칙으로 온보딩
-- 검증된 루프에 새 배경
-- 추억의 게임을 방치형으로
-- 살아 있는 밈 타기
-- 복잡한 규칙 과감히 줄이기
+- familiar ruleset onboarding
+- borrow known rules
+- nostalgia remake
+- ride a meme
+- rules shrink
+- familiar loop fresh setting
+- 익숙한 규칙 빌려 오기
+- 추억의 게임 리메이크
+- 밈 타기
+- 규칙 줄이기
 related:
-- collection-checklist
-- desktop-strip-ui
-- collectibles-as-workforce
-- meta-unlocks
+- invisible-tutorial
+- rotating-setting-same-rules
+- genre-shift-reveal
+- easy-surface-deep-optimisation
 fits_categories:
 - roguelite
 - mobile-casual-competitive

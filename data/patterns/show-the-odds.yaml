@@ -6,35 +6,36 @@ kinds:
 - challenge
 - sensation
 tier: situational
-description: Display rarity as "1 in X" on every catch or hatch and broadcast ultra-rare results to the whole server, so players can quantify luck and it becomes public status.
+description: Display the exact rarity of every result as '1 in X' (or a capture percentage) and broadcast ultra-rare outcomes to the whole server, so players can measure their luck and it becomes public status. Variants are capture-chance readouts before a throw (Palworld) and tiered server announcements up to a server-wide cutscene (Pet Simulator 99).
 why_transferable: Numbers make luck legible and shareable, and honesty builds trust.
 how_to_apply:
-- Show odds on result screens and in the collection log.
-- Let players share a card with the odds.
-- Automate tests of outcome distributions against published tables.
-- Tier announcements by rarity (chat line, banner, full cutscene).
-- Announce any fix publicly.
+- Publish exact drop tables and show the odds on every result screen, collection entry and pre-action readout.
+- "Tier announcements by rarity: a personal popup, then a chat line, a server banner and a full cutscene for the rarest."
+- Let players share a card showing the item, its odds and their name.
+- Automatically test outcome distributions against the published tables before and after every patch.
+- If odds were ever wrong, announce the fix publicly and compensate players.
 pitfalls:
-- Exposes how unlikely paid targets are; be honest.
-- MapleStory Idle RPG ended up refunding all payments after an undisclosed odds bug.
-- Bot farming, gambling concerns.
-- 'Ethics: Publish exact rates and pity; this is a compliance requirement, not only a feature.'
+- Honest odds expose how unlikely paid targets are; the design has to survive that.
+- "Displayed odds that differ from real ones destroy trust: MapleStory Idle RPG refunded all payments after an undisclosed odds bug."
+- Tradable rare drops invite bot farming and gambling-adjacent concerns.
+- "Ethics: publishing exact rates and pity is a legal requirement in many regions, not only a feature; do not sell better odds to minors."
+twist_example: In a crafting RPG, show '1 in X' on every masterwork forge result and announce legendary crafts in the town square.
 keywords:
-- show the odds, broadcast the luck
 - show the odds
-- public jackpot announcement
-- visible capture odds
-- shareable rare drop
-- palworld
-- pet simulator 99
-- maplestory idle
-- 확률 공개와 행운 자랑
-- 확률을 보여 줘라
-- 대박을 서버에 알리기
+- drop rate
+- 1 in X
+- rarity display
+- server announcement
+- capture chance
+- probability disclosure
+- 확률 공개
+- 행운 자랑
+- 희귀 획득 알림
 related:
-- low-input-high-output
-- movement-as-currency
+- variant-and-mutation-collection
+- world-jackpot-event
 - collection-checklist
+- visible-status-in-shared-spaces
 - player-trading-economy
 fits_categories:
 - survival-sandbox

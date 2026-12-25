@@ -38,7 +38,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Core presentation and three-team choice at level 5
-    patterns: [ pooled-co-op-goal ]
+    patterns: []
   - kind: discovery
     mechanic: Pokédex collection with regional exclusives, shiny variants (rare colour odds), evolutions and costumed event Pokémon.
     why_it_works: A known, beloved checklist with rare variants gives both completionist goals and lottery-style excitement on every encounter.
@@ -60,7 +60,7 @@ fun_factors:
         title: John Hanke on the first year of Pokémon GO (Pokémon GO Hub)
         url: https://pokemongohub.net/post/news/john-hanke-first-year-pokemon-go/
         needs_verification: true
-    patterns: []
+    patterns: [ pooled-co-op-goal ]
   - kind: fellowship
     mechanic: Community Day, a monthly few-hour window where one Pokémon spawns massively with boosted shiny odds and an exclusive move, encouraging players to gather in parks.
     why_it_works: A scheduled appointment with a clear reward makes it a social ritual; seeing crowds of fellow players provides social proof and a sense of belonging.

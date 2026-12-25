@@ -6,38 +6,35 @@ kinds:
 - challenge
 - expression
 tier: situational
-description: Voluntarily reset progress for a permanent multiplier so the next run blazes through early content. Deeper versions nest reset layers and currencies, or let prestige upgrades favour idle or active play.
+description: When growth stalls, the player can voluntarily reset their run in exchange for a permanent multiplier, and the next run blazes through what took hours before. Stagnation becomes a choice, and the most satisfying part of the growth curve gets replayed; deeper versions nest a second reset layer on top of the first (Clicker Heroes' Ascension and Transcension).
 why_transferable: Reframes stagnation into a choice and replays the most satisfying part of any growth curve.
 how_to_apply:
-- Grant prestige currency scaling sublinearly with lifetime earnings.
-- Show the projected bonus before confirming.
-- Make the first minutes after reset visibly faster.
-- Add a small soft reset every 15-60 minutes with a new name.
-- In-run cash resets each run (seconds).
-- Let the first prestige land at 20-40 minutes so testers actually see it before launch.
+- Grant prestige currency that scales sublinearly with lifetime earnings (for example a cube or square root), so waiting longer helps but early resets are still worth it.
+- Show the projected bonus and how much faster the next run will be before the player confirms.
+- Time the first prestige for about 20-40 minutes in, and make the first minutes after it visibly faster.
+- Let prestige currency buy upgrades that change how the next run plays (idle-friendly versus active-click builds), not just a flat percentage.
+- When the first layer stalls, add a second reset layer with its own currency, and keep some research or unlocks permanent so nothing important is ever lost.
 pitfalls:
-- Forcing resets too early feels like loss.
-- Without new content per layer it becomes rote.
+- Forcing resets too early feels like loss rather than a gift.
+- Without new content or decisions per layer, resets become rote waiting and spreadsheet maths (a common Cookie Clicker and Clicker Heroes criticism).
+- Selling paid multipliers that stack with prestige turns it into pay-to-progress, especially in games for minors.
+twist_example: In a city-building strategy game, you can abandon a thriving town to found a new one with a "founder's legacy" bonus, replaying the exciting first decade at double speed.
 keywords:
-- prestige reset as a gift
-- nested prestige layers
-- three currencies at three time scales
-- idle vs active build choice
 - prestige reset
-- fast replay of early game
+- rebirth
+- ascension
+- permanent multiplier
 - nested prestige
-- nested currency loops
-- real time research timers
-- idle vs active build
+- idle game reset
 - 선물 같은 환생 리셋
+- 환생
 - 겹겹의 환생 층
-- 시간 단위가 다른 세 화폐
-- 방치형과 클릭형 빌드 선택
 related:
-- random-golden-window
 - geometric-cost-curve
+- legacy-from-past-runs
 - meta-unlocks
-- escalating-scale-reveal
+- one-more-run
+- the-game-keeps-getting-bigger
 fits_categories:
 - idle-incremental
 - roblox
@@ -47,4 +44,4 @@ scores:
   psychology: 3
   transfer: 2
   market: 3
-debate_note: Merged nested prestige layers, three currencies at three time scales, idle vs active build choice here because they deliver the same mechanic and feeling.
+debate_note: Merged nested prestige layers, three currencies at three time scales, idle vs active build choice here because they deliver the same mechanic and feeling. The three-time-scale currency loop (The Tower) is a separate economy structure and was dropped from the steps.

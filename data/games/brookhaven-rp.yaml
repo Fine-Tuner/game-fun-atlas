@@ -56,7 +56,7 @@ fun_factors:
       - type: observation
         title: Role-play video genre on YouTube/TikTok built around Brookhaven scenes
         needs_verification: true
-    patterns: [ activity-as-social-excuse ]
+    patterns: [ familiar-ruleset-as-onboarding, activity-as-social-excuse ]
   - kind: expression
     mechanic: Paid Premium (around 275 Robux) and VIP passes unlock star-marked mansions, helicopters, jets, special chat tags and no house-switch cooldown; paid cars differ by look, not speed.
     why_it_works: Status without power. Paid items read as prestige in a child's social space, so spending is about how you appear in other people's stories rather than winning, which keeps free players welcome.

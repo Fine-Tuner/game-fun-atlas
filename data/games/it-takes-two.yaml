@@ -56,7 +56,7 @@ fun_factors:
         title: It Takes Two - Wikipedia (minigames)
         url: https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)
         needs_verification: false
-    patterns: []
+    patterns: [ rivalry-minigames-in-co-op ]
   - kind: narrative
     mechanic: A romantic-comedy story about a couple who must cooperate to get back to their daughter; the guiding word for the project was collaboration, and gameplay is meant to carry the narrative.
     why_it_works: When the story's theme is the same as the mechanic, players feel the relationship arc through their hands - the real pair at the couch mirrors the fictional couple.
@@ -76,7 +76,7 @@ fun_factors:
         title: It Takes Two - Wikipedia (release)
         url: https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)
         needs_verification: false
-    patterns: []
+    patterns: [ one-copy-group-play ]
   - kind: sensation
     mechanic: Genre-hopping set pieces (shooter, racing, flight, fighting, rhythm sequences) with Pixar-like presentation and heavy polish on short scenes.
     why_it_works: Each scene feels like a movie moment; the variety and spectacle keep energy high and make it watchable for others in the room.

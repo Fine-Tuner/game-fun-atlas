@@ -1,0 +1,46 @@
+id: upgrade-the-odds
+name: Upgrade the odds
+ko: 운을 키우는 강화
+kinds:
+  - submission
+  - challenge
+tier: situational
+description: A long-term upgrade improves the random draw itself (higher rarity odds from a gacha lamp, better loot tables, more reroll slots), so the player invests in luck and every future roll quietly gets better. Progress is felt as 'my pulls are getting nicer', which keeps a draw-based loop rewarding long after flat stat upgrades stall.
+why_transferable: Any game built on repeated random rewards can give a slow, permanent goal that improves the core moment without changing its rules.
+how_to_apply:
+  - Find the random draw the player repeats most (chests, gacha, loot drops, shop offers).
+  - Add an upgrade track that shifts its odds or quality, with each level's new odds shown before buying.
+  - Pace the track slowly with a cost or timer so it is a long-term project, not an early click.
+  - Celebrate the first draw after a level-up so the player feels the change.
+pitfalls:
+  - Hidden odds changes feel like nothing happened.
+  - If odds upgrades are mainly sold, they read as pay-to-win.
+  - Late levels with tiny improvements feel worthless; keep a visible jump at milestones.
+  - When draws can be bought with real money, publish the exact odds before and after each upgrade; probability disclosure is legally required in Korea and several other markets.
+twist_example: In a fishing game, upgrading the dock's 'lucky lantern' raises the share of rare fish in every cast, with the odds table printed on the lantern.
+keywords:
+  - luck upgrade
+  - rarity odds
+  - gacha level
+  - loot table upgrade
+  - invest in luck
+  - 확률 강화
+  - 램프 레벨
+  - 뽑기 확률
+related:
+  - show-the-odds
+  - geometric-cost-curve
+  - every-roll-pays-something
+  - material-tier-ladder
+fits_categories:
+  - mobile-rpg-idle
+  - idle-incremental
+  - roblox
+  - roguelite
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 4
+debate_note: 'Added after retag review: Legend of Mushroom''s lamp level is a reusable meta upgrade on randomness that no pattern described.'

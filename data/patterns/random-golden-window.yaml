@@ -5,28 +5,36 @@ kinds:
 - sensation
 - challenge
 tier: signature
-description: 'A rare, short-lived clickable bonus appears at random intervals on top of a deterministic economy and grants a large temporary multiplier. For example, in Cookie Clicker: golden cookies spawn at random intervals (roughly every 5-15 minutes), stay on screen for only a few seconds, and grant buffs such as Frenzy (x7 production) or Click Frenzy (x777 click power) that can be stacked into combos.'
+description: A rare, short-lived bonus appears at random intervals on top of an otherwise predictable economy and grants a large temporary multiplier if the player catches it in time. It turns passive watching into light vigilance and creates jackpot moments players remember, while stackable buffs give experts a combo layer. Cookie Clicker's golden cookies are the reference.
 why_transferable: Variable reward on top of predictable growth rewards attention without punishing absence.
 how_to_apply:
-- Spawn every few minutes with jitter; keep it on screen only a few seconds.
-- Make buffs stackable so skilled players can chain combos.
-- Give a clear sound and visual cue.
-- Keep misses cheap so players feel delight on catching it, not anxiety about missing it.
+- Spawn it every few minutes with jitter (e.g. 5-15 minutes) and keep it on screen only a few seconds.
+- Give it a distinct sound and glow so players notice it from the edge of their attention.
+- Roll among a few buffs of different sizes (e.g. x7 production for over a minute, a rare x777 click power for seconds).
+- Let buffs stack so skilled players can chain combos, and offer upgrades that make windows longer or more frequent.
+- "Keep misses cheap: the base economy never depends on catching windows, so being away is not punished."
 pitfalls:
-- Too frequent and it becomes a chore; too rare and players never learn it exists.
-- Punishing missed windows breeds anxiety rather than delight.
+- Players feel forced to stare at the screen if windows are worth too much.
+- Optimal combo play drifts into wiki calculators and auto-clickers.
+- A rare negative outcome without warning feels unfair.
+twist_example: In a turn-based tactics game, a rare golden-turn banner appears for one turn only, letting every unit act twice if the player spots it and uses it.
 keywords:
 - random golden window
+- golden cookie
+- random bonus
+- timed multiplier
 - stackable buff combos
+- frenzy
 - cookie clicker
-- egg inc
-- steal an egg
 - 랜덤 황금 찬스
+- 황금 쿠키
+- 잠깐 뜨는 보너스
 related:
 - geometric-cost-curve
-- prestige-reset
-- escalating-scale-reveal
 - offline-progress-return-gift
+- world-jackpot-event
+- variant-and-mutation-collection
+- multiplicative-scoring-engine
 fits_categories:
 - idle-incremental
 - roblox

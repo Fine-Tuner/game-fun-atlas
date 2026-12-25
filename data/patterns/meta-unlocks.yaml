@@ -6,33 +6,38 @@ kinds:
 - challenge
 - submission
 tier: core
-description: Even failed runs grant progress that unlocks new content or permanent upgrades; short hands-on runs act as a faucet that an upgrade screen then spends.
+description: Every run, including a failed one, pays out something permanent - currency for an upgrade tree, a new character or item, a quest ticked off - so retrying never feels like wasted time. Short hands-on runs act as a faucet and the between-run screen spends it. The strongest versions unlock options that change how the next run plays rather than raw stats.
 why_transferable: Converting every failed attempt into a little permanent progress keeps any retry-based game from feeling like wasted time.
 how_to_apply:
-- Grant some progress on every run, scaled by how far the player got.
-- Prefer unlocking variety (new options) over raw stat boosts.
-- Place gathering nodes in runs with light tool interaction.
-- Keep runs 30 seconds to 2 minutes early.
-- For an MVP unlock new items/characters, not +% stats; 10 unlocks is enough for launch.
-- Only interesting when the unlock changes the world (see escape-room-meta-progression), not the stats.
+- Pay progress on every run, scaled by how far the player got (gold per wave, an unlock bar after each run).
+- Spend it on a between-run screen that always shows a next goal 1-3 runs away.
+- Prefer unlocking variety (characters, items, ships, squads) over +% stats; about 10 meaningful unlocks is enough for launch.
+- Use stated challenges as unlock conditions ("clear a stage without taking damage") so unlocks double as prompts to explore systems.
+- Keep early runs short (30 seconds to 2 minutes for arcade games, 10-30 minutes for roguelites) so the faucet pays often.
+- Cap stat-based upgrades so skill still matters, and check that the game is beatable without grinding them.
 pitfalls:
-- Heavy stat boosts make early skill irrelevant and late game trivial.
-- Grind if costs outpace collection.
+- Mandatory grind makes runs feel like work.
+- Stat creep trivialises early challenge and makes skill feel irrelevant.
+- Several currencies with unclear purposes confuse new players (a Hades criticism).
+- Unlocks that depend on random events frustrate (FTL ship quests); selling the permanent upgrades turns runs into a paywall.
+twist_example: In a rhythm game, every failed song still fills a band-rehearsal bar that unlocks new instruments and remix stages, never difficulty-reducing stats.
 keywords:
 - meta unlocks between runs
+- meta progression
+- permanent upgrades
+- roguelite unlocks
 - active run as faucet
-- meta unlocks
-- gather to unlock systems
-- hades
-- balatro
-- 99 nights in the forest
+- unlock bar
 - 런 사이 영구 해금
-- 짧은 직접 플레이로 재화 벌기
+- 메타 성장
+- 영구 업그레이드
+- 실패해도 남는 보상
 related:
-- hidden-combo-discovery
+- achievement-gated-unlocks
+- prestige-reset
 - one-more-run
+- death-advances-story
 - pick-one-of-few
-- route-choice-map
 fits_categories:
 - roguelite
 - coop-social

@@ -46,7 +46,7 @@ fun_factors:
         title: "Game Developer: Everdoor bridge design"
         url: https://www.gamedeveloper.com/disciplines/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-
         needs_verification: false
-    patterns: [ care-builds-attachment ]
+    patterns: [ care-builds-attachment, mechanics-as-metaphor ]
   - kind: sensation
     mechanic: A dedicated hug button with unique animations per spirit that raises mood.
     why_it_works: Physical affection as a mechanic makes caring a tactile act, not a menu choice. The team made the hug central because it reinforced the caring mechanics.
@@ -66,11 +66,11 @@ fun_factors:
         title: "VICE: the ship becomes a memorial to the spirits"
         url: https://www.vice.com/en/article/spiritfarer-a-game-of-hugging-and-letting-go-is-perfect-for-right-now/
         needs_verification: false
-    patterns: [ environmental-lore-fragments ]
+    patterns: [ visible-land-expansion ]
   - kind: submission
     mechanic: No combat, no death and no failure; work is gardening, cooking, weaving and gathering minigames (catching lightning in a bottle, jellyfish, birds).
     why_it_works: A gentle, meditative rhythm creates space to reflect between emotional scenes. The developers wanted to replace twitch challenge with meditative work done for loved ones.
-    patterns: [ tension-calm-alternation ]
+    patterns: [ micro-skill-inside-routine ]
     confidence: medium
     evidence:
       - type: article

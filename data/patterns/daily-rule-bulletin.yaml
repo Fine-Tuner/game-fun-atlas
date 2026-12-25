@@ -4,25 +4,38 @@ ko: 매일 하나씩 추가되는 규칙
 kinds:
 - challenge
 tier: signature
-description: 'Each new day adds one rule or document type to a task the player has already automated. For example, in Papers, Please: new rules arrive through a daily bulletin (new documents, banned countries, required permits), scripted encounters mixed with random travelers.'
+description: Each new day adds exactly one rule or document type to a task the player has already made automatic, keeping them at the edge of competence with very little new content. Papers, Please delivers these through a daily bulletin (new documents, banned countries, required permits) while the quota stays the same.
 why_transferable: Keeps players at the edge of competence with minimal new content per day.
 how_to_apply:
-- Start with one trivial rule.
-- Deliver new rules in a dedicated in-world document at day start.
-- Never change rules on days with a major story interruption, so the bulletin is not ignored.
-- Write the 10 rules first; each day's build is just one rule plus one document variant.
+- Start day 1 with one trivial check (e.g. passport not expired) that becomes automatic within minutes.
+- Write the whole rule list (10-15 rules) up front, ordered so each builds on documents already introduced; each day's build is then one rule plus one document or field.
+- Deliver the new rule as an in-world document at day start (bulletin, memo) that stays on the desk for reference.
+- Keep throughput pressure constant (a daily quota or wage) so each new rule costs speed and the player feels it.
+- Skip new rules on days with a major story interruption so the bulletin is not missed.
+- After about eight stacked rules, retire or automate old ones (a scanner, a stamp) to avoid busywork.
 pitfalls:
-- Late stacking becomes busywork; prune or automate old rules.
-- Rules that feel arbitrary break immersion.
+- Late-game rule stacking becomes busywork, especially on small screens.
+- Rules that feel arbitrary break immersion; tie each to a story event.
+- Scripted days depend on each other, so adding or changing one day's content can break the schedule.
+- Seeing other endings means replaying long stretches of the same routine.
+twist_example: In a restaurant game, each morning the owner pins one new house rule (no peanuts for table 4, birthday desserts need a candle) onto orders the player already cooks on autopilot.
 keywords:
 - daily rule bulletin
+- new rule each day
+- rule stacking
+- document checking
 - papers please
-- 매일 하나씩 추가되는 규칙
+- edge of competence
+- 매일 추가되는 규칙
+- 규칙 누적
+- 서류 검사
+- 일일 공지
 related:
 - tactile-desk-ui
-- irreversible-moral-tradeoffs
-- three-word-rules
 - incremental-difficulty-ladder
+- rising-quota-pressure
+- micro-skill-inside-routine
+- irreversible-moral-tradeoffs
 fits_categories:
 - narrative-puzzle
 cost: low

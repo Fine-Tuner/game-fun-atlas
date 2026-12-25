@@ -43,7 +43,7 @@ fun_factors:
   - kind: challenge
     mechanic: New rules arrive through a daily bulletin (new documents, banned countries, required permits), scripted encounters mixed with random travelers.
     why_it_works: Each day adds one layer to a now-automatic skill, keeping the player at the edge of competence. Mastery and throughput pressure grow together, so the routine never fully settles.
-    patterns: [ incremental-difficulty-ladder, daily-rule-bulletin ]
+    patterns: [ daily-rule-bulletin ]
     confidence: high
     evidence:
       - type: interview
@@ -61,7 +61,7 @@ fun_factors:
         url: https://www.gamedeveloper.com/design/designing-the-bleak-genius-of-i-papers-please-i-
         needs_verification: false
         note: Income tied to travelers processed creates conflict between supporting family and admitting only valid papers.
-    patterns: [ irreversible-moral-tradeoffs ]
+    patterns: [ irreversible-moral-tradeoffs, mechanics-as-metaphor ]
   - kind: narrative
     mechanic: Scripted pleas embedded in the queue (a couple with mismatched papers, a bribe while your child is sick, EZIC agents asking favours); the family is kept vague, dialogue minimal; 20 endings.
     why_it_works: Ambiguity lets players project their own family and values, so choices feel personal. Stories arrive inside the work loop, interrupting routine at the exact moment you are trying to be efficient, which maximises the moral sting.
@@ -81,7 +81,7 @@ fun_factors:
         title: Designing the bleak genius of Papers, Please (Game Developer)
         url: https://www.gamedeveloper.com/design/designing-the-bleak-genius-of-i-papers-please-i-
         needs_verification: false
-    patterns: [ three-word-rules ]
+    patterns: [ distinctive-constrained-art-style ]
 
 hooks: [ word_of_mouth, streamer_friendly, low_price ]
 

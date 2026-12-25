@@ -4,35 +4,35 @@ ko: 확률은 알고 순서는 모른다
 kinds:
 - challenge
 tier: signature
-description: Reveal the composition of a random pool but not the order, and make the strongest items ones that reveal hidden state, turning luck into probability decisions.
+description: Reveal what is in a random pool but not its order, and make the strongest tools ones that reveal or change hidden state, so luck becomes a probability decision. Variants are announced shell counts with peek items (Buckshot Roulette) and a trackable fixed cycle of hidden cards (Clash Royale's 8-card rotation).
 why_transferable: Any random system becomes more strategic and less frustrating with partial information.
 how_to_apply:
-- Display the counts at the start of each cycle.
-- Add items that peek, skip or flip the next element.
-- Give a tempo bonus for risky self-targeted plays.
-- Create items that peek at the next card/shell, reveal a role or show enemy intent.
-- Use a fixed-size deck or cycle that repeats predictably.
-- Pair with peek/skip items so the counting has tools.
+- Use a fixed-size pool or cycle and show its composition at the start (e.g. 3 live, 2 blank).
+- Hide only the order, and let players track what has already been used.
+- Add a few scarce items that peek at, skip or flip the next element.
+- Reward risky plays when the odds favour them (a blank fired at yourself grants another turn).
+- Keep the pool around 4-10 elements so counting matters but stays easy.
 pitfalls:
 - With too few elements choices become obvious; with too many, counting is tedious.
-- Players may feel cheated by streaks if they misunderstand probability.
+- Players misread streaks as rigging if they misunderstand probability.
+- Random items on top of the pool can make late rounds feel swingy (Buckshot Roulette dealer complaints).
+twist_example: In a heist strategy game, the guards' patrol deck shows which six routes are in rotation tonight but not their order, and a bribed informant can peek at the next one.
 keywords:
-- known odds, hidden order
-- information as item
-- trackable hidden cycle
-- known odds hidden order
-- self risk for tempo
-- combo turn swing
-- clash royale
+- known odds
+- hidden order
+- card counting
+- peek item
+- probability decision
 - buckshot roulette
-- 확률은 알고 순서는 모른다
-- 정보가 곧 아이템
-- 추적할 수 있는 숨은 순환
+- 확률 공개
+- 순서 비공개
+- 카드 세기
+- 엿보기 아이템
 related:
-- shared-resource-clock
+- show-the-odds
+- push-your-luck-training
 - escalating-consequence-roulette
-- visible-ladder-map
-- compressed-match-arc
+- telegraphed-intent
 fits_categories:
 - coop-social
 - mobile-casual-competitive

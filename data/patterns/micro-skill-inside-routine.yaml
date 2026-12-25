@@ -5,32 +5,34 @@ kinds:
 - challenge
 - sensation
 tier: core
-description: Hide a tiny skill test inside a repetitive task, or replace crafting menus with short physical actions (pour, snip, pack), to keep attention and make production feel hand-made.
+description: A tiny skill test of a few seconds is hidden inside a repetitive task (keep the bar on the fish, flick the ball into the ring, count out exact change), so routine work keeps attention and gives micro-mastery. A variant replaces crafting menus with short physical actions (pour, snip, pack) so production feels hand-made and later automation feels like earned relief.
 why_transferable: Keeps repetitive loops engaging in any genre.
 how_to_apply:
-- Find a moment in the routine that can carry a small accuracy or speed test.
-- Make mistakes cost a little, never a lot.
-- Keep it under 10 seconds.
-- Give each production step a 2-5 second hands-on action.
-- Scale difficulty with rarity.
+- Find the moment in the routine that repeats most and can carry a small accuracy, timing or speed test.
+- Keep each test to 2-10 seconds with one input type, and grade the result (Nice/Great/Excellent) rather than pass or fail.
+- Make mistakes cost a little (lower quality, a few coins), never the whole item.
+- Scale difficulty with value (rarer fish dart faster) and let gear or upgrades visibly make the test easier.
+- Offer automation or an auto-option for common cases once the player has done them by hand.
 pitfalls:
-- If too hard (Stardew fishing), it becomes a frustration point.
-- Repetitive at volume; offer an auto option for common catches.
+- Too hard and it becomes the game's frustration point (Stardew Valley fishing is the usual example).
+- Repetitive at high volume; without an auto-option the charm becomes a chore.
+- Tests that block the main loop for too long break pacing.
+twist_example: In a turn-based strategy game, each artillery shot includes a two-second timing tap that nudges accuracy, so routine bombardment keeps the player's hands busy.
 keywords:
-- micro-skill inside routine
-- tactile crafting minigames
 - micro skill inside routine
-- micro skill on collect
-- stardew valley
-- schedule i
-- supermarket simulator
-- 반복 속 작은 실력 테스트
-- 손으로 하는 제작 미니게임
+- minigame in chores
+- tactile crafting minigame
+- timing bar
+- fishing minigame
+- 반복 속 실력 테스트
+- 미니게임
+- 손으로 하는 제작
+- 낚시 미니게임
 related:
 - earned-automation
+- juicy-core-verb
 - variant-and-mutation-collection
-- world-jackpot-event
-- toy-economics
+- forgiving-input
 fits_categories:
 - cozy-sim
 - mobile-casual-competitive

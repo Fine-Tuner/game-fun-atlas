@@ -1,0 +1,180 @@
+id: idle-incremental
+name: Idle, incremental and desktop
+ko: 방치·증분·데스크톱
+player_promise: 'Players come to watch something they set in motion grow far beyond what their effort should produce, and to feel clever about how they made it grow. The pleasure is a steady stream of small, always-affordable decisions (Cookie Clicker''s next 1.15x building, The Tower''s next workshop stat) that compound into absurd scale, a world that kept working while they were away (Egg Inc''s silo-capped offline cash, Melvor''s offline skilling), and the curiosity of ''what appears next'' as new panels, tiers and jokes unfold (Universal Paperclips going from one button to consuming the universe). The newer desktop wave (Rusty''s Retirement, Bongo Cat) adds a second promise: company in the corner of the screen that turns hours of work into progress without asking for attention. Failure is almost never punished; the only cost is time, and the player should always feel they are getting faster.'
+core_loop_archetypes:
+- name: Compounding number engine with prestige
+  loop:
+  - '30 s: tap/hold the core verb (big cookie, chicken button, monster) and buy the cheapest producer or upgrade whose payback is visible'
+  - 'Session: chase copy milestones (10/25/50 owned) and multiplier upgrades, catch random golden windows, unlock the next building tier with its escalating name and flavour text'
+  - 'Long-term: hit a wall, reset for a sublinear permanent currency (heavenly chips, soul eggs, hero souls), replay the early game at 10x speed, then add slower real-time layers (sugar lumps, epic research, Transcension)'
+  examples:
+  - cookie-clicker
+  - egg-inc
+  - clicker-heroes
+  when_to_use: Default for browser/mobile idlers meant to live for months; needs a strong comedic or thematic tier ladder because the math alone gets stale after the second prestige.
+- name: Active run as faucet, upgrade tree as reward screen
+  loop:
+  - '30 s: a short auto-battling or cursor-driven run (tower survives waves, reticle shreds nodes) spends in-run cash on temporary stats'
+  - 'Session: run ends at death or timer; currency goes into a permanent tree or workshop, and the next run visibly goes further'
+  - 'Long-term: boss gates and tiers raise enemy scaling, real-time labs tick for hours or days, loadouts (cards, modules, perks) define builds, tournaments or a finite ending give a destination'
+  examples:
+  - the-tower
+  - nodebuster
+  - clicker-heroes
+  when_to_use: When you want an idle economy with a skill or strategy veneer and natural session breaks; pairs well with roguelite players. Keep three currencies on three time scales (seconds, run, days).
+- name: Finite reveal arc
+  loop:
+  - '30 s: one button plus one lever (price slider, damage node); every few clicks a cost becomes affordable'
+  - 'Session: a new panel, resource or system appears every few minutes and reframes what the number means (business, then computation, then world, then space)'
+  - 'Long-term: there is no long term; a scripted finale in 3-10 hours ends the economy before it becomes self-sustaining, optionally with a new-universe bonus restart'
+  examples:
+  - universal-paperclips
+  - nodebuster
+  when_to_use: Small teams, impulse-price premium or free web releases, and any idea with a theme strong enough to carry an ending. Sold by completion and word of mouth, not retention.
+- name: Peripheral companion and production web
+  loop:
+  - '30 s: glance at the strip or second monitor, make one choice (which crop, which skill action, which shape line) or simply keep typing'
+  - 'Session: visible workers or chains run the chores; outputs of one system feed another (crops to biofuel to parts, logs to firemaking, shapes to hub quotas)'
+  - 'Long-term: expand the land, skill web or factory into new biomes, tiers and completion logs; drops, pets or blueprints give collect-and-share goals'
+  examples:
+  - rustys-retirement
+  - bongo-cat
+  - melvor-idle
+  - shapez-2
+  when_to_use: When the game should coexist with work, school or another game, or when you can idle-ify the grind of a beloved genre (farming sim, MMO skilling, factory builder) and keep its long-term goals.
+must_have_patterns:
+- geometric-cost-curve
+- low-input-high-output
+- earned-automation
+- interface-as-progression
+- offline-progress-return-gift
+- juicy-core-verb
+- easy-surface-deep-optimisation
+signature_patterns:
+- prestige-reset
+- random-golden-window
+- escalating-scale-reveal
+- finite-idle-with-ending
+- mechanics-as-metaphor
+- desktop-strip-ui
+- single-fixed-defender
+- toy-economics
+- deliver-the-target
+- pooled-co-op-goal
+- incremental-difficulty-ladder
+- visible-land-expansion
+combos:
+- patterns:
+  - geometric-cost-curve
+  - prestige-reset
+  - escalating-scale-reveal
+  effect: The cost curve guarantees a wall, the reset turns the wall into a choice, and a new funny tier name or egg type per layer makes each restart feel like a new chapter rather than a rerun (Cookie Clicker heavenly chips, Egg Inc egg ladder).
+- patterns:
+  - interface-as-progression
+  - finite-idle-with-ending
+  - mechanics-as-metaphor
+  effect: 'Each new panel reframes the loop, the theme says something about the compulsion to optimise, and a scripted ending turns ''what appears next'' into a story people finish and recommend (Universal Paperclips: 450,000 players in 11 days, most to completion).'
+- patterns:
+  - single-fixed-defender
+  - meta-unlocks
+  - slot-budget-loadout
+  - single-number-to-beat
+  effect: Removing placement moves all strategy into the economy; every death pays out, loadout slots create builds, and the wave count is one number to beat in tournaments (The Tower, about $65M with a 4-person core team).
+- patterns:
+  - random-golden-window
+  - multiplicative-scoring-engine
+  - low-input-high-output
+  effect: Stackable buffs on a deterministic engine (Frenzy x7 times Click Frenzy x777) create rare jackpot combos that reward attention without punishing absence, giving experts a skill layer inside an idle game.
+- patterns:
+  - desktop-strip-ui
+  - earned-automation
+  - familiar-ruleset-as-onboarding
+  effect: A known aesthetic or meme needs no tutorial, each bot or paw-slap is a visible worker in peripheral vision, and the game earns hours of screen time without ever demanding focus (Rusty's Retirement about 550,000 copies, Bongo Cat 210k concurrent peak).
+- patterns:
+  - deliver-the-target
+  - self-revealing-bottlenecks
+  - free-revision
+  effect: Concrete targets teach each tool, backed-up belts show the next problem, and free rebuilding removes fear, so automation becomes a calm puzzle readable by non-Factorio players (shapez 2, 150,000 copies launch weekend).
+first_10_minutes:
+- 'Second 0-10: one obvious verb on an almost empty screen (big cookie, Make Paperclip, hold-to-hatch, a cat that slaps when you type). No text tutorial; the verb must make something visibly move or pop.'
+- 'By 30 s: the first purchase is affordable (Cookie Clicker Cursor). Within 60 s reveal the second panel or resource so the player stops judging the game as shallow.'
+- 'Minute 1-3: the first automation lands after the player has done the manual action a few dozen times; output now rises without input, and the rate visibly doubles when the next tier is bought (Grandma at about 2 min, Cid plus a second hero in Clicker Heroes).'
+- 'Minute 2-5: introduce the first real decision with visible payback (cheap producer vs. saving for the next tier, price vs. demand in Paperclips, which crop in Rusty).'
+- 'Minute 3-5 in run-based designs: let the first run end and show the meta loop immediately; The Tower''s tower dies, coins buy a workshop stat, and run two goes further.'
+- 'Minute 5-10: plant one hint of the bigger world (an odd news-ticker line, a silhouette of the next tier, a locked panel, a boss with a countdown every fifth zone) so curiosity, not just numbers, pulls forward.'
+- 'Minute 5-15: the first random bonus window (golden cookie, cash drone) appears and teaches that attention pays; keep misses free.'
+- 'Minute 10: the player should have seen at least 3 new nouns (buildings, resources, panels) and one automation; the first prestige should be visible on the horizon and land at 20-40 minutes, not hours.'
+session_and_retention:
+- 'Run three clocks at once: seconds (next purchase), a session (next tier, milestone or run), and real days (labs, sugar lumps, epic research, contracts) so there is always a near and far goal.'
+- Cap offline gains openly (Egg Inc silos state the cap) at roughly 8-12 hours so a daily return is optimal; never punish absence and never sell cap extensions as a leash.
+- 'Make the return moment juicy: a lump-sum popup with the amount earned, then an immediately affordable purchase so the first 10 seconds back are a payoff.'
+- Make each prestige land faster than the last for the first few layers and show the projected bonus before confirming; the first minutes of run two must prove the player is stronger.
+- Add a new system or mechanic per layer (minigames, garden, stock market, Transcension, space platforms), not just a new currency; late reveals must reframe the game.
+- Feed collection into power (achievements to milk to kitten multipliers) so completionists and optimisers chase the same goal.
+- 'Give a calendar: limited-time contracts, tournaments, seasonal events or collabs (Egg Inc contracts themed on real events, The Tower brackets, Bongo Cat seasonal hats).'
+- For finite designs, retention is the wrong metric; plan for completion rate and reviews, and offer optional hard modes or a new-universe bonus instead of padding.
+- Offer optional difficulty modes (Melvor Hardcore, Ancient Relics) for players who hate mandatory resets.
+monetization:
+- 'Premium at an impulse price works and is the safest model for small teams: Nodebuster ($2-3, about 338K estimated copies), Rusty''s Retirement (single digits), Cookie Clicker (about $5 on Steam), Melvor (about $10 plus paid expansions).'
+- 'Free web build plus paid Steam/console version: Cookie Clicker and Paperclips kept the browser free and still sold premium elsewhere.'
+- 'Goodwill F2P: Egg Inc''s rewarded ads for double earnings, a Piggy Bank that fills through play, and a one-time Pro Permit; nothing required, failure impossible, only slower.'
+- 'Cosmetics only, never power: Bongo Cat hats and seasonal pass; visible to friends and streams.'
+- 'What backfired: Clicker Heroes'' uncapped rubies let some players spend thousands, which the developer regretted; its premium sequel then underperformed, so the lesson is cap high-spend paths rather than abandon F2P blindly.'
+- 'What backfired: The Tower''s gem-accelerated labs and spender-advantaged tournament brackets drew ''pay-to-progress'' criticism; separate free brackets or cap paid acceleration.'
+- 'What backfired: Bongo Cat''s tradable drops on a slot-style rarity table attracted bot farms (developer estimated about half of concurrents were bots) and gambling-adjacent concerns; design anti-bot limits and publish odds before launch.'
+- 'A tiny free toy can be a marketing funnel instead of a revenue source: Bongo Cat earned about $3,000/month but drove 50,000+ wishlists for the studio''s next game via wishlist rewards.'
+virality:
+- 'The absurd-escalation screenshot: a number with a ridiculous name (septendecillion), a grandma turned eldritch, an antimatter egg. Write tier names and ticker lines to be quoted.'
+- 'Endings get discussed: Paperclips spread through tech, AI and design communities because the ending says something; finite games earn ''you have to play this tonight'' recommendations.'
+- 'Desktop companions are streamer-friendly by default: Bongo Cat and Rusty sit on stream overlays all day; add Twitch chat commands (Rusty) or multiplayer cats on one screen (Bongo).'
+- Theorycraft communities (The Tower's 64k subreddit, Egg Inc co-ops, Cookie Clicker wiki) are the long-tail marketing; expose enough math to argue about.
+- 'Store page: show the before/after in one GIF (empty screen to screen full of producers), state the session promise (''runs in the corner while you work'', ''about 4 hours, real ending'') and the price in the first line.'
+- Developer-face ad creatives and an active Discord replaced paid UA for The Tower.
+- 'Ride Steam idle moments: the 2024-25 desktop renaissance produced an idle-themed Next Fest; short-incremental lists on YouTube sold Nodebuster.'
+common_failures:
+- 'Illusion of progress: late game becomes pure waiting and spreadsheet min-maxing (Destructoid on Cookie Clicker, Clicker Heroes, Melvor late tiers).'
+- Dead zones from cost ratios that are too steep or price jumps between neighbouring tiers (Egg Inc's late hen-house cliff); players quit during the gap, not at the wall.
+- Slow, plain opening before the hooks land (Gamezebo on Egg Inc); the first reveal must come within a minute.
+- Optimal play hidden in external wikis and calculators; casual players feel dumb. Show cost, rate and payback in the UI.
+- Nothing left to decide once everything is automated (Rusty's Retirement shallow endgame); automation must free attention for a new problem.
+- 'New layers that only add a currency, so prestige two feels like prestige one: Clicker Heroes'' later game was criticised as waiting plus guide maths, while Cookie Clicker kept reframing itself with a garden, stock market and pantheon that each add a new verb.'
+- Minimal feedback and no guidance during mid-phase waits (Paperclips' ops/creativity stalls).
+- Pay-to-progress acceleration and spender brackets (The Tower), uncapped premium currency (Clicker Heroes).
+- Tradable rewards without anti-bot and anti-gambling design (Bongo Cat bot farms suppressing prices, restrictions then hurting real players).
+- 'Barely a game: no decisions at all; if the remaining input carries no choice, players and critics call it a spectator app.'
+- Peripheral games that are too animated distract workers or do not fit laptops; offer focus mode, vertical layout and zoom.
+- Coordination-heavy social layers (Egg Inc co-op meta) that casual players cannot join.
+checklist:
+- Can a new player make the first purchase within 30 seconds and see a second panel or resource within 60 seconds?
+- Does every producer show its cost, rate and payback time so the next decision is legible without a wiki?
+- Is the cost growth ratio between about 1.07 and 1.20 per copy, with multiplier spikes at copy milestones, and have you simulated the gaps between affordable upgrades for dead zones?
+- Does the first automation land within about 2 minutes, after a few dozen manual clicks, and visibly double the rate (Cookie Clicker's Grandma, Clicker Heroes' second hero)?
+- Is there always a goal at three time scales (seconds, session, real days)?
+- Does the first prestige (or first run end) land within 20-40 minutes, show its projected bonus first, and make run two visibly faster?
+- Is offline progress capped and stated openly, with a juicy return moment and nothing punished for absence?
+- Does each new layer add a mechanic or reframe the theme, not only a new currency?
+- Is there at least one source of surprise on top of the deterministic economy (random golden window, escalating tier names, ticker lines, hidden achievements)?
+- Is there still a real decision left after full automation, or a planned ending before the economy becomes self-sustaining?
+- Is every paid item cosmetic, capped, or a one-time permit, with odds published and anti-bot limits on anything tradable?
+- Can the game sit in peripheral vision (focus mode, low-motion option, small window) if your audience plays at work or on stream?
+fresh_twists:
+- 'Stealable desktop farm: combine desktop-strip-ui with stealable-income-engine and visible-status-in-shared-spaces, so friends'' strips sit next to yours (Bongo Cat''s shared screen) and can borrow or raid one earner, capped and with a lock timer, turning a solitary idler into a light social rhythm.'
+- 'Idle Balatro: graft multiplicative-scoring-engine and watch-the-machine-run onto a prestige-reset economy, so each reset is a ''hand'' where producers resolve one by one with rising pitch, and the reset screen is the jackpot moment instead of a menu.'
+- 'Finite idle with a genre twist: finite-idle-with-ending plus genre-shift-reveal and fourth-wall-break, a cosy cookie-style shop that slowly reveals it is something else and comments on your resets, in the Paperclips tradition but character-driven.'
+- 'Growth that bites back: growth-generates-threat plus single-fixed-defender, where your idle factory''s output draws waves to it, so economy and defence are one upgrade decision (The Tower meets Factorio pollution).'
+- 'Shared daily idle seed: shared-daily-seed plus finite-idle-with-ending, a 20-minute incremental puzzle with one fixed economy per day and a single-number-to-beat leaderboard, giving idle games a Wordle-style daily share.'
+- 'Workforce of collectibles: collectibles-as-workforce plus earned-automation plus variant-and-mutation-collection, where automation units are collected creatures that occasionally mutate into rare, visibly different workers with multiplied output (Rusty''s bots meets Grow a Garden mutations), without paid pulls.'
+- 'Savings as strategy: interest-on-savings plus geometric-cost-curve, paying capped interest on unspent currency so the eternal ''buy now vs. save'' question gets an explicit tempo lever and a visible projected-interest number.'
+- 'Typing as tower defence: desktop-strip-ui counting keystrokes plus single-fixed-defender, so your work literally fuels a tiny tower holding back waves in the taskbar, with runs resolving while you write.'
+reference_games:
+- cookie-clicker
+- universal-paperclips
+- the-tower
+- egg-inc
+- rustys-retirement
+- shapez-2
+- melvor-idle
+- nodebuster
+- clicker-heroes
+- bongo-cat

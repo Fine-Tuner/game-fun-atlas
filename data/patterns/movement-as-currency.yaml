@@ -6,32 +6,36 @@ kinds:
 - challenge
 - submission
 tier: situational
-description: The reward directly changes how the avatar moves (speed, jump, size), and that same stat is the key to the next area, so progress is felt in the hands and opens the map at once.
+description: "The reward directly changes how the avatar moves (speed, jump, size, a new mount), and that same stat is the key to the next area, so progress is felt in the hands and opens the map at once. Variant: traversal milestones such as a first flying mount (Palworld)."
 why_transferable: Embodied progression feels better than numbers in any action game.
 how_to_apply:
-- Grant +1 speed/jump per action.
-- Gate areas by that stat.
-- Add rebirth multipliers.
-- Tie area gates to a stat threshold shown on the gate.
+- Pick one movement stat (speed, jump height, size or mount type) as the main reward.
+- Grant it in small, visible increments for the core action (e.g. +1 speed per step) so the avatar permanently accelerates.
+- Gate areas by that stat and print the threshold on the gate, so the next goal is always in view.
+- On failure, send the player back to the start of the stretch but never take the stat away.
+- Add rebirth multipliers only after the first set of gates is exhausted, and clamp physics at extreme values.
 pitfalls:
-- Physics breaks at extreme values.
-- Shallow long-term.
+- Physics breaks at extreme values (clipping, overshooting gaps).
+- Shallow long-term; once the novelty of speed wears off there is little left.
+- Paid multipliers can dominate progression, which is pay-to-win aimed at young players.
+- The format is trivially cloned, so the window to stand out is short.
+twist_example: In a racing RPG, every race won adds top speed, and shortcuts on the world map open only above a posted km/h.
 keywords:
 - movement as currency
+- speed simulator
+- +1 speed
+- stat-gated areas
+- traversal upgrades
 - upgrade is the key
-- traversal milestone mounts
-- stat gated obby
-- steal an egg
-- palworld
-- fish it
+- mounts
 - 움직임이 곧 보상
-- 보상이 곧 이동 능력
-- 업그레이드가 곧 열쇠
+- 속도 시뮬레이터
+- 능력치 관문
 related:
-- variant-and-mutation-collection
-- show-the-odds
 - low-input-high-output
-- stealable-income-engine
+- prestige-reset
+- power-fantasy-escalation
+- depth-as-progression
 fits_categories:
 - survival-sandbox
 - roblox

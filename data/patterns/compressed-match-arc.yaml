@@ -6,36 +6,37 @@ kinds:
 - sensation
 - fellowship
 tier: situational
-description: Matches last 2-3 minutes (or first-to-N duels of seconds) with a fixed timer, an escalating final phase and an instant rematch.
+description: "A competitive match is compressed into a few minutes, with action in the first seconds, a visible timer, an escalating final phase and an instant rematch, so every match has a guaranteed climax and losing is cheap. Variants: the timed arena match with double resources and sudden death (Clash Royale, Brawl Stars), a show of short random rounds with mass elimination (Fall Guys), and first-to-5 duels with quick revenge (Rivals)."
 why_transferable: Fits mobile sessions and guarantees a climax in every match.
 how_to_apply:
-- Start action within seconds; remove setup phases.
-- Show a timer and change rules in the last phase (double resource, shrinking zone).
-- Provide a decisive instant-win condition.
-- Build a pool of short round types with different skills.
-- Rounds under 30 seconds.
+- "Cut every setup phase: players should be acting within about 5 seconds of spawning (no shop, farming or laning)."
+- Fix the length (e.g. 3:00) and show the timer, split into an opening and a final phase (the last 60 seconds).
+- "In the final phase change one rule that raises the stakes: double resource generation, a shrinking zone, or sudden-death overtime."
+- Add a decisive instant-win condition (destroy the king tower, first to 5 rounds) so comebacks stay possible until the last second.
+- Put the rematch or next-match button on the result screen with no loading, and keep the cost of a loss small.
+- Get depth from pre-match choices (deck, character, loadout) rather than from match length.
 pitfalls:
-- Very short matches limit strategic depth if not paired with deck or loadout choices.
+- Very short matches limit strategic depth unless paired with deck or loadout choices.
 - Players who fall behind early may feel there is no time to recover.
+- Stat-based progression (card levels) is felt more sharply in short matches and reads as pay-to-win.
+- A small pool of round types becomes repetitive fast (a common Fall Guys complaint).
+twist_example: In a co-op cooking game, a 3-minute rush-hour round whose last minute doubles the order rate gives a party mode with a guaranteed frantic finish.
 keywords:
 - compressed match arc
-- random round elimination show
-- quick duels with instant rematch
+- short match
+- three-minute match
 - escalating final phase
-- random round gauntlet
-- nonviolent battle royale
-- short duel rounds
-- lobby challenge pads
-- brawl stars
-- clash royale
+- sudden death
+- quick duel rematch
+- random round elimination show
 - 2~3분 압축 매치
-- 무작위 라운드 탈락전
+- 서든데스
 - 짧은 결투와 즉시 재대결
 related:
-- rotating-setting-same-rules
 - shared-resource-clock
-- pooled-co-op-goal
-- known-odds-hidden-order
+- tug-of-war-health
+- one-more-run
+- rotating-setting-same-rules
 fits_categories:
 - mobile-casual-competitive
 - coop-social

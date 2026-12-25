@@ -5,30 +5,36 @@ kinds:
 - discovery
 - fellowship
 tier: signature
-description: Hand players consumables or cursed objects whose effects are unknown or double-edged, so using one is a dare in front of friends. A good outcome is a shortcut; a bad one is a funny or terrifying disaster that everyone remembers.
+description: Hand players consumables or cursed objects whose effects are unknown or double-edged, so using one is a dare in front of friends. A good outcome is a shortcut; a bad one is a funny or terrifying disaster everyone remembers and retells.
 why_transferable: Daring a friend to use the unknown item is a social moment that works in any co-op game with consumables.
 how_to_apply:
-- Make 5-10 items with a clear upside and a hidden or random downside.
-- Show the item name and a vague hint but not the exact roll.
-- Make the result visible to the whole group (sound and animation).
-- Keep the table to 6-10 effects with at least two that are funny rather than lethal.
-- Make the outcome public and loud; the transfer value is the social dare, not the item.
-- Let the group learn item tendencies over sessions so daring evolves into informed risk-taking.
+- Make 6-10 items, each with a clear upside and a hidden, random or double-edged downside (mystery food, a monkey's paw, a cursed board).
+- Show the item's name and a vague hint, never the exact roll or odds.
+- Make at least two outcomes funny rather than lethal (a giant head, a squeaky voice), and keep lethal ones rare and foreshadowed.
+- Make the result public and loud - sound, animation, a visible body change - so the whole group sees the payoff; the transferable part is the dare, not the item.
+- Price the gamble in something the group shares (sanity, safety, time) so using it is worth arguing about.
 pitfalls:
-- If downsides are pure punishment players stop using the items.
-- Too many unknowns makes outcomes feel arbitrary instead of daring.
+- Once outcomes are documented on a wiki, the dare disappears; rotate or randomise effects.
+- Lethal outcomes late in a long session feel unfair rather than funny.
+- In solo play the social payoff vanishes.
+twist_example: In a kart racing party game, a mystery fuel can either triple speed or reverse steering for five seconds, so drivers dare each other to drink it before the final lap.
 keywords:
 - mystery consumable gamble
-- mystery consumable dare
-- cursed shortcut gamble
+- mystery item dare
+- cursed item
+- double-edged item
+- random effect food
 - phasmophobia
 - peak
 - 정체 모를 소모품 도박
+- 저주받은 물건
+- 랜덤 효과 아이템
 related:
 - proximity-voice-as-mechanic
-- shared-daily-seed
+- clumsy-body-comedy
 - sanity-as-resource
-- noise-attracts-threat
+- power-with-a-drawback
+- escalating-consequence-roulette
 fits_categories:
 - coop-social
 cost: low

@@ -1,0 +1,45 @@
+id: scripted-escape-chase
+name: Scripted escape set piece
+ko: 연출된 탈출 추격전
+kinds:
+- sensation
+- challenge
+tier: signature
+description: At the climax of an area, a threat (rising water, fire, a chasing monster) forces a continuous run forward through a hand-built gauntlet with no stops, testing every move the player has learned. Done well it is euphoric and becomes the moment players remember; variants are act-ending escapes with no checkpoints (Ori) and monster chases dropped between procedural rooms (Doors' Seek).
+why_transferable: Any game with movement can punctuate exploration or procedural play with a short authored chase, giving acts a clear peak.
+how_to_apply:
+- Place the escape at the end of an area or as a rare event, after all the moves it needs have been taught.
+- Make the threat visible and constantly advancing so the player always knows they must move.
+- Hand-build the route with readable lanes, obstacles and a few near-miss moments, and add a music cue that starts with the chase.
+- Keep it short (one to three minutes) and add a mid-chase checkpoint or quick restart to avoid replaying long stretches.
+- 'End with a clear release: safety, a view, a story beat.'
+pitfalls:
+- Long escapes with no checkpoints become frustrating difficulty spikes.
+- Unreadable routes cause trial-and-error deaths that feel unfair.
+- Using chases too often removes their peak quality.
+twist_example: In a cozy farming game, a once-a-season flood forces the player to herd their animals uphill through a scripted rush before the river breaks its banks.
+keywords:
+- escape sequence
+- chase scene
+- set piece
+- rising water
+- Seek chase
+- 탈출 시퀀스
+- 추격전
+- 연출 구간
+related:
+- random-section-assembly
+- arena-lock-boss-beat
+- tension-calm-alternation
+- instant-restart
+fits_categories:
+- action-platformer
+- roblox
+- narrative-puzzle
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 4
+debate_note: 'Added after retag review: Ori''s escapes and Doors'' Seek chase are authored peaks; random-section-assembly only mentions set pieces as a side note.'

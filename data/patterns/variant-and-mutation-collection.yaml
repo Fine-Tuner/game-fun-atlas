@@ -4,30 +4,37 @@ ko: 변종·돌연변이 수집
 kinds:
 - discovery
 tier: signature
-description: Collectibles can randomly gain visible mutations (glowing, frozen, giant) that multiply their value, layered on a predictable base loop. A moderate base list multiplied by size, weight, colour and mutation so each catch can be unique (Fisch claims 400,000+ variations per some fish).
+description: Collectibles randomly gain visible mutations or variants (glowing, frozen, giant, shiny) that multiply their value, layered on a predictable base loop. The predictable base keeps the gamble feeling like a bonus, and combining species, size and mutation means any catch might be unique (Fisch claims 400,000+ variations for some fish).
 why_transferable: Adds jackpot excitement without making the core loop feel like gambling you can lose.
 how_to_apply:
-- Keep the base item yield predictable.
-- Add 2-5 mutation types with clear visuals and stacking multipliers.
-- Tie some mutations to conditions (weather, night, incubator) players can partly plan around.
-- Use shader tints and scale for mutations so each needs no new sprite.
+- Keep the base loop and its yield predictable (a fruit always grows, a fish always bites).
+- Add 2-5 mutation types with clear visuals and stacking multipliers (e.g. Frozen x10, Shocked x50).
+- Combine mutations with size and weight rolls so variety multiplies without new species.
+- Tie some mutations to conditions players can partly plan around (weather, night, incubators) and announce shared events.
+- Use shader tints, particles and scale for mutations so each needs no new art.
 pitfalls:
 - Too many invisible multipliers confuse young players.
-- Mutation duplication bugs can wreck a trading economy.
+- Duplication bugs on mutated items can wreck a trading economy (as in Grow a Garden).
 - Variants that are not visible feel meaningless.
+- "Ethics: selling luck boosts for mutations is loot-box-like; avoid targeting minors."
+twist_example: In a dungeon crawler, let monsters occasionally drop a giant or golden variant of their usual loot with a visible aura and a multiplied sell value.
 keywords:
-- variant and mutation collection
-- mutation multiplier
-- combinatorial variant collection
-- grow a garden
-- steal an egg
-- fish it
-- 변종·돌연변이 수집
+- mutation
+- variants
+- shiny
+- rare variant
+- value multiplier
+- collection
+- 돌연변이
+- 변종 수집
+- 이로치
+- 희귀 변종
 related:
+- show-the-odds
 - world-jackpot-event
-- movement-as-currency
-- micro-skill-inside-routine
 - collection-checklist
+- player-trading-economy
+- micro-skill-inside-routine
 fits_categories:
 - mobile-casual-competitive
 - roblox

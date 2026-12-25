@@ -21,7 +21,7 @@ fun_factors:
   - kind: fantasy
     mechanic: Devil-fruit-style powers (Dragon, Kitsune, Dough, etc.) with flashy, screen-filling moves; mythical fruits as the visible status tier.
     why_it_works: Directly sells a popular anime power fantasy to kids who cannot play the licensed games; seeing a high-level player cast a giant dragon is aspirational advertising inside every server.
-    patterns: [ power-fantasy-escalation, visible-status-in-shared-spaces ]
+    patterns: [ familiar-ruleset-as-onboarding, visible-status-in-shared-spaces ]
     confidence: medium
     evidence:
       - type: article
@@ -37,11 +37,11 @@ fun_factors:
       - type: observation
         title: Fruit spawn and dealer rotation as played
         note: Spawn timer details from community guides, not checked.
-    patterns: [ world-jackpot-event, shared-restock-shop ]
+    patterns: [ shared-restock-shop ]
   - kind: challenge
     mechanic: A level ladder over 2,600 with island level gates, three Seas, raids and boss drops; each big update raises the cap.
     why_it_works: Clear long-term goal with frequent level-up feedback; raised caps re-open the ladder so veterans return on update day.
-    patterns: [ incremental-difficulty-ladder, rotating-setting-same-rules ]
+    patterns: [ the-game-keeps-getting-bigger ]
     confidence: medium
     evidence:
       - type: article

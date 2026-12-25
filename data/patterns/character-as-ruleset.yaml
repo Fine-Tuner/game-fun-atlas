@@ -5,35 +5,36 @@ kinds:
 - expression
 - fantasy
 tier: core
-description: Each playable character imposes one hard rule twist that redefines which items are good, so the same item pool replays differently. At scale this becomes a roster where every new hero is a content and marketing beat, but the fun is the broken assumption, not the roster size.
+description: Each playable character imposes one hard rule twist (12 weapon slots but weak weapons, melee only, a new resource) that changes which items in the shared pool are good, so the same content replays as a new puzzle. At scale this becomes a collectible roster where each new character is a content beat, but the fun is the broken assumption, not the roster size.
 why_transferable: Multiplies replay value from the same content pool cheaply.
 how_to_apply:
-- Give each character a strong constraint and bonus (e.g. 12 weapon slots but less damage each).
-- Track wins per character and difficulty as goals.
-- Make each character's rule invert which items are good so the item pool feels new.
-- Give each character one readable gimmick plus distinct silhouette and voice.
-- Ship 3 characters at MVP, each breaking one assumption the item pool relies on.
-- Write each character as one sentence that inverts an existing item's value; if no item flips, the character is just stats.
+- List the assumptions your item pool relies on (one weapon, ranged attacks, healing exists, you choose your upgrades).
+- For each character, write one sentence that breaks one assumption and flips the value of at least one existing item; if no item changes value, the character is just stats.
+- "Pair each rule with a readable identity: a distinct silhouette, voice and a one-line rule on the select screen."
+- Ship about 3 characters at launch, then add one rule-breaker per update, testing each against the full item pool for dead or broken builds.
+- Track wins per character and difficulty in a visible grid so mastering every character becomes a long-term goal.
 pitfalls:
-- Some characters become unplayable if rules are too harsh.
-- New players may not understand why familiar items suddenly perform badly.
-- 'Ethics: Monetise skins and access, not raw power; regulators and players punish pay-to-win heroes and opaque hero gacha.'
+- Rules that are too harsh make some characters unplayable or a chore to clear.
+- New players may not understand why familiar items suddenly perform badly; show the rule's effect in tooltips and the shop.
+- Roster growth through power creep (new characters simply stronger) erodes fairness in competitive modes.
+- "Ethics: monetise skins and access, not raw power; regulators and players punish pay-to-win heroes and opaque character gacha."
+twist_example: In a daily logic-puzzle game, let the player pick a 'solver' whose rule changes the board (diagonal moves only, gravity flipped), so one puzzle has several solutions.
 keywords:
 - character as ruleset
-- character roster as product
-- new resource new puzzle
-- character as collectible toy
-- character as product
-- ball x pit
-- brawl stars
-- brotato
+- character gimmick
+- playable character rules
+- character roster
+- rule-breaking hero
+- asymmetric characters
 - 캐릭터마다 다른 규칙
-- 캐릭터 로스터가 곧 상품
+- 캐릭터 기믹
+- 캐릭터 로스터
 related:
-- one-more-run
-- low-input-high-output
-- instant-restart
-- one-verb-interface
+- pick-one-of-few
+- slot-budget-loadout
+- power-with-a-drawback
+- opt-in-challenge-layers
+- meta-unlocks
 fits_categories:
 - roguelite
 - action-platformer

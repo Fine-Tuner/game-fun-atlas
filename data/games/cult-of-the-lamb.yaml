@@ -25,7 +25,7 @@ fun_factors:
   - kind: expression
     mechanic: Doctrine tablets offer a binary choice per unlock (for example inspire followers for faith versus intimidate them to work harder); rituals include sacrifice, feasts, fasting and weddings; dissenting followers can be reeducated, imprisoned or killed.
     why_it_works: Every choice defines what kind of leader you are, so cults look different between players and between runs. The designers said much of the design pushes the player toward evil, so cruelty is a real, rewarded option rather than flavor.
-    patterns: [ pick-one-of-few, irreversible-moral-tradeoffs ]
+    patterns: [ irreversible-moral-tradeoffs ]
     confidence: high
     evidence:
       - type: interview
@@ -47,7 +47,7 @@ fun_factors:
   - kind: challenge
     mechanic: Two halves fed by each other. Dungeons supply resources and followers, and the base supplies weapon and ability unlocks plus faith; base needs keep ticking on a day-night clock while you are away.
     why_it_works: Each half relieves fatigue from the other. A failed run still feeds the base, and a stable base makes runs stronger, so there is always a reason for one more trip. Leaving the cult for too long adds gentle risk.
-    patterns: [ meta-unlocks, one-more-run, gather-then-convert ]
+    patterns: [ gather-then-convert, tension-calm-alternation, meta-unlocks ]
     confidence: high
     evidence:
       - type: interview

@@ -23,7 +23,7 @@ fun_factors:
   - kind: discovery
     mechanic: Over one million fish variations from species, mutations and rarity modifiers, each shown with '1 in X' odds.
     why_it_works: Showing odds turns every rare catch into a bragging number and lets players feel the size of a jackpot; variable reward on every cast.
-    patterns: [ collection-checklist, show-the-odds, variant-and-mutation-collection ]
+    patterns: [ show-the-odds, variant-and-mutation-collection ]
     confidence: medium
     evidence:
       - type: article
@@ -48,7 +48,7 @@ fun_factors:
   - kind: challenge
     mechanic: Rod tiers, enchanting for stat buffs, charm crafting and island unlocks.
     why_it_works: A simple upgrade ladder gives clear next goals with almost no skill requirement, widening the audience compared with Fisch's skill minigame.
-    patterns: [ meta-unlocks, movement-as-currency ]
+    patterns: [ material-tier-ladder ]
     confidence: medium
     evidence:
       - type: article

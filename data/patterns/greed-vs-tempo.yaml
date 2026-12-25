@@ -5,40 +5,38 @@ kinds:
 - challenge
 - discovery
 tier: core
-description: 'Repeatedly force a choice between collecting more optional reward and staying safe: move on before the threat grows, explore the labelled dangerous pocket, invest in economy instead of defence early, or lower your own safety dial (torchlight) for better loot.'
+description: "Repeatedly offer optional reward that costs safety or time, so players keep weighing 'a bit more' against 'get out now', and disasters feel earned because the player chose the risk. Variants: risk-tiered exploration pockets (Against the Storm's glades), a self-set risk dial (Darkest Dungeon's torchlight), time as difficulty (Risk of Rain 2), a draining shared resource (Dead Rails fuel, Phasmophobia sanity), and the invest-versus-defend opening (Plants vs. Zombies)."
 why_transferable: Push-your-luck decisions are universally engaging and cheap to create.
 how_to_apply:
-- Make optional loot visible but off the critical path.
-- Attach a cost in time, health or risk to each detour.
-- Let a successful greedy route snowball.
-- Hide content in fogged pockets with a visible danger tier.
-- Make one cheap unit whose only job is generating currency.
-- Show the scaling clock visibly so detours feel like a deliberate bet.
+- "Pick the currency of risk: elapsed time that scales enemies, health, a fuel or light meter, or a rising danger level."
+- Place optional rewards off the critical path and label their danger tier visibly (small, dangerous, forbidden), so the gamble is informed.
+- Scale reward clearly with risk (e.g. a dangerous pocket pays about 2x, a forbidden one about 4x) and let a successful greedy run snowball.
+- Show the safety cost rising in real time (fuel draining, a difficulty bar climbing, light dropping) so players feel the moment to leave.
+- Offer an early invest-versus-protect choice where cheap economy pays later but leaves you exposed now; making the economy unit cheap teaches the lesson.
+- Make sure a cautious route can still win at lower reward, so greed stays a choice rather than a requirement.
 pitfalls:
-- If the dominant strategy is always 'loot everything', the tension disappears.
-- Slow or careful players feel punished.
-- Must keep reward value high enough to tempt detours.
+- If one side is always correct (always greed or always safe), the choice disappears.
+- Snowballing makes early bad luck unrecoverable.
+- Constant time pressure makes players skip content.
+- Hidden risk levels make disasters feel unfair rather than earned.
+twist_example: In a cozy fishing game, the rarest fish bite after dusk as lantern oil runs low, so one more cast trades a rare catch against paddling home in the dark.
 keywords:
 - greed vs safety
-- greed vs. tempo
-- risk-tiered exploration
-- invest versus defend
-- self-tuned risk dial
 - greed vs tempo
+- push your luck
+- risk-tiered exploration
+- self-tuned risk dial
 - time is difficulty
-- risk tiered exploration
-- fog pocket reveals
-- invest vs defend opening
+- invest vs defend
 - 욕심과 안전 사이
-- 욕심과 속도의 줄다리기
 - 위험도별 탐험 구역
-- 투자냐 방어냐 초반 선택
-- 스스로 조절하는 위험 다이얼
+- 투자냐 방어냐
 related:
-- meta-unlocks
+- advancing-doom-front
+- extract-or-lose-it
+- interest-on-savings
 - shared-fragile-base
-- friend-squad-roles
-- mood-ledger-thoughts
+- route-choice-map
 fits_categories:
 - roguelite
 - roblox

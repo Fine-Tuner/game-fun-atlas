@@ -6,36 +6,36 @@ kinds:
 - submission
 - challenge
 tier: core
-description: Dismantling returns full resources and optional modes remove failure and limits, so players experiment and redesign without fear.
+description: Building, placing and choosing can be undone at no cost - full refunds on dismantle, unlimited undo, routes that can be redrawn live, styles that can be swapped back - so players treat every design as a draft and experiment without fear. Any tension comes from a different limit (number of lines, puzzle logic) rather than from punishing edits. A stronger variant is a separate threat-free sandbox mode with no enemies, timers or resource limits.
 why_transferable: Lowering the cost of mistakes invites creativity in any builder.
 how_to_apply:
-- Refund 100% on deconstruction.
-- Make dismantle fast and mass-selectable.
-- Allow drag edits; agents finish their current task and follow new routes.
-- Make building free and reversible.
-- Keep scarcity on the number of lines, not edits.
+- Decide which limit carries the challenge (connector count, space, puzzle rules) and make everything else free to change.
+- Refund 100% on dismantle and make dismantling fast and mass-selectable (drag a box, one key).
+- "Allow live edits of running systems: when a route is redrawn, agents finish their current trip and then follow the new route."
+- Add unlimited or deep undo (e.g. 50 steps) for puzzles and placement, so frustration is about thinking, not execution.
+- Let tentative choices be stored and changed freely (names pencilled into a logbook, decoration styles) with no confirmation dialogs.
+- If you add a no-threat sandbox, keep it as a separate mode and leave the default with its intended pressure.
 pitfalls:
 - Removes some cost-of-mistake tension.
-- Makes some challenge trivial if editing is too powerful.
+- Makes some challenges trivial if editing is too powerful; free changes in a deduction game invite brute-force guessing unless answers are confirmed in batches.
+- A sandbox with no limits and no goals can drift into aimlessness.
+twist_example: In a fashion narrative game, every outfit piece can be returned for a full refund until the photo shoot, so players compose looks freely and only the shoot's theme constrains them.
 keywords:
-- free revision, no scarcity
-- free revision and undo
+- free revision
+- no scarcity
+- unlimited undo
+- full refund dismantle
+- non-destructive editing
 - no-scarcity sandbox
-- free refund rebuild
-- non destructive editing
-- no scarcity sandbox
-- threat free building zone
-- mini metro
-- gossip harbor
-- satisfactory
+- threat-free building
 - 부담 없는 고치기
-- 공짜로 고치고 되돌리기
+- 무제한 되돌리기
 - 결핍 없는 샌드박스
 related:
-- distinctive-constrained-art-style
-- story-as-currency-sink
 - scarce-connectors
-- rules-as-objects
+- evidence-elimination
+- parallel-puzzle-gating
+- easy-surface-deep-optimisation
 fits_categories:
 - survival-sandbox
 - narrative-puzzle

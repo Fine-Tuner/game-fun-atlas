@@ -5,28 +5,34 @@ kinds:
 - challenge
 - submission
 tier: core
-description: Death returns the player to the start of a short challenge in about a second with one button and no menus or lives. Failure leads back into play in one tap and under a few seconds, with no loading or menus in between.
+description: Death returns the player to the start of a short challenge in about a second, with one button and no menus, loading or lives. Failure costs almost nothing, so players treat each death as an experiment and retry dozens of times in a row.
 why_transferable: When failure costs a second, players experiment and enter flow; the same holds for puzzles, racing and even UI tutorials.
 how_to_apply:
-- Keep challenge units short (one screen, one room, a 20-60 second level).
-- Bind restart to a single key and skip all death animations after a brief beat.
-- Preserve the player's learned information (layout) but reset the state fully.
+- "Cut challenges into short units: one screen, one room, one boss phase or a 20-60 second level."
+- Bind restart to a single key (or restart automatically on death) and cut the death animation to under a second.
+- Remove loading between attempts by resetting state in memory instead of reloading the level.
+- Reset state fully but keep what the player learned (layout, enemy patterns) identical between attempts.
+- Frame the death count as a badge of persistence rather than a punishment.
 pitfalls:
-- Long run-backs to restart points quietly destroy this benefit (a common Silksong complaint).
+- Long run-backs to the restart point quietly destroy the benefit (a common Hollow Knight and Silksong complaint).
 - Without short challenge units the restart just becomes a long repeat.
-- Burying retry behind ads or upsells every time kills the loop.
+- Burying retry behind ads, lives or upsells kills the loop.
+twist_example: In a turn-based tactics game, let a lost battle restart instantly from turn one with identical enemy spawns, so each map plays like a fast puzzle.
 keywords:
 - instant restart
-- instant respawn
-- cuphead
-- royal match
-- celeste
+- quick retry
+- fast respawn
+- no loading
+- death counter
 - 즉시 재시작
+- 빠른 재도전
+- 바로 다시하기
 related:
-- single-number-to-beat
 - one-hit-choreography
-- distinctive-constrained-art-style
-- streak-at-risk
+- single-number-to-beat
+- one-more-run
+- forgiving-input
+- juicy-core-verb
 fits_categories:
 - action-platformer
 - mobile-casual-competitive

@@ -28,7 +28,7 @@ fun_factors:
       Between every wave, a shop of four random weapons/items (tiered by rarity) with locking and increasingly expensive rerolls; weapons of the same type combine into higher tiers; items trade stats (e.g. +damage, -speed).
     why_it_works: >-
       The shop gives an auto-chess style planning rhythm: calm pauses to think after intense waves. Players feel clever composing a build, and the lock/reroll controls give agency over luck.
-    patterns: [ pick-one-of-few, shop-between-waves, duplicate-merge-ladder ]
+    patterns: [ shop-between-waves, duplicate-merge-ladder ]
     confidence: high
     evidence:
       - type: store_page
@@ -44,7 +44,7 @@ fun_factors:
       Waves start at 20 seconds and grow to 60-90 s; a boss at wave 20; if you are overpowered the wave ends soon, if underpowered you die quickly and restart.
     why_it_works: >-
       Short bursts keep the player in flow; the difficulty self-corrects through brevity, and deaths cost little time, feeding one more run.
-    patterns: [ one-more-run, shop-between-waves ]
+    patterns: [ shop-between-waves ]
     confidence: high
     evidence:
       - type: review_analysis
@@ -88,7 +88,7 @@ fun_factors:
       Stacking the right items 'breaks' the simulation: a build can melt the wave-20 boss almost instantly with dozens of projectiles or turrets.
     why_it_works: >-
       Breaking the game feels like an earned discovery, and the escalation from fragile potato to screen-clearer is the payoff.
-    patterns: [ power-fantasy-escalation, hidden-combo-discovery ]
+    patterns: [ power-fantasy-escalation ]
     confidence: medium
     evidence:
       - type: review_analysis

@@ -44,7 +44,7 @@ fun_factors:
         title: Return of the Obra Dinn (Wikipedia)
         url: https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn
         needs_verification: false
-    patterns: [ frozen-moment-investigation, knowledge-as-progression ]
+    patterns: [ frozen-moment-investigation ]
   - kind: challenge
     mechanic: The central puzzle is identity, a Clue-like matrix of features versus names, rather than cause of death, which is usually visible.
     why_it_works: Pope changed focus late because cause of death was too easy to read. Identity requires cross-referencing many weak signals (accents, uniforms, bunk position, who someone is near), which makes the eventual click feel like detective work rather than spotting.
@@ -77,7 +77,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Chapters unlock as the player traces deaths backwards through the ship's voyage
-    patterns: [ frozen-moment-investigation ]
+    patterns: [ frozen-moment-investigation, environmental-lore-fragments ]
   - kind: expression
     mechanic: The logbook is the player's notebook; tentative names can be entered and changed freely without penalty.
     why_it_works: Holding hypotheses in the UI supports "maybe" thinking and reduces memory load, so players can focus on reasoning rather than bookkeeping.

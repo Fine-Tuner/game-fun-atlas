@@ -5,27 +5,41 @@ kinds:
 - challenge
 - fellowship
 tier: signature
-description: 'One powerful player hunts a group of weaker ones with different goals, giving two games in one. For example, in Forsaken: 8v1 asymmetric rounds with generators, stamina and per-character abilities.'
+description: "One powerful player hunts a group of weaker players who share a different goal, so a single map delivers two games: the hunter's power fantasy and the group's coordinated escape. Character kits with strengths and drawbacks on both sides turn matchups into a learnable meta."
 why_transferable: Asymmetry creates varied experiences from one map and strong spectating appeal.
 how_to_apply:
-- Give the group an objective (generators) and the hunter a timer.
-- Give each side distinct abilities.
-- Rotate the hunter role.
+- Give the group a multi-step objective spread across the map (e.g. 5 generators at 60-90 s each) and the hunter a clear win condition plus a round timer of about 3-5 minutes.
+- Make the hunter individually stronger (faster, downs in one or two hits) but unable to cover the whole map, so the group wins by spreading out and coordinating.
+- "Give each side distinct verbs: survivors get stamina, stealth and rescue; the hunter gets tracking tools and one power on a cooldown."
+- Add character kits with clear strengths and drawbacks so players learn matchups and theorycraft.
+- Rotate the hunter role with a visible queue or a chance weighted by rounds since a player last hunted.
+- Track win rates per map and character and patch toward roughly 40-60% for the hunter.
 pitfalls:
-- Balance swings.
-- Queue imbalance for the hunter role.
+- Balance swings after patches flip which side feels hopeless (a standing complaint in Forsaken).
+- Everyone wants the hunter role, so a 9-player lobby means long waits to play it.
+- One weak or absent survivor can sink the team, which breeds blame and toxicity.
+- A hunter who camps or tunnels one victim makes that player's round no fun at all.
+twist_example: In a heist game, one player is the building's security AI switching cameras and locking doors while four thieves try to crack the vault before the police arrive.
 keywords:
-- asymmetric 1 vs many
-- murder mystery 2
-- forsaken
-- 1대 다수 비대칭
+- asymmetric multiplayer
+- 1 vs many
+- hunter vs survivors
+- 8v1
+- killer role
+- asymmetric horror
+- 비대칭 대전
+- 1대 다수
+- 술래와 생존자
+- 추격자 역할
 related:
-- tiny-hidden-role-round
-- one-rule-per-monster
 - rescue-is-a-mechanic
-- collection-checklist
+- tiny-hidden-role-round
+- noise-attracts-threat
+- proximity-voice-as-mechanic
+- compressed-match-arc
 fits_categories:
 - roblox
+- coop-social
 cost: medium
 scores:
   producer: 2

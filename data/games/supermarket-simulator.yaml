@@ -26,7 +26,7 @@ fun_factors:
   - kind: submission
     mechanic: First-person physical tasks with no fail pressure. Each item is placed individually on shelves, and every sale is scanned and paid by hand.
     why_it_works: Simple, repetitive, readable actions are almost meditative. Players feel productive with no ambiguity about what to do, and the real-world familiarity means zero learning cost.
-    patterns: [ satisfying-visible-cleanup ]
+    patterns: [ satisfying-visible-cleanup, familiar-ruleset-as-onboarding ]
     confidence: medium
     evidence:
       - type: store_page
@@ -49,7 +49,7 @@ fun_factors:
   - kind: fantasy
     mechanic: Profits buy product licenses (new categories), more shelves and fridges, store expansions and decor; staff can be hired to take over checkout and restocking.
     why_it_works: The player first does every job, then pays to delegate it, so automation feels earned and the store's visible growth reflects the player's effort. This is the small-business-owner fantasy in a clear before-and-after.
-    patterns: [ low-input-high-output, earned-automation ]
+    patterns: [ earned-automation ]
     confidence: medium
     evidence:
       - type: store_page
@@ -83,7 +83,7 @@ fun_factors:
         title: Steam page (co-op for up to four friends)
         url: https://store.steampowered.com/app/2670630/
         needs_verification: false
-    patterns: [ three-word-rules ]
+    patterns: [ instantly-readable-clip, friend-squad-roles ]
 
 hooks: [ low_price, streamer_friendly, early_access_iteration, word_of_mouth, co_op ]
 

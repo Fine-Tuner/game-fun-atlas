@@ -1,35 +1,41 @@
 id: collectibles-as-workforce
 name: Collectibles as workforce
-ko: 수집한 것이 일꾼
+ko: 모은 캐릭터가 일꾼
 kinds:
 - fantasy
 - submission
 - expression
 tier: signature
-description: Collected creatures, characters or cards have practical uses (staffing your base, boosting a run when bonded), so every catch matters beyond the album.
+description: "Collected creatures, characters or cards have a job beyond the album: they staff the base or shape the run's options, so even common catches matter. Variants are base workers with job aptitudes (Palworld) and a collection that becomes the run's deck (Umamusume support cards)."
 why_transferable: Doubling the value of collection items deepens any collection loop and adds an idle layer.
 how_to_apply:
-- Give each collectible 1-3 job aptitudes with levels.
-- Let them operate stations autonomously when assigned.
-- Add needs (food, rest, mood) to create light management.
-- Let collected units appear as tiles or helpers in the run.
-- Give each collectible a visible job animation so work becomes personality.
+- Give each collectible 1-3 job aptitudes with levels (e.g. Mining 3, Kindling 2) or one clear run effect.
+- When assigned, let it work a station autonomously with a visible job animation, so labour reads as personality.
+- Make commons useful for low-tier jobs and let rares unlock new stations or bigger multipliers.
+- Add light needs (food, rest, mood) that ask for a little attention, not constant babysitting.
+- Make swapping the active roster easy (a box, deck slots) so deciding who works where is the core decision.
 pitfalls:
-- Worker AI pathing bugs break the fantasy quickly.
-- Ethical/dark framing can alienate some players.
-- 'Ethics: Ties gacha pulls to run power; strong pay pressure.'
+- Worker AI pathing bugs break the fantasy quickly (Palworld early access).
+- Grim forced-labour framing can alienate some players; keep the tone comic or consensual.
+- Needs that tick too fast turn the base into chores.
+- "Ethics: tying gacha pulls to run power creates strong pay pressure."
+twist_example: In a detective game, recruited informants are sent to stake out districts overnight, and each one's skill (shadowing, lockpicking, gossip) decides which clues come back by morning.
 keywords:
 - collectibles as workforce
-- collection as build deck
+- creature workers
+- base automation
+- collection as deck
 - palworld
-- umamusume pretty derby
-- 수집한 것이 일꾼
-- 수집이 곧 빌드 덱
+- umamusume
+- 수집 일꾼
+- 모은 캐릭터 활용
+- 서포트 카드 덱
+- 거점 자동화
 related:
-- push-your-luck-training
-- legacy-from-past-runs
-- movement-as-currency
-- familiar-ruleset-as-onboarding
+- earned-automation
+- offline-progress-return-gift
+- collection-checklist
+- care-builds-attachment
 fits_categories:
 - survival-sandbox
 - mobile-rpg-idle

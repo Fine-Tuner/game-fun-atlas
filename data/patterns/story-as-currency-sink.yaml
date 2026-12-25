@@ -1,28 +1,39 @@
 id: story-as-currency-sink
 name: Story as currency sink
-ko: 이야기가 화폐의 쓸모
+ko: 화폐로 여는 이야기
 kinds:
 - narrative
 tier: situational
-description: 'The main soft currency has one emotional purpose (unlocking the next story scene or restoration step), and the next beat is highlighted at session start. For example, in Gossip Harbor: Merge & Story: coins have almost one purpose, advancing a linear drama (mystery, romance, family conflict) and restoring the restaurant.'
+description: The main soft currency has one emotional purpose, unlocking the next story scene or restoration step, so grinding becomes page-turning and spending never feels like a choice to agonise over. Gossip Harbor highlights the next beat at session start and spends coins almost only on its drama and restaurant.
 why_transferable: Curiosity gaps motivate grinding in any genre and remove decision fatigue around spending.
 how_to_apply:
-- Give the core currency a single sink tied to story progress.
-- End scenes on cliffhangers.
-- Show the next beat's cost on session open.
+- Give the core currency a single sink tied to story progress (scenes, restoration steps).
+- Price each beat so a typical session of 10-15 minutes earns roughly one beat.
+- Highlight the next beat and its cost when the session opens.
+- End each scene on a cliffhanger or open question.
+- Plan the writing pipeline weeks ahead, since a linear story runs out faster than the economy.
 pitfalls:
 - Weak writing makes the sink feel like a chore.
 - Linear stories run out; plan content pipelines.
+- Energy walls that stretch beats out (one Gossip Harbor estimate was 43 days for a decoration chain) make the story feel held hostage.
+- "Ethics: ads that promise story drama or gameplay not in the game mislead players."
+twist_example: In a tower-defence game, leftover gold after each level goes to rebuilding the hero's hometown, and each rebuilt house unlocks one villager's story scene.
 keywords:
 - story as currency sink
-- single purpose soft currency
-- gossip harbor
-- 이야기가 화폐의 쓸모
+- story progression
+- merge story
+- restoration
+- cliffhanger
+- single currency sink
+- 이야기 소비처
+- 스토리 진행
+- 머지 스토리
+- 복원
 related:
 - duplicate-merge-ladder
-- free-revision
 - offline-progress-return-gift
-- rotating-setting-same-rules
+- satisfying-visible-cleanup
+- relationship-meter-events
 fits_categories:
 - mobile-casual-competitive
 cost: medium

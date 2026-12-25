@@ -1,0 +1,47 @@
+id: pause-anywhere-sessions
+name: Pause-anywhere sessions
+ko: 언제든 멈출 수 있는 판
+kinds:
+- submission
+- challenge
+tier: core
+description: Play is turn-based or fully pausable with no timers or reflex demands, a run lasts under an hour, and any decision can be left mid-thought and resumed later. The game becomes a modern solitaire that fits commutes, second screens and tired evenings, and its depth comes from thinking rather than speed (Balatro).
+why_transferable: Removing time pressure widens the audience to mobile and casual players without simplifying the strategy.
+how_to_apply:
+- 'Make every decision wait for the player: no turn timers, no real-time threats during choices.'
+- Save state automatically after every action so closing the app loses nothing.
+- Keep runs between 20 and 60 minutes with natural break points.
+- Pair it with calm presentation (looping music, soft visuals) so the low-pressure promise is felt.
+- Put difficulty into decisions and run goals rather than execution.
+pitfalls:
+- Without some pressure (scores, goals, rising targets) the game can feel aimless.
+- Long animations between decisions break the relaxed flow; let players speed them up.
+- Mid-run saves that break on updates destroy trust.
+twist_example: A tactical heist game where the clock only advances when you commit a move, so a whole bank job can be planned across three bus rides.
+keywords:
+- turn-based
+- untimed
+- pause anytime
+- modern solitaire
+- commute game
+- second screen
+- 턴제
+- 언제든 멈춤
+- 무시간 압박
+related:
+- no-timer-placement-puzzle
+- compressed-match-arc
+- rising-quota-pressure
+- low-input-high-output
+fits_categories:
+- roguelite
+- strategy-tactics
+- mobile-casual-competitive
+- narrative-puzzle
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 5
+  market: 4
+debate_note: 'Added after retag review: Balatro''s untimed solitaire session drove its mobile sales; no pattern described pausable low-pressure sessions.'

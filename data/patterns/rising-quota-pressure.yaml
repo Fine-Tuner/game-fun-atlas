@@ -4,29 +4,35 @@ ko: 짧은 마감의 오르는 할당량
 kinds:
 - challenge
 tier: signature
-description: 'A single shared number (profit or views) must be reached every few days; it rises each cycle and failure ends the run. For example, in Content Warning: three-day view quota, one dive per day, one upload per recording, oxygen timer underground.'
+description: A single shared number (profit, views) must be reached every few days; it rises each cycle and missing it ends the run. Each cycle gets a beginning, a middle and a desperate last day, and the group argues about how much risk to take to make quota.
 why_transferable: A clear shared target gives emergent chaos a spine and creates natural run arcs in any genre.
 how_to_apply:
-- Show the quota and days left permanently.
-- Use 3-day cycles so each run has a beginning, a middle and a desperate last day.
-- Let players choose riskier locations or behaviour to catch up.
-- Display the quota and days left on every screen; raise it by a fixed percentage.
+- Show the quota, the current total and days left on every screen.
+- Use short cycles (3 in-game days, about 15-20 minutes) and raise the quota by a fixed percentage or curve each cycle.
+- "Offer catch-up levers: riskier locations, longer stays, selling at a worse rate."
+- Make failure end the run for the whole group, so the risk decision is shared.
+- Tune the curve against measured player income so a typical crew fails between cycle 3 and 6, not at random.
 pitfalls:
 - If the quota scales faster than player power, runs feel doomed; if slower, tension vanishes.
 - Fixed run endings can feel abrupt to groups who want to keep playing.
+- Once the monsters and maps are known, meeting quota becomes routine and retention drops.
+twist_example: In a cosy bakery sim, a landlord raises the rent every week, and the last morning before payday always turns into a frantic baking push.
 keywords:
-- rising quota with a short deadline
-- rising quota pressure
-- limited attempts per cycle
-- lethal company
-- repo
-- content warning
-- 짧은 마감의 오르는 할당량
+- quota
+- rising quota
+- deadline
+- profit target
+- run pressure
+- 할당량
+- 오르는 할당량
+- 마감 압박
+- 목표 금액
 related:
-- proximity-voice-as-mechanic
-- footage-as-loot
-- clumsy-body-comedy
 - extract-or-lose-it
+- footage-as-loot
+- greed-vs-tempo
+- pooled-co-op-goal
+- single-number-to-beat
 fits_categories:
 - coop-social
 cost: low

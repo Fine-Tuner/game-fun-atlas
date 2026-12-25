@@ -6,32 +6,37 @@ kinds:
 - sensation
 - submission
 tier: signature
-description: Routine care tasks (cooking favourites, building homes, hugging) for specific characters build attachment, and a required, ceremonial goodbye turns that attachment into the game's strongest moment.
+description: "Routine care for specific characters (cooking their favourite food, meeting need bubbles, a hug) builds attachment through action rather than exposition, so players care because they did the caring. Variants: pet raising with visible growth stages (Adopt Me), a daily visit that doubles as resource collection (Blue Archive's café), and a required, ceremonial goodbye that turns all that care into the game's strongest moment (Spiritfarer)."
 why_transferable: Investment through action creates stronger bonds than exposition in any genre.
 how_to_apply:
-- Give each character specific needs and preferences.
-- Make the player's resource loop serve those needs.
-- Reveal backstory as needs are met.
-- Make the goodbye a player-initiated action needed to progress.
+- Give each character 2-4 written needs and preferences (favourite dish, a dislike, a regret), not generic stats.
+- Route the main resource loop into those needs so gathering and crafting exist to look after someone.
+- Make at least one care act a tactile verb with a unique animation per character (hug, pat, feed) instead of a menu option.
+- "Show a visible payoff for care: growth stages, bond level or mood, and reveal a piece of backstory at each threshold."
+- Cap repeatable rewards (e.g. one gift's worth of bond points per day) so care stays a ritual rather than a spam loop.
+- If the story allows, end the bond with a player-initiated farewell that is needed to progress and leaves a memorial (an empty house, a constellation).
 pitfalls:
-- Care tasks that become grind dilute attachment.
-- If spammable for big rewards, it becomes mechanical.
-- Becomes a chore if mandatory and unvarying.
+- Care tasks that turn into fetch-quest grind dilute attachment (Spiritfarer's middle 30-40 hours).
+- If care is spammable for big rewards, it becomes mechanical.
+- Per-character interaction content is expensive; Blue Archive's director called it the costliest resource to make, and late characters get rushed.
+- "Ethics: monetising a child's attachment to a pet (paid potions, scarce pets that are traded and scammed) exploits the bond the design created."
+twist_example: In a space-trucking game, the ship's AI co-pilot asks for particular music and scenic detours, each indulgence unlocks one of its memories, and the final delivery requires decommissioning it.
 keywords:
 - care builds attachment
-- mandatory goodbye payoff
-- affection as verb
-- memorial remnant
-- stardew valley
-- blue archive
-- spiritfarer
-- 돌봄이 애착을 만든다
-- 반드시 겪는 작별
+- nurture loop
+- pet raising
+- affection verb
+- bond points
+- mandatory goodbye
+- 돌봄
+- 애착
+- 반려동물 키우기
+- 작별
 related:
-- activity-as-social-excuse
 - relationship-meter-events
-- tension-calm-alternation
 - daily-cycle-pacing
+- needs-as-buffs
+- environmental-lore-fragments
 fits_categories:
 - cozy-sim
 - mobile-rpg-idle

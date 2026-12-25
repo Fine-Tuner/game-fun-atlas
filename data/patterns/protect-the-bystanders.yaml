@@ -5,27 +5,35 @@ kinds:
 - challenge
 - fantasy
 tier: signature
-description: 'Make the loss condition damage to third parties (cities, civilians, a cargo) rather than the player''s units, so units become tools to sacrifice. For example, in Into the Breach: the run''s health is a shared Power Grid (max 7 points) that drops when civilian buildings take damage.'
+description: The loss condition is damage to third parties (cities, civilians, cargo) rather than to the player's units, so units become tools the player is willing to sacrifice. The tension flips from self-preservation to protectiveness, and bold body-blocks become the smart play.
 why_transferable: Shifting what is at stake changes risk behaviour and creates heroic body-block moments in any combat genre.
 how_to_apply:
-- Create a small shared health pool tied to objects on the map (e.g. 7 grid points).
-- Fully heal player units between encounters.
-- Have enemies target the protected objects, not only the player.
+- Create a small shared health pool tied to objects on the map (e.g. 7 grid points for the whole run).
+- Fully heal or return player units between encounters so losing one costs little in the long run.
+- Have enemies target the protected objects and telegraph those attacks a turn ahead.
+- Give tools that push, block or redirect attacks so protection is a puzzle rather than an HP race.
 pitfalls:
 - If units are too disposable, unit progression loses meaning.
-- Escort-mission frustration if bystanders behave stupidly.
+- Escort frustration if bystanders move or act stupidly; keep them static or predictable.
+- With a tiny pool, small misreads of attack order feel brutal (Into the Breach).
+twist_example: In a tower-defence game, towers are cheap and expendable, and the score is how many villagers' houses survive each wave.
 keywords:
-- protect the bystanders as your health
-- protect the bystanders health
-- expendable units precious objective
-- plants vs zombies
+- protect the bystanders
+- civilians as health
+- power grid
+- sacrifice units
+- escort
 - into the breach
-- 내 유닛보다 지켜야 할 것
+- 민간인 보호
+- 지켜야 할 것
+- 전력망 체력
+- 유닛 희생
 related:
-- single-undo-per-encounter
-- displacement-over-damage
 - telegraphed-intent
-- new-toy-every-level
+- displacement-over-damage
+- single-undo-per-encounter
+- expendable-roster
+- shared-fragile-base
 fits_categories:
 - strategy-tactics
 cost: low

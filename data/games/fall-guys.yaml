@@ -44,7 +44,7 @@ fun_factors:
         title: Fall Guys - Wikipedia (pillars, explained in three words)
         url: https://en.wikipedia.org/wiki/Fall_Guys
         needs_verification: false
-    patterns: [ three-word-rules, forgiving-input ]
+    patterns: [ three-word-rules, instantly-readable-clip ]
   - kind: discovery
     mechanic: Each show draws rounds at random from several types (Course, Survival, Points, Team, Logic, Final), so no two shows are the same and rounds vary in skill demand.
     why_it_works: Variety resets attention every two minutes and gives different players their moment; a weak racer might win the logic round. Uncertainty about the next round keeps anticipation high.
@@ -54,7 +54,7 @@ fun_factors:
         title: Fall Guys - Wikipedia (level types)
         url: https://en.wikipedia.org/wiki/Fall_Guys
         needs_verification: false
-    patterns: [ compressed-match-arc ]
+    patterns: [ random-section-assembly, compressed-match-arc ]
   - kind: fellowship
     mechanic: Mass elimination with a cut-off count per round and team rounds (e.g. Wall Guys, team games) that create brief cooperation among strangers.
     why_it_works: Battle royale tension (only one wins) without violence; team rounds create temporary alliances and grudges, and grabbing other players creates spontaneous rivalries.
@@ -74,7 +74,7 @@ fun_factors:
         title: Joe Walsh on season themes (Game Developer)
         url: https://gamedeveloper.com/design/q-a-designing-for-seasons-in-bumbling-platform-royale-i-fall-guys-i-
         needs_verification: false
-    patterns: [ rotating-setting-same-rules ]
+    patterns: [ visible-status-in-shared-spaces, rotating-setting-same-rules ]
 
 hooks: [ streamer_friendly, short_session, free_updates, word_of_mouth ]
 

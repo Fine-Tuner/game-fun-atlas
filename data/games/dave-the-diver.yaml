@@ -46,7 +46,7 @@ fun_factors:
   - kind: sensation
     mechanic: Pixel characters over 3D environments; exaggerated anime-style cutscenes for Bancho's cooking, recipe upgrades and boss intros.
     why_it_works: Big, comic presentation turns routine actions (a new dish) into a show, so progress feels celebrated. Humor and personality make players screenshot and share.
-    patterns: [ juicy-core-verb, ritualized-reveal ]
+    patterns: [ ritualized-reveal ]
     confidence: medium
     evidence:
       - type: observation
@@ -70,7 +70,7 @@ fun_factors:
         title: "Game Developer: everything is tied to Dave, side events as ordinary unexpected days"
         url: https://www.gamedeveloper.com/design/dave-the-diver
         needs_verification: false
-    patterns: [ relationship-meter-events ]
+    patterns: []
   - kind: fantasy
     mechanic: Restaurant progression through Cooksta followers and star rank; recipe upgrades raise dish prices; staff can be hired and trained.
     why_it_works: The small-business owner fantasy has visible growth (more customers, better reviews) that directly reflects how well you dived, tying effort to status.

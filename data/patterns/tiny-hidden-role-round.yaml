@@ -6,29 +6,37 @@ kinds:
 - fantasy
 - challenge
 tier: signature
-description: A 2-4 minute round with three roles (killer, detective, innocent) that kids understand without tutorial. Each round randomly assigns one rare high-power role (murderer, killer); waiting for it drives replay.
+description: A 2-4 minute round with three secret roles (murderer, sheriff, innocents) simple enough for children to learn without a tutorial, where one random player gets a rare high-power role. Suspicion and bluffing produce instant social stories, and every new round is a lottery for the fun role, which drives "one more round".
 why_transferable: Minimal rules, maximal social drama; fits any multiplayer party game.
 how_to_apply:
-- Show role card at round start.
-- Give innocents a busywork objective (coins).
-- Give the detective one risky shot.
+- Define three roles with one-line goals, one hunter who must hide in the crowd, one defender with a single risky shot (a miss can kill an innocent), and everyone else surviving.
+- Reveal each player's role privately on a full-screen card at round start, and keep the round to 2-4 minutes on a small map.
+- Give innocents a light busywork goal (collecting coins) so they keep moving and mixing instead of hiding.
+- Pick the rare role randomly but weight it toward players who have waited longest, and show their chance so the wait feels fair.
+- End with a fast reveal of who was who and drop straight into the next round to keep stories flowing.
 pitfalls:
-- Teaming and metagaming in public lobbies.
-- Long droughts frustrate - add pity timers.
+- Teaming and metagaming in public lobbies spoil rounds (Murder Mystery 2's teamers and murderer camping).
+- Long droughts without the rare role frustrate; add a pity system and avoid selling better odds for it.
+- Rounds feel samey after years with no new maps or modifiers.
+twist_example: In a cosy farming co-op, one player each harvest day is secretly the "fox" who must steal eggs unnoticed while the others guard the coop.
 keywords:
-- tiny hidden-role round
-- tiny hidden role round
-- rare power role lottery
+- hidden role
+- social deduction
+- murderer sheriff innocent
+- rare role lottery
+- short party round
 - murder mystery 2
-- forsaken
 - 짧은 숨은 역할 라운드
+- 마피아 게임
+- 숨은 역할
 related:
+- licensed-betrayal
 - asymmetric-1-vs-many
-- one-rule-per-monster
-- rescue-is-a-mechanic
-- collection-checklist
+- compressed-match-arc
+- dead-chat-commentary
 fits_categories:
 - roblox
+- coop-social
 cost: low
 scores:
   producer: 3

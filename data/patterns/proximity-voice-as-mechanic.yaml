@@ -5,28 +5,36 @@ kinds:
 - fellowship
 - sensation
 tier: signature
-description: 'Voice chat fades with distance and walls (and is cut on death), so staying in contact is a resource players can lose; losing a friend''s voice mid-sentence becomes the scariest or funniest moment. For example, in Lethal Company: proximity voice chat with room echo; you hear teammates only when close or via walkie-talkies.'
+description: Voice chat fades with distance and walls and is cut on death, so staying in contact becomes a resource players can lose; a friend's voice cutting out mid-sentence is the scariest or funniest moment. In Lethal Company, teammates are heard only nearby or by walkie-talkie, while the dead keep talking among themselves.
 why_transferable: Any co-op game where separation is possible gains tension and comedy when communication depends on position.
 how_to_apply:
-- Build in-game positional voice with falloff and room reverb rather than relying on Discord.
-- Add items or roles (walkie-talkies, radios) that extend range at a cost (slot, battery).
-- Design levels that naturally split groups (branching corridors, vertical shafts).
+- Build positional voice into the game with distance falloff (e.g. clear at 5 m, silent at 30 m), wall muffling and room reverb.
+- Design levels that naturally split the group (branching corridors, vertical shafts, objectives in two places).
+- Add range extenders with a cost, such as a walkie-talkie that takes an inventory slot and drains battery.
+- Cut the dead off from the living but let them talk with each other as spectators.
+- "Make in-game voice better than Discord: avatar mouth movement, echo, and noise that monsters can hear."
 pitfalls:
 - Without a reason to split up, proximity chat is just a worse Discord.
-- Players bypass it with external voice apps; make in-game audio better than the alternative (echo, muffling, avatar mouth).
-- 'Ethics: Voice features with minors need age verification and moderation on Roblox and consoles.'
+- Players bypass it with external voice apps; make in-game audio better than the alternative.
+- "Ethics: voice features with minors need age verification and moderation on Roblox and consoles."
+twist_example: In a co-op heist game, thieves hear each other only within a few rooms and guards hear them too, so splitting up to crack two safes means going quiet.
 keywords:
-- proximity voice as a mechanic
-- proximity voice as mechanic
-- lethal company
-- phasmophobia
-- peak
-- 거리 기반 음성 채팅
+- proximity voice chat
+- positional voice
+- spatial audio
+- walkie-talkie
+- voice falloff
+- dead chat
+- 근접 음성 채팅
+- 거리 기반 보이스
+- 무전기
+- 공간 음향
 related:
 - noise-attracts-threat
-- mystery-consumable-gamble
+- dead-chat-commentary
 - co-carry-physics
-- rising-quota-pressure
+- friend-squad-roles
+- rescue-is-a-mechanic
 fits_categories:
 - coop-social
 cost: medium

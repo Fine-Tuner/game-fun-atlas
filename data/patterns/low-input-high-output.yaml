@@ -5,30 +5,35 @@ kinds:
 - submission
 - sensation
 tier: core
-description: 'Automate most actions (attacking, aiming) so a minimal input (moving, one button) drives a lot of on-screen action. For example, in Ball x Pit: each ball bounces off walls and enemies many times per throw, so one shot produces a cascade of hits.'
+description: Automate most actions (aiming, firing, collecting) so one small input, moving or a single tap, drives a cascade of on-screen action. The player feels mighty with almost no effort while the remaining input carries the skill. Variants are move-only auto-attack (Vampire Survivors), physics ricochet cascades (Ball x Pit) and idle production with occasional check-ins.
 why_transferable: Letting one small input trigger a cascade of action suits mobile, idle and casual audiences in any theme.
 how_to_apply:
-- Pick the one input that still carries skill (e.g., positioning) and automate the rest.
-- Move depth into between-action decisions.
-- Escalate on-screen output (projectiles.
-- Keep one real skill input; spectating feels good briefly but erodes agency.
-- Numbers) as power grows so minimal input feels mighty.
+- Pick the one input that still carries skill (positioning, aim angle, timing) and automate the rest.
+- Make each input trigger many results (bounces, chains, swarms of pets) with clear hit feedback.
+- Move depth into between-action decisions (level-up picks, loadouts, upgrades).
+- Escalate output as power grows (more projectiles, bigger numbers) so the same small input feels stronger over time.
+- "Keep the field readable at peak output: fade minor effects and keep threats high-contrast."
 pitfalls:
-- If the remaining input carries no skill, the game becomes a spectator experience.
-- Screen clutter can make the remaining input unreadable.
+- If the remaining input carries no skill, the game becomes spectating (critics felt Ball x Pit wins were predetermined).
+- Late-run clutter hides the threats the one input must react to (Vampire Survivors).
+- With so little skill expression, paid multipliers easily dominate progression.
+twist_example: In a city-builder, the mayor drags one road per turn and houses, shops and traffic bloom automatically along it.
 keywords:
-- low input, high output
 - low input high output
+- auto attack
+- auto battle
+- one button
 - ricochet cascade
-- cookie clicker
 - vampire survivors
-- grow a garden
-- 적은 조작, 큰 결과
+- 적은 조작
+- 자동 공격
+- 원버튼
+- 큰 결과
 related:
-- show-the-odds
-- movement-as-currency
-- offline-progress-return-gift
-- variant-and-mutation-collection
+- juicy-core-verb
+- earned-automation
+- power-fantasy-escalation
+- move-or-shoot-tension
 fits_categories:
 - roguelite
 - cozy-sim

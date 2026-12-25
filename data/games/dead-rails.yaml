@@ -54,7 +54,7 @@ fun_factors:
       - type: observation
         title: Landmarks along the route
         note: Landmark list from community knowledge, not verified.
-    patterns: [ shared-fragile-base ]
+    patterns: [ random-section-assembly ]
   - kind: expression
     mechanic: Bonds earned per run unlock classes with different starting kits and perks.
     why_it_works: Meta-progression gives losing runs a payout and gives friend groups complementary roles.

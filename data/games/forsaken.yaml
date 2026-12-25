@@ -40,7 +40,7 @@ fun_factors:
         title: "Forsaken's Floral Update (RoWatcher)"
         url: https://rowatcher.com/news/forsaken-s-floral-update-drives-the-survival-horror-hit-past-86k-players
         needs_verification: false
-    patterns: [ asymmetric-1-vs-many ]
+    patterns: [ asymmetric-1-vs-many, character-as-ruleset ]
   - kind: fellowship
     mechanic: Being the killer is a rare, high-agency turn; survivors coordinate rescues and stuns.
     why_it_works: The most dangerous thing on the map is another human, so stories are emergent and social; the rare killer turn is a lottery reward.
@@ -48,7 +48,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Killer selection per round
-    patterns: [ tiny-hidden-role-round ]
+    patterns: [ asymmetric-1-vs-many, rescue-is-a-mechanic ]
   - kind: discovery
     mechanic: Secret quest chains (Jane Doe unlocked through a four-part quest in the hidden Basement under the lobby) and limited-time events.
     why_it_works: Hidden unlocks create rumours, guides and lobby exploration; a free unlock via secret earns goodwill.
@@ -58,11 +58,11 @@ fun_factors:
         title: "Forsaken's Floral Update (RoWatcher)"
         url: https://rowatcher.com/news/forsaken-s-floral-update-drives-the-survival-horror-hit-past-86k-players
         needs_verification: false
-    patterns: [ the-game-keeps-getting-bigger ]
+    patterns: [ knowledge-as-progression ]
   - kind: expression
     mechanic: Characters bought with earned points; prestige skins and event skins.
     why_it_works: A visible roster collection; prestige skins signal veteran status.
-    patterns: [ collection-checklist ]
+    patterns: [ visible-status-in-shared-spaces ]
     confidence: medium
     evidence:
       - type: article

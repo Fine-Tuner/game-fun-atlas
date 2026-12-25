@@ -38,7 +38,7 @@ fun_factors:
   - kind: discovery
     mechanic: Recipe combinations (e.g. a weapon next to a whetstone) merge into new items; discovered recipes are saved to a recipe book for future runs.
     why_it_works: Hidden recipes reward experimentation and create a collection to fill; the merge moment is a mini jackpot because it upgrades power and frees space.
-    patterns: [ hidden-combo-discovery, collection-checklist ]
+    patterns: [ hidden-combo-discovery ]
     confidence: medium
     evidence:
       - type: wiki
@@ -60,7 +60,7 @@ fun_factors:
   - kind: challenge
     mechanic: Shop with gold economy, rerolls and reservation; developers describe buying as low-risk because items can be sold back; let-the-shop-decide builds are viable.
     why_it_works: Low cost of trying items encourages experimentation and adaptive builds, and players can pivot around what the shop offers - the autobattler draft tension with a forgiving floor.
-    patterns: [ pick-one-of-few, shop-between-waves ]
+    patterns: [ shop-between-waves ]
     confidence: medium
     evidence:
       - type: interview

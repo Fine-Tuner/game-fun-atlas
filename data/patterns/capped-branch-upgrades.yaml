@@ -1,0 +1,44 @@
+id: capped-branch-upgrades
+name: Capped branching upgrade paths
+ko: 갈래 수가 제한된 강화 경로
+kinds:
+- expression
+- challenge
+tier: situational
+description: Each unit has several upgrade paths that change its behaviour, not just its numbers, but the player can only take one path to the top and a second path a little way, so every unit becomes several possible identities chosen for the current threat (Bloons TD 6's 0-2-5 crosspathing).
+why_transferable: Any game with a roster of units or towers can multiply its variety without new units by letting players choose identities under a cap.
+how_to_apply:
+- Give each unit two or three paths of several tiers, each path changing what the unit does.
+- Cap the combination (one path to max, a second partway, the third locked) so choices exclude each other.
+- Show the shorthand of a build (for example 2-0-5) so players can discuss and share them.
+- Design threats that reward different paths, so no single build always wins.
+pitfalls:
+- Paths that are only stat increases make the choice feel empty.
+- One dominant path per unit removes the decision.
+- Too many tiers per path overloads new players; reveal tiers gradually.
+twist_example: In a cozy café game, each barista can specialise in two of three crafts (latte art, speed, baking) with only one to master, changing which customers they serve best.
+keywords:
+- upgrade paths
+- crosspathing
+- branching upgrades
+- tower upgrades
+- talent paths
+- 강화 경로
+- 교차 경로
+- 갈래 강화
+related:
+- slot-budget-loadout
+- character-as-ruleset
+- counter-property-enemies
+- easy-surface-deep-optimisation
+fits_categories:
+- strategy-tactics
+- roguelite
+- mobile-casual-competitive
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: 'Added after retag review: Bloons'' crosspathing upgrade tree was untagged; capped behaviour-changing branches are a common, reusable mechanic.'

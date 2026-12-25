@@ -46,7 +46,7 @@ fun_factors:
   - kind: discovery
     mechanic: Tester-found unintended solutions became "variant" levels that disable the previous trick, often with almost identical layouts.
     why_it_works: The player's cheese becomes the next puzzle's premise, acknowledging cleverness while forcing deeper understanding. Near-identical twins make the player re-examine assumptions they thought were settled.
-    patterns: [ hidden-combo-discovery, one-insight-per-puzzle ]
+    patterns: [ one-insight-per-puzzle ]
     confidence: high
     evidence:
       - type: interview
@@ -74,7 +74,7 @@ fun_factors:
         url: https://en.wikipedia.org/wiki/Baba_Is_You
         needs_verification: false
         note: Late-game levels introduce the LEVEL noun.
-    patterns: [ rules-as-objects ]
+    patterns: [ rules-as-objects, the-game-keeps-getting-bigger ]
 
 hooks: [ streamer_friendly, word_of_mouth, free_updates ]
 

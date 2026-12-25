@@ -5,33 +5,33 @@ kinds:
 - narrative
 - expression
 tier: signature
-description: Stats, skills, cards or tools speak as distinct characters with opinions, interjecting, advising and arguing, so a build or a deck becomes a personality.
+description: Stats, skills, cards or tools speak as distinct characters with opinions, interjecting, advising and sometimes lying, so a build or deck becomes a personality. Variants are skill voices in dialogue (Disco Elysium) and talking game pieces (Inscryption).
 why_transferable: Makes progression legible and characterful; even a few talking stats add personality to any dialogue game.
 how_to_apply:
-- Give each skill a name, tone and agenda.
-- Run passive checks on dialogue lines so high skills interject automatically.
-- Let skills be wrong or manipulative sometimes.
-- Pick 2-4 pieces to give personalities.
+- Pick 3-4 systems or pieces to personify and give each a name, tone and agenda.
+- Run passive checks so higher stats interject automatically on relevant lines.
+- Let voices be wrong or manipulative sometimes so the player weighs their advice.
+- Tie what the voices say to build choices so raising a stat changes what the player hears.
 pitfalls:
 - Writing volume explodes; scope to a few voices for small teams.
 - Too many interjections interrupt conversation flow.
+- Heavy text bounces players who are not readers (Disco Elysium).
+twist_example: In a racing game, each car part comments on the driver's lines in its own voice, with the engine egging on risky overtakes and the brakes begging for caution.
 keywords:
-- systems that talk
-- skills as inner voices
-- talking game pieces
-- passive check interjections
-- game master antagonist
-- inscryption
-- portal 2
+- talking skills
+- inner voices
+- skill checks
+- personified cards
 - disco elysium
-- 말을 거는 시스템
-- 스킬이 내면의 목소리
-- 말하는 게임 말
+- inscryption
+- 말하는 스킬
+- 내면의 목소리
+- 말하는 카드
 related:
-- tug-of-war-health
-- sacrifice-economy
-- failure-is-content
-- escape-room-meta-progression
+- attack-as-characterisation
+- beliefs-as-equipment
+- mood-ledger-thoughts
+- reactive-dialogue-priority-queue
 fits_categories:
 - narrative-puzzle
 cost: high

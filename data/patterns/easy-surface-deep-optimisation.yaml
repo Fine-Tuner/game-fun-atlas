@@ -6,35 +6,36 @@ kinds:
 - challenge
 - sensation
 tier: core
-description: Anyone can succeed with a naive approach, but there is no single correct solution and dedicated players can optimise forever; auto-aim on tap with manual drag-aim for experts is the input version.
+description: Any naive approach succeeds, but there is no single correct solution and dedicated players can optimise for as long as they like, so casual players and min-maxers share one game. Variants are open-ended layouts (Factorio), stat optimisation behind a zero-skill surface (Grow a Garden) and the input version, tap auto-aim with manual drag aim for experts (Brawl Stars).
 why_transferable: A low floor and high ceiling widens the audience of any systemic game.
 how_to_apply:
-- Make a basic approach always workable.
-- Give multiple viable strategies with different trade-offs (compact vs scalable).
-- Expose numbers (rates.
-- Offer tap-to-fire at nearest target and drag-to-aim on the same button.
-- Default to nearest-target auto-aim; add drag aim as an optional mastery layer.
-- Make the manual-aim payoff visible (hit markers, range) so beginners notice there is a skill to grow into.
+- "Make the basic approach always workable: default auto-aim, a starter layout, boosters that retarget instead of being wasted."
+- Offer 2-4 viable strategies with different trade-offs (compact vs scalable, burst vs sustain).
+- Expose the numbers optimisers need (rates per minute, income per hour, hit markers) in an optional panel.
+- Put the mastery layer on the same controls (drag-to-aim on the tap button) so beginners can grow into it.
+- Make the expert payoff visible (more output, cleaner clears) without making it mandatory for progress.
 pitfalls:
 - A discovered dominant strategy collapses variety.
-- Hidden numbers frustrate optimisers.
+- Hidden numbers frustrate optimisers and push them to wikis.
+- If the deep layer becomes mandatory late, casual players hit a wall.
+- Depth that lives only in luck and numbers reads as shallow to critics (Grow a Garden).
+twist_example: In a cooking narrative game, any edible dish advances the story, but dedicated chefs can chase flavour-pairing multipliers for perfect-plate scores.
 keywords:
-- easy surface, deep optimisation
-- auto-aim with a manual ceiling
-- many valid solutions
-- zero skill entry deep optimisation
-- auto aim with manual ceiling
-- smart assist targeting
-- royal match
-- grow a garden
+- easy to learn hard to master
+- low floor high ceiling
+- optimisation
+- auto aim manual aim
+- many solutions
 - factorio
-- 쉬운 겉, 깊은 최적화
-- 자동 조준 + 수동 실력 상한
+- brawl stars
+- 쉬운 입문
+- 깊은 최적화
+- 자동 조준
 related:
-- streak-at-risk
 - self-revealing-bottlenecks
-- one-more-run
-- growth-generates-threat
+- opt-in-challenge-layers
+- forgiving-input
+- shareable-creations
 fits_categories:
 - survival-sandbox
 - roblox

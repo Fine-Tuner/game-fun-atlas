@@ -6,34 +6,37 @@ kinds:
 - discovery
 - expression
 tier: core
-description: After a win, unlock the next difficulty level that adds exactly one modifier, or let experts pick individual modifiers a la carte with rewards per level.
+description: "Each win unlocks the next difficulty level, and each level adds exactly one rule change on top of all previous ones, so experts get a long mastery ladder without new content and every step feels learnable. Variants: à-la-carte modifiers with rewards scaled to the total (Hades' Pact of Punishment, Doors' modifiers) and mode grids with medals per map (Bloons TD 6)."
 why_transferable: Introducing one new element at a time, then combining, is the most reliable way to teach depth in any genre.
 how_to_apply:
-- Add one rule change per step so players can feel and learn each one.
-- Show the current ladder level as a badge of mastery.
-- Order obstacles by cognitive load and introduce one per stretch of levels.
-- Create 10-20 independent modifiers with point values.
-- Write 10 modifiers that each stack on the previous; that is a full ascension system.
-- Teach each new mechanic in a forgiving level before combining it.
+- Write 10-20 modifiers ordered from mild to brutal (more elites, less healing, boss variants) before building; that list is the whole system.
+- Unlock level N+1 only after a win at level N, and make each level add one modifier that stacks on all earlier ones.
+- Show the highest level cleared as a badge per character or map.
+- For experts, optionally offer the same modifiers à la carte with point values and scale rewards to the total.
+- Keep an accessibility track in parallel (an assist or God Mode) so story players are never gated by the ladder.
 pitfalls:
 - Steps that only inflate numbers feel cheap.
-- Adding mechanics on a schedule rather than by need creates bloat.
+- Top levels can hinge on finding specific cards or items, so runs feel decided by luck (Slay the Spire's Ascension 20).
+- High levels repeat the same content and start to feel like a grind (Hades at high Heat).
+- A step that demands several new skills at once becomes a wall instead of a rung.
+twist_example: In a party game, each round won unlocks a chaos level that adds one rule (slippery floors, then reversed controls, then a shrinking arena) on top of the last.
 keywords:
-- incremental difficulty ladder
-- a-la-carte difficulty modifiers
-- complexity staircase
-- a la carte difficulty modifiers
-- opt in restriction modes
-- plants vs zombies
-- hades
-- hades ii
-- 단계형 난이도 사다리
-- 골라 쌓는 난이도 옵션
+- difficulty ladder
+- ascension
+- heat system
+- stacking modifiers
+- a la carte difficulty
+- challenge modes
+- mastery badge
+- 난이도 사다리
+- 승천 단계
+- 누적 난이도
 related:
-- route-choice-map
+- opt-in-challenge-layers
 - visible-assist-options
-- the-game-keeps-getting-bigger
-- telegraphed-intent
+- one-more-run
+- sawtooth-difficulty-pacing
+- daily-rule-bulletin
 fits_categories:
 - roguelite
 - survival-sandbox

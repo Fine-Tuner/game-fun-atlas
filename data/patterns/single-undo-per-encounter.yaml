@@ -4,33 +4,34 @@ ko: 한 번뿐인 안전망
 kinds:
 - challenge
 tier: situational
-description: Each battle or lane offers exactly one rescue (a turn reset, an emergency clear), so a misclick or bad experiment is recoverable once but not twice.
+description: Each battle, level or lane offers exactly one rescue, so a misclick or bad experiment is recoverable once but not twice. The player can try a risky idea without fear, yet stakes stay real; variants are Into the Breach's Reset Turn, which rewinds the current turn, and Plants vs. Zombies' one-use lawnmower that clears a lane automatically.
 why_transferable: A scarce undo balances forgiveness and stakes in any deterministic tactics game.
 how_to_apply:
-- Grant one reset per battle or level.
-- Restore exact prior state.
-- Including randomness.
-- Give each lane or zone one automatic emergency clear.
-- Show whether the reset is used.
-- Optionally reward not using it.
+- Decide the scope of the net, one per battle (a turn rewind) or one per lane or zone (an automatic emergency clear).
+- If it is a rewind, restore the exact prior state, including any random results, so it cannot be used to reroll luck.
+- Show clearly whether it is still available (a glowing button, a mower sitting at the lane's end) so the player plans around it.
+- Make using it visible and slightly costly in feel (the near-miss still plays out, the mower is gone for the level).
+- Optionally reward finishing without it (a bonus objective or star) so experts have a reason to hold it.
 pitfalls:
-- Unlimited undo would remove tension; one may feel stingy for beginners.
-- Requires deterministic state.
+- Unlimited undo removes tension; a single net can still feel stingy to beginners, so pair it with an easy mode.
+- A rewind only works with deterministic state; hidden randomness after the reset makes it feel like cheating.
+- Players may hoard the net and never use it; reset it every encounter so holding has no long-term value.
+twist_example: In a rhythm game, each song gives one "rewind" that replays the last four bars after a flub, and finishing without using it earns a gold note.
 keywords:
 - one-time safety net
-- single undo per encounter
-- one-time lane save
-- one time lane save
-- plants vs zombies
+- single undo
+- reset turn
+- one use rescue
+- lane lawnmower
 - into the breach
 - 한 번뿐인 안전망
 - 전투당 한 번 되돌리기
 - 한 번만 쓰는 최후 방어
 related:
-- protect-the-bystanders
-- displacement-over-damage
 - telegraphed-intent
-- new-toy-every-level
+- free-revision
+- forgiving-input
+- opt-in-challenge-layers
 fits_categories:
 - strategy-tactics
 cost: low

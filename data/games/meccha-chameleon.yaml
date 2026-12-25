@@ -35,7 +35,7 @@ fun_factors:
         url: https://allthings.how/how-to-play-meccha-chameleon-on-steam-june-2026/
         needs_verification: false
         note: Eyedropper, paint menu, metallic and roughness sliders, pose menu.
-    patterns: [ camouflage-and-perceptual-hunt ]
+    patterns: [ camouflage-and-perceptual-hunt, easy-surface-deep-optimisation ]
   - kind: challenge
     mechanic: Seekers must find every Hider before the timer runs out by scanning for pattern breaks, silhouettes, tonal shifts and shadows that do not match the light source.
     why_it_works: Seeking is a spot-the-difference perceptual puzzle with a ticking clock; the "found you!" moment of noticing a misaligned pattern is a strong aha, and near-misses (walking past a hider) create screams on both sides.
@@ -55,7 +55,7 @@ fun_factors:
         title: How to play Meccha Chameleon (All Things How)
         url: https://allthings.how/how-to-play-meccha-chameleon-on-steam-june-2026/
         needs_verification: false
-    patterns: [ dead-chat-commentary ]
+    patterns: [ dead-chat-commentary, familiar-ruleset-as-onboarding ]
   - kind: sensation
     mechanic: Clip-ready reveal moments - a seeker discovering a perfectly painted hider centimetres away, or a terribly painted one in plain view.
     why_it_works: The before/after image of a camouflage is instantly readable to viewers who do not play, which made it spread via short-form video and streams.

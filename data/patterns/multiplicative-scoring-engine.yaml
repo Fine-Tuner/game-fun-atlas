@@ -5,29 +5,36 @@ kinds:
 - expression
 - discovery
 tier: core
-description: 'Split output into a base value and a multiplier, and let upgrades add to either or multiply the multiplier, so combinations grow exponentially. For example, in Balatro: score = chips x mult. Jokers (5 slots by default) add flat chips, add +Mult, or multiply xMult, and many react to conditions (suit, hand type, discards, money, card position).'
+description: Output is a base value times a multiplier, and upgrades either add to the base, add to the multiplier or multiply the multiplier, so the right combination grows exponentially. Players feel like inventors discovering an engine, and one new piece can double or square the score.
 why_transferable: Exponential growth creates memorable spikes and 'what if' curiosity in any build-based game.
 how_to_apply:
-- Define output as base x multiplier.
-- Create three upgrade families - +base, +mult, xmult - with xmult rarest.
-- Make order or slot position affect the result to add a placement puzzle.
-- Keep both numbers on screen at all times so players see which side an upgrade feeds.
-- Make position matter so the engine is also a spatial puzzle.
-- Give players a readable formula display so the spike feels earned rather than random.
+- Define output as base x multiplier and keep both numbers on screen during scoring.
+- "Create three upgrade families: +base (common), +mult (uncommon) and xmult (rare)."
+- Make many upgrades conditional (suit, hand type, money, position) so builds form around themes.
+- Make slot order matter (xmult after +mult is far stronger) so the engine is also a placement puzzle.
+- Animate scoring step by step with a readable formula so the spike feels earned rather than random.
+- Raise targets exponentially (roughly 1.5-2x per round) so the engine must grow faster than the goals.
 pitfalls:
-- Numbers can overflow or trivialize content; plan a ceiling or endless mode.
-- Balance becomes dominated by the rarest xmult pieces.
+- Numbers can overflow or trivialise content; plan a ceiling or an endless mode.
+- Balance becomes dominated by the rarest xmult pieces, so runs can feel decided by shop luck.
+- A hidden but calculable score pushes optimisers to spreadsheets; show a preview or accept the trade-off deliberately.
+twist_example: In a fighting game, let combo hits add base damage while style moves add to a multiplier that the finisher cashes in.
 keywords:
-- multiplicative scoring engine
-- slot order matters
-- balatro
-- risk of rain 2
-- 곱셈 점수 엔진
+- multiplicative scoring
+- chips x mult
+- score engine
+- exponential combo
+- xmult
+- build engine
+- 곱셈 점수
+- 배수 엔진
+- 점수 공식
 related:
-- interest-on-savings
 - shop-between-waves
-- power-fantasy-escalation
-- power-with-a-drawback
+- slot-budget-loadout
+- interest-on-savings
+- hidden-combo-discovery
+- familiar-ruleset-as-onboarding
 fits_categories:
 - roguelite
 cost: low

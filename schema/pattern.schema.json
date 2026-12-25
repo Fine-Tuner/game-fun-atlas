@@ -136,6 +136,10 @@
     "debate_note": {
       "type": "string",
       "description": "Summary of the review panel disagreement/resolution."
+    },
+    "twist_example": {
+      "type": "string",
+      "description": "One concrete example of using this pattern in a different genre than its source games."
     }
   }
 }

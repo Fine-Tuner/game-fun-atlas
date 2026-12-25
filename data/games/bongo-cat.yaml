@@ -32,7 +32,7 @@ fun_factors:
   - kind: sensation
     mechanic: A beloved meme character reacts instantly to every keystroke with a paw slap and sound, and can be resized and customized.
     why_it_works: Immediate, personal feedback on something the player was going to do anyway; it turns typing into a tiny drum performance. Familiar meme recognition lowers the barrier to install.
-    patterns: [ juicy-core-verb, reactive-dialogue-priority-queue, familiar-ruleset-as-onboarding ]
+    patterns: [ juicy-core-verb, familiar-ruleset-as-onboarding ]
     confidence: medium
     evidence:
       - type: article
@@ -59,7 +59,7 @@ fun_factors:
         title: PC Gamer headline on multiplayer allowing up to 100 cats on screen
         url: https://www.pcgamer.com/games/life-sim/bongo-cat-still-one-of-the-biggest-games-on-steam-gets-even-bigger-with-multiplayer-you-can-now-have-up-to-100-cats-on-your-screen-at-once-all-of-them-happily-bapping-away-as-their-owners-type
         needs_verification: true
-    patterns: [ desktop-strip-ui ]
+    patterns: [ visible-status-in-shared-spaces ]
 hooks: [ low_price, word_of_mouth, streamer_friendly, free_updates ]
 success_signals:
   - signal: Reached about 150,000 concurrent players and 4th on Steam's most-played list in April 2025; later all-time peak reported at 210,857

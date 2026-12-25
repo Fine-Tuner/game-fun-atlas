@@ -5,29 +5,37 @@ kinds:
 - sensation
 - narrative
 tier: situational
-description: Horror comes from unease rather than jump scares - small wrong details, characters revealing inner lives in glimpses, a player who is never actually killed. The tension accumulates and players stay on edge.
+description: "Horror comes from accumulating unease rather than jump scares: small wrong details in a normal setting, characters whose hidden inner lives appear only in glimpses, and often no death at all. Players stay calm enough to observe, while the dread keeps their attention high."
 why_transferable: Unease is cheap to produce and reaches players who avoid gore or jump scares.
 how_to_apply:
-- Establish a normal baseline first.
-- Introduce small.
-- Deniable wrong details.
-- Avoid cheap jump scares and death penalties.
-- Escalate only after the player is invested.
+- Establish a normal, even cosy baseline first (a school club, an ordinary corridor) and let the player learn it.
+- "Introduce small, deniable wrong details: a slightly changed poster, a line of dialogue that does not fit."
+- Avoid jump scares and harsh death penalties; end scares with a fade rather than a kill screen.
+- Escalate only after the player is invested, making each step a little less deniable.
+- Pay off the buildup with one clear reveal or a change in the rules.
 pitfalls:
-- Too subtle and players miss it.
+- Too subtle and players miss it; too obvious and it stops being unease.
 - Escalation without payoff disappoints.
+- Long normal stretches before the turn can feel tedious (a DDLC criticism).
+- Players who came for scares may find borderline horror not scary enough (an Exit 8 criticism).
+twist_example: In a cosy farming sim, let the villagers' routines drift by a few minutes each season until the player notices one neighbour no longer casts a shadow.
 keywords:
-- slow-burn unease
-- slow burn unease
-- borderline horror unease
-- the exit 8
-- doki doki literature club
+- slow burn horror
+- unease
+- psychological horror
+- liminal
+- borderline horror
+- no jump scares
 - 서서히 스며드는 불안
+- 은근한 공포
+- 리미널
+- 심리 공포
 related:
-- streak-reset-tension
 - learn-the-baseline
-- fourth-wall-break
+- anomaly-as-hook
 - genre-shift-reveal
+- fourth-wall-break
+- no-combat-keeps-fear
 fits_categories:
 - narrative-puzzle
 cost: low

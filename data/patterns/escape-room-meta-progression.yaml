@@ -4,26 +4,33 @@ ko: 방탈출식 메타 진행
 kinds:
 - discovery
 tier: signature
-description: 'Wrap a repeatable loop (card runs) in a physical room the player can explore between attempts, solving puzzles for permanent items and a way out. For example, in Inscryption: escape-room puzzles in the cabin around the card table, solved between runs, grant permanent items and progress toward breaking out.'
+description: The repeatable loop (card runs, dungeon dives) is wrapped in a physical room the player explores between attempts, solving puzzles for permanent items and a way out. Persistence takes the form of a mystery instead of a stat shop, so each run feels like a step toward escaping the trap (Inscryption's cabin).
 why_transferable: Gives roguelite persistence a mystery-flavoured form instead of plain stat upgrades.
 how_to_apply:
-- Make the hub a first-person room with interactable objects.
-- Gate puzzle solutions partly on things learned during runs.
-- Make the final escape change the game.
-- Pick a hub fiction where the room itself is the mystery; the loop should feed clues to the room, not just currency.
+- Choose a hub fiction where the room itself is the mystery (a captor's cabin, a locked lab), and make it explorable with interactable objects.
+- Seed clues inside runs (a card's flavour text, a code seen on a boss) that only make sense in the room.
+- Reward each solved puzzle with a permanent item that changes how the next run plays, not just bigger numbers.
+- Add soft hints that escalate after a few runs without progress so players do not stall outside the core loop.
+- Make the final escape change the game itself (new rules, new act), paying off the whole loop.
 pitfalls:
-- Once solved, the room no longer motivates further runs.
-- Puzzle hints are needed or players stall outside the core loop.
+- Once the room is solved it no longer motivates further runs; plan what carries replay after the escape.
+- Players stuck on a puzzle stop playing runs; hints are mandatory.
+- Clues that need note-taking across many runs frustrate players who play in short sessions.
+twist_example: In a roguelite racing game, the garage between races hides a locked workshop whose codes appear on billboards along the tracks.
 keywords:
-- escape-room meta progression
 - escape room meta progression
+- hub puzzle room
+- roguelite meta mystery
+- between runs puzzle
 - inscryption
 - 방탈출식 메타 진행
+- 런 사이 퍼즐
+- 허브 방탈출
 related:
-- tug-of-war-health
-- sacrifice-economy
-- legacy-from-past-runs
-- skills-as-inner-voices
+- knowledge-as-progression
+- meta-unlocks
+- genre-shift-reveal
+- environmental-lore-fragments
 fits_categories:
 - narrative-puzzle
 cost: medium

@@ -4,34 +4,37 @@ ko: 기하급수 가격 곡선
 kinds:
 - challenge
 tier: situational
-description: Each copy of a producer costs a fixed ratio more while upgrades multiply output, and many small tracks point the player to the cheapest next step past a wall.
+description: Each copy of a producer costs a fixed ratio more than the last (about 1.07-1.20x) while milestone upgrades multiply its output, so the best next purchase keeps changing and a reachable goal is always minutes away. A variant spreads growth across many parallel tracks with a guide that points to the cheapest upgrade past the current wall.
 why_transferable: Any game with an economy benefits from a purchase decision that is always open and always slightly different.
 how_to_apply:
-- Pick a cost growth ratio between 1.07 and 1.20 per copy.
-- Add multiplicative upgrades at copy milestones (10, 25, 50, 100) to create ROI spikes.
-- Show cost, rate and payback time so the decision is legible.
-- Show power contribution per track.
+- Give each producer a base cost and rate, and set cost growth per copy between 1.07 and 1.20 (Cookie Clicker uses 1.15).
+- Space producer tiers so each new base cost is roughly 10x the previous one, pushing players to diversify instead of buying one forever.
+- Add multiplicative upgrades at copy milestones (10, 25, 50, 100) that double or triple that producer, creating ROI spikes.
+- Show cost, rate gain and payback time on every buy button so the decision is readable without a calculator.
+- When progress stalls at a wall, highlight the upgrade with the best payback, or open a new track with cheap early levels.
 pitfalls:
 - Ratios too high create early dead zones; too low lets one producer dominate forever.
-- Hiding payback math forces players to external calculators.
-- 'Ethics: Many paid verticals is a whale-oriented design; keep a free path.'
+- Hiding payback math sends players to external calculators and wikis.
+- Late game becomes waiting and spreadsheet optimisation unless new systems or a prestige reset arrive.
+- "Ethics: many paid power tracks, each with its own pass, is whale-oriented design; keep a free path and avoid leaderboards with no catch-up."
+twist_example: In a city-builder, price each extra bakery 15% higher than the last while district upgrades double their output, so players keep weighing more shops against better ones.
 keywords:
-- geometric cost curve with multiplicative upgrades
-- parallel growth tracks with a guided fix
 - geometric cost curve
-- always a next purchase
-- parallel growth tracks
-- stage wall with guided fix
-- cookie clicker
-- egg inc
-- legend of mushroom
-- 기하급수 가격 곡선
-- 여러 성장 트랙과 막힘 안내
+- exponential cost
+- cost scaling
+- idle upgrade math
+- payback time
+- multiplicative upgrades
+- incremental
+- 기하급수 가격
+- 방치형 가격 곡선
+- 업그레이드 효율
 related:
-- random-golden-window
-- offline-progress-return-gift
 - prestige-reset
-- escalating-scale-reveal
+- offline-progress-return-gift
+- the-game-keeps-getting-bigger
+- self-revealing-bottlenecks
+- random-golden-window
 fits_categories:
 - survival-sandbox
 - idle-incremental

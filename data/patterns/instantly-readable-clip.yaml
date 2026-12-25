@@ -4,39 +4,37 @@ ko: 한눈에 읽히는 장면
 kinds:
 - fellowship
 tier: core
-description: Design peak moments and decisions that non-players understand from a few seconds of video (a reveal, a gunshot, shoot-or-not), so streams, chat and conversation spread the game.
+description: "Design peak moments and decisions so a non-player understands them from a few seconds of video - a perfectly painted hider found centimetres away, an hour of climbing lost in one fall, a shotgun click, 'Red is sus' - so streams, chat and short-form video spread the game. Variants: spectacular, legible failure (Getting Over It, Tower of Hell), backseat-friendly binary decisions viewers can shout at (Buckshot Roulette, The Exit 8), and premises built to be talked about (Palworld)."
 why_transferable: Short-form video is the main discovery channel for small games.
 how_to_apply:
-- Identify the game's single most dramatic beat and make it visually clear.
-- Add before/after framing (hidden vs found, click vs bang).
-- Make failure spectacular and legible (big falls.
-- Ask of each feature whether a viewer would comment on it in a clip.
-- Make the key decision binary or with few options.
-- Screams) so viewers enjoy it.
+- "Identify the game's single most dramatic beat and reduce it to one image: before/after, hidden/found, click/bang."
+- Make key decisions binary or few-option with the stakes on screen, so viewers can backseat along with the streamer.
+- "Make failure spectacular and legible: long physical falls, big reactions, a clear reveal screen."
+- Give players and moments sayable names (colours, one-word labels) so viewers can talk about what happened.
+- "Ask of each feature: would a viewer comment on this in a 10-second clip? Reframe or cut features that only make sense in numbers."
+- Keep rounds or sessions short (minutes per round, 15-30 minutes per session) so a stream contains many peaks.
 pitfalls:
-- Optimising for viewers can make the game more fun to watch than to play.
-- Clip-friendly moments can overshadow quieter core play.
-- 'Ethics: Controversy can invite IP or ratings trouble; stay on the meme side of the line.'
+- Designing for viewers over players can make a game more fun to watch than to play (a critique of Liar's Bar).
+- Shock premises chosen to be talked about invite controversy and legal risk.
+- One-time experiences are spoiled by streams, so viewers may watch instead of buying.
+twist_example: In a cooking sim, end each dish with a two-second judge reaction - spit-take or standing ovation - so a single plate becomes a shareable clip.
 keywords:
 - instantly readable moment
-- instantly readable clip
+- readable clip
+- streamable design
 - designed for conversation
 - backseat-friendly decisions
 - spectacular failure
-- meme legible premise
-- backseat able decisions
-- backseat friendly stakes
-- lethal company
-- palworld
+- clip-ready reveal
 - 한눈에 읽히는 장면
-- 몇 초 만에 읽히는 클립
 - 이야깃거리가 되게 설계
-- 시청자가 훈수 두기 좋은 결정
+- 훈수 두기 좋은 결정
 related:
-- dead-chat-commentary
-- losable-physical-progress
 - licensed-betrayal
-- host-tunable-ruleset
+- three-word-rules
+- losable-physical-progress
+- dead-chat-commentary
+- post-clear-highlight-replay
 fits_categories:
 - coop-social
 - action-platformer

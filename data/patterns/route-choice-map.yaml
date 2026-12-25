@@ -6,32 +6,35 @@ kinds:
 - expression
 - discovery
 tier: core
-description: A branching map where node types are visible so players plan risk vs. reward routes; abilities earned across runs can open new branches.
+description: Each stage or act shows a branching map with visible node types (fight, elite, shop, rest, event), so the player plans a route that balances risk against reward and feels like the author of their own difficulty. A variant opens new branches only when the player has earned an ability across runs (Dead Cells' runes), so the map itself expands.
 why_transferable: Visible branching routes add planning to any run-based or campaign structure.
 how_to_apply:
-- Show node types (fight, elite, shop, rest, event) ahead of time.
-- Make high-risk nodes give unique rewards that change a run.
-- Let players see several nodes ahead to plan.
-- Design branch exits that visibly require an ability.
-- Include safe and risky paths to the same destination.
+- Generate a map of 10-15 rows with 2-4 choices per step and show the whole act (or at least 3-4 nodes ahead) before the player commits.
+- Mark node types with clear icons and keep the set small (5-6 types plus an unknown event).
+- Give risky nodes unique run-changing rewards (an elite drops a relic) and make safe nodes recover resources, so the right route depends on current health and build.
+- Always offer both a safe and a risky path to the same destination, with converging points so no choice locks the player out.
+- Optionally add branches that visibly require an ability earned in earlier runs, so returning players see new routes open.
 pitfalls:
-- If one route is always optimal, the map is a formality.
+- If one route is always optimal (always fight every elite), the map becomes a formality.
 - Too many node types confuse new players.
+- Ability-gated branches can force long grinds before new routes appear (a Dead Cells complaint).
+twist_example: In a cosy delivery game, each morning shows the town's roads with icons for gossip, shortcuts, muddy paths and bakeries, and you pick a route that gets the parcels there warm.
 keywords:
 - route choice map
-- ability-gated run routes
-- parallel run routes
-- ability gated run routes
-- hades
-- hades ii
-- against the storm
+- branching map
+- node map
+- risk reward routing
+- ability gated routes
+- slay the spire
 - 경로 선택 지도
-- 능력으로 열리는 런 경로
+- 갈림길 지도
+- 능력으로 열리는 경로
 related:
-- death-advances-story
-- visible-assist-options
-- themed-power-sources
+- pick-one-of-few
 - advancing-doom-front
+- greed-vs-tempo
+- visible-ladder-map
+- build-gated-event-options
 fits_categories:
 - roguelite
 - strategy-tactics

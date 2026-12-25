@@ -1,0 +1,43 @@
+id: enemies-as-anchors
+name: Enemies as stepping stones
+ko: 적을 발판으로
+kinds:
+- sensation
+- challenge
+tier: situational
+description: 'Enemies, projectiles and hazards double as traversal anchors: the player latches onto them, launches off them, and flings them the other way, so movement and combat become one verb. Using an enemy''s attack as your stepping stone is a satisfying reversal, and chaining it with other moves produces long airborne flow (Ori''s Bash, Cuphead''s parry-bounce).'
+why_transferable: Any action game can make threats double as tools, which deepens a small move set and turns dangerous rooms into playgrounds.
+how_to_apply:
+- Pick one movement verb that interacts with enemies and projectiles (latch, bounce, grapple).
+- Briefly slow time while aiming so the move is readable, then launch the player and push the target the opposite way.
+- Build rooms where the only route is through enemies or projectiles, and later rooms where redirected projectiles hit switches or other enemies.
+- Chain the verb with jumps and wall moves so skilled players can stay airborne for long stretches.
+pitfalls:
+- If enemies are scarce, the verb has nothing to grab and the route stalls.
+- Unclear which objects are grabbable leads to deaths that feel random; colour-code them.
+- Time slow on every use can break the pace; keep it short.
+twist_example: In a top-down dungeon crawler, the knight can vault off charging enemies' shields to cross pits, sending the enemy tumbling into the pit instead.
+keywords:
+- bash
+- bounce off enemies
+- projectile redirect
+- traversal combat
+- pogo
+- 적 발판
+- 배시
+- 튕기기
+related:
+- displacement-over-damage
+- one-verb-deep-system
+- juicy-core-verb
+- forgiving-input
+fits_categories:
+- action-platformer
+- roguelite
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: 'Added after retag review: Ori''s Bash merges movement and combat; displacement-over-damage covers moving enemies, not using them as anchors.'

@@ -19,7 +19,7 @@ fun_factors:
   - kind: sensation
     mechanic: +1 speed per key step, so the avatar visibly and permanently accelerates.
     why_it_works: Embodied progress - the reward changes how the game feels, not just a stat; accelerating is inherently thrilling and absurd (great for clips).
-    patterns: [ juicy-core-verb, movement-as-currency ]
+    patterns: [ movement-as-currency ]
     confidence: medium
     evidence:
       - type: article
@@ -39,7 +39,7 @@ fun_factors:
   - kind: submission
     mechanic: Treadmills give passive multipliers while idle (Free 1x up to Admin 100x); trails and auras stack multiplicatively; rebirths reset for permanent multipliers.
     why_it_works: Idle-friendly for short attention; stacking multipliers produce the number-go-up dopamine of incrementals.
-    patterns: [ low-input-high-output, prestige-reset ]
+    patterns: [ prestige-reset, multiplicative-scoring-engine ]
     confidence: medium
     evidence:
       - type: article

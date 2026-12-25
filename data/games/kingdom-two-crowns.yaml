@@ -47,7 +47,7 @@ fun_factors:
         url: https://gamedeveloper.com/design/-i-kingdom-two-crowns-i-and-the-practical-intersection-of-pixel-art-and-roguelike-design
         needs_verification: false
         note: Van den Berg describes coins as physical entities; overflow coins spill into the water.
-    patterns: [ one-verb-interface ]
+    patterns: [ one-verb-interface, juicy-core-verb ]
   - kind: fantasy
     mechanic: Indirect control - you never command subjects directly; you only fund jobs (bow, hammer, scythe) and they act autonomously, defending walls at night.
     why_it_works: You feel like a monarch rather than a general - your power is patronage. Watching your archers hold the wall you paid for creates pride and anxious spectatorship.
@@ -58,11 +58,11 @@ fun_factors:
         url: https://en.wikipedia.org/wiki/Kingdom_Two_Crowns
         needs_verification: false
         note: Villagers stay idle until given equipment for a job; reviewers note lack of direct control as a frustration.
-    patterns: [ command-not-control, watch-the-machine-run ]
+    patterns: [ command-not-control ]
   - kind: challenge
     mechanic: Day/night cycle with Greed attacks from both sides at night; Greed steal coins, tools and finally the crown; unprotected villagers revert to vagrants.
     why_it_works: Night is a recurring exam on your daytime investments; tension rises at dusk and releases at dawn, a reliable rhythm that makes each day's plan matter.
-    patterns: [ daily-cycle-pacing, tension-calm-alternation ]
+    patterns: [ tension-calm-alternation ]
     confidence: high
     evidence:
       - type: wiki
@@ -78,11 +78,11 @@ fun_factors:
         title: Kingdom Two Crowns (Wikipedia)
         url: https://en.wikipedia.org/wiki/Kingdom_Two_Crowns
         needs_verification: false
-    patterns: []
+    patterns: [ friend-squad-roles ]
   - kind: challenge
     mechanic: Losing the crown passes to an heir who inherits a partly decayed realm; the sequel shifted focus toward protecting what you built.
     why_it_works: Partial persistence softens roguelike loss so players keep investing; decay rather than wipe means failure stings without erasing hours of work.
-    patterns: [ meta-unlocks, death-advances-story ]
+    patterns: [ death-advances-story ]
     confidence: high
     evidence:
       - type: article

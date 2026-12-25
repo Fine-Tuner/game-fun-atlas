@@ -25,7 +25,7 @@ fun_factors:
   - kind: sensation
     mechanic: Pack-opening ritual — choose among several packs, swipe to slice the foil, cards revealed one at a time, rarity shown with glow; immersive cards play a 3D animation of the illustration.
     why_it_works: Anticipation is stretched into a ceremony; the tactile swipe and slow reveal make each rare feel like a physical pull. Choosing which pack to open creates an illusion of control.
-    patterns: [ juicy-core-verb, ritualized-reveal ]
+    patterns: [ ritualized-reveal ]
     confidence: medium
     evidence:
       - type: article

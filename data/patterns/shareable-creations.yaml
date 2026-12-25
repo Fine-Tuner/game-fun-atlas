@@ -5,35 +5,37 @@ kinds:
 - expression
 - fellowship
 tier: situational
-description: Every session leaves something the player made that can be shared, and creator tools or workshops let the best community work flow back into the game.
+description: "Every session leaves something the player made (a landscape, a factory, a level) that is personal and easy to share, which gives authorship beyond the score and works as free marketing. Variant: creator tools and workshops that let the best community work flow back into the game (Portal 2, Bloons TD 6)."
 why_transferable: Shareable output is free marketing and expression for any building or creative game.
 how_to_apply:
-- Make the player's creation look good from a free camera or overview.
-- Add one-click screenshot or blueprint export/import.
-- Give each session's result a unique look so no two are alike.
-- Expose the same tools the team uses.
-- Add one-click screenshot or blueprint export to make sharing frictionless.
-- Surface shared creations in-game or on a workshop.
+- Design so each session's result is distinct, with no single correct layout.
+- "Give it a flattering view: a free camera, overview or photo mode with good default angles."
+- "Add one-click export: screenshot, seed or blueprint string that others can import."
+- Expose the same editor tools the team uses so players can make levels or maps.
+- Surface the best shared work in-game (a workshop browser, featured picks) with moderation.
 pitfalls:
-- Copy-paste sharing can trivialise the puzzle for some players.
+- Copy-paste blueprints can trivialise the puzzle for some players.
 - Ugly default camera angles kill the urge to share.
+- User-made maps can carry harmful content or embedded code (raised with Meccha Chameleon's workshop) and need moderation.
+- Huge creations hurt performance on weaker machines.
+twist_example: In a fighting game, players compose custom combo trials and share them as codes that others import and attempt.
 keywords:
 - shareable creations
-- creator tools and user content
-- shareable blueprints
-- shareable build screenshots
-- creator tools for longevity
-- player level editor
-- bloons td 6
-- minecraft
-- factorio
-- 공유할 수 있는 창작물
-- 창작 도구와 유저 콘텐츠
+- user generated content
+- level editor
+- blueprints
+- steam workshop
+- photo mode
+- shared seeds
+- 사용자 창작물
+- 레벨 에디터
+- 공유
 related:
-- self-revealing-bottlenecks
-- growth-generates-threat
-- timer-as-reward-currency
-- deliver-the-target
+- free-revision
+- creation-round-and-vote
+- host-tunable-ruleset
+- instantly-readable-clip
+- distinctive-constrained-art-style
 fits_categories:
 - survival-sandbox
 - cozy-sim

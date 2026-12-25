@@ -50,7 +50,7 @@ fun_factors:
   - kind: submission
     mechanic: Rounds are short (at most 8 minutes) and restart automatically; no setup, no lobby.
     why_it_works: Instant drop-in play suits mobile and short attention spans; "one more round" is effortless.
-    patterns: [ one-more-run ]
+    patterns: [ instant-restart ]
     confidence: medium
     evidence:
       - type: observation

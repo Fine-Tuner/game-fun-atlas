@@ -4,25 +4,34 @@ ko: 부족한 연결 수단
 kinds:
 - challenge
 tier: situational
-description: The player has only a few lines, trains or tunnels to connect a growing network, so where to spend each connector is the key decision. Scarcity forces redesign as demand grows.
+description: The player has only a handful of lines, trains or tunnels to link a network whose demand keeps growing, so deciding where each connector goes is the core decision (Mini Metro). Scarcity forces constant redesign, and failure is always a specific overloaded node the player saw coming.
 why_transferable: Scarce links create planning tension in any network or logistics game.
 how_to_apply:
-- Limit connector supply to a few units.
-- Grow demand steadily.
-- Add connectors occasionally as rewards.
-- Let players freely re-place existing connectors.
+- Start with very few connectors (for example 3 lines and 3 trains) and one clear failure condition per node (a station holding about six passengers starts an overcrowding timer).
+- Grow demand steadily by adding nodes and load, always faster than connector supply.
+- Hand out one new connector at regular intervals (for example weekly in game time) as a choice between two types, so each reward is a decision.
+- Let players freely remove and re-place existing connectors at any time, so the puzzle is redesign rather than permanent commitment.
+- Show pressure on each node visibly (a filling ring, a timer), so the player knows where to act next.
 pitfalls:
-- Too scarce and failure feels inevitable.
-- Too generous removes tension.
+- Too scarce and failure feels inevitable; Mini Metro's guaranteed eventual loss frustrates some players, so offer an endless or creative mode.
+- Too generous removes tension entirely.
+- Sessions play similarly once core strategies are learned; vary maps and rules per level.
+twist_example: In a fantasy dungeon-keeping game, you have only four magic portals to link a growing set of monster lairs to the treasure room, and every new hero party overloads a different route.
 keywords:
 - scarce connectors
+- limited lines
+- network puzzle
+- transit layout
 - mini metro
 - 부족한 연결 수단
+- 노선 설계
+- 연결 퍼즐
 related:
-- advancing-doom-front
-- distinctive-constrained-art-style
 - free-revision
 - pick-one-of-few
+- rising-quota-pressure
+- logistics-restriction-creates-journeys
+- self-revealing-bottlenecks
 fits_categories:
 - strategy-tactics
 cost: low

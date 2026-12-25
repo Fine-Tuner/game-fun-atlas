@@ -86,7 +86,7 @@ fun_factors:
         title: "Darkest Dungeon - designing for despair and kicking you when you're down (Game Developer)"
         url: https://gamedeveloper.com/business/-i-darkest-dungeon-i-designing-for-despair-and-kicking-you-when-you-re-down
         needs_verification: false
-    patterns: [ death-advances-story ]
+    patterns: [ distinctive-constrained-art-style ]
 
 hooks: [ early_access_iteration, streamer_friendly, word_of_mouth ]
 

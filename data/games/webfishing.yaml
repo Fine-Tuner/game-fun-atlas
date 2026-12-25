@@ -44,11 +44,11 @@ fun_factors:
         title: Webfishing Steam page (guitar, punch, chalk, cosmetics)
         url: https://store.steampowered.com/app/3146520/
         needs_verification: false
-    patterns: [ activity-as-social-excuse ]
+    patterns: [ activity-as-social-excuse, shareable-creations ]
   - kind: discovery
     mechanic: Nearly 100 creatures from snails to sharks, with rare finds, a journal to complete, and hidden spots on the map.
     why_it_works: Variable rewards from each cast and a visible journal give solo motivation, and a rare catch is instantly shareable in a social space, which amplifies the thrill.
-    patterns: [ collection-checklist, show-the-odds ]
+    patterns: [ collection-checklist ]
     confidence: medium
     evidence:
       - type: store_page
@@ -58,7 +58,7 @@ fun_factors:
   - kind: submission
     mechanic: A very simple, forgiving fishing minigame with no penalty and no time pressure.
     why_it_works: Low cognitive load lets players fish while chatting or watching something else, which suits relaxation after long days.
-    patterns: [ low-input-high-output ]
+    patterns: [ activity-as-social-excuse, micro-skill-inside-routine ]
     confidence: medium
     evidence:
       - type: article
@@ -74,7 +74,7 @@ fun_factors:
         title: "PC Gamer: I blew all my fish earnings on scratch-off lotto tickets"
         url: https://www.pcgamer.com/games/i-played-a-popular-new-social-fishing-game-on-steam-and-ended-up-blowing-all-my-fish-earnings-on-scratch-off-lotto-tickets/
         needs_verification: true
-    patterns: []
+    patterns: [ ritualized-reveal ]
 
 hooks: [ low_price, word_of_mouth, streamer_friendly, co_op ]
 

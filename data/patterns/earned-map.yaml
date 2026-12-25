@@ -1,0 +1,44 @@
+id: earned-map
+name: The map is earned
+ko: 지도는 얻어야 한다
+kinds:
+- discovery
+- challenge
+tier: situational
+description: Entering a new area gives no map. The player must find a mapmaker or item to get a rough map, new exploration is only written down at rest points, and knowing your own position costs a build slot. Orientation becomes a scarce good, so finding the mapmaker is a relief spike and memory of the space matters (Hollow Knight's Cornifer, quill and compass charm).
+why_transferable: Exploration games that hand out a full map lose tension and attachment to space; making navigation earned restores both cheaply.
+how_to_apply:
+- Start each region without a map and place the map source (a character, a vendor, a lookout) somewhere findable with audio or visual trails.
+- Give a rough map first and let the player fill details as they explore.
+- Commit newly explored areas only at rest points, so a long expedition is a risk to memory.
+- Make extra conveniences (showing your position, marking secrets) cost a slot or currency.
+pitfalls:
+- Too harsh a map system frustrates players with poor spatial memory; offer an assist.
+- If the map source is hard to find, players quit before getting it.
+- A map that never fills completely annoys completionists.
+twist_example: In a sea-trading sim, charts of each archipelago are bought from a drunk cartographer in the port, and soundings you take are only inked onto the chart when you dock.
+keywords:
+- no map
+- cartographer
+- fog of war map
+- scarce navigation
+- map at bench
+- 지도 구매
+- 탐험 지도
+- 방향 감각
+related:
+- small-dense-world
+- knowledge-as-progression
+- slot-budget-loadout
+- environmental-lore-fragments
+fits_categories:
+- action-platformer
+- survival-sandbox
+- narrative-puzzle
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: 'Added after retag review: Hollow Knight''s earned map had an empty tag list; scarce orientation is a reusable exploration mechanic.'

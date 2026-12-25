@@ -5,36 +5,37 @@ kinds:
 - expression
 - challenge
 tier: core
-description: Offer a small random set (usually 3) of upgrades, boons or blueprints after a beat of play and let the player take one, or skip. Drafting from a catalogue the player never fully owns (Against the Storm buildings) makes each run demand improvisation.
+description: After a beat of play, offer a small random set (usually 3) of upgrades, boons, cards or blueprints and let the player take one or skip, so every run grows a different build and restraint is a real decision. In the catalogue-draft variant the player never owns the full toolset (Against the Storm's buildings), so each run demands improvisation with what was offered.
 why_transferable: A small, curated choice after a beat of play gives agency and build identity in any game with upgrades, from deckbuilders to city builders.
 how_to_apply:
-- Show 2–4 options; more options slow decisions and dilute identity.
-- Mix options that synergize with the current build and ones that pivot it.
-- Consider an explicit skip or reroll so restraint is a strategy.
-- Split the catalogue into a starting core plus draftable blueprints.
-- Ship with 12-15 upgrades that each change a verb or number visibly; add reroll only after playtests show dead offers.
-- Prototype with 8 buildings, 3 guaranteed; if runs feel samey, the catalogue is too small rather than the draft too lenient.
+- Show 2-4 options; more slows decisions and dilutes build identity.
+- Draw from a pool large enough that one run sees only part of it (e.g. about 50 skills with roughly 11 picks per stage).
+- Mix options that reinforce the current build with ones that pivot it, and mark their source or colour so synergies are readable mid-action.
+- Add an explicit skip, and later reroll, banish or lock tools, so saying no and steering luck become strategies.
+- Cap slots or picks so each choice is a commitment.
+- Ship with 12-15 options that each visibly change a verb or number, and add rerolls only after playtests show dead offers.
 pitfalls:
-- Options that are strictly better/worse make the choice fake.
-- Too much randomness without rerolls makes builds feel out of the player's control.
-- Forced choices can feel bad if all options are weak for the build.
+- Too many weak or stat-only options make offers feel like filler.
+- Dominant picks make runs converge on the same build.
+- Highly random offers make a run feel decided by luck rather than choice.
+twist_example: In a dating sim, each date ends with three random conversation topics to carry into the next, so every relationship grows its own personality.
 keywords:
 - pick one of a few
+- pick 1 of 3
+- draft upgrade
+- boon choice
+- level-up choice
 - drafted toolset
-- pick one of few
-- act start boon offer
-- drafted building set
-- restricted toolset improvisation
-- hades
-- balatro
-- vampire survivors
+- skip and reroll
 - 3지선다 선택
-- 드래프트로 받는 도구 세트
+- 드래프트 선택
+- 레벨업 선택지
 related:
-- one-more-run
 - meta-unlocks
-- hidden-combo-discovery
+- themed-power-sources
+- slot-budget-loadout
 - shop-between-waves
+- hidden-combo-discovery
 fits_categories:
 - roguelite
 - survival-sandbox

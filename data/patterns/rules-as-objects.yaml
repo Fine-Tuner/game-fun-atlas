@@ -5,27 +5,34 @@ kinds:
 - discovery
 - challenge
 tier: signature
-description: 'The rules of the game exist as objects inside the level that the player can move, break or recombine, with immediate effect. For example, in Baba Is You: words are blocks; three in a row (noun, operator, property) form a rule that takes effect immediately, and pushing a word out of line removes the rule.'
+description: The rules exist as objects in the level that the player can move, break or recombine with instant effect, so solving a puzzle feels like hacking the game itself. Late meta-rules that apply the grammar to itself renew wonder without new mechanics.
 why_transferable: Letting players edit the rules produces a strong transgressive "I can do that?" thrill and can be scoped to a few rule objects in other genres.
 how_to_apply:
-- Represent rules in a tiny grammar (noun IS property).
-- Rebuild the rule set every time a rule object moves and show the result instantly.
-- Resolve conflicts with clear precedence (NOT overrides).
-- Limit to 3-5 rule objects in a non-puzzle genre so it stays readable.
-- Design levels backward from surprising rule interactions.
+- Represent rules in a tiny grammar (noun IS property) built from pushable pieces.
+- Rebuild the rule set whenever a rule piece moves and show the result instantly.
+- Resolve conflicts with clear precedence (NOT overrides IS) and teach it in an early level.
+- Design each level backward from one surprising rule interaction.
+- Introduce meta-pieces late (rules about words or the level itself); in non-puzzle genres limit play to 3-5 rule objects.
 pitfalls:
-- Combinatorial explosion of edge cases (stacked words) is costly.
-- Ambiguous word semantics make puzzles feel arbitrary.
+- Combinatorial edge cases (stacked words) are costly to handle.
+- Vague word meanings make puzzles feel arbitrary (GameSpot on Baba Is You).
+- Late difficulty spikes exhaust players, and a linear level order pushes them into walls.
+twist_example: In a roguelite brawler, the arena's rules are tiles such as ENEMY IS SLOW that the player can kick into line or smash mid-fight.
 keywords:
-- rules as manipulable objects
 - rules as objects
-- instant rule feedback
+- rule blocks
+- word puzzle
+- meta rules
+- break the rules
 - baba is you
-- 규칙을 물건처럼 다루기
+- 규칙 조작
+- 규칙 블록
+- 바바 이즈 유
+- 단어 퍼즐
 related:
-- parallel-puzzle-gating
-- one-verb-deep-system
 - one-insight-per-puzzle
+- one-verb-deep-system
+- parallel-puzzle-gating
 - free-revision
 fits_categories:
 - narrative-puzzle

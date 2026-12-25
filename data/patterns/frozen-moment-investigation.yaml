@@ -5,25 +5,34 @@ kinds:
 - discovery
 - narrative
 tier: signature
-description: 'Present key story beats as explorable frozen 3D tableaux with a few seconds of audio; the player walks inside the moment to gather clues. For example, in Return of the Obra Dinn: each death is a frozen 3D tableau plus a few seconds of audio.'
+description: Key story moments are presented as explorable frozen 3D scenes with a few seconds of audio, and the player walks around inside the moment to gather clues (each death in Return of the Obra Dinn). Story delivery becomes active observation, and revisiting an old moment with new knowledge produces a strong re-reading pleasure.
 why_transferable: Replaces cutscenes with active observation, turning story delivery into gameplay.
 how_to_apply:
-- Stage each moment densely with incidental details and bystanders.
-- Pair it with a short audio clip that sets context but does not explain.
-- Allow revisiting old moments later with new knowledge.
+- Pick the moments that carry the story (deaths, accidents, decisions) and freeze each one at its most telling instant.
+- Lead in with a short audio clip (5-15 seconds) that sets context but leaves names and causes unsaid.
+- Stage each scene densely with bystanders and incidental details (a tattoo, a hat, who stands next to whom) that only make sense across several scenes.
+- Give the player a structured record (a logbook or board) where conclusions are written and confirmed, ideally in batches so guesses cannot be brute-forced.
+- Let players revisit old moments at any time, and order the scenes so later ones recontextualise earlier ones (reverse chronology works well).
 pitfalls:
-- Expensive if each tableau needs bespoke posing; limit count.
-- Players may get lost without guidance about what to look for.
+- Each tableau is costly to pose; limit the count (Obra Dinn's jump from 4 to about 60 crew nearly cost an extra year).
+- Identities that rest on very thin evidence force guessing; check every answer has at least two supporting clues.
+- Players can get lost without hints about what to look for; highlight who in the scene is still unidentified.
+twist_example: In a stealth action game, each failed heist freezes at the moment of alarm, and you walk the frozen guard post to learn which camera spotted you.
 keywords:
 - frozen moment investigation
-- reverse chronology reveal
-- return of the obra dinn
+- frozen tableau
+- explorable memory
+- reverse chronology
+- deduction
+- obra dinn
 - 멈춘 순간 속을 조사
+- 멈춘 장면 탐색
+- 추리
 related:
 - evidence-elimination
-- distinctive-constrained-art-style
-- free-revision
 - knowledge-as-progression
+- free-revision
+- distinctive-constrained-art-style
 fits_categories:
 - narrative-puzzle
 cost: medium

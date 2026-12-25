@@ -6,37 +6,38 @@ kinds:
 - submission
 - challenge
 tier: core
-description: A visible grid or list of things to find or complete, with blanks showing what is left. Make entries require different systems so finishing it tours the game, and give a gentle reveal tool or end check for the last few percent.
+description: "A visible grid or list of things to find, with blank slots showing exactly what is left, turns curiosity into a long-term goal and gives completionists a to-do list. Variants: bundles that each need a different activity so the list tours the whole game (Stardew Valley's Community Center), a reveal tool for the last few percent (PowerWash Simulator), and front-loaded bonuses for the first catches of each entry (Palworld)."
 why_transferable: A visible list of blanks motivates completionists in any game with collectables.
 how_to_apply:
-- Show empty slots so players know how much is left.
-- Group items into small sets that give rewards when completed.
-- Let completion order be free so self-directed players can choose goals.
-- Group requirements into themed sets, each needing items from different activities.
-- Add a button or item that briefly highlights remaining targets.
+- Show the full grid with silhouettes or "?" slots and a completion percentage.
+- Group entries into small sets of 5-10 that pay a reward or change the world when complete (a room of bundles repairs the bridge).
+- Make each set need entries from different activities (fishing, foraging, combat) so filling it tours the game, and leave the order free.
+- "Reward each new entry immediately: a personal reaction or exhibit, and a bonus for the first few of a kind (e.g. XP for the first 10 captures)."
+- For the last few percent, add a reveal tool (highlight what is left, a tracker) or a soft end check so the final hunt is tense, not hopeless.
 pitfalls:
 - Checklists made only of grind feel like chores.
-- A final reward that is weaker than the effort deflates completion.
+- A final reward weaker than the effort deflates completion.
+- Without a reveal tool, the last invisible item becomes the "99% problem" that PowerWash Simulator players complained about.
+- Undocumented entries push players to wikis, and some unlocks become obscure.
+- "Ethics: expiring albums and permanently retired exclusives (Monopoly GO, Pet Simulator 99) turn blanks into FOMO and spending pressure, often on children."
+twist_example: In a detective game, the case board shows silhouettes for every suspect's alibi, motive and weapon, and completing a suspect's row unlocks the confrontation scene.
 keywords:
 - collection checklist
-- checklist as guided tour
-- last-percent hunt with reveal tool
-- soft completion check
-- first n capture bonus
-- collection unlocks world change
-- last percent hunt with reveal tool
-- plants vs zombies
-- balatro
-- 99 nights in the forest
+- collection log
+- bestiary
+- museum donations
+- bundles
+- completion percentage
+- reveal tool
 - 수집 체크리스트
-- 체크리스트로 콘텐츠 안내
-- 마지막 몇 퍼센트 찾기 도구
-- 부드러운 마무리 확인
+- 도감
+- 완성률
 related:
-- familiar-ruleset-as-onboarding
 - variant-and-mutation-collection
+- achievement-gated-unlocks
+- satisfying-visible-cleanup
 - player-trading-economy
-- activity-as-social-excuse
+- show-the-odds
 fits_categories:
 - roguelite
 - survival-sandbox

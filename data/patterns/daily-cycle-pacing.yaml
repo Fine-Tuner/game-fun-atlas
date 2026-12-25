@@ -5,31 +5,36 @@ kinds:
 - submission
 - challenge
 tier: core
-description: Time is chunked into in-game days with limited energy/hours, each ending with a summary. A gentle daily limit (clock plus energy) that makes choosing what to do a planning puzzle under a relaxed surface.
+description: Play is chunked into days with a limited clock and energy, each ending in a summary that pays out and teases tomorrow. The cap turns choosing what to do into a planning puzzle under a relaxed surface and gives a natural stopping point. Variants are in-game days (Stardew Valley) and real-time daily resets or regenerating lives (Animal Crossing, Candy Crush), which add habit pressure.
 why_transferable: Chunking play into days with a summary gives natural session ends and planning in any sim.
 how_to_apply:
-- Limit how much can be done per day so planning matters.
-- End each day with a payoff (earnings, growth) and tease tomorrow.
-- Limit actions per cycle with time and a stamina bar; let food or upgrades extend it.
-- Distinguish an in-game day (planning puzzle) from a real-day reset (habit pressure); only the first reliably feels cozy.
-- Ensure failure only costs a little (pass out and lose some gold, not progress).
+- Set a per-day budget (clock hours plus energy, e.g. 6:00 to 2:00 and 270 energy) tight enough that not everything fits.
+- Let things change overnight (crops grow, builds finish) so every morning shows visible progress.
+- End each day with an itemised summary (earnings, level-ups) and one hook for tomorrow.
+- "Make failure cheap: running out of time or energy costs a little gold, never saved progress."
+- If you use real-time resets, keep the daily ask to a few minutes and never punish missed days.
 pitfalls:
-- Too-short days create stress that contradicts a cozy tone.
+- Too-short days create stress that contradicts a cozy tone; some Stardew players feel the clock as a chore list.
 - Too tight a budget in the early game feels punishing.
-- Players who want pure relaxation may feel nagged by the clock.
-- 'Ethics: Energy that sells refills tips into pay-to-play pressure.'
+- Real-time caps that lock key features behind days frustrate eager players (Animal Crossing early pacing).
+- "Ethics: energy or lives that sell refills tip into pay-to-play pressure."
+twist_example: In a tactics campaign, each day gives the commander 8 hours to split between scouting, drilling troops and repairing walls before the night assault resolves and a battle report is shown.
 keywords:
-- daily cycle pacing
-- soft time budget
-- cookie clicker
-- minecraft
-- dont starve together
+- daily cycle
+- day summary
+- energy budget
+- time budget
+- one more day
+- daily reset
+- stardew valley
 - 하루 단위 진행
+- 하루 정산
+- 기력 제한
 related:
-- interlocking-survival-meters
 - tension-calm-alternation
+- clockwork-world-schedule
 - offline-progress-return-gift
-- toy-economics
+- interlocking-survival-meters
 fits_categories:
 - coop-social
 - survival-sandbox

@@ -4,28 +4,36 @@ ko: 보이지 않는 튜토리얼
 kinds:
 - challenge
 tier: core
-description: 'Teach by doing in a safe space, spread mechanics across many levels, keep text to about eight words and show tips only when a player errs. For example, in Plants vs. Zombies: hidden tutorial - the first level teaches plants shoot right and zombies walk left by doing.'
+description: "Teach by doing in a safe space instead of with text: each level introduces one mechanic, cues are visual, and hints appear only when the player makes a mistake. Players learn without feeling taught, so they never hit a wall of rules. A harsher variant removes guidance entirely and lets each experiment or death teach a rule (Don't Starve, Kingdom Two Crowns)."
 why_transferable: Onboarding quality decides mass-market reach in every genre.
 how_to_apply:
-- First level offers one action and one enemy.
-- Introduce one mechanic per level.
-- Use arrows and blinking cues; non-blocking messages.
-- Trigger hints only on detected mistakes.
+- Make the first level offer one action against one threat, laid out so the right move is obvious (one lane, one plant, one zombie).
+- Introduce one new mechanic per level and spread the full set across the game (Plants vs. Zombies holds money back until level 10).
+- Use visual cues (glowing slots, arrows, a blinking target) and non-blocking messages of about eight words.
+- Detect specific mistakes and show a hint only then, so skilled players never see it.
+- Keep an optional help screen or almanac for players who want explicit rules.
 pitfalls:
-- Too slow a drip bores experienced players.
-- Some players need explicit text; offer an optional help screen.
+- Too slow a drip bores experienced players; let them skip ahead.
+- Fully wordless designs push many players to wikis, undermining the design (a Kingdom Two Crowns and Don't Starve criticism).
+- Some players need explicit text; never remove the optional reference.
+twist_example: In a fighting game, teach each special move by sending an opponent who can only be beaten with it.
 keywords:
 - invisible tutorial
+- teach by doing
 - adaptive hints
-- plants vs zombies
-- dont starve together
-- kingdom two crowns
+- onboarding
+- learn by playing
+- no text tutorial
 - 보이지 않는 튜토리얼
+- 자연스러운 튜토리얼
+- 하면서 배우기
+- 온보딩
 related:
-- tension-calm-alternation
-- soft-presentation-of-dark-themes
+- familiar-ruleset-as-onboarding
+- new-toy-every-level
 - knowledge-as-progression
-- single-undo-per-encounter
+- one-insight-per-puzzle
+- diegetic-minimal-ui
 fits_categories:
 - survival-sandbox
 - action-platformer

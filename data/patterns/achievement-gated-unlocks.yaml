@@ -6,38 +6,38 @@ kinds:
 - discovery
 - submission
 tier: core
-description: New characters, loadouts or items unlock by completing stated challenges, achievements can feed a permanent multiplier, and hidden achievements reward silly or mundane curiosity.
+description: "Locked characters, loadouts or items sit in plain view with a stated challenge, and completing that challenge grants them, so the content list becomes a goal list and each unlock feels earned. Variants: mission sets whose completion feeds a permanent multiplier (Subway Surfers, Cookie Clicker's milk) and hidden achievements that reward mundane curiosity (Unpacking's toilets)."
 why_transferable: Challenge-based unlocks turn a content list into a goal list and work in any game with a roster or item pool.
 how_to_apply:
-- List locked items with their unlock condition visible.
-- Write conditions that push players into new behaviours or hidden places.
-- Make the unlocked item relate to the challenge that earned it.
-- Offer sets of 3 small tasks that rotate.
-- List mundane interactions players are likely to try.
-- Write each condition to teach a playstyle the player hasn't tried.
+- Show every locked item in the collection screen with its unlock condition visible; hide only a small set (5-10%) as deliberate secrets.
+- Write each condition to push the player into a behaviour, area or playstyle they have not tried ("clear stage 2 without taking damage", "reach the hidden area"), never a raw kill count.
+- Make the reward relate to the challenge that earned it, so unlocking it also teaches how to use it.
+- Pace the first unlock inside the first one or two sessions, and keep about three active goals on screen at a time, rotating in a new one when one completes.
+- Optionally fold completion back into power with a small permanent bonus per achievement (e.g. +1-4% to a multiplier) so completionism is never wasted.
+- Fill the secret slots with mundane interactions players are likely to try (flushing a toilet, clicking the news ticker) and reward them with a sound or a line, not power.
 pitfalls:
-- Grindy conditions (kill 10.
-- 000) feel like chores.
-- Unlocking power behind skill walls can lock weaker players out of variety.
+- Grindy count conditions (kill 10,000 enemies) feel like chores rather than prompts.
+- Locking variety behind skill walls keeps weaker players from new characters; offer a slower alternate route.
+- Obscure conditions push players to wikis instead of the game (a common complaint in The Binding of Isaac and Risk of Rain 2).
+- If achievements feed power, completionism becomes mandatory and the late game turns into checklist farming.
+twist_example: In a racing game, the drift car unlocks only after a lap with five unbroken drifts, so the challenge rehearses exactly the skill the car rewards.
 keywords:
-- achievement-gated unlocks
-- achievements and missions feed power
-- hidden achievements for curiosity
+- achievement unlocks
 - unlock by challenge
-- achievement gated loadouts
-- achievements as multiplier
-- mission multiplier progress
-- mundane curiosity achievements
-- cookie clicker
-- into the breach
-- 도전 과제로 해금
-- 업적이 힘이 되는 구조
-- 호기심을 칭찬하는 숨은 업적
+- mission sets
+- achievement multiplier
+- hidden achievements
+- unlock conditions
+- 도전 과제 해금
+- 업적 보상
+- 숨은 업적
+- 미션 배수
 related:
-- single-undo-per-encounter
-- protect-the-bystanders
-- one-verb-interface
-- multiplicative-scoring-engine
+- meta-unlocks
+- collection-checklist
+- opt-in-challenge-layers
+- new-toy-every-level
+- hidden-combo-discovery
 fits_categories:
 - roguelite
 - strategy-tactics

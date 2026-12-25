@@ -45,7 +45,7 @@ fun_factors:
       - type: article
         title: Developer comments on jaw-volume proximity chat (Yahoo/press)
         needs_verification: true
-    patterns: [ noise-attracts-threat ]
+    patterns: [ noise-attracts-threat, proximity-voice-as-mechanic ]
   - kind: challenge
     mechanic: Extraction quotas per point; taking more valuables pays more but raises risk of losing them or meeting monsters.
     why_it_works: Greed vs safety tension; the group negotiates whether to push for one more heavy item. The quota gives a clear shared goal for a chaotic six-player crowd.
@@ -65,7 +65,7 @@ fun_factors:
         title: R.E.P.O. - Wikipedia (Service Station)
         url: https://en.wikipedia.org/wiki/R.E.P.O.
         needs_verification: false
-    patterns: [ meta-unlocks ]
+    patterns: [ shop-between-waves ]
   - kind: narrative
     mechanic: Physics also applies to players and monsters - bodies ragdoll, monsters can be hit with objects, and dead players leave a head that teammates can carry back to revive them.
     why_it_works: Systemic physics produces unique stories every run (killing a monster with a thrown toilet, carrying a friend's head to safety), and revival-by-carrying keeps the dead invested instead of bored.

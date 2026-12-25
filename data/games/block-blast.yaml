@@ -23,7 +23,7 @@ fun_factors:
   - kind: challenge
     mechanic: Three shapes per turn, placed in any order, with no rotation and no timer; failure happens only when none of the remaining shapes fits.
     why_it_works: Removing the falling clock turns Tetris anxiety into calm look-ahead planning; order of placement becomes the skill. Losses are self-inflicted and readable, so the player blames their layout and wants another try.
-    patterns: [ one-more-run, no-timer-placement-puzzle ]
+    patterns: [ no-timer-placement-puzzle ]
     confidence: medium
     evidence:
       - type: article
@@ -60,7 +60,7 @@ fun_factors:
   - kind: submission
     mechanic: Sessions of a few minutes, instant restart, a single best-score number, and familiar Tetris-like shapes.
     why_it_works: Zero learning cost and no commitment make it a default "fidget" game; the best-score target gives just enough purpose without stress.
-    patterns: [ one-more-run, familiar-ruleset-as-onboarding, single-number-to-beat ]
+    patterns: [ instant-restart, single-number-to-beat, familiar-ruleset-as-onboarding ]
     confidence: medium
     evidence:
       - type: article

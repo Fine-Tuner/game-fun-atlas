@@ -1,0 +1,44 @@
+id: rivalry-minigames-in-co-op
+name: Rivalry breaks inside co-op
+ko: 협동 사이 짧은 맞대결
+kinds:
+- fellowship
+- challenge
+tier: situational
+description: A cooperative game hides short, optional head-to-head minigames along the route (whack-a-mole, tug of war, shuffleboard) and keeps a running win tally between the partners. The constant teamwork gets a release valve of friendly bragging, and finding the next minigame rewards exploring.
+why_transferable: Long co-op sessions benefit from contrast; a tiny competitive beat costs little and gives pairs a story to tease each other about.
+how_to_apply:
+- Place small optional competitive stations off the main path, signposted but never required.
+- Keep each one under a minute with rules readable from the first second.
+- Track a persistent head-to-head score between the two players and show it at every station.
+- Theme each minigame to the current level so it feels like part of the world, not a menu mode.
+pitfalls:
+- Minigames that punish the loser in the main game sour the co-op mood.
+- A big skill gap makes the tally one-sided; add luck or handicaps.
+- Too many stations interrupt the main flow.
+twist_example: In a co-op farming game, a hidden scarecrow-throwing range on each farm keeps a lifetime tally of which partner is the better shot.
+keywords:
+- co-op minigames
+- friendly rivalry
+- win counter
+- head-to-head
+- bragging rights
+- 협동 속 경쟁
+- 미니게임
+- 승수 기록
+related:
+- interlocking-abilities
+- opt-in-challenge-layers
+- tension-calm-alternation
+- friend-squad-roles
+fits_categories:
+- coop-social
+- cozy-sim
+- action-platformer
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: 'Added after retag review: It Takes Two''s competitive minigames were left untagged; no pattern covered competition nested inside co-op.'

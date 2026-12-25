@@ -1,0 +1,45 @@
+id: one-copy-group-play
+name: One copy, whole group plays
+ko: 한 명만 사도 같이 논다
+kinds:
+- fellowship
+tier: situational
+description: 'A multiplayer game removes the moment where one friend cannot join because they do not own it: one buyer invites a partner for free (It Takes Two''s Friend''s Pass), or the game is free to claim for a launch window so a whole group gets in at once (Content Warning''s 24 free hours). The player experiences it as ''we can play this tonight'', and every owner becomes a host who brings friends in.'
+why_transferable: Any game whose fun needs two or more people loses most groups at the purchase step; letting the host carry the guests turns that loss into recruitment.
+how_to_apply:
+- Identify the smallest group the game needs to be fun (a pair, a squad of four) and make sure one owner can assemble it.
+- Give the guest the full session experience, not a crippled demo, but tie their access to playing with the owner so the owner stays the host.
+- Make inviting a first-screen action (a code or link from the main menu), not a buried setting.
+- After a few sessions, offer the guest a clear path to their own copy that keeps their progress.
+- If using a free launch window, keep it short and loud so groups coordinate to claim it together.
+pitfalls:
+- Guests who can only watch or play a cut-down mode feel like second-class players and churn.
+- Free windows without enough servers turn a viral spike into bad reviews.
+- If the guest pass also works alone, it cannibalises sales.
+- For single-player games this adds cost without benefit.
+twist_example: A two-player detective board game app lets the owner send a 'second detective' link; the guest plays the whole case free but can only join cases the owner hosts.
+keywords:
+- friend's pass
+- guest pass
+- free launch window
+- group purchase barrier
+- invite a friend free
+- 친구 패스
+- 한 명만 사도
+- 무료 배포
+related:
+- friend-squad-roles
+- interlocking-abilities
+- activity-as-social-excuse
+- instantly-readable-clip
+fits_categories:
+- coop-social
+- survival-sandbox
+- roblox
+cost: medium
+scores:
+  producer: 4
+  psychology: 3
+  transfer: 3
+  market: 5
+debate_note: 'Added after retag review: the Friend''s Pass changes who can join a session in-game, so it qualifies as player experience rather than pure marketing.'

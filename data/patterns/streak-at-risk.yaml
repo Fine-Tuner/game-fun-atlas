@@ -4,27 +4,35 @@ ko: 잃을 수 있는 연승 보너스
 kinds:
 - challenge
 tier: situational
-description: 'Consecutive wins build a visible bonus (free power-ups, multipliers) that is lost on a failure or quit. For example, in Royal Match: streak-at-risk systems. Butler''s Gift and Win Streak place up to three power-ups on the next board for consecutive wins.'
+description: Consecutive wins build a visible bonus (free power-ups, multipliers) that is lost on a single failure or quit. Each level stops being an isolated attempt and becomes part of a run with something to protect, raising tension on every try.
 why_transferable: Turning isolated attempts into a run with stakes raises tension in any repeated-attempt game.
 how_to_apply:
-- Show streak tiers and the next-attempt bonus clearly.
-- Preview what will be lost when the player tries to quit after a fail.
-- Cap the streak so it doesn't snowball.
-- Cap the streak and never pair loss previews with purchase prompts.
+- Define 3-5 streak tiers and show the current tier and the bonus it puts on the next attempt (e.g. up to three free power-ups).
+- Reset the streak on failure, but keep the ladder short enough to rebuild in a few wins.
+- Cap the top tier so the streak does not snowball into trivial levels.
+- When a player tries to quit after a failure, preview what they will lose, but never on the same screen as a purchase offer.
+- Label difficulty spikes (Hard, Super Hard) so losing a streak there feels expected rather than random.
 pitfalls:
-- Strong loss aversion can feel coercive, especially when paired with paid continues.
+- Strong loss aversion feels coercive, especially when paired with paid continues.
 - Losing a long streak can make players quit for the day.
-- 'Ethics: Loss-aversion streaks can be manipulative; avoid paid streak saves for minors.'
+- "Ethics: loss-aversion streaks can be manipulative; avoid paid streak saves, especially for minors."
+twist_example: In a roguelite shooter, give each room cleared without taking damage a stacking damage bonus that vanishes on the first hit.
 keywords:
+- win streak
+- streak bonus
 - streak at risk
-- loss preview on quit
-- royal match
-- 잃을 수 있는 연승 보너스
+- loss aversion
+- loss preview
+- consecutive wins
+- 연승 보너스
+- 연승 보상
+- 연속 승리
+- 손실 회피
 related:
-- easy-surface-deep-optimisation
+- streak-reset-tension
 - sawtooth-difficulty-pacing
-- forgiving-input
-- reactive-dialogue-priority-queue
+- instant-restart
+- single-number-to-beat
 fits_categories:
 - mobile-casual-competitive
 cost: low

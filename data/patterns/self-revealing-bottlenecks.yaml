@@ -4,27 +4,34 @@ ko: 스스로 드러나는 병목
 kinds:
 - challenge
 tier: situational
-description: 'Systems with hard throughput limits visibly back up, so fixing one bottleneck reveals the next and the player always knows the next problem. For example, in Factorio: every product requires a chain of intermediate products with fixed recipe ratios and crafting times.'
+description: Production systems with hard throughput limits visibly back up, so fixing one bottleneck reveals the next and the player always knows the next problem. It is a one-more-fix engine with the engineer's satisfaction of understanding a system you built.
 why_transferable: A perpetual and self-generating goal stream is valuable in any management game.
 how_to_apply:
-- Make flows visible (items on belts, queues, idle machines).
-- Give hard caps per connection so scale forces redesign.
-- Provide stats panels for diagnosis.
+- "Make flows visible: items on belts, queues, idle or starved machines."
+- Use fixed recipe ratios and hard caps per connection (e.g. belts at 15/30/45 items per second) so scale forces redesign.
+- Provide a stats panel with per-minute rates for diagnosis.
+- Gate new machines behind milestones so each tier brings a new kind of bottleneck, not just more of the same.
 pitfalls:
 - Opaque numbers turn puzzles into spreadsheet work.
-- Endless bottleneck chasing can feel like work without milestones.
+- Endless bottleneck chasing feels like work without milestones.
+- Late-game chains grow long and repetitive (Satisfactory and Factorio scaling criticism).
+twist_example: In a restaurant sim, every dish passes through visible kitchen stations whose queues pile up, so adding a menu item shows which station to upgrade next.
 keywords:
-- self-revealing bottlenecks
-- self revealing bottlenecks
-- ratio puzzles
+- bottleneck
+- throughput
+- production chain
+- ratios
+- factory game
 - factorio
 - satisfactory
-- 스스로 드러나는 병목
+- 병목
+- 생산 라인
+- 공장 게임
 related:
+- easy-surface-deep-optimisation
 - shareable-creations
 - growth-generates-threat
-- escalating-scale-reveal
-- easy-surface-deep-optimisation
+- watch-the-machine-run
 fits_categories:
 - survival-sandbox
 cost: medium

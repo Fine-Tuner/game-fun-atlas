@@ -5,30 +5,35 @@ kinds:
 - challenge
 - discovery
 tier: situational
-description: 'Combine several identical maxed items into one visibly upgraded version, and repeat at the next tier (Adopt Me 4 to Neon, 4 Neons to Mega-Neon). For example, in Adopt Me!: four identical Full Grown pets fuse into a glowing Neon.'
+description: Several identical items fuse into one visibly upgraded version, and the fused versions fuse again at the next tier, so duplicates become progress instead of clutter. Variants range from 4-to-1 prestige fusions (Adopt Me's Neon and Mega-Neon pets) to 2-to-1 merges in run-based shops (Brotato weapons) and merge-2 boards (Gossip Harbor).
 why_transferable: Turns the frustration of duplicates into a goal and creates natural trade demand.
 how_to_apply:
-- Require exact copies so duplicates become progress.
-- Give each tier a strong visual change (glow, rainbow).
-- Let players trade to find copies.
+- Choose a merge ratio (2-to-1 for frequent small wins, 4-to-1 for rare prestige) and require exact copies.
+- Cap the ladder at 2-4 tiers so the top stays reachable; at 4-to-1, tier two already needs 16 copies.
+- Give each tier a strong visual change (glow, rainbow, size) so the result is visible to others.
+- Add one reliable source of copies (a free generator, a shop that repeats offers, trading) so players can plan a merge.
+- Confirm before any merge that consumes named or favourite items.
 pitfalls:
-- 16x requirements at tier two can feel impossible without trading or spending.
-- Merging can delete items players cared about; confirm before destructive merges.
+- 16x requirements at tier two feel impossible without trading or spending.
+- Merging can delete items players were attached to.
+- Limited board or inventory space can turn merging into tedious sorting.
 - 'Ethics: Watch minors and real-money trading; tie merges to play, not paid duplicates.'
-- 'Ethics: Keep tier-two reachable without trading so the goal does not become a monetisation lever.'
+- 'Ethics: Keep tier two reachable without trading so the goal does not become a monetisation lever.'
+twist_example: In a tower-defense game, placing three identical towers on adjacent tiles fuses them into one elite tower with a new attack.
 keywords:
 - duplicate merge ladder
-- four to one fusion ladder
+- fusion ladder
 - merge duplicates to upgrade
-- pet simulator 99
-- brotato
-- gossip harbor
-- 중복 합쳐 등급 올리기
+- merge-2
+- adopt me neon
+- 중복 합치기
+- 합성 등급
+- 머지 게임
 related:
-- story-as-currency-sink
 - player-trading-economy
 - shop-between-waves
-- care-builds-attachment
+- variant-and-mutation-collection
+- material-tier-ladder
 fits_categories:
 - roguelite
 - mobile-casual-competitive

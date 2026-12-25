@@ -27,7 +27,7 @@ fun_factors:
   - kind: discovery
     mechanic: Knowledge is the only thing carried across loops; collectibles, upgrades and tangible progression were deliberately removed so curiosity is the sole reason to explore.
     why_it_works: Every breakthrough happens in the player's head, so the "aha" belongs to them alone. Because nothing is handed out, a realization (where a hidden path is, when a sand tower drains) feels like a personal superpower, and it is irreversible in the best way.
-    patterns: [ hidden-combo-discovery, knowledge-as-progression ]
+    patterns: [ knowledge-as-progression ]
     confidence: high
     evidence:
       - type: interview

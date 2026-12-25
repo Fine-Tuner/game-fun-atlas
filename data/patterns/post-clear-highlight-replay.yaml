@@ -6,36 +6,36 @@ kinds:
 - sensation
 - fellowship
 tier: situational
-description: After a clear or a session, replay the run or the group's highlights inside the game, so players relive and share their best moments.
+description: "After a clear or a session, the game replays the run or the group's highlights inside the game, so players relive an idealised version of themselves and have something to share. Variants: a solo replay of the clean run without the slow-motion and hesitation (Katana Zero's VHS tape) and a group screening of the session's footage (Content Warning's in-game TV)."
 why_transferable: Showing players an idealised version of their own performance is a cheap, powerful power fantasy and a natural share hook.
 how_to_apply:
-- Record inputs or positions per attempt; keep only the successful one.
-- Play it back at full speed with a stylised filter (VHS, film).
-- Make it skippable and optionally shareable as a clip.
-- Record key moments automatically or via an in-game camera.
-- Record the clean run automatically and offer a one-tap clip export.
-- Cap the reel at a minute and add audience reactions or a score overlay.
+- Record inputs or positions during play (cheaper than video); for solo rooms, keep only the successful attempt.
+- Play it back right after the clear or at session end at full speed, without slow-motion or pauses, through a stylised filter (VHS, film, broadcast).
+- For groups, screen the reel together in a shared space (an in-game TV) with audience reactions, views or a score overlay.
+- Cap the reel at about 30-60 seconds and make it skippable.
+- Offer one-tap clip export so the best moments leave the game.
 pitfalls:
 - Long replays after every room become tedious; keep them short or skippable.
-- Replays only show success.
-- So they can hide how much luck was involved.
+- Replays show only success, which can hide how much luck was involved.
+- Once the novelty fades, groups watch less and the feature becomes dead weight.
+- Input-based replays desync if the simulation is not deterministic.
+twist_example: In a cooking game, after each dinner service the camera replays the player's fastest plating combo as a slick TV-show montage with judges' reactions.
 keywords:
 - highlight replay
-- post-clear highlight replay
-- built-in replay theatre
-- post clear highlight replay
-- edit out the struggle
-- built in replay theatre
+- instant replay
+- run playback
+- replay theatre
+- clip export
+- vhs replay
 - katana zero
-- content warning
-- 하이라이트 다시 보기
-- 클리어 후 멋진 리플레이
-- 함께 보는 하이라이트 극장
+- 하이라이트 리플레이
+- 다시 보기
+- 클립 공유
 related:
 - footage-as-loot
+- instantly-readable-clip
 - one-hit-choreography
-- rising-quota-pressure
-- distinctive-constrained-art-style
+- dead-chat-commentary
 fits_categories:
 - action-platformer
 - coop-social

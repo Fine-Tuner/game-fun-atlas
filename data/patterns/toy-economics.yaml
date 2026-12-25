@@ -6,32 +6,35 @@ kinds:
 - discovery
 - fellowship
 tier: situational
-description: A small but real economic model (fluctuating prices, speculation) sits at the centre, and different prices across players' worlds make visiting and trading worthwhile.
+description: A small but real economic model (fluctuating prices, elasticity, speculation) sits at the centre and responds instantly, so the player feels clever rather than merely patient. A variant gives each player's world different prices, making visiting and trading worthwhile (Animal Crossing's turnips).
 why_transferable: A reactive mini-economy adds depth to any shop, tycoon or idle game.
 how_to_apply:
-- Model demand as a simple function of price and marketing.
-- Let input costs fluctuate visibly on a timer.
-- Show sales rate and margin live so changes have immediate feedback.
-- Randomise sell prices per save or per server, changing on a schedule.
-- Add one speculative instrument (stocks.
-- Futures) for risk-takers.
+- Model demand as a simple, readable function of price (plus marketing level).
+- Let input costs or sell prices fluctuate on a visible schedule (e.g. twice a day).
+- Show sales rate and margin live so every price change gets immediate feedback.
+- Add one speculative instrument (turnips, stocks, futures) for risk-takers.
+- Optionally randomise prices per save or server so trading with other players pays.
 pitfalls:
 - Opaque formulas make prices feel random.
 - A single optimal price kills the toy.
+- Without guidance or feedback it reads as dry spreadsheet play (Universal Paperclips).
+twist_example: In a fantasy RPG, the potion shop's prices react to how many players sold herbs this hour, so adventurers time their return from dungeons.
 keywords:
-- toy economics
-- asymmetric prices drive social trade
-- idle with real decisions
-- animal crossing new horizons
-- supermarket simulator
+- toy economy
+- price elasticity
+- stock market
+- turnip prices
+- speculation
 - universal paperclips
-- 장난감 같은 경제 시뮬
-- 세계마다 다른 가격으로 교류 유도
+- 장난감 경제
+- 시세 변동
+- 무 주식
+- 투기
 related:
-- satisfying-visible-cleanup
+- interest-on-savings
+- player-trading-economy
 - daily-cycle-pacing
 - finite-idle-with-ending
-- escalating-scale-reveal
 fits_categories:
 - cozy-sim
 - idle-incremental

@@ -46,7 +46,7 @@ fun_factors:
         title: PocketGamer.biz — Resonating Hall and archetype gear
         url: https://www.pocketgamer.biz/game-analysis-the-evolution-of-idle-rpg-systems/
         needs_verification: false
-    patterns: [ every-roll-pays-something ]
+    patterns: [ every-roll-pays-something, free-revision ]
   - kind: challenge
     mechanic: Pre-battle placement on the field with faction and class synergies; auto-resolved combat (streamlined auto-chess).
     why_it_works: All decisions are front-loaded into a short puzzle; failure is answered with "try a different formation", keeping agency without demanding reflexes.
@@ -66,7 +66,7 @@ fun_factors:
         title: Naavik — social systems
         url: https://naavik.co/digest/lessons-learned-from-afk-journey/
         needs_verification: false
-    patterns: [ single-number-to-beat, visible-status-in-shared-spaces ]
+    patterns: [ visible-status-in-shared-spaces ]
   - kind: challenge
     mechanic: Seasons every four months reset progression to the end of the main campaign; spenders keep top heroes; new region and limited banners.
     why_it_works: A fresh start curbs power creep, gives lapsed players a clean return point and restores the steep early-growth feeling.

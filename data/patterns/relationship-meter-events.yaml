@@ -5,36 +5,36 @@ kinds:
 - narrative
 - fantasy
 tier: situational
-description: Each character has a relationship meter whose thresholds unlock personal scenes, delivered as events or texts in a fake phone messenger, around a trusted low-ego protagonist everyone relies on.
+description: Each character has a relationship meter whose thresholds unlock short personal scenes, so repeated attention turns NPCs into people. Variants deliver small beats through a fake in-game messenger and use a neutral, trusted protagonist everyone relies on so players project onto the bond.
 why_transferable: Threshold-gated personal scenes give any character-driven game a long-term emotional goal.
 how_to_apply:
-- Write short, character-specific scenes per threshold.
-- Let gifts/actions reflect knowing the character (likes/dislikes).
-- Show the meter and the next threshold so players know a scene is close.
-- Write short chats per character, gated by bond level.
-- Keep the protagonist mostly silent or neutral so players project onto them.
+- Give each character a visible meter with thresholds (e.g. scenes at 2/4/6/8/10 hearts) and show how close the next scene is.
+- Write a short, character-specific scene per threshold that reveals something personal.
+- Let gifts and actions reflect knowing the character (likes, dislikes, birthdays) and cap gifts per week.
+- Deliver small beats cheaply between missions (text chats, hub lines) and save full scenes for thresholds.
+- Keep the protagonist neutral and trusted so every interaction feels justified.
 pitfalls:
 - Generic scenes make the meter feel like a grind.
-- Gift spam as the only way to raise the meter feels transactional.
+- Gift spam as the only lever feels transactional.
+- Content cost scales with cast size; Blue Archive's director called per-character interaction content the most expensive resource.
+- Tying chats to owned gacha characters turns attachment into pay pressure.
+twist_example: In a racing game, each pit-crew member's trust rises with clean finishes and unlocks a short garage chat that reveals their backstory and a car tweak.
 keywords:
-- relationship meter events
-- in-game messenger intimacy
-- trusted glue protagonist
-- relationship gift unlocks
-- in game messenger intimacy
-- trusted mentor player role
-- everyman glue protagonist
-- hades
-- hades ii
+- relationship meter
+- affection
+- heart events
+- bond story
+- in-game messenger
 - stardew valley
+- hades
+- 호감도
 - 호감도 이벤트
-- 게임 속 메신저 친밀감
-- 모두를 잇는 주인공 자리
+- 인연 스토리
 related:
-- visible-assist-options
-- genre-shift-reveal
-- counter-property-enemies
 - care-builds-attachment
+- reactive-dialogue-priority-queue
+- death-advances-story
+- story-as-currency-sink
 fits_categories:
 - roguelite
 - cozy-sim

@@ -23,7 +23,7 @@ fun_factors:
   - kind: sensation
     mechanic: Dice multipliers. The player chooses how many rolls to stake per throw; landing on an event or reward space multiplies the payout by the same factor.
     why_it_works: Turns a passive tap into a bet. Players time high multipliers for when they are near a valuable space, creating anticipation and big swings that feel like their own clever risk-taking rather than pure luck.
-    patterns: [ juicy-core-verb ]
+    patterns: [ stake-multiplier ]
     confidence: medium
     evidence:
       - type: article

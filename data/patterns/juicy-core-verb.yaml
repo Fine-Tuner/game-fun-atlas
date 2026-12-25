@@ -6,42 +6,38 @@ kinds:
 - challenge
 - narrative
 tier: core
-description: 'The action the player repeats most, and the rewards it produces, get the most feedback tuning: freeze frames, shake, particles, counters, rich surface-dependent sound, and music that reacts to play state (pounding in action, silence when the job is done).'
+description: The action the player repeats most, and the rewards it produces, get the largest share of feedback tuning (hit-stop, shake, particles, counters, rich material sounds), so the verb feels good on its thousandth use. Variants include quiet tactile feedback for calm games, escalating reveal animations for rewards, and music that reacts to play state (pounding during action, silence when the job is done).
 why_transferable: A great-feeling core verb carries any action game through repetition.
 how_to_apply:
-- Identify the single most repeated verb and prototype it in an empty room until it is fun.
-- Add hit-stop.
-- Shake.
-- Give every pickup a sound and a small motion.
-- Record real materials; use shared material sets with object-specific sweeteners.
-- Budget a juice pass in the last 20% of every project.
+- Identify the single most repeated verb and prototype it in an empty room until it is fun with placeholder art.
+- Layer instant feedback on that verb (1-3 frames of hit-stop, small shake, particles, a state readout such as Celeste's hair colour) and keep input responsive while effects play.
+- Give every result a sound and a small motion; record or choose material-specific sounds and add rare hero sounds for surprise.
+- Scale feedback with the size of the result (counters with rising pitch, bigger bursts for combos) so big plays feel bigger.
+- Tie music or ambience to play state where it fits, and cut it at the end of an encounter for a clear release beat.
+- Review readability last, trimming any effect that hides threats or slows the next input.
 pitfalls:
-- Over-juicing (long hit-stop.
-- Heavy shake) hurts readability.
-- Tuning one verb late is expensive - do it first.
+- Over-juicing (long hit-stop, heavy shake) hurts readability and slows play.
+- Tuning the verb late is expensive; do it first, then polish in a final pass.
+- Calm games need softer feedback; loud juice breaks a cosy mood.
 - 'Ethics: Excessive slot-machine style feedback on paid rolls attracts gambling criticism.'
+twist_example: In a spreadsheet-style management sim, approving each invoice gets a satisfying stamp thud, ink splat and a rising-pitch tally.
 keywords:
-- juicy core verb and feedback
 - juicy core verb
-- juicy reward feedback
-- quiet tactile feedback
-- tactile spawn button
-- music tied to play state
-- procedural music from player actions
-- responsive dash combat
-- setup payoff combo
-- tactile foley per object
-- 손맛 나는 핵심 동작과 피드백
-- 손맛 있는 핵심 동작
-- 손맛 있는 보상 연출
-- 잔잔한 촉감 피드백
-- 누르면 살아 움직이는 생산
-- 플레이와 맞물린 음악
+- game feel
+- hit-stop
+- screen shake
+- tactile feedback
+- reactive music
+- 손맛
+- 타격감
+- 핵심 동작 피드백
+- 반응하는 음악
 related:
-- one-more-run
+- instant-restart
+- forgiving-input
+- satisfying-visible-cleanup
 - ritualized-reveal
-- collection-checklist
-- sawtooth-difficulty-pacing
+- low-input-high-output
 fits_categories:
 - roguelite
 - action-platformer

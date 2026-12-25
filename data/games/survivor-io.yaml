@@ -35,7 +35,7 @@ fun_factors:
   - kind: challenge
     mechanic: Bosses spawn in confined arenas you cannot leave, after the screen is cleared, with warnings beforehand; a boss every 5 minutes in a 15-minute run.
     why_it_works: Breaks the run into readable acts with peaks, so players stop watching the timer and anticipate the next climax; a clear test checks whether the build works.
-    patterns: [ telegraphed-intent, arena-lock-boss-beat ]
+    patterns: [ arena-lock-boss-beat ]
     confidence: high
     evidence:
       - type: article
@@ -49,7 +49,7 @@ fun_factors:
   - kind: discovery
     mechanic: Weapon evolutions from maxed weapon plus a specific passive, opened from a boss chest.
     why_it_works: Recipes create a mid-run goal and the moment of evolution is a big visual payoff; finding a combo feels like discovery.
-    patterns: [ hidden-combo-discovery, pick-one-of-few ]
+    patterns: [ hidden-combo-discovery ]
     confidence: medium
     evidence:
       - type: observation
@@ -67,7 +67,7 @@ fun_factors:
   - kind: challenge
     mechanic: Retention scaffolding around the run — stage-completion chests, weekday-specific dailies, passive income, mail gifts, ad-watched daily chests.
     why_it_works: Habby's stated bet is that habit leads to first purchase; something always waits in the lobby, so even a failed run pays out.
-    patterns: [ meta-unlocks, daily-cycle-pacing ]
+    patterns: [ meta-unlocks, daily-cycle-pacing, offline-progress-return-gift ]
     confidence: medium
     evidence:
       - type: article

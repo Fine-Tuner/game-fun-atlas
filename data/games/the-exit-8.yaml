@@ -36,7 +36,7 @@ fun_factors:
         url: https://automaton-media.com/en/news/20240214-27192/
         needs_verification: false
         note: Photographing or shooting anomalies was dropped; final design only asks the player to proceed or turn back.
-    patterns: [ streak-reset-tension ]
+    patterns: [ streak-reset-tension, three-word-rules ]
   - kind: discovery
     mechanic: Anomalies range from blatant (flooding, a smiling salaryman) to tiny (a poster detail, a door handle) in a hallway modelled on real Japanese passages with a wide-angle lens and camera shake.
     why_it_works: Spot-the-difference against an intimately learned baseline turns the player's memory into the game; realism makes small wrongnesses uncanny and the player doubts their own perception.

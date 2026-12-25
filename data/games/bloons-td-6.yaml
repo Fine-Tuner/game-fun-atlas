@@ -37,7 +37,7 @@ fun_factors:
         title: r/gamedesign thread - The genius behind Bloons TD 6's upgrade design (search summary)
         needs_verification: true
         note: Players argue every tower is viable with multiple paths and the crosspath choice is often interesting.
-    patterns: [ interface-as-progression ]
+    patterns: [ capped-branch-upgrades ]
   - kind: sensation
     mechanic: Balloons pop with crisp sounds and layer-peeling colour changes (red-blue-green-yellow-pink), cash ticks up per pop, tier-5 upgrades produce dramatic visual transformations, fast-forward speeds play.
     why_it_works: Hundreds of tiny satisfying pops per round give constant micro-rewards; watching a wave melt against your defence is a cathartic power fantasy.
@@ -49,7 +49,7 @@ fun_factors:
   - kind: challenge
     mechanic: Balloon properties require specific counters - camo needs detection, lead needs explosive or sharp-enough damage, purple is immune to magic, MOAB-class blimps need heavy damage; boss Bloons appear every 20 rounds from round 40 in boss events.
     why_it_works: Rock-paper-scissors threats force diverse builds and telegraph upcoming needs, so planning ahead pays off; failing to a camo wave teaches a lesson rather than feeling random.
-    patterns: [ telegraphed-intent, counter-property-enemies ]
+    patterns: [ counter-property-enemies ]
     confidence: medium
     evidence:
       - type: wiki
@@ -60,7 +60,7 @@ fun_factors:
   - kind: challenge
     mechanic: Dense mode ladder - Easy/Medium/Hard plus modes like Primary Only, Half Cash, Impoppable and CHIMPS (no continues, income, selling or powers); medals per map per mode.
     why_it_works: Players self-select difficulty; the medal grid gives completionists hundreds of goals, and CHIMPS gives experts pure skill tests.
-    patterns: [ incremental-difficulty-ladder, collection-checklist ]
+    patterns: [ incremental-difficulty-ladder, collection-checklist, opt-in-challenge-layers ]
     confidence: medium
     evidence:
       - type: observation
@@ -79,7 +79,7 @@ fun_factors:
   - kind: discovery
     mechanic: Heroes that level up during a match, Monkey Knowledge skill tree, and Paragons that fuse three tier-5s of a tower into one; frequent free updates add towers, heroes, maps and paragons.
     why_it_works: Long-term progression and regular new toys bring lapsed players back; the Paragon creates an aspirational, expensive late-game spike.
-    patterns: [ meta-unlocks, hidden-combo-discovery ]
+    patterns: [ meta-unlocks ]
     confidence: high
     evidence:
       - type: wiki

@@ -26,7 +26,7 @@ fun_factors:
   - kind: sensation
     mechanic: Each lamp tap is a micro-gacha roll with rarity color, stat arrows and an equip-or-sell decision; an auto-sell filter can open hundreds in a row while the phone charges.
     why_it_works: Variable reward on every tap with a trivial decision attached. The player feels in control (equip/sell) while experiencing a slot-machine cadence; even a bad roll pays EXP, so no tap feels wasted.
-    patterns: [ juicy-core-verb, ritualized-reveal, every-roll-pays-something ]
+    patterns: [ ritualized-reveal, every-roll-pays-something ]
     confidence: high
     evidence:
       - type: article
@@ -56,7 +56,7 @@ fun_factors:
         title: Deconstructor of Fun — lamp level mechanics
         url: https://www.deconstructoroffun.com/blog/2024/4/15/the-magic-of-legend-of-mushroom
         needs_verification: false
-    patterns: [ ritualized-reveal ]
+    patterns: [ upgrade-the-odds ]
   - kind: fellowship
     mechanic: Event leaderboards with exclusive mounts for top ranks, guild towns, inspect-and-compare panels, guild-vs-guild and a 3-player daily boss.
     why_it_works: Peacocking. Comparing gear in public turns a solo slot loop into a status race, and early leaderboard winners get power that later players cannot match, which drives early spending.
@@ -66,7 +66,7 @@ fun_factors:
         title: Deconstructor of Fun — leaderboards, peacocking, no catch-up
         url: https://www.deconstructoroffun.com/blog/2024/4/15/the-magic-of-legend-of-mushroom
         needs_verification: false
-    patterns: [ visible-status-in-shared-spaces, single-number-to-beat ]
+    patterns: [ visible-status-in-shared-spaces ]
   - kind: submission
     mechanic: Daily key and lamp limits; when lamps run out the session ends and keys refresh after 24 hours.
     why_it_works: A clear stop point turns the game into a daily ritual and gives a guilt-free exit; the refresh is the reason to come back tomorrow.

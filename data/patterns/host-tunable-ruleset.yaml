@@ -5,29 +5,35 @@ kinds:
 - fellowship
 - expression
 tier: situational
-description: The lobby host can tune core numbers - speed, vision, cooldowns, number of meetings, hiding time, task counts - so each friend group shapes the game to its own taste and skill. House rules keep a simple game fresh for years.
+description: The lobby host tunes core numbers (speed, vision, cooldowns, meetings, hiding time, task counts) so each friend group shapes the game to its own skill and culture. House rules keep a simple party game fresh for years at almost no content cost.
 why_transferable: Tunable rules let any party or social game adapt to different groups at almost no content cost.
 how_to_apply:
 - Expose 8-15 core parameters as lobby sliders with sane defaults.
-- Group them into presets (casual.
-- Standard.
-- Hardcore).
-- Show active settings to everyone before the round starts.
+- Bundle them into presets (Casual, Standard, Hardcore) so most hosts never touch a slider.
+- Show the active settings to everyone before the round starts and highlight non-default values.
+- Let custom maps and modes plug into the same settings panel (workshop stages, alternate modes).
+- Keep matchmade public lobbies on standard settings so newcomers learn the default game first.
 pitfalls:
-- Extreme settings can produce broken.
-- Unfun rounds.
+- Extreme settings produce broken, unfun rounds.
 - Public lobbies with odd settings confuse newcomers.
+- Workshop content can carry security risks (embedded code); sandbox it.
+twist_example: In a single-player roguelite deckbuilder, a streamer's chat votes on five rule sliders (hand size, gold rate, boss HP) before each run.
 keywords:
-- host-tunable ruleset
-- host tunable ruleset
-- meccha chameleon
+- host settings
+- custom rules
+- house rules
+- lobby sliders
+- rule presets
 - among us
-- 방장이 조절하는 규칙
+- 방장 설정
+- 커스텀 규칙
+- 하우스 룰
+- 로비 옵션
 related:
-- dead-chat-commentary
-- camouflage-and-perceptual-hunt
+- tiny-hidden-role-round
 - licensed-betrayal
-- instantly-readable-clip
+- camouflage-and-perceptual-hunt
+- visible-assist-options
 fits_categories:
 - coop-social
 cost: low

@@ -35,7 +35,7 @@ fun_factors:
   - kind: challenge
     mechanic: Each job is split into dozens of named parts, each with its own completion percentage and a pop and chime when it reaches 100%; the overall job percentage climbs toward 100.
     why_it_works: Breaking a big task into many tiny, completable goals gives constant micro-closure and a visible progress bar. It turns a long clean into dozens of small wins, the same pull as a to-do list.
-    patterns: [ collection-checklist, satisfying-visible-cleanup ]
+    patterns: [ satisfying-visible-cleanup ]
     confidence: medium
     evidence:
       - type: review_analysis
@@ -89,7 +89,7 @@ fun_factors:
         title: "KitGuru: PowerWash Simulator surpasses 12 million players (credited collaboration DLC)"
         url: https://kitguru.net/gaming/mustafa-mahmoud/powerwash-simulator-surpasses-12-million-players
         needs_verification: true
-    patterns: [ activity-as-social-excuse, rotating-setting-same-rules ]
+    patterns: []
 
 hooks: [ streamer_friendly, early_access_iteration, word_of_mouth, co_op ]
 

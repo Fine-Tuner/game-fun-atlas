@@ -6,39 +6,37 @@ kinds:
 - discovery
 - submission
 tier: situational
-description: Stretch reward opening into a tactile ceremony (swipe to tear, one-by-one reveal, rarity glow). Some mobile RPGs make the roll itself the core verb; that version carries the highest ethical and regulatory risk and should stay on earned rewards.
+description: Stretch the opening of a reward into a tactile ceremony - choose a pack, swipe to tear it, see items revealed one by one with rarity glow and a distinct sound - so anticipation makes the reward feel bigger. A risky variant makes the roll itself the core verb (lamp-tapping gacha); it carries the highest ethical and regulatory risk and should stay on earned rewards.
 why_transferable: Anticipation makes any reward feel bigger.
 how_to_apply:
-- Add a physical gesture to open (swipe to tear, hold to crack) and reveal items one by one with escalating effects.
-- Vary reward count (1/3/5) and make big results rare, with a distinct sound and glow per rarity.
-- Make bulk opens skippable after the first few so the ceremony never becomes a chore.
-- Use the ceremony on earned rewards (boss drops, level-ups); if rolls are the core verb, feed them from play, not from paid currency.
-- Show the odds table next to the button whenever outcomes are random.
-- Build anticipation with spinning or delayed reveal and music.
+- Add a physical gesture to open (swipe to tear, hold to crack, tap to shake) and reveal items one at a time with escalating effects.
+- Vary reward count (1, 3 or 5) and make big results rare, with a distinct sound, colour and animation per rarity.
+- Use the ceremony on earned rewards (boss chests, level-ups, wins), and make sure even a common result pays something.
+- Make bulk opens skippable after the first few, so the ceremony never becomes a chore.
+- Give big moments a comic or character beat (a short cutscene for a new dish) so the reveal celebrates progress, not only odds.
+- If any roll can be paid for, disclose the odds, add pity limits and follow local loot-box rules.
 pitfalls:
-- Must be skippable on bulk opens.
-- Gambling association can attract rating scrutiny and criticism.
-- Purely random progression for key unlocks feels unfair; Supercell found pure linear progression less exciting, so balance both.
-- 'Ethics: Ritual reveals on paid random packs fall under loot-box rules in several countries; disclose odds and age-gate.'
-- 'Ethics: Use the ceremony for earned rewards; avoid applying it to paid random purchases.'
+- Paid random reveals are gambling-adjacent, regulated in several countries, and especially harmful when aimed at children.
+- Unskippable ceremonies become tedious on bulk opens.
+- Removing randomness entirely can make rewards predictable and flat (Supercell's finding in Brawl Stars), so balance surprise against fairness.
+- A difficulty wall that outpaces income turns the roll loop into a payment prompt.
+twist_example: In a detective game, evidence bags are opened with a slow peel-and-reveal and a crucial clue gets a red glow and sting, making forensic work feel like unwrapping a present.
 keywords:
 - ritualized reveal
-- gacha roll as the core verb
-- upgrade the odds themselves
-- slot reveal for rewards
+- pack opening
+- chest opening
+- reward ceremony
+- rarity glow
 - gacha as core verb
-- upgrade the gacha odds
-- vampire survivors
-- dave the diver
-- legend of mushroom
 - 의식처럼 여는 보상
-- 뽑기가 핵심 동작
-- 확률 자체를 업그레이드
+- 상자 열기 연출
+- 뽑기 연출
+- 카드팩 개봉
 related:
 - every-roll-pays-something
+- show-the-odds
 - juicy-core-verb
-- offline-progress-return-gift
-- geometric-cost-curve
+- watch-the-machine-run
 fits_categories:
 - roguelite
 - cozy-sim

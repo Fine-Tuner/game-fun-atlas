@@ -43,11 +43,11 @@ fun_factors:
         url: https://www.gamedeveloper.com/design/road-to-the-igf-klei-entertainment-s-i-don-t-starve-i-
         needs_verification: false
         note: Forbes explains removing tutorials, achievements and saves; players who lose everything still gain knowledge.
-    patterns: [ knowledge-as-progression, invisible-tutorial ]
+    patterns: [ knowledge-as-progression ]
   - kind: challenge
     mechanic: Seasonal calendar (autumn, winter, spring, summer) with announced seasonal bosses, temperature systems and resource scarcity that require advance stockpiling.
     why_it_works: Seasons create a medium-term deadline and a planning layer - the "ant and grasshopper" fantasy - and turn repeated days into a narrative arc of preparation and test.
-    patterns: [ daily-cycle-pacing, tension-calm-alternation ]
+    patterns: [ tension-calm-alternation ]
     confidence: medium
     evidence:
       - type: observation
@@ -70,7 +70,7 @@ fun_factors:
         url: https://www.gamedeveloper.com/design/road-to-the-igf-klei-entertainment-s-i-don-t-starve-i-
         needs_verification: false
         note: Wanted a creepy, alien setting that keeps players guessing, with expressive animation.
-    patterns: [ soft-presentation-of-dark-themes ]
+    patterns: [ distinctive-constrained-art-style, soft-presentation-of-dark-themes ]
   - kind: expression
     mechanic: Over 20 characters with distinct perks and drawbacks, plus a cosmetic skin system and Workshop mods.
     why_it_works: Character choice changes how you survive (Webber is friendly with spiders, Wolfgang's strength depends on hunger), giving replay variety and identity.
@@ -78,7 +78,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Character roster
-    patterns: [ friend-squad-roles ]
+    patterns: [ character-as-ruleset ]
 
 hooks: [ co_op, free_updates, word_of_mouth, early_access_iteration, streamer_friendly ]
 

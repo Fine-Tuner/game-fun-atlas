@@ -30,7 +30,7 @@ fun_factors:
         note: Team describes combining the survive-N-days trend with a cosy forest theme.
       - type: observation
         title: Campfire/light core rule as played
-    patterns: [ tension-calm-alternation ]
+    patterns: [ shared-fragile-base, tension-calm-alternation, visible-land-expansion ]
   - kind: fantasy
     mechanic: The Deer mascot is a creature standing on two legs with an unnerving open mouth, designed to scare without gore so younger players stay.
     why_it_works: A single iconic, meme-able antagonist gives kids a safe "brave" story to tell; scary-but-not-traumatic keeps parents and under-13s in, and the creature becomes the thumbnail for every video.
@@ -40,7 +40,7 @@ fun_factors:
         title: "Creator Spotlight: The Story Behind 99 Nights in the Forest (Roblox DevForum)"
         url: https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940
         needs_verification: false
-    patterns: [ one-rule-per-monster ]
+    patterns: []
   - kind: fellowship
     mechanic: Squads of up to four split roles naturally - one keeps the fire, others scout, chop or fight; friends join via Roblox's friend-join and private servers.
     why_it_works: Shared fragile resource (the fire) creates interdependence and blame/praise moments; Roblox's friend graph means the whole group arrives together, so retention is social not individual.
@@ -84,7 +84,7 @@ fun_factors:
         title: "Creator Spotlight (DevForum)"
         url: https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940
         needs_verification: false
-    patterns: [ forgiving-input ]
+    patterns: []
 hooks: [ co_op, free_updates, word_of_mouth, streamer_friendly ]
 success_signals:
   - signal: Peaked at about 14 million concurrent players in 2025, one of the largest peaks in Roblox history

@@ -5,27 +5,34 @@ kinds:
 - sensation
 - discovery
 tier: situational
-description: 'Make one spatial direction (down, dark, far) the main progression path, where each upgrade unlocks scarier, more rewarding space. For example, in Subnautica: depth as the main progression axis, with light falloff, darker biomes, distant roars and huge silhouettes.'
+description: One spatial direction (down, darker, farther from base) is the main progression path, and each upgrade lets the player push further into space that is both richer and scarier. Progress is physically felt, because the reward for getting stronger is access to a place you were afraid of.
 why_transferable: Progress becomes physically felt and easy to read in any exploration game.
 how_to_apply:
-- Gate access by a single stat (oxygen, depth rating, light radius).
-- Make the environment visibly harsher along the axis.
-- Place the best resources and story at the extremes.
+- Pick the axis and the single stat that gates it (oxygen time, hull depth rating, light radius, heat resistance).
+- Divide the axis into bands with distinct looks and sounds, and make each band visibly harsher (less light, louder unseen creatures, bigger silhouettes).
+- Put the materials needed for the next gate upgrade in the current band's most dangerous corner, so progress always means a frightening trip.
+- Warn clearly at the edge of the limit (crush-depth alarms, oxygen beeps) so failure feels self-chosen.
+- Place the best resources and the main story answers at the extreme end, and keep a safe base near the top to return to.
 pitfalls:
-- If the axis is too narrow, the world feels linear.
-- Phobia-driven design can push away players sensitive to darkness or deep water.
+- If the axis is too narrow, the world feels like a corridor; let each band spread sideways.
+- Phobia-driven design (deep water, darkness, huge creatures) makes some players quit; offer comfort tools or a calmer mode.
+- Late bands can turn into a long material grind for the final gate (a common Subnautica complaint).
+twist_example: In a tower-defence game, the map scrolls upward into a storm, and each turret upgrade lets you build one floor higher where enemies hit harder but drop rarer parts.
 keywords:
-- depth as the progression axis
 - depth as progression
-- depth equals reward
-- minecraft
+- descending progression
+- depth gated exploration
+- darker means richer
 - subnautica
 - 깊이가 곧 진행
+- 깊어질수록 위험
+- 심해 공포
 related:
 - material-tier-ladder
+- tension-calm-alternation
 - anomaly-as-hook
 - no-combat-keeps-fear
-- tension-calm-alternation
+- extract-or-lose-it
 fits_categories:
 - survival-sandbox
 cost: low

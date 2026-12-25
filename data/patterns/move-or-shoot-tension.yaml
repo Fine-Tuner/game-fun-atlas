@@ -4,27 +4,34 @@ ko: 움직이면 회피, 멈추면 공격
 kinds:
 - challenge
 tier: signature
-description: 'Moving dodges but stops attacks; standing still auto-attacks. One input creates a constant risk-reward choice. For example, in Archero: two-state control — moving means dodging but not firing.'
+description: Moving dodges but stops attacks; standing still fires automatically at the nearest enemy. One input creates a constant risk-reward choice, and good play is visible as dodging, then stopping in a safe gap.
 why_transferable: A single binary control with built-in trade-off works for any one-thumb action game.
 how_to_apply:
-- Auto-target nearest enemy when idle.
-- Design enemies with gaps where it is safe to stop.
-- Scale the reward for standing still (damage.
-- Crits) so stopping is a real risk-reward choice.
+- Auto-target the nearest enemy whenever the player is still, and stop firing the moment they move.
+- Design enemy patterns with readable gaps where it is safe to stop for 1-2 seconds.
+- Mix enemy types (chasers, shooters, area denial) so the safe stopping rhythm changes from room to room.
+- Make standing still more rewarding as the build grows (damage, crits, multishot) so stopping stays tempting.
 pitfalls:
-- Stat-heavy meta can make dodging irrelevant.
-- Without enemy variety the optimal stop-and-go rhythm becomes rote.
+- A stat-heavy meta makes dodging irrelevant (Archero players report upgrades feel invisible).
+- Without enemy variety the stop-and-go rhythm becomes rote.
+- A wind-up delay after stopping makes the switch feel sluggish.
+twist_example: In a stealth game, the player can only pick a lock while standing still under a sweeping searchlight, so working and hiding become the same stop-or-go choice.
 keywords:
-- move-or-shoot tension
-- move or shoot tension
-- one thumb control
+- move or shoot
+- stop to attack
+- stand still to fire
+- dodge or attack
+- auto target
 - archero
-- 움직이면 회피, 멈추면 공격
+- 움직이면 회피
+- 멈추면 공격
+- 아처로
+- 이동 공격 선택
 related:
-- sawtooth-difficulty-pacing
-- power-with-a-drawback
+- low-input-high-output
+- telegraphed-intent
 - pick-one-of-few
-- juicy-core-verb
+- power-with-a-drawback
 fits_categories:
 - mobile-rpg-idle
 cost: low

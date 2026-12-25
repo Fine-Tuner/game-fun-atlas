@@ -20,7 +20,7 @@ fun_factors:
   - kind: challenge
     mechanic: First-to-5 rounds, slower-than-usual Roblox shooter pacing that emphasizes aim, positioning and movement; ranked tiers Bronze to Archnemesis gated at level 50 with verification; two loadout swaps per duel.
     why_it_works: Short rounds give rapid feedback and quick revenge; ranked tiers give a visible mastery ladder that kids can show off.
-    patterns: [ incremental-difficulty-ladder, compressed-match-arc ]
+    patterns: [ compressed-match-arc, visible-ladder-map ]
     confidence: medium
     evidence:
       - type: article
@@ -36,7 +36,7 @@ fun_factors:
         title: "RIVALS (RoWatcher)"
         url: https://rowatcher.com/news/rivals-how-roblox-s-top-shooter-built-a-nearly-million-player-empire
         needs_verification: false
-    patterns: [ compressed-match-arc ]
+    patterns: []
   - kind: expression
     mechanic: Skin cases (249 Robux), wraps, charms, finishing emotes and a Season Pass with skin tickets; nothing affects gameplay, and keys can be earned free.
     why_it_works: Mirrors CS/CoD skin culture kids see on YouTube; cosmetic-only keeps competition fair and so spending feels guilt-free.

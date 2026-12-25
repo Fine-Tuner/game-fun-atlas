@@ -1,0 +1,202 @@
+id: roguelite
+name: Roguelite / run-based
+ko: 로그라이트·런 기반
+player_promise: >-
+  Players come for the run that becomes theirs: starting fragile with a starter deck, a whip or a potato, they make
+  a string of small, quick choices (pick 1 of 3, which door, buy or save) and, if those choices click, watch their
+  build snowball into something that "breaks" the game, whether a Balatro score catching fire, a Risk of Rain 2
+  Commando firing dozens of procs per shot, or a Vampire Survivors screen-clearing storm. Losing is cheap and
+  never wasted: the run was short, the death screen shows how close it got, and something carries over (an unlock,
+  a story beat from Hades' hub, a new rune in Dead Cells), so the honest feeling is "I know what to do differently,
+  one more". Underneath is a craving for authorship over randomness: the dice are shuffled every run, but readable
+  information (intent icons, door symbols, visible stacking items) lets players feel the win or loss was their
+  own decision, not luck.
+
+core_loop_archetypes:
+  - name: Action run with draft boons
+    loop:
+      - "30 s: clear one room with tight, forgiving combat (attack, dash, special) against telegraphed enemies"
+      - "30 s: choose the next door by its visible reward symbol, then pick 1 of 3 boons/scrolls that change a verb"
+      - "Session (20-45 min): push through 3-4 biomes with a boss gate each; bank currency at exits or lose it on death"
+      - "Long-term: die to a hub, spend several currencies on permanent unlocks, advance story/relationships, then climb a heat/boss-cell ladder"
+    examples: [ hades, hades-ii, dead-cells, the-binding-of-isaac ]
+    when_to_use: >-
+      When the team can make combat feel great on its own (lock control feel before content, as Motion Twin did) and
+      wants players to stay 100+ hours through mastery, story or secrets. Most expensive archetype: needs hand-made
+      rooms, enemy telegraphs and boss work.
+  - name: Turn-based deck/engine builder
+    loop:
+      - "30 s: solve one turn against fully shown information (enemy intent, a score target) with limited energy/hands"
+      - "Between fights: pick 1 of 3 cards or skip, buy/remove in a shop, gain a rule-bending relic/Joker"
+      - "Session (30-90 min): route a branching act map (elites for relics vs. rest sites) through 3 acts or 8 antes with rule-twisting bosses"
+      - "Long-term: unlock bar fills toward new cards and characters; climb 20 one-modifier ascension/stake levels"
+    examples: [ slay-the-spire, slay-the-spire-2, balatro ]
+    when_to_use: >-
+      When the team is small or art-light and strong in systems and balance. Pausable, untimed play ports well to mobile
+      (about half of Balatro's 5M sales came after mobile). Requires per-decision telemetry (offered vs. picked vs. won)
+      to keep many archetypes viable.
+  - name: Auto-attack horde snowball (bullet heaven)
+    loop:
+      - "30 s: steer only; weapons fire automatically; vacuum XP gems and level up every few seconds early on"
+      - "Every level-up: pick 1 of 3-4 weapons/passives into limited slots, aiming for a hidden evolution or fusion"
+      - "Session (10-30 min): survive escalating density to a timer or boss, with a mid-run chest reveal and a power spike that outpaces enemies in the last third"
+      - "Long-term: gold buys permanent stat upgrades; quests and a collection grid unlock characters, stages and secrets"
+    examples: [ vampire-survivors, brotato, megabonk, ball-x-pit ]
+    when_to_use: >-
+      When the goal is the widest audience, the lowest price and the shortest session (streams, Steam Deck, mobile).
+      Cheapest to produce, but the genre is crowded: you must change one axis (Brotato's shop pauses, Megabonk's 3D
+      exploration under a timer, Ball x Pit's ricochet verb).
+  - name: Clock-pressure loot shooter (co-op)
+    loop:
+      - "30 s: shoot to earn gold while a visible difficulty bar ticks up with elapsed time"
+      - "Per stage: decide which chests, shrines and printers to buy before finding and charging the teleporter boss event"
+      - "Session (30-90 min): loop stages; items stack without limit and render on the character model"
+      - "Long-term: achievement-gated survivors, alt skills and items; risky lunar items for veterans"
+    examples: [ risk-of-rain-2 ]
+    when_to_use: >-
+      When the target is friend groups and the team can handle 3D and netcode. Time-as-difficulty makes every pickup a
+      group negotiation; plan for late-loop readability early.
+
+must_have_patterns:
+  - pick-one-of-few
+  - meta-unlocks
+  - one-more-run
+  - power-fantasy-escalation
+  - hidden-combo-discovery
+  - incremental-difficulty-ladder
+  - juicy-core-verb
+  - random-section-assembly
+
+signature_patterns:
+  - death-advances-story
+  - multiplicative-scoring-engine
+  - watch-the-machine-run
+  - telegraphed-intent
+  - character-as-ruleset
+  - shop-between-waves
+  - extract-or-lose-it
+  - greed-vs-tempo
+  - power-with-a-drawback
+  - the-game-keeps-getting-bigger
+  - familiar-ruleset-as-onboarding
+  - low-input-high-output
+  - pause-anywhere-sessions
+  - banked-power-meter
+
+combos:
+  - patterns: [ multiplicative-scoring-engine, watch-the-machine-run, juicy-core-verb ]
+    effect: >-
+      Balatro's core: chips x mult means one new Joker can double the output, and resolving the hand card by card with
+      rising pitch and fire lets players watch their machine work instead of reading a number. The suspense comes from
+      not previewing the score.
+  - patterns: [ death-advances-story, reactive-dialogue-priority-queue, relationship-meter-events ]
+    effect: >-
+      Hades turns every death into a hub visit where characters comment on the exact run (who killed you, what weapon),
+      and gifts unlock scenes, so losing pays out something players value. This is what brought story fans who hate
+      roguelikes into the genre.
+  - patterns: [ greed-vs-tempo, power-fantasy-escalation ]
+    effect: >-
+      Risk of Rain 2 and Megabonk put a visible clock on difficulty, so every chest is a bet; a winning bet snowballs
+      into unbounded stacking that outruns the clock, which is the story players retell.
+  - patterns: [ route-choice-map, telegraphed-intent, power-with-a-drawback ]
+    effect: >-
+      Slay the Spire shows the whole act map and every enemy's next move, so risk is planned, not suffered; boss relics
+      and StS2 Ancients then offer big power with an unskippable cost, so a run's identity comes from a deliberate gamble
+      the player owns.
+  - patterns: [ shop-between-waves, pick-one-of-few, duplicate-merge-ladder ]
+    effect: >-
+      Brotato's 20-90 s waves end in a shop with reroll, lock and weapon merging, separating calm build-crafting from
+      frantic action. Short waves also self-correct difficulty: overpowered runs end fast, weak ones die fast.
+  - patterns: [ hidden-combo-discovery, collection-checklist, the-game-keeps-getting-bigger ]
+    effect: >-
+      Vampire Survivors evolutions, Ball x Pit fusions and Isaac's 700 stacking items leave recipes undocumented while a
+      collection grid shows the blanks; each first clear reveals a new chapter or character, resetting the sense of
+      how big the game is for hundreds of hours.
+
+first_10_minutes:
+  - "Second 0-30: the player is acting, not reading. Vampire Survivors moves in the first second, Dead Cells fights within seconds, Balatro deals 8 cards against a visible 300-chip target."
+  - "Minute 0-1: the core verb already feels good with zero upgrades (Dead Cells' forgiving ledges and roll-through, Hades' dash and hit-stop). If the bare verb is dull, no build will save it."
+  - "Minute 0-2: borrow a known frame so nothing needs teaching: poker hands (Balatro), Zelda rooms and keys (Isaac), Breakout ricochet (Ball x Pit). Spend novelty on one new layer."
+  - "Minute 1-3: the first pick-1-of-3 arrives and visibly changes the character or attacks (Isaac's tears change shape, a Hades boon recolours your attack, a Brotato wave ends after 20 s in a shop)."
+  - "Minute 3-6: show the first synergy 'aha', two picks that multiply rather than add (first Joker's red +Mult clinks, Duo Boon prerequisites, an evolution hint)."
+  - "Minute 5-8: a ceremonial reward (Vampire Survivors' slot-machine chest around minute 5) or a rule-twisting boss (Balatro's first Boss Blind debuffs a suit) tells the player the run has shape and stakes."
+  - "Minute 6-10: show the long horizon early: the full act map in Slay the Spire, a difficulty bar ticking from Easy in Risk of Rain 2, a 10-minute boss timer in Megabonk."
+  - "First death (often before minute 10): make it a beginning. Hades walks you into a hub where people mock and console you; Dead Cells already lets banked cells buy a flask upgrade; show an unlock popping and a restart button that is back in play within seconds."
+
+session_and_retention:
+  - "Size the run to the platform: 10-30 min for bullet heavens (Vampire Survivors caps at the 30-minute Reaper; Brotato fits 20 waves in under 30), 30-60 min for deckbuilders and action runs. Long runs (StS Act 3 losses after an hour) make deaths sting."
+  - "Every failed run must move at least two meters: currency for permanent upgrades, quest/achievement progress, an unlock bar, and ideally story (Hades) or a hub activity (Hades II gathering for Incantations)."
+  - "End each run on an honest progress line: how far you got, what just unlocked, what is one step away. The game-over screen is the retention hook."
+  - "Long tail comes from a one-modifier-per-level ladder unlocked after the first win (StS Ascension 20, Balatro stakes, Dead Cells Boss Cells 0-5, Hades Heat a la carte with bounties)."
+  - "Make meta-progression unlock new routes and verbs, not only numbers (Dead Cells runes open new biomes; Hades II's two routes). Pure stat creep makes critics feel wins were predetermined (Ball x Pit)."
+  - "Reveal that the game is bigger after the apparent ending: Isaac's new chapters after Mom, StS's hidden Act 4 behind keys, Hades' true ending after ten escapes."
+  - "Characters as rule sets multiply replay from the same pool; each new character is also a free-update and marketing beat (Brotato 40+ potatoes, StS2's Necrobinder and Regent)."
+  - "Early access with frequent visible updates built every hit's community (Dead Cells credits 40-50% of features to feedback; Hades II used a community issue spreadsheet). Ship a polished core with half the content."
+  - "Do not use daily-login or streak-reset pressure in premium roguelites; Supergiant deliberately avoided it, and the run itself is the reason to return."
+
+monetization:
+  - "Premium, priced low relative to hours: $5 Brotato, ~$10 Megabonk, ~$15 Balatro and Ball x Pit, $25-30 for the story-heavy Hades games. Low price plus short sessions is the streaming flywheel."
+  - "Free content updates during and after launch (Vampire Survivors, Balatro, Dead Cells' 35 updates) drive repeated return spikes; paid expansions work once the base game is beloved (Isaac's decade of DLC, Brotato's Abyssal Terrors, Dead Cells biomes)."
+  - "Early access sales fund development and build community (Hades sold 700k in early access; StS2 sold 3M in its first week at $24.99 with a planned 1.0 price rise)."
+  - "Mobile can be premium (Balatro, Dead Cells) or free-to-play with optional reward ads (Vampire Survivors mobile). Never sell run power; it breaks the authorship that makes the win feel earned."
+  - "Backfired: Risk of Rain 2's Seekers of the Storm expansion shipped bugs that broke the base game and drew heavy negative reviews. Protect the base game when shipping paid content."
+  - "Backfired: Balatro's gambling imagery briefly got an 18+ PEGI rating and regional delisting. Slot-machine reveal presentation (Vampire Survivors chests) is fine for earned rewards but must never be attached to real-money purchases."
+
+virality:
+  - "Design the broken-build moment as the clip: a score on fire (Balatro), a screen-filling storm (Vampire Survivors), a character covered in stacked items (Risk of Rain 2 renders every item on the model). Non-players must read 'this got absurd' in five seconds."
+  - "Streamers love runs because every viewer sees different choices; pick-1-of-3 moments invite chat to vote. Short runs fit a stream segment, and Slay the Spire's turnaround came from a Chinese streamer (China became 30% of sales)."
+  - "Undocumented combos create community sharing: evolution recipes, Isaac item stacks and Joker engines spread through wikis, Reddit and video guides. Keep some recipes hidden at launch."
+  - "Co-op multiplies reach: Risk of Rain 2's 4-player chaos and StS2's 4-player co-op turned solo players into recruiters; a fallen-teammate revive keeps friends in the session."
+  - "Demo during Steam Next Fest is the cheapest proof of fun (Brotato's demo earned 40k wishlists; Megabonk's demo reached ~60k downloads). Store page: show a 10-second weak-to-broken escalation, not a menu."
+  - "Build in public with short devlogs that turn viewer requests into features (Megabonk's banana weapons from YouTube Shorts comments) to create ownership before launch."
+  - "A lo-fi or meme art style can be a strategy: it keeps hundreds of enemies on screen (Megabonk) and lowers expectations so the loop surprises."
+
+common_failures:
+  - "Late-run visual noise: Risk of Rain 2 loops and Vampire Survivors endgame become unreadable, deaths feel sudden and the player is just watching. Budget readability (damage-number caps, enemy silhouette priority, proc throttling) from the start."
+  - "Shop/draft luck decides the run: Balatro's high stakes need specific xMult Jokers, Brotato rerolls can miss, Dead Cells drops can leave no viable build. Give agency tools: reroll, lock, skip, banish, card removal, printers."
+  - "Wins feel predetermined by invisible stat growth (critics on Ball x Pit), or automation drift makes the action optional. Keep skill and choices decisive in the final third."
+  - "Undocumented items push everyone to wikis (Isaac, Vampire Survivors recipes; McMillen himself disliked it). Provide an in-game discovered-recipe log once a combo has been found."
+  - "Too many hub currencies with unclear purposes (Hades criticism). Introduce one currency at a time, each tied to one visible station."
+  - "Repetitive early biomes after dozens of runs (Dead Cells before runes, Hades' fixed biome order, Brotato's single arena). Add route variants or a second macro-route (Hades II) before players hit run 30."
+  - "Steep grind or difficulty walls: Boss Cell spikes, Hades II reagent grinding for Incantations, Isaac expansions raising complexity sharply."
+  - "A mile wide and an inch deep: many items with no synergies (Megabonk criticism). Fewer, more impactful items with clear archetypes beat a long flat list."
+  - "Sequel that only adds content: StS2 was called 'more remake than sequel'. If you keep the verbs, innovate visibly at the edges (co-op, Ancients); Hades II changed the verbs so veterans relearned mastery."
+  - "Optimizer frustration from hidden outcomes: Balatro's no-preview suspense drove some players to calculators. Decide consciously who you design for."
+
+checklist:
+  - "Is the core verb satisfying for 60 seconds with zero upgrades?"
+  - "Does the first upgrade choice arrive within 3 minutes and visibly change the character or attacks?"
+  - "Can at least two picks multiply each other rather than just add, and can a player find one such combo in their first three runs?"
+  - "Before every risky choice (fight, door, deal), can the player see the information needed to own the outcome (intent, reward symbol, cost)?"
+  - "Does every pick offer include a way to steer luck (skip, reroll, lock, banish, removal)?"
+  - "Does a failed run always pay out at least two kinds of progress, shown on the game-over screen?"
+  - "Is the run 30 minutes or less for action/horde games, and does a restart return to play within 10 seconds?"
+  - "Does meta-progression unlock new routes, characters or verbs, not only flat stats?"
+  - "Is there a one-modifier-per-level difficulty ladder that unlocks after the first win?"
+  - "Does the broken build show on the character or screen (items rendered on the model as in Risk of Rain 2, a score on fire in Balatro) rather than only in a stats panel?"
+  - "Does the screen stay readable at the strongest build you have tested?"
+  - "Is there at least one greed-vs-safety decision per few minutes (detour, devil deal, skip a blind, loot vs. leave)?"
+
+fresh_twists:
+  - "Ghost-build bosses: when a run ends, save the build as an async opponent that other players meet as an act boss at the same depth (async-ghost-pvp + legacy-from-past-runs). Backpack Battles proved async snapshot PvP; no major roguelite uses it for boss content."
+  - "Daily shared seed with one written rule: everyone plays the same map and offers today, plus a bulletin rule such as 'Hearts are debuffed' (shared-daily-seed + daily-rule-bulletin + single-number-to-beat). Gives streamers and friends a common run to compare without building a ranked mode."
+  - "Spatial draft: picked items must be placed on a small grid where adjacency triggers synergies, so the pick-1-of-3 becomes a placement puzzle (spatial-inventory-as-build + pick-one-of-few + multiplicative-scoring-engine). Brings Backpack Battles' arrangement-as-build to a PvE run."
+  - "Known-odds deck of rewards: show the full pool of rewards left in this act but not their order, and make the strongest relics ones that peek or reorder (known-odds-hidden-order + greed-vs-tempo). Converts shop-luck complaints into probability decisions."
+  - "Roster run: instead of one hero, field an expendable roster whose members die permanently mid-run and pass one trait to replacements (expendable-roster + legacy-from-past-runs + character-as-ruleset). Darkest Dungeon's attachment in a 30-minute run format."
+  - "Failure-as-content events: risky events show visible odds, and failing produces a written, funny alternate outcome with a smaller reward instead of a pure loss (failure-is-content + power-with-a-drawback + reactive-dialogue-priority-queue). Cheap writing that makes bad luck a story."
+  - "Displacement horde: no damage stat on the player at all; you push, pull and swap enemies into hazards and each other while the horde escalates (displacement-over-damage + low-input-high-output + power-fantasy-escalation). A fresh verb for the crowded bullet-heaven space, like Ball x Pit's ricochet."
+  - "Extraction hub between biomes: carry loot through a biome and choose at each exit whether to bank it or push for a multiplier, with banked loot spent on a cozy hub that changes how the next run starts (extract-or-lose-it + greed-vs-tempo + tension-calm-alternation)."
+
+reference_games:
+  - hades
+  - slay-the-spire
+  - vampire-survivors
+  - balatro
+  - dead-cells
+  - the-binding-of-isaac
+  - risk-of-rain-2
+  - brotato
+  - slay-the-spire-2
+  - hades-ii
+  - ball-x-pit
+  - megabonk

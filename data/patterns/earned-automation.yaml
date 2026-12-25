@@ -6,38 +6,36 @@ kinds:
 - challenge
 - fantasy
 tier: core
-description: Players perform a task manually first, then build or hire something to do it forever, ideally a visible character doing the chore, so automation feels like a reward and frees attention for the next problem.
+description: The player first performs a chore by hand, then builds or hires something that does it forever, ideally a visible worker or machine taking over that exact job. The contrast between remembered labour and effortless output makes automation feel earned, and it frees attention for the next, harder problem.
 why_transferable: The contrast between labour and delegation is a satisfying progression arc in any production game.
 how_to_apply:
-- Make the manual version tactile but slow.
-- Unlock automation once the player has done the task several times.
-- Show the automated output piling up to celebrate.
-- Map each upgrade to an animated worker doing a specific job.
-- Log where players spend time on non-decisions.
-- Make the player do the chore 20-50 times before the automation unlock.
+- Make the manual version tactile and slightly slow (pouring, snipping, scanning items at a till), satisfying the first dozen times but clearly not scalable.
+- Let the player repeat it enough to feel the cost (roughly 20-50 repetitions, or until the chore starts limiting growth) before the automation unlock appears.
+- Price the automation so buying it is a clear milestone, and show it as a specific visible worker or machine doing that one chore (a robot watering, an employee restocking, an item riding a belt).
+- Celebrate the output visibly, stock piling up, numbers climbing while the player is elsewhere.
+- Immediately give the freed attention a new manual problem one level up (a new product, a bigger layout, a logistics puzzle) so the loop repeats rather than ending.
 pitfalls:
-- Manual stage too long becomes tedious; automation too early removes meaning.
-- Core action may feel pointless; critics may feel manipulated by stat-driven progress.
-- Can inflate playtime metrics and invite AFK bots; may hollow out engagement.
+- A manual stage that runs too long becomes tedious (Supermarket Simulator and Schedule I are criticised for pre-automation grind); automation that arrives too early removes its meaning.
+- Once everything is automated, little is left to decide; plan the next layer or an ending.
+- If automation makes the core action optional, critics feel progress is stat-driven rather than earned (a complaint about Ball x Pit).
+- AFK automation can inflate session metrics and invite bots; do not design it purely to game platform algorithms.
+twist_example: In a detective game, you hand-check alibis against timetables for the first cases, then recruit a clerk who cross-references them automatically while you interview suspects.
 keywords:
-- do it by hand, then automate
-- visible automation and flow
-- density-of-fun qol
-- manual first then automate
-- game becomes idle
-- visible automation workers
-- visible flow systems
-- density of fun qol
-- stardew valley
-- egg inc
+- earned automation
+- manual then automate
+- hire workers
+- visible automation
+- quality of life
+- idle drift
 - 손으로 하다 자동화로
 - 눈에 보이는 자동화
-- 귀찮음 제거 QoL
+- 일꾼 고용
 related:
+- watch-the-machine-run
+- collectibles-as-workforce
 - micro-skill-inside-routine
-- movement-as-currency
-- deliver-the-target
-- familiar-ruleset-as-onboarding
+- geometric-cost-curve
+- the-game-keeps-getting-bigger
 fits_categories:
 - roguelite
 - survival-sandbox

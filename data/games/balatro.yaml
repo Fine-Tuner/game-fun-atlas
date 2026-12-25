@@ -29,7 +29,7 @@ fun_factors:
       Scoring is resolved as a visible, sequential animation. Each card pops blue chip values, each Joker triggers in slot order with red +Mult or xMult, the counter ticks up with escalating pitch, and big totals set the score display on fire. The score is not previewed before you commit the hand.
     why_it_works: >-
       The hidden preview turns every played hand into a small suspense reveal. The player has built a 'Rube Goldberg machine' and now gets to watch it run, with rising audio and fire as tension-release. The developer explicitly chose this suspense over a calculator-like preview.
-    patterns: [ juicy-core-verb, watch-the-machine-run ]
+    patterns: [ watch-the-machine-run ]
     confidence: high
     evidence:
       - type: article
@@ -42,7 +42,7 @@ fun_factors:
       Score = chips x mult. Jokers (5 slots by default) add flat chips, add +Mult, or multiply xMult, and many react to conditions (suit, hand type, discards, money, card position). Slot order matters because xMult applied after +Mult is far stronger.
     why_it_works: >-
       Additive bonuses are forgettable; multiplicative stacking creates 'what if' spikes where one new Joker doubles or squares the output. Players feel like inventors finding an engine, and each run's engine (flush build, high-card build, Steel King build) becomes a personal identity.
-    patterns: [ hidden-combo-discovery, power-fantasy-escalation, multiplicative-scoring-engine ]
+    patterns: [ multiplicative-scoring-engine, slot-budget-loadout, hidden-combo-discovery ]
     confidence: medium
     evidence:
       - type: wiki
@@ -66,7 +66,7 @@ fun_factors:
         url: https://gamedeveloper.com/business/localthunk-knew-balatro-needed-to-draw-players-in-with-poker
         needs_verification: false
         note: Developer calls poker terminology a 'coat of paint' to make the game approachable; core derives from Big Two.
-    patterns: [ familiar-ruleset-as-onboarding, multiplicative-scoring-engine ]
+    patterns: [ familiar-ruleset-as-onboarding, rising-quota-pressure ]
   - kind: challenge
     mechanic: >-
       Economy layer. Money earned per blind plus $1 interest per $5 held (capped), unused hands pay out, rerolls cost increasing money, and skipping a blind trades a fight's money for a Tag (free pack, double next Tag, etc.).
@@ -77,13 +77,13 @@ fun_factors:
       - type: observation
         title: Shop and interest rules visible in the first run
         needs_verification: true
-    patterns: [ interest-on-savings, pick-one-of-few ]
+    patterns: [ interest-on-savings, shop-between-waves ]
   - kind: discovery
     mechanic: >-
       Around 150 Jokers, plus Tarot/Planet/Spectral consumables, card enhancements, editions and seals, unlocked over time and recorded in a collection; rare Legendary Jokers only come from a Spectral card.
     why_it_works: >-
       A huge, partly hidden pool means early runs keep revealing new rules; the collection grid shows blanks to fill, feeding a long tail of 'one more run' to see a combo or unlock a deck.
-    patterns: [ collection-checklist, meta-unlocks, one-more-run ]
+    patterns: [ collection-checklist, meta-unlocks ]
     confidence: medium
     evidence:
       - type: observation
@@ -100,7 +100,7 @@ fun_factors:
         title: GamesRadar – Balatro dev says solitaire was debatably the most important inspiration
         url: https://www.gamesradar.com/games/roguelike/balatro-dev-says-solitaire-exists-at-the-peak-of-game-culture-and-was-debatably-the-most-important-inspiration-for-his-poker-roguelike
         needs_verification: true
-    patterns: [ one-more-run ]
+    patterns: [ pause-anywhere-sessions ]
 
 hooks: [ low_price, short_session, streamer_friendly, word_of_mouth, free_updates ]
 

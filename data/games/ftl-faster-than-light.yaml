@@ -62,7 +62,7 @@ fun_factors:
   - kind: discovery
     mechanic: Text events with conditional blue options that only appear if you carry a specific crew species, system or weapon.
     why_it_works: Blue options reward past build choices with a special payoff and plant a curiosity gap ("what would that option have done with a Rock crew?"), giving event text replay value and making crew composition matter outside combat.
-    patterns: [ hidden-combo-discovery, build-gated-event-options ]
+    patterns: [ build-gated-event-options ]
     confidence: medium
     evidence:
       - type: observation
@@ -70,7 +70,7 @@ fun_factors:
   - kind: challenge
     mechanic: Deliberately hard normal difficulty, permadeath, and a three-phase flagship boss in the final sector.
     why_it_works: The team chose a low win rate as a throwback to hard games; a rare win carries weight and fuels word of mouth, and short runs keep losses from feeling like wasted evenings.
-    patterns: [ one-more-run, death-advances-story ]
+    patterns: []
     confidence: high
     evidence:
       - type: article
@@ -81,7 +81,7 @@ fun_factors:
   - kind: expression
     mechanic: Ship unlocks with alternate layouts (A/B/C) earned through ship-specific quests and achievements; eight crew species with distinct traits.
     why_it_works: Each ship forces a different strategy (boarding, drones, ion, cloaking), so unlocks change how you play rather than raising power, sustaining replay.
-    patterns: [ meta-unlocks ]
+    patterns: [ achievement-gated-unlocks, meta-unlocks ]
     confidence: medium
     evidence:
       - type: wiki

@@ -41,7 +41,7 @@ fun_factors:
   - kind: challenge
     mechanic: Limited line, train and tunnel supply; stations hold about six passengers before an overcrowding timer starts; game over when the timer completes.
     why_it_works: Scarcity makes every line a trade-off and the visible timer creates rising tension with clear cause. Losing is always a specific station you saw coming, so players immediately want to retry with a better layout.
-    patterns: [ one-more-run, advancing-doom-front, scarce-connectors ]
+    patterns: [ scarce-connectors ]
     confidence: high
     evidence:
       - type: wiki
@@ -71,7 +71,7 @@ fun_factors:
   - kind: discovery
     mechanic: 30+ real-world city maps (London, Paris, New York with historic variants) with distinct rivers and geography; rare unique shapes (star, diamond, cross) appear late.
     why_it_works: Real cities add recognisable fantasy ("I'm designing the Tube") and each map's geography forces new patterns, extending variety cheaply.
-    patterns: [ collection-checklist, familiar-ruleset-as-onboarding ]
+    patterns: []
     confidence: medium
     evidence:
       - type: wiki

@@ -33,7 +33,7 @@ fun_factors:
         url: https://news.xbox.com/en-us/2014/08/14/gamescom-ori-preview/
         needs_verification: true
         note: Bash grabs objects, enemies and projectiles; the bashed object is thrown in the opposite direction.
-    patterns: []
+    patterns: [ enemies-as-anchors ]
   - kind: challenge
     mechanic: Soul Links - hold a button to create a checkpoint anywhere stable, costing one energy cell; energy is also used for powerful attacks. Some fixed save points exist, but most saving is manual.
     why_it_works: Saving becomes a risk-reward bet that the player owns; skipping a save to bank energy creates tension in the next room, and placing a link right before a hard section feels like clever self-management. The cost is that forgetful players lose progress, which is why Moon dropped it in the sequel.
@@ -49,7 +49,7 @@ fun_factors:
         url: https://www.videogamer.com/soul-links-in-ori-and-the-will-of-the-wisps-didnt-make-sense-says-developer
         needs_verification: true
         note: Mahler cites players forgetting to place Soul Links; sequel switched to checkpoints.
-    patterns: []
+    patterns: [ self-placed-checkpoint ]
   - kind: narrative
     mechanic: A wordless prologue (Naru adopting Ori, famine, Naru's death) and a narrator-spirit frame; music by Gareth Coker swells at story beats.
     why_it_works: Establishing loss before control gives the player a personal motive and makes the art and music feel meaningful; front-loading emotion is rare in action games and becomes the scene everyone remembers.
@@ -58,7 +58,7 @@ fun_factors:
       - type: observation
         title: Prologue sequence; Naru's death opens the story
         needs_verification: true
-    patterns: []
+    patterns: [ loss-before-control ]
   - kind: challenge
     mechanic: Each major area ends with a scripted escape sequence - rising water in the Ginso Tree, wind and fire elsewhere - with no checkpoints inside and no room for error.
     why_it_works: Escapes are high-adrenaline tests of the movement set and the climax of each act; done well they are euphoric, but reviewers flagged them as difficulty spikes because death restarts the whole sequence.
@@ -69,7 +69,7 @@ fun_factors:
         url: https://en.wikipedia.org/wiki/Ori_and_the_Blind_Forest
         needs_verification: false
         note: GamesRadar and Game Revolution criticised escape sequences as punishing spikes.
-    patterns: [ random-section-assembly ]
+    patterns: [ scripted-escape-chase ]
   - kind: sensation
     mechanic: Hand-painted layered art, heavy foreground/background parallax, award-winning orchestral score, and controls the team spent over 1.5 years honing.
     why_it_works: Movement that feels Nintendo-tight paired with gorgeous art makes simply moving through the world a pleasure in itself, which carries the metroidvania backtracking.

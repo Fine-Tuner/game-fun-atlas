@@ -6,39 +6,36 @@ kinds:
 - submission
 - fellowship
 tier: situational
-description: Refresh themes, maps, modes and seasons on a visible schedule while the core rules stay untouched, and let one core action advance every live event at once.
+description: Themes, maps, modes and events refresh on a visible schedule while the controls and core rules never change, so lapsed players can return without relearning and regulars always have something new. Variants are setting swaps (Subway Surfers' World Tour cities), timed mode rotations (Brawl Stars), layered events that all advance from the one core action (Royal Match races, Monopoly GO reward flow), and seasonal soft resets.
 why_transferable: Cheap freshness for any game whose core is already right.
 how_to_apply:
-- Reskin environments on a fixed cadence (every few weeks).
-- Add themed characters and collectibles per setting.
-- Never change controls or core rules.
-- Make event currencies drop from the normal core action.
-- Build modes that favour different roles.
+- Lock the core rules and controls first; only content (setting, map, mode, collectible) is allowed to rotate.
+- Publish a fixed cadence players can learn (a new city every 3-4 weeks, modes rotating daily) and show what comes next.
+- Give each rotation one themed collectible or character so it is more than a colour swap.
+- Make every live event progress from the normal core action, so one session advances several goals at once without a separate grind.
+- Where modes rotate, design each to favour a different role or playstyle so the same roster feels new.
 pitfalls:
-- Novelty fades if only colours change; add one themed collectible.
-- Seasonal reskins cost art every cycle.
+- Novelty fades if only colours change.
+- Seasonal reskins cost art every cycle; plan reusable asset kits.
+- Too many overlapping events turn the game into a to-do list.
 - 'Ethics: Avoid overlapping FOMO timers that pressure spending.'
+twist_example: In a puzzle-roguelite, the dungeon's theme and enemy art change every month (haunted library, sunken temple) while the card rules stay identical.
 keywords:
-- rotating content over a fixed core
-- rotating setting, same rules
-- core loop feeds every event
-- rotating mode schedule
-- each update expands the world
-- seasonal soft reset
 - rotating setting same rules
-- themed season drops
-- reward flow chaining
-- experimental playlist
-- 규칙은 그대로, 내용은 순환
-- 규칙은 그대로, 테마만 교체
-- 하나의 행동이 모든 이벤트를 채운다
-- 모드 순환 시간표
-- 업데이트마다 넓어지는 세계
-- 시즌 소프트 리셋
+- live ops cadence
+- seasonal theme rotation
+- mode rotation
+- core loop feeds events
+- seasonal soft reset
+- 규칙은 그대로 내용은 순환
+- 시즌 테마 교체
+- 모드 순환
+- 이벤트 동시 진행
 related:
-- compressed-match-arc
+- familiar-ruleset-as-onboarding
+- the-game-keeps-getting-bigger
+- daily-rule-bulletin
 - pooled-co-op-goal
-- easy-surface-deep-optimisation
 - streak-at-risk
 fits_categories:
 - coop-social

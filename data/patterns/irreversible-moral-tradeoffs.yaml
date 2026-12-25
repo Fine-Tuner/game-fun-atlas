@@ -6,40 +6,38 @@ kinds:
 - challenge
 - fantasy
 tier: signature
-description: Let players set the rules their society lives by (doctrines, laws) and offer policies that solve practical problems at a moral cost, permanent once signed. A second fail state (hope, discontent) and resource needs tied to kindness make ruthlessness self-limiting.
+description: "Let players write the rules their community lives by - laws, doctrines, rituals - where each option solves a concrete problem at a moral cost and cannot be undone once signed. Because every step is reasonable in context, players slide one decision at a time and later realise what kind of leader they became, while a second, social fail state keeps pure cruelty from being optimal. Variants: a law book with cooldowns (Frostpunk), binary doctrines and tempting sacrifice of beloved followers (Cult of the Lamb), and wages versus mercy at a work desk (Papers, Please)."
 why_transferable: The incremental slide creates self-authored drama in any management game.
 how_to_apply:
-- Tie each law to a concrete crisis (food, sick, labour).
-- Make laws permanent with a cooldown between signings.
-- Branch laws toward extremes that unlock stronger tools.
-- Let players name and level up characters or items.
-- Offer doctrine unlocks as binary choices with mechanical effects on both sides.
-- Keep a viable kind path so cruelty is a choice, not optimal play.
+- Tie each rule to a crisis the player is already feeling (food shortage, sick workers, a backlog), so signing it feels necessary.
+- Make rules permanent and put a cooldown between signings (e.g. one law per in-game day), so each is a weighed commitment.
+- Branch rules toward extremes that unlock stronger tools, so the slide is rewarded step by step.
+- Add a second fail state that is social rather than material (hope and discontent, family upkeep), so efficient cruelty can still lose.
+- "Make what players care about the most tempting fuel: named, levelled followers give the most when sacrificed."
+- Reflect the accumulated choices back at the end (an epilogue, a verdict, one of many endings) without telling the player what was right.
 pitfalls:
-- Once numbers are known, dilemmas become optimisation.
-- Irreversibility can feel punishing without warning.
+- If the moral cost is only a number, there is no sting and players simply optimise.
+- One obviously correct path removes the dilemma.
+- A preachy reveal that scolds the player turns self-authored drama into a lecture.
+- "Themes such as child labour or killing need care: frame them as costly and examined, not as edgy flavour."
+twist_example: In a school-management sim, policies like dropping art class for test prep fix scores immediately but permanently drain student happiness and shape the graduation epilogue.
 keywords:
 - laws with a moral price
-- irreversible moral trade-off laws
-- invest, then tempt to sacrifice
-- choose your society's doctrine
-- dual social fail state
-- mechanics as moral pressure
-- irreversible moral tradeoff laws
+- irreversible moral trade-off
 - incremental moral slide
-- invest then tempt to sacrifice
+- society doctrine
+- dual social fail state
 - tempting cruelty
 - 도덕적 대가가 있는 법과 선택
-- 되돌릴 수 없는 도덕적 거래
+- 되돌릴 수 없는 도덕적 선택
 - 아끼는 것을 바치라는 유혹
-- 사회 교리 고르기
-- 자원과 민심 이중 실패 조건
-- 생계가 걸린 도덕적 압박
+- 민심 실패 조건
 related:
 - mood-ledger-thoughts
-- finite-idle-with-ending
 - daily-rule-bulletin
-- tactile-desk-ui
+- mechanics-as-metaphor
+- sacrifice-economy
+- power-with-a-drawback
 fits_categories:
 - strategy-tactics
 - cozy-sim

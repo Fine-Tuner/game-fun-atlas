@@ -65,7 +65,7 @@ fun_factors:
       - type: article
         title: Valheim art director interview on rule-of-cool aesthetic (Sportskeeda)
         needs_verification: true
-    patterns: [ clumsy-body-comedy ]
+    patterns: [ distinctive-constrained-art-style ]
   - kind: expression
     mechanic: Freeform structural building with structural integrity (colour-coded stability), roof requirements for fires, and comfort items that have mechanical value.
     why_it_works: Building has stakes (collapse, rain, smoke) and functional payoff (Comfort), so decorating is never purely cosmetic; groups take pride in shared longhouses.
@@ -83,7 +83,7 @@ fun_factors:
         title: Valheim may well be Steam's biggest-ever viral hit (PC Gamer)
         url: https://pcgamer.com/valheim-may-well-be-steams-biggest-ever-viral-hit
         needs_verification: true
-    patterns: []
+    patterns: [ scaled-drop-in-co-op ]
 
 hooks: [ co_op, word_of_mouth, low_price, early_access_iteration, streamer_friendly ]
 

@@ -5,38 +5,36 @@ kinds:
 - challenge
 - sensation
 tier: core
-description: Silently widen timing and positioning windows (coyote time, jump buffering, corner correction, generous hitboxes) and accept inputs during animations, so the game does what the player meant and failure feels like their own fault rather than the controls'.
+description: Silently widen timing and positioning windows (coyote time, jump buffering, corner correction, generous hitboxes) and accept input while animations resolve, so the game does what the player meant. Failure then feels like the player's own fault rather than the controls', which keeps hard games feeling fair.
 why_transferable: Every real-time input game suffers from human timing variance; fudging in the player's favor raises perceived fairness at almost no content cost.
 how_to_apply:
-- Allow a jump for ~5-6 frames after leaving a ledge (coyote time).
-- Buffer jump/attack presses made ~4-6 frames before they become legal and fire them on the first legal frame.
-- Nudge the player around corners they clip by a few pixels on jumps and dashes.
-- Allow new input during resolution of previous effects wherever rules permit.
-- Make hazards readable and consistent; avoid hidden or random insta-kills.
-- Add coyote time (~100 ms) and jump buffer (~100 ms) on day one, before tuning level difficulty.
+- "Lock control feel before designing levels or enemies, and start with coyote time: allow a jump for about 5-6 frames (~100 ms) after leaving a ledge."
+- Buffer jump and attack presses made about 4-6 frames before they become legal and fire them on the first legal frame.
+- Nudge the player a few pixels around corners they clip on jumps and dashes, and make hurtboxes slightly smaller than the sprite.
+- Keep animations short and accept new input while earlier effects resolve, so the hand never waits for the screen.
+- In networked games, show hit feedback on the client at once and reconcile with the server afterwards.
+- Keep windows consistent across moves and never announce them; playtest until failing players blame themselves.
 pitfalls:
 - Too much forgiveness makes movement feel floaty or unreadable to experts.
 - Inconsistent windows across moves break muscle memory.
 - Telling players about it removes the credit they give themselves; keep it invisible.
+- Client-side prediction produces small visual glitches when the server disagrees.
+twist_example: In a mobile card battler, a card dropped a few pixels off its target snaps to the nearest valid one, and tapping end turn during an attack animation is queued instead of ignored.
 keywords:
 - forgiving input
-- invisible input forgiveness
+- coyote time
+- jump buffering
+- corner correction
+- input buffer
 - input never waits
-- blame-yourself difficulty
-- forgiving input tolerance
-- client authoritative feel
-- blame yourself difficulty
-- 99 nights in the forest
-- royal match
-- dead cells
+- game feel
 - 너그러운 입력 판정
-- 보이지 않는 입력 관용
-- 입력은 절대 기다리지 않는다
-- 내 탓이라 느끼는 난이도
+- 코요테 타임
+- 입력 버퍼
 related:
-- streak-at-risk
 - instant-restart
-- greed-vs-tempo
+- juicy-core-verb
+- telegraphed-intent
 - visible-assist-options
 fits_categories:
 - roguelite

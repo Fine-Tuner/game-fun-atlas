@@ -32,7 +32,7 @@ fun_factors:
         title: Buckshot Roulette - Wikipedia (gameplay)
         url: https://en.wikipedia.org/wiki/Buckshot_Roulette
         needs_verification: false
-    patterns: [ known-odds-hidden-order, telegraphed-intent ]
+    patterns: [ known-odds-hidden-order ]
   - kind: challenge
     mechanic: Random consumable items each reload (from round 2, capped at 8) - magnifying glass reveals the chambered shell, handcuffs skip the opponent's turn, hand saw doubles damage, beer ejects the current shell, cigarettes heal one charge; later items like an inverter or burner phone add more information tricks.
     why_it_works: Items turn probability into combo puzzles ("cuff, saw, check, shoot"), giving agency and memorable swing turns. Information items are the most satisfying because they convert doubt into certainty at the right moment.
@@ -58,7 +58,7 @@ fun_factors:
         url: https://80.lv/articles/buckshot-roulette-developer-on-making-the-game-solo-feedback-success
         needs_verification: false
         note: Grungy art drawn from sci-fi, Lovecraft and abandoned factories; core premise is the draw.
-    patterns: [ escalating-consequence-roulette, clumsy-body-comedy ]
+    patterns: [ escalating-consequence-roulette, distinctive-constrained-art-style ]
   - kind: challenge
     mechanic: Double or Nothing mode - after beating the Dealer you can keep playing to double winnings indefinitely, losing everything on death.
     why_it_works: Classic push-your-luck greed loop; the cash-out decision is a tense self-test that extends a 20-minute game into an endless one.
@@ -68,7 +68,7 @@ fun_factors:
         title: Buckshot Roulette - Wikipedia (Double or Nothing)
         url: https://en.wikipedia.org/wiki/Buckshot_Roulette
         needs_verification: false
-    patterns: [ extract-or-lose-it ]
+    patterns: [ greed-vs-tempo, streak-at-risk ]
   - kind: fellowship
     mechanic: Watchable premise - a one-line hook (shotgun Russian roulette in a nightclub backroom), short rounds and visible stakes; viewers can do the shell maths along with the streamer.
     why_it_works: Spectators understand the stakes instantly and can shout advice, which made it spread on Twitch, TikTok and YouTube; the developer credits how engaging it is to watch.
@@ -78,7 +78,7 @@ fun_factors:
         title: Buckshot Roulette developer on making the game solo (80.lv)
         url: https://80.lv/articles/buckshot-roulette-developer-on-making-the-game-solo-feedback-success
         needs_verification: false
-    patterns: [ instantly-readable-clip ]
+    patterns: [ instantly-readable-clip, three-word-rules ]
 
 hooks: [ low_price, short_session, streamer_friendly, word_of_mouth ]
 

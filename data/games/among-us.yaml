@@ -48,7 +48,7 @@ fun_factors:
         url: https://nintendoeverything.com/innersloth-reveals-how-among-us-changed-during-development-and-more/
         needs_verification: false
         note: The first version kept the ship always in crisis; it was too stressful and left no room for detective work or conversation in meetings, so tasks were calmed down.
-    patterns: [ licensed-betrayal ]
+    patterns: [ tasks-as-alibis ]
   - kind: fellowship
     mechanic: Strict speech rules - no talking outside meetings, dead players become ghosts who cannot speak to the living but still finish tasks; meetings have a discussion timer.
     why_it_works: Silence turns every observation into private knowledge that must be traded at the meeting, and it creates comic pressure. Ghosts who saw the murder but cannot speak watch their friends get it wrong, which is a delicious form of dramatic irony.
@@ -59,7 +59,7 @@ fun_factors:
         url: https://www.pcgamer.com/among-us-works-because-its-a-board-game-in-disguise
         needs_verification: false
         note: Argues silence is a self-enforced social contract and that player consensus fills gaps in the rules.
-    patterns: [ licensed-betrayal, dead-chat-commentary ]
+    patterns: [ dead-chat-commentary ]
   - kind: challenge
     mechanic: Impostor toolkit - kill cooldown, vents for teleporting between rooms, sabotages (lights cut vision, reactor/oxygen force everyone to a timed fix), doors locking.
     why_it_works: Gives the minority side agency to manufacture chaos and split the group, so the Impostor role feels like planning a heist rather than just hiding. Sabotage creates crowds and confusion that make a kill plausible.
@@ -69,7 +69,7 @@ fun_factors:
         title: Among Us - Wikipedia (Impostor abilities)
         url: https://en.wikipedia.org/wiki/Among_Us
         needs_verification: false
-    patterns: [ licensed-betrayal ]
+    patterns: [ asymmetric-1-vs-many ]
   - kind: expression
     mechanic: Hosts customise speed, vision, kill cooldown, number of emergency meetings, task counts, visual tasks and confirm ejects; later updates added roles and Hide and Seek mode.
     why_it_works: Groups tune difficulty and house rules to their own culture, so the same simple game fits kids, casual friends and competitive streamers. Rules feel owned by the group.
@@ -87,7 +87,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Colour-coded avatars and ejection screen
-    patterns: [ licensed-betrayal, instantly-readable-clip ]
+    patterns: [ licensed-betrayal, instantly-readable-clip, soft-presentation-of-dark-themes ]
 
 hooks: [ low_price, short_session, streamer_friendly, word_of_mouth, co_op ]
 

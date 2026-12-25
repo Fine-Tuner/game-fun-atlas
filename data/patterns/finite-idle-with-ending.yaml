@@ -6,33 +6,35 @@ kinds:
 - submission
 - challenge
 tier: signature
-description: A short incremental arc (a few hours) that ends with a definitive finale, ideally before the economy becomes self-sustaining, keeping play in the tense middle game.
+description: An incremental or management game built as a short arc (about 2-10 hours) that ends in a definitive finale, ideally before the economy becomes self-sustaining and boring. Play stays in the tense middle game, and the ending gives the whole grind meaning and a sense of completion players rarely get from idle games.
 why_transferable: Completed games are recommended; finite arcs fit players who fear endless time sinks.
 how_to_apply:
-- Plan the full curve to a fixed end (3-10 hours).
-- Make the final act reframe or reverse the loop.
-- Price as an impulse buy.
-- Set win conditions reachable around when stability would set in (1-2 hours).
-- Design the ending first, then the cost curve backwards from it.
+- Decide the ending and its length first (for example a 4-hour arc or a 2-hour run), then build the cost curve backwards from it.
+- Find the point where the player's economy would become stable and place the win condition or climax just before it.
+- Announce the climax in advance (a countdown, a storm on a known day) so the middle game has a purpose and dread.
+- Make the final act reframe or reverse the loop (hand-making the last items, dismantling what you built) for emotional weight.
+- Cut padding ruthlessly, and offer a light replay hook (new-universe bonus, harder settings) instead of an endless sandbox.
 pitfalls:
-- Ending too abrupt or too padded.
-- Low replay value; needs volume of sales, not retention.
+- An ending that is too abrupt feels cheap; one that is padded with waiting defeats the purpose.
+- Low replay value means the game must sell on volume and word of mouth rather than retention.
+- Players who loved it ask for more and may review it down as too short (common for Nodebuster).
+- Scripted climaxes lose punch on replay once events are known.
+twist_example: In a cosy café sim, the season ends on a fixed festival day 30 in-game days away, and everything you built is judged in one final evening.
 keywords:
-- finite incremental with an ending
+- finite incremental
+- idle game with an ending
 - end before stability
-- finite idle with ending
-- no padding pacing
 - known climax countdown
-- against the storm
-- nodebuster
+- short complete game
 - universal paperclips
 - 끝이 있는 방치형
 - 안정되기 전에 끝내기
+- 정해진 결말
 related:
-- irreversible-moral-tradeoffs
-- interface-as-progression
-- toy-economics
+- geometric-cost-curve
 - advancing-doom-front
+- interface-as-progression
+- earned-automation
 fits_categories:
 - idle-incremental
 - strategy-tactics

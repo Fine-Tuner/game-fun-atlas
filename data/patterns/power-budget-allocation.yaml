@@ -4,24 +4,34 @@ ko: 동력 배분
 kinds:
 - challenge
 tier: signature
-description: 'A fixed pool of energy bars dragged between systems (shields, weapons, engines) during play, making priorities a live decision. For example, in FTL: Faster Than Light: cutaway ship view with rooms (shields, engines, weapons, oxygen, medbay, piloting).'
+description: A fixed pool of energy bars is dragged between systems (shields, weapons, engines, oxygen) during play, so priorities are a live decision rather than a loadout. When enemy hits knock systems offline, the player must re-plan on the spot, which feels like captaining a ship.
 why_transferable: A tactile, readable trade-off that works in any game with multiple abilities.
 how_to_apply:
-- Show a small integer pool (e.g. 8 bars) and per-system slots.
-- Make enemy attacks disable systems so reallocation is needed mid-fight.
-- Give each system a visible effect when powered up or down.
+- Show a small integer pool (e.g. 8 bars) and per-system slots of 1-4 bars each.
+- Give every bar a visible, immediate effect (one shield layer, one more weapon charged, +5% dodge).
+- Keep total demand above supply so powering one system always means starving another.
+- Let enemy attacks damage or disable systems so reallocation is needed mid-fight.
+- Allow pausing while allocating, and grow the pool slowly as a long-term upgrade.
 pitfalls:
 - Too many systems turns it into busywork.
-- Mid-fight reallocation can overwhelm new players.
+- Mid-fight reallocation without pause overwhelms new players.
+- A few dominant allocations (shields plus beam weapons in FTL) can make the decision stale late in a run.
+twist_example: In a cosy farming game, give the farm a daily water ration the player splits between fields, animals and the greenhouse, with drought days forcing a re-plan.
 keywords:
-- power budget allocation
-- ftl faster than light
+- power allocation
+- energy budget
+- reactor power
+- system management
+- live resource split
+- ftl
 - 동력 배분
+- 에너지 분배
+- 전력 관리
 related:
-- build-gated-event-options
 - command-not-control
-- ai-storyteller-director
-- advancing-doom-front
+- slot-budget-loadout
+- telegraphed-intent
+- interlocking-survival-meters
 fits_categories:
 - strategy-tactics
 cost: low

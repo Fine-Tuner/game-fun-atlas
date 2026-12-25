@@ -41,7 +41,7 @@ fun_factors:
       Card rewards are pick-1-of-3 with an explicit Skip; shops sell card removal; 75+ cards per character with archetypes (strength, exhaust, poison, shivs, orbs, stances).
     why_it_works: >-
       Saying no is a real decision, so deck building is about restraint and focus; the developers design for combos and treat a strong deck as a Rube Goldberg machine, which rewards mastery with explosive turns.
-    patterns: [ pick-one-of-few, hidden-combo-discovery ]
+    patterns: [ pick-one-of-few ]
     confidence: high
     evidence:
       - type: interview
@@ -67,7 +67,7 @@ fun_factors:
       Relics (around 180) are passive rule-changers; boss relics offer big power with drawbacks (e.g. extra energy but cannot see intents or cannot rest).
     why_it_works: >-
       Relics make each run's ruleset slightly different, creating 'this run is special' moments; boss relic trade-offs are memorable high-stakes decisions.
-    patterns: [ hidden-combo-discovery, power-with-a-drawback ]
+    patterns: [ power-with-a-drawback ]
     confidence: medium
     evidence:
       - type: observation
@@ -103,7 +103,7 @@ fun_factors:
   - kind: discovery
     mechanic: Unlock bar after each run fills toward new cards, relics and characters; a fourth character and a hidden Act 4 require keys.
     why_it_works: Losing runs still pay out progress and a secret act rewards curious players, keeping 'one more run' alive.
-    patterns: [ meta-unlocks, one-more-run ]
+    patterns: [ meta-unlocks, the-game-keeps-getting-bigger ]
     confidence: medium
     evidence:
       - type: observation

@@ -5,36 +5,36 @@ kinds:
 - narrative
 - challenge
 tier: signature
-description: Characters' inner states are visible as small named thoughts with values, and a separate stress meter can push them past a breaking point into a negative (or rarely heroic) state, so units feel like people.
+description: Each character's inner state is visible as a list of short named thoughts with values ("ate without table -3"), and when the total falls past a threshold the character acts on their own, breaking down or, rarely, rising to the moment. Units stop being tools and start feeling like people whose behaviour surprises you; the stress-meter variant (Darkest Dungeon) adds a breaking-point roll that usually yields an affliction and occasionally a heroic virtue.
 why_transferable: Legible inner life makes simulated characters feel like people in any sim.
 how_to_apply:
-- Log events as short thoughts with plus/minus values and durations.
-- Trigger behaviour changes at mood thresholds.
-- Let traits modify which thoughts appear.
-- Show stress numerically with clear sources (crits, darkness, deaths).
-- Keep virtue rare and dramatic; it is the memorable moment.
+- Log game events as short thoughts with a plus or minus value and a duration, worded in the character's voice.
+- Sum them into one mood or stress number, show its sources on hover, and let traits change which thoughts appear or how strongly.
+- Set thresholds where behaviour changes without the player's command (refusing orders, wandering off, barking at allies).
+- At the extreme threshold roll for a named breakdown, and keep a small chance (for example 1 in 4 or rarer) of a positive virtue so the moment can become legendary.
+- Give the player indirect tools to manage mood (rest, food, décor, relationships) rather than a direct fix button.
 pitfalls:
-- Long lists become micromanagement; surface only key ones.
-- Generated stories need enough distinct thoughts or colonists blur together.
+- Long thought lists become micromanagement at large colony sizes; surface only the top few.
+- Generated stories blur together without enough distinct thoughts and traits.
+- Losing control of a unit at a key moment can feel unfair rather than dramatic (a Darkest Dungeon criticism); telegraph rising stress.
+twist_example: In a racing management game, each driver shows thoughts like "teammate got the new engine -8", and a driver who crosses the threshold may ignore team orders on the final lap.
 keywords:
-- units with fragile minds
-- mood ledger of thoughts
-- willingness versus ability stat
-- mood ledger thoughts
-- apophenia sparse cues
-- willingness vs ability stat
-- breaking point roll
-- against the storm
-- cult of the lamb
+- mood ledger
+- fragile minds
+- stress meter
+- breaking point
+- mental break
+- colonist thoughts
+- rimworld
 - darkest dungeon
 - 마음이 흔들리는 유닛
 - 생각 목록으로 보이는 기분
-- 의지와 능력은 따로
 related:
-- irreversible-moral-tradeoffs
 - expendable-roster
-- death-advances-story
-- displacement-over-damage
+- command-not-control
+- ai-storyteller-director
+- needs-as-buffs
+- sanity-as-resource
 fits_categories:
 - survival-sandbox
 - cozy-sim

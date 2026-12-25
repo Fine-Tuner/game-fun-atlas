@@ -23,7 +23,7 @@ fun_factors:
   - kind: discovery
     mechanic: Egg hatching with long-odds tiers; Huge, Titanic and Gargantuan pets are announced to the server and a Gargantuan hatch plays a server-wide cutscene.
     why_it_works: Variable ratio rewards with social amplification. The jackpot is not only valuable but public, so luck becomes status, and spectators feel the near-miss excitement too.
-    patterns: [ juicy-core-verb, show-the-odds ]
+    patterns: [ show-the-odds, ritualized-reveal ]
     confidence: high
     evidence:
       - type: article
@@ -33,7 +33,7 @@ fun_factors:
   - kind: sensation
     mechanic: Pets swarm breakables and shower coins; numbers scale to quintillions; every zone unlock opens a new biome.
     why_it_works: Constant visible growth (more pets, bigger numbers, new zones) feeds the incremental feeling of always progressing, with minimal input.
-    patterns: [ low-input-high-output, power-fantasy-escalation ]
+    patterns: [ low-input-high-output, collectibles-as-workforce ]
     confidence: medium
     evidence:
       - type: article
@@ -53,7 +53,7 @@ fun_factors:
   - kind: challenge
     mechanic: Weekly updates every Saturday at 5pm GMT and roughly biweekly events with exclusive pets that become permanently unobtainable.
     why_it_works: Reliable cadence builds a weekly ritual, while time-limited exclusives create FOMO and keep the economy moving.
-    patterns: [ collection-checklist, world-jackpot-event, player-trading-economy ]
+    patterns: [ rotating-setting-same-rules, world-jackpot-event ]
     confidence: high
     evidence:
       - type: article
@@ -68,7 +68,7 @@ fun_factors:
       - type: observation
         title: Equipped pets follow the avatar in all BIG Games pet titles
         needs_verification: true
-    patterns: [ visible-status-in-shared-spaces ]
+    patterns: [ visible-status-in-shared-spaces, variant-and-mutation-collection ]
 
 hooks: [ free_updates, word_of_mouth, streamer_friendly ]
 

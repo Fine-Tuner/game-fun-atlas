@@ -6,41 +6,38 @@ kinds:
 - fellowship
 - expression
 tier: core
-description: The world keeps producing on the real clock while the player is away (crops grow, pets earn, a free roll refills), so returning always brings a gift. Pair slow timers with tools that change the world instantly so there is always something to do now.
+description: The world keeps producing on the real clock while the player is away (crops grow, earnings pile up to a stated cap, a free pack refills), so coming back always brings a gift instead of a penalty. Variants are the daily real-time ritual with capped refreshes (Animal Crossing) and the timer-gated free pull; the best versions pair slow timers with something the player can change instantly, so a visit never ends with nothing to do.
 why_transferable: Rewarding absence instead of punishing it works in any session-based game and builds a daily habit without stress.
 how_to_apply:
-- Pick one visible thing that grows on real time (plants, eggs, a pen of earners).
-- Cap offline accumulation (e.g. 8-12 hours) so daily return is optimal.
-- Make the return moment physical and juicy (walk to it, harvest it, numbers pop).
-- Tie resources, shop stock and events to the real day; cap how much refreshes each day.
-- Identify the waiting points in your progression.
-- Avoid selling cap extensions; the gift framing collapses into leash framing.
+- Pick one visible thing that grows on real time (crops, eggs, a bank of earnings, a free pack timer).
+- Cap offline accumulation openly (for example 8-12 hours, shown as a silo or bar) so returning once or twice a day is optimal and nothing dies past the cap.
+- Make the return moment physical and juicy, walk to the field, tap to harvest, numbers count up.
+- Pair the slow clock with instant actions the player controls now (decorating, merging, terraforming, choosing upgrades) so a session has a middle as well as a start.
+- End sessions on a gentle open loop (a nearly full timer, an order almost done) and open the next one with easy wins.
 pitfalls:
 - Uncapped offline gains make active play pointless.
 - If nothing visibly changed, the return feels empty.
-- Caps too short feel like a leash.
-- 'Ethics: Never punish missed days; let returning players find something pleasant, not weeds and complaints.'
+- Caps that are too short feel like a leash; selling cap extensions turns the gift into a toll.
+- Never punish missed days with withered crops or complaints; returning players should find something pleasant.
+- Daily caps and features locked behind real days can make the early game feel slow (an Animal Crossing criticism).
+twist_example: In a pen-pal detective game, letters from witnesses arrive on the real clock overnight, while each morning you can instantly rearrange your evidence board.
 keywords:
-- world keeps running while you are away
-- offline progress as a return gift
-- real-time clock ritual
-- instant agency inside a slow clock
-- timer-gated free pull
-- offline progress return gift
 - offline progress
-- real time clock ritual
-- capped daily refresh
-- instant agency inside slow clock
+- return gift
+- real-time clock
+- idle earnings cap
+- daily ritual
+- timer free pull
 - 자리 비운 사이 쌓이는 선물
-- 돌아오면 쌓여 있는 선물
+- 오프라인 보상
 - 현실 시간 루틴
-- 느린 시계 속 즉시 할 일
 - 시간마다 공짜 뽑기
 related:
-- geometric-cost-curve
-- random-golden-window
-- ritualized-reveal
+- watch-the-machine-run
+- daily-cycle-pacing
+- streak-at-risk
 - low-input-high-output
+- random-golden-window
 fits_categories:
 - mobile-rpg-idle
 - mobile-casual-competitive

@@ -5,40 +5,36 @@ kinds:
 - challenge
 - fellowship
 tier: core
-description: 'The game reduces to one target shown on every game-over screen: a personal best, tiered medals with a hidden developer-record medal, or a friend''s score placed right where the player decides to continue. Small brackets of similar players keep the target reachable.'
+description: The game reduces its goal to one legible number shown at every game over (best score, best wave, best time), so "beat it" is always the next reason to play. Variants turn the number social or graded, with tiered medals and a hidden developer-record medal (Neon White), a friend's score placed right above yours, or small brackets of similar players (The Tower tournaments, fresh-server cohorts).
 why_transferable: A single, legible best score is the simplest retention goal for casual and arcade games.
 how_to_apply:
-- Pick one number that captures overall skill or progress.
-- Show the best and the current run side by side at game over.
-- Celebrate a new best loudly.
-- Run on a fixed weekly calendar.
-- Set Bronze to Gold times reachable by most, an Ace for experts.
-- Keep the number climbing via permanent upgrades if it is idle.
+- Pick one number that captures skill or progress (score, wave reached, time) and show it on every run.
+- At game over, show current and best side by side and celebrate a new best loudly.
+- Add graded targets around it (for example Bronze to Gold reachable by most players, an Ace or developer time for experts).
+- Put the nearest rival number (a friend just above, a bracket rank) next to the restart button so the next goal is concrete.
+- For long-term play, compete in small brackets of similar players on a fixed schedule (for example weekly) so the target stays reachable.
 pitfalls:
-- One number may hide progress players made elsewhere.
+- One number can hide progress players made elsewhere.
 - Plateaus kill motivation without intermediate goals.
+- Global leaderboards full of cheaters or whales discourage everyone else.
 - 'Ethics: Brackets that reward spenders need care; separate free brackets where possible.'
+twist_example: In a cosy gardening game, each season ends by showing your garden's beauty score next to your best and your neighbour's, inviting one more season.
 keywords:
-- a number to beat
-- single number to beat
-- small-bracket competition
-- graded targets and beating the developer
-- friend comparison nudges
-- single number goal
-- single score to beat
-- bracket tournament for idle
-- fresh server cohorts
-- beat the dev time
-- 깨야 할 숫자 하나
+- number to beat
+- high score
+- personal best
+- medal times
+- beat the developer
+- bracket leaderboard
 - 깰 숫자 하나
-- 작은 그룹 순위 경쟁
-- 등급과 개발자 기록 도전
-- 친구와 나란히 비교
+- 최고 기록
+- 메달 기록
+- 친구 기록 비교
 related:
 - instant-restart
-- every-roll-pays-something
-- single-fixed-defender
-- sawtooth-difficulty-pacing
+- streak-reset-tension
+- async-ghost-pvp
+- visible-ladder-map
 fits_categories:
 - mobile-casual-competitive
 - idle-incremental

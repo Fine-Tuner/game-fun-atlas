@@ -5,38 +5,36 @@ kinds:
 - fellowship
 - expression
 tier: situational
-description: 'Co-op work splits naturally into jobs (one keeps the fire or drives, others scout, gather or fight), so every friend has a place without a class system. Variants: characters with a strong perk and a real drawback that make players need each other, and a mission-control seat where one player stays safe with maps, cameras or a manual and guides those in danger.'
+description: Co-op work splits naturally into several jobs that all matter at once (one keeps the fire or drives, others scout, gather or defend), so every friend has a place without a formal class system. Variants are characters whose strong perk and real drawback make players cover for each other, and a mission-control seat where one player stays safe with radar, cameras or door controls and guides the people in danger.
 why_transferable: Emergent role splits give every friend a purpose in any co-op survival, factory or business game.
 how_to_apply:
-- Design 3-4 parallel jobs that all matter at the same time (maintain.
-- Gather.
-- Defend.
-- Give each character one rule-bending perk tied to a survival system.
-- Give the base player unique information (radar, cameras) and actions (open doors, disable traps).
-- Design each drawback so only a teammate's perk covers it, otherwise it duplicates character-as-ruleset.
+- Design 3-4 parallel jobs (maintain, gather, defend, guide) that each need constant attention at the same time.
+- Tie the jobs to one shared resource or vehicle so failure in any job hurts everyone and keeps the group talking.
+- Optionally give a safe seat unique information (radar, cameras, a manual) and actions (open doors, disable traps) but no direct power.
+- If you add characters, give each one perk that speeds up one job and a drawback only a teammate can cover.
+- Scale job load with player count so 1-2 players can still cover everything, slowly.
 pitfalls:
-- One boring job (stoking.
-- Waiting) that nobody wants.
-- Solo play becomes impossible if jobs are strictly required.
+- One boring job (stoking a fire, waiting in the van) that nobody wants; give it decisions or rotate it.
+- Solo play becomes impossible when jobs are strictly required.
+- A strict class system turns natural splitting into "who has to play healer" arguments.
+- The safe-seat player can feel helpless watching friends die; give them meaningful actions.
+twist_example: In a cozy bakery game, friends split mixing, baking, decorating and serving, with one player at the register reading orders aloud to the kitchen.
 keywords:
 - friend squad roles
-- perk-and-drawback role characters
+- co-op role split
 - mission control role
-- coop role split business
-- asymmetric role characters
-- perk plus drawback characters
-- 99 nights in the forest
-- dont starve together
-- lethal company
-- 친구끼리 나누는 역할
-- 친구끼리 자연스러운 역할 분담
-- 장단점이 뚜렷한 역할 캐릭터
-- 기지에서 돕는 관제 역할
+- perk and drawback characters
+- asymmetric co-op
+- 친구끼리 역할 분담
+- 협동 역할
+- 관제 역할
+- 장단점 캐릭터
 related:
-- sanity-as-resource
 - shared-fragile-base
 - proximity-voice-as-mechanic
-- one-rule-per-monster
+- character-as-ruleset
+- rescue-is-a-mechanic
+- pooled-co-op-goal
 fits_categories:
 - survival-sandbox
 - roblox

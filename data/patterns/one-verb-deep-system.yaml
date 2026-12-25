@@ -4,28 +4,33 @@ ko: 한 동작을 깊게
 kinds:
 - discovery
 tier: core
-description: 'Add new complexity by changing how the world responds to the core verb (gels on surfaces) rather than adding new buttons. For example, in Portal 2: gels (blue repulsion bounce, orange propulsion speed, white conversion makes surfaces portal-able) painted by flowing liquid.'
+description: New complexity comes from changing how the world responds to the core verb, not from adding buttons; Portal 2's gels change which surfaces take portals and how momentum carries, so the portal gun keeps the same two inputs all game. The player keeps feeling clever because each new element reveals a new way of seeing the verb they already know.
 why_transferable: Keeps controls simple while depth grows, which suits any game.
 how_to_apply:
-- List what your core verb interacts with.
-- Add elements that modify those interactions.
-- Introduce each alone, then combine.
+- Write down the core verb and every thing it interacts with (surfaces, objects, momentum, enemies).
+- Design new elements that modify those interactions (a surface that bounces, a liquid that converts walls) rather than new actions.
+- Introduce each element alone in a safe room where its rule is the only thing to learn.
+- Then combine it with earlier elements so the pair produces a behaviour neither has alone.
+- Cut any element that never combines interestingly with at least two others.
 pitfalls:
-- Motion sickness or readability issues when altering physics.
-- If added elements never combine.
-- The verb stops feeling deep.
+- Altered physics can cause motion sickness or readability problems; signal changed surfaces clearly.
+- If added elements never combine, the verb stops feeling deep and levels feel like a list of gimmicks.
+- Running out of interactions late in the game leads to padding with harder versions of the same idea.
+twist_example: In a farming game, the only verb is watering, and new soils, slopes and fertilisers change where water flows and what it grows.
 keywords:
-- one verb, deep system
-- extend existing verb
 - one verb deep system
-- portal 2
-- baba is you
+- extend existing verb
+- no new buttons
+- verb depth
+- portal 2 gels
 - 한 동작을 깊게
+- 핵심 동작 확장
+- 버튼 대신 규칙
 related:
 - one-insight-per-puzzle
-- rules-as-objects
-- parallel-puzzle-gating
+- new-toy-every-level
 - interlocking-abilities
+- one-verb-interface
 fits_categories:
 - narrative-puzzle
 cost: low

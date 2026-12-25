@@ -74,7 +74,7 @@ fun_factors:
         url: https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong
         needs_verification: false
         note: Wishes are tracked side quests; reception notes side quests were mixed.
-    patterns: [ small-dense-world, the-game-keeps-getting-bigger ]
+    patterns: [ the-game-keeps-getting-bigger ]
   - kind: fantasy
     mechanic: Hornet speaks, has a personality and a goal (climb to the citadel), unlike the silent Knight; movement abilities like the Clawline grapple and Silk Soar make her feel like a hunter rather than a vessel.
     why_it_works: Inhabiting a capable, known character makes the speed fantasy coherent - the game feels like being an expert - and gives fans of the first game a payoff for years of anticipation.
@@ -83,7 +83,7 @@ fun_factors:
       - type: observation
         title: Reviews praised Hornet's characterization
         needs_verification: true
-    patterns: [ power-fantasy-escalation ]
+    patterns: []
 
 hooks: [ word_of_mouth, low_price, streamer_friendly, free_updates ]
 

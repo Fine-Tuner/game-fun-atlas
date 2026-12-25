@@ -5,38 +5,37 @@ kinds:
 - challenge
 - fellowship
 tier: core
-description: Every premise, round or mode can be explained in about three words (run a shop, steal the brainrot, find the anomaly), so strangers can play instantly and the title or thumbnail already carries the pitch.
+description: "Every premise, round or mode can be explained in about three words - run a shop, steal the egg, find the anomaly - so strangers start playing instantly and the title or thumbnail already carries the pitch. Variants: rounds designed around a three-word brief (Fall Guys), everyday jobs that need no explanation (Supermarket Simulator, Papers, Please), and the title as the pitch (Steal an Egg)."
 why_transferable: Instant readability is key for party games, streams and casual audiences.
 how_to_apply:
-- Write the three-word pitch first; cut any mechanic that does not fit.
-- Show the phrase on the round intro screen.
-- Test the rules by explaining them to someone in one sentence before building.
-- Choose an everyday activity with zero explanation needed.
-- Verb plus object naming.
-- Pick a job with a built-in comedic failure (shoplifters, mess) and make that failure visible.
+- Write the three-word pitch (verb plus object) before designing, and cut any mechanic that does not serve it.
+- Prefer everyday activities or familiar fantasies that need no explanation (stock shelves, check passports, steal stuff).
+- Use the phrase as the title, the round intro card and the thumbnail text.
+- Test by explaining the rules to someone in one sentence; if they ask how to win, the rules are not yet sayable.
+- Build in the visible, comic failure the premise implies (shoplifters, a fall, a wrong stamp) so there is something to laugh at and stream.
+- Get depth from situations and stakes rather than from extra rules.
 pitfalls:
-- Simplicity can mean shallow; rely on variety across rounds.
-- Rules that are too simple may lack replay depth.
+- Simplicity can mean shallowness once the premise is exhausted.
+- A sayable premise is easy to clone, especially on platforms like Roblox.
+- Mundane-job premises are crowded; the job needs a twist or comedic failure to stand out.
+twist_example: In a strategy game, give each campaign mission as a three-word order on a torn note ("hold the bridge", "burn the granary") so players grasp the goal before seeing the map.
 keywords:
 - sayable in three words
 - three-word rules
-- readable mundane premise
 - title is the pitch
-- three word rules
-- one rule micro game
-- readable mundane for streams
-- mundane job roleplay
-- grow a garden
-- steal an egg
+- readable premise
+- mundane job sim
+- simple rules
 - 세 단어로 말하는 규칙
-- 세 단어로 설명되는 규칙
-- 누구나 아는 평범한 일
 - 제목이 곧 설명
+- 누구나 아는 평범한 일
+- 쉬운 규칙
 related:
-- stealable-income-engine
+- instantly-readable-clip
+- familiar-ruleset-as-onboarding
 - satisfying-visible-cleanup
-- streak-reset-tension
-- learn-the-baseline
+- invisible-tutorial
+- one-verb-interface
 fits_categories:
 - coop-social
 - narrative-puzzle

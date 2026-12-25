@@ -5,29 +5,37 @@ kinds:
 - challenge
 - narrative
 tier: situational
-description: Units die permanently and new recruits arrive regularly, while recovering wounded or stressed units costs time and money, so the roster is a resource to manage rather than a fixed party. Losing a veteran hurts but never ends the campaign.
+description: Units die permanently and cheap recruits keep arriving, while healing wounds or stress costs money and benches units, so the roster is a resource to manage rather than a fixed party. Losing a veteran hurts, but never ends the campaign.
 why_transferable: Expendable rosters create attachment and hard decisions in any squad game.
 how_to_apply:
-- Supply a steady stream of cheap recruits.
-- Make recovery (healing.
-- Stress relief) cost gold and sit units out.
-- Give veterans clear value so losses sting.
-- Name and characterise every unit.
+- Supply a steady stream of cheap, named recruits (e.g. 2-4 per week) with random quirks so every unit has a personality.
+- Let veterans gain clear value (levels, gear, earned traits) so a loss stings.
+- Make recovery cost gold and bench the unit for a cycle, so the roster must be wider than the active party.
+- "Limit party and recovery slots so every mission forces a choice: send the stressed veteran or the green recruit."
+- Guarantee a cheap fallback party so a wipe sets the campaign back but never ends it.
 pitfalls:
-- If recruits are as good as veterans.
-- Losses mean nothing.
+- If recruits are as good as veterans, losses mean nothing.
 - Recovery bookkeeping can become tedious.
+- Levelling replacement units turns the mid-campaign into a grind (Darkest Dungeon's most common complaint).
+- Random swings (crit chains, instant deaths) can wipe a well-planned party; Darkest Dungeon had to make some of these optional.
+twist_example: In a restaurant management sim, named line cooks burn out and quit if overworked, so the player rotates staff and pays for holidays instead of running one star chef every night.
 keywords:
-- expendable roster with recovery costs
-- expendable roster management
-- recovery costs time and money
-- darkest dungeon
-- 소모되는 용병 명단
+- expendable roster
+- permadeath roster
+- recruits
+- stress recovery
+- roster management
+- recovery costs
+- 소모되는 용병
+- 영구 사망
+- 부대 관리
+- 회복 비용
 related:
-- displacement-over-damage
-- mood-ledger-thoughts
-- reactive-dialogue-priority-queue
 - death-advances-story
+- mood-ledger-thoughts
+- legacy-from-past-runs
+- sanity-as-resource
+- power-with-a-drawback
 fits_categories:
 - strategy-tactics
 cost: medium

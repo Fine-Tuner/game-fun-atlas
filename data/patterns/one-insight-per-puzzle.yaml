@@ -5,29 +5,37 @@ kinds:
 - challenge
 - discovery
 tier: situational
-description: Each puzzle is built around exactly one surprising idea; when testers find an unintended shortcut, keep the level and add a sibling that blocks it.
+description: "Each puzzle is built around exactly one surprising idea, so the solve is a crisp aha rather than fiddly execution and players feel smart. Variant: when testers find an unintended shortcut, keep the level and add a near-identical sibling that blocks it (Baba Is You's variant levels)."
 why_transferable: Crisp aha moments make players feel smart; applies to any challenge design, including boss mechanics.
 how_to_apply:
-- Write down the single insight before building a level.
-- Strip everything that does not support or hide that insight.
-- Cut levels whose intended solution cannot be enforced or needs much scaffolding.
-- Log every unintended solution in playtests.
+- Write the single insight as one sentence before building the level.
+- Build backward from it and strip every element that does not support or hide that insight.
+- Enforce the intended solution; cut levels that need heavy scaffolding or cannot be enforced.
+- Log every unintended solution in playtests, patch the original, and turn the shortcut into the premise of a near-identical variant level.
+- Order levels so insights build on each other, and keep several puzzles open at once so a stuck player can switch.
 pitfalls:
 - Without variety in insight types, puzzles feel samey.
 - Players who miss the insight have no partial progress.
+- Vague rule wording makes some solutions feel obscure rather than clever (GameSpot on Baba Is You).
+- Numbered levels imply a linear order and push players into walls.
+twist_example: In an action game, each boss is designed around one surprising idea (its shield reflects its own shots if you stand behind it), and a speedrunner's skip becomes the premise of a harder rematch.
 keywords:
 - one insight per puzzle
-- exploit becomes variant level
-- design backward from trick
-- portal 2
-- baba is you
-- 퍼즐 하나에 깨달음 하나
-- 꼼수가 새 레벨이 된다
+- aha moment
+- puzzle design
+- variant levels
+- intended solution
+- unintended solution
+- 깨달음 퍼즐
+- 아하 모먼트
+- 퍼즐 설계
+- 변형 레벨
 related:
-- one-verb-deep-system
 - rules-as-objects
 - parallel-puzzle-gating
-- interlocking-abilities
+- one-verb-deep-system
+- invisible-tutorial
+- knowledge-as-progression
 fits_categories:
 - narrative-puzzle
 cost: low

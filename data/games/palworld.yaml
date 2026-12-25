@@ -43,7 +43,7 @@ fun_factors:
         url: https://uk.finance.yahoo.com/news/palworld-creator-explains-secret-sauce-230000561.html
         needs_verification: false
         note: Mizobe says games must be fun to watch, multiplayer and discussion-worthy; kept persisting Pal bodies over staff objections.
-    patterns: [ instantly-readable-clip ]
+    patterns: [ instantly-readable-clip, soft-presentation-of-dark-themes ]
   - kind: discovery
     mechanic: 100+ Pals with a Paldeck; each capture grants bonus XP for the first 10 of a species; breeding produces new species and passive-skill inheritance.
     why_it_works: A collection checklist with front-loaded XP rewards makes catching duplicates rewarding early, and breeding adds a long-tail optimisation hunt for perfect passives.
@@ -55,7 +55,7 @@ fun_factors:
   - kind: sensation
     mechanic: Mounts (ground, flying, swimming) and Pal partner skills (e.g. a Pal that becomes a gun, a Pal that attacks on command); capture-sphere wobble with percentage readout.
     why_it_works: Traversal power growth (first flying mount) is a big felt milestone; the capture readout creates tense, variable-reward moments on every throw.
-    patterns: [ power-fantasy-escalation, show-the-odds, movement-as-currency ]
+    patterns: [ show-the-odds, movement-as-currency ]
     confidence: low
     evidence:
       - type: observation

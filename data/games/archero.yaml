@@ -71,7 +71,7 @@ fun_factors:
         title: Deconstructor of Fun — revival as a conversion point
         url: https://www.deconstructoroffun.com/blog/2019/8/9/why-archero-banked-25m-but-leaves-25m-hanging-hlx9n
         needs_verification: false
-    patterns: []
+    patterns: [ single-undo-per-encounter ]
 
 hooks: [ short_session, word_of_mouth ]
 

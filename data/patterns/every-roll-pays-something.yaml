@@ -5,29 +5,35 @@ kinds:
 - submission
 - expression
 tier: core
-description: Bad random outcomes still convert into progress (EXP, dust, pack points), and new units can join at the team's level, removing the sting of duplicates and late picks.
+description: Every random draw, including a bad one, converts into some guaranteed progress (EXP, dust, pity points), so no roll feels wasted and duplicates stop stinging. A related variant is a shared roster level, where any newly pulled unit joins at the team's level, so even a late pull is instantly usable.
 why_transferable: Loss aversion is universal; consolation progress keeps players rolling.
 how_to_apply:
-- Attach a guaranteed secondary reward to every random draw.
-- Show the secondary reward as prominently as the item.
-- Let secondary currency buy a guaranteed target after enough rolls.
-- Set the shared level from the lowest of the best N units.
+- Attach a fixed secondary reward to every draw (EXP, crafting dust, pity points) sized so a bad roll still moves a visible bar.
+- Show that reward in the same reveal as the item, with its own sound and count-up, not hidden in a log.
+- Let the secondary currency buy a chosen target after a known number of draws (for example 50-100), and display progress toward it.
+- Convert duplicates into upgrades or the same currency so a repeat is never a dead result.
+- Optionally pool levels (the lowest of your top five units sets everyone's level) so new units join at full strength.
 pitfalls:
-- Conversion rates too low feel insulting (e.g., 300 packs for one card).
-- Players may feel the secondary reward exists only to hide bad odds.
+- Conversion rates that are too low feel insulting (hundreds of packs for one guaranteed card).
+- Players may read the consolation reward as a cover for bad odds; publish the odds and the pity count.
+- In monetised games this mechanic lowers the pain of spending; pair it with spending limits and clear odds, and avoid targeting minors.
+twist_example: In a roguelike deckbuilder, every card reward you skip adds one point toward a guaranteed rare at the next shop.
 keywords:
 - every roll pays something
+- consolation reward
+- pity system
+- duplicate conversion
 - shared roster level
-- legend of mushroom
-- pokemon tcg pocket
-- afk journey
+- gacha
 - 꽝도 뭔가 준다
+- 천장 시스템
+- 중복 보상
 - 팀 공유 레벨
 related:
 - ritualized-reveal
-- single-number-to-beat
-- visible-status-in-shared-spaces
-- offline-progress-return-gift
+- show-the-odds
+- mystery-consumable-gamble
+- duplicate-merge-ladder
 fits_categories:
 - mobile-rpg-idle
 cost: low

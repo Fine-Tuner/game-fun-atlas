@@ -59,7 +59,7 @@ fun_factors:
         title: Cuphead - Wikipedia (gameplay)
         url: https://en.wikipedia.org/wiki/Cuphead
         needs_verification: false
-    patterns: [ offense-funds-healing ]
+    patterns: [ offense-funds-healing, banked-power-meter ]
   - kind: challenge
     mechanic: Bosses use pattern pools with some randomness per phase, a small arena, 3 HP, and phases designed so the final phase is not the longest or hardest - difficulty rises by shrinking space rather than adding attacks.
     why_it_works: Short fights (often 1-3 minutes) make retries cheap; learnable patterns build a sense of mastery, and the slight randomness prevents pure rote memorisation.
@@ -70,7 +70,7 @@ fun_factors:
         url: https://gameinformer.com/feature/2022/12/27/how-studio-mdhr-builds-a-cuphead-boss
         needs_verification: false
         note: Team avoids making the final phase longest/hardest; phase 3 of Glumstone removes platforms to raise difficulty.
-    patterns: [ instant-restart, arena-lock-boss-beat ]
+    patterns: [ instant-restart, telegraphed-intent ]
   - kind: expression
     mechanic: Two weapon slots and one charm slot bought with coins from run-and-gun stages; simple, regular and expert difficulty per boss; letter grades up to S (and P for pacifist run-and-gun stages).
     why_it_works: Loadout swaps give stuck players a lever to change the matchup, and the grade system gives experts a reason to replay mastered bosses.
@@ -80,7 +80,7 @@ fun_factors:
         title: Cuphead - Wikipedia (gameplay)
         url: https://en.wikipedia.org/wiki/Cuphead
         needs_verification: false
-    patterns: [ slot-budget-loadout, single-number-to-beat ]
+    patterns: [ slot-budget-loadout, opt-in-challenge-layers, single-number-to-beat ]
   - kind: fellowship
     mechanic: Two-player local co-op (Cuphead and Mugman), where a downed partner can be revived by parrying their ghost.
     why_it_works: Shared suffering and revives create memorable couch moments; parry-to-revive reuses the core skill for a social act.

@@ -25,7 +25,7 @@ fun_factors:
   - kind: discovery
     mechanic: Dense open world where anything you can see you can climb; chests, puzzles, seelies and oculi (which raise stamina) are scattered so a new point of interest is almost always in view; exploration also yields primogems.
     why_it_works: Curiosity gap at every horizon with rewards that feed the gacha; players get "sidetracked" constantly, which the GameRefinery deconstruction notes as the core pull.
-    patterns: [ collection-checklist, anomaly-as-hook ]
+    patterns: [ anomaly-as-hook, movement-as-currency ]
     confidence: medium
     evidence:
       - type: article
@@ -35,7 +35,7 @@ fun_factors:
   - kind: expression
     mechanic: Elemental reactions between characters (Vaporize, Melt, Overloaded, Freeze, Superconduct, etc.) and instant party swapping; elements also interact with world objects (freezing water, burning grass).
     why_it_works: Team composition becomes a chemistry puzzle; combining two characters can outperform raw rarity, so collecting feels like gaining new combo options rather than just bigger numbers.
-    patterns: [ hidden-combo-discovery, themed-power-sources ]
+    patterns: [ themed-power-sources ]
     confidence: medium
     evidence:
       - type: article
@@ -55,7 +55,7 @@ fun_factors:
         title: "Genshin Impact: Crafting an Anime Style Open World (GDC 2021)"
         url: https://gdcvault.com/play/1027538/-Genshin-Impact-Crafting-an
         needs_verification: true
-    patterns: [ character-as-ruleset ]
+    patterns: [ owned-cast-attachment ]
   - kind: submission
     mechanic: "Resin energy (160 cap at launch, slow regen) gates domain and boss rewards; daily commissions give a short checklist."
     why_it_works: Creates a bounded daily ritual and stops burnout; but Naavik argues it also ends sessions and works against exploration.
@@ -75,7 +75,7 @@ fun_factors:
         title: GameRefinery — co-op is the only social feature
         url: https://www.gamerefinery.com/genshin-impact-deconstruction/
         needs_verification: false
-    patterns: [ world-jackpot-event ]
+    patterns: [ visible-status-in-shared-spaces ]
 
 hooks: [ free_updates, streamer_friendly, word_of_mouth, co_op ]
 

@@ -4,32 +4,36 @@ ko: AI 이야기꾼 감독
 kinds:
 - narrative
 tier: signature
-description: An event director chooses and paces incidents into dramatic arcs (rising tension, crisis, recovery), and systems are built so collapses cascade into retellable stories, making losing entertaining.
+description: An invisible director picks which incidents happen and when, pacing them into dramatic arcs of build-up, crisis and recovery instead of a flat difficulty curve. Because incidents chain through interlocking systems, a collapse plays out as a retellable sequence of small, legible disasters, so losing feels like a story rather than a fail screen.
 why_transferable: Pacing for drama rather than difficulty improves any systemic game.
 how_to_apply:
-- Track time since last event and player strength.
-- Schedule escalating waves with recovery breaks.
-- Offer 2-3 director personalities (steady, relaxed, chaotic).
-- Let incidents interact and chain.
-- Expose the director as a character (named storyteller) so players attribute drama to it.
+- Track two inputs every tick, player strength (wealth, crew, defences) and time since the last major event.
+- Pick incidents from a weighted deck scaled to strength, and enforce a recovery window after each crisis (for example 1-3 in-game days with no major threat).
+- Build incidents to chain through shared systems (a fire disables the medbay, the injured doctor cannot treat the plague) so one hit becomes a sequence with visible causes.
+- Telegraph each escalation a beat ahead (a warning, a scouting party, a weather forecast) so players can react before the crisis lands.
+- Offer 2-3 named director personalities (steady build, long breaks, pure random) so players choose their tone and blame the storyteller, not the code.
 pitfalls:
-- Random disasters can feel unfair; telegraph and allow recovery.
-- Players may feel the director is cheating against them if escalation ignores their actions.
+- A wipe after many hours feels unfair when the director ignores how well the player is doing; scale with strength and leave a way to recover.
+- Pure random spikes read as cheating; even a chaotic director needs telegraphs.
+- Players who want pure building will resent forced drama; offer a low-threat director.
+- Cascades that cannot be read (no log, no visible cause) produce confusion instead of stories.
+twist_example: In a restaurant management sim, a director paces rushes, health inspections and staff walkouts into arcs, with a calm prep phase after each dinner crisis.
 keywords:
-- ai storyteller director
-- failure as story
-- drama pacing over difficulty
-- cascading incident chains
-- dont starve together
-- ftl faster than light
+- ai storyteller
+- event director
+- drama pacing
+- cascading failure
+- losing is fun
 - rimworld
-- AI 이야기꾼 감독
+- AI 이야기꾼
+- 이벤트 감독
 - 실패가 이야기가 된다
 related:
-- command-not-control
-- power-budget-allocation
-- build-gated-event-options
-- sanity-as-resource
+- tension-calm-alternation
+- failure-is-content
+- growth-generates-threat
+- telegraphed-intent
+- mood-ledger-thoughts
 fits_categories:
 - survival-sandbox
 - strategy-tactics

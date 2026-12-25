@@ -5,29 +5,36 @@ kinds:
 - expression
 - challenge
 tier: core
-description: Offer granular assists (game speed, infinite stamina, invincibility) framed as a valid way to play, not a cheat, without locking content. An optional mode that gives a bit more protection after each death, guaranteeing eventual progress.
+description: "Offer granular assists - slower game speed, infinite stamina, invincibility, damage resistance that grows with each death - framed as a valid way to play rather than a cheat, and never lock content behind not using them. Story-curious players can always finish while the default stays tuned for the intended challenge. References: Celeste's Assist Mode and Hades' God Mode."
 why_transferable: Expands audience at low cost in any skill-based game.
 how_to_apply:
-- Name it Assist, never Easy or Cheat.
-- Make assists granular toggles.
-- Do not gate story, achievements or endings behind not using it.
+- Name it Assist or God Mode with neutral wording, never Easy or Cheat, and show no shaming message when it is turned on.
+- Make assists granular toggles (game speed 50-100%, infinite stamina, invincibility) so players fix only what blocks them.
+- Offer an auto-scaling option that adds a little protection after each death up to a cap, guaranteeing eventual progress.
+- Do not gate story, endings or achievements behind not using assists.
+- Keep the default tuned as intended and pair assists with optional challenge layers for experts.
 pitfalls:
-- Designers may feel it breaks intent; that's acceptable if the default remains tuned.
-- Gating content (Cuphead's simple mode) undermines the goal.
-- Must not disable content or achievements harshly.
+- Designers may feel it breaks intent; that is acceptable if the default remains tuned.
+- Gating content behind the normal mode (Cuphead's Simple mode stops at each isle's end) undermines the goal and reads as judgment.
+- Assisted results mixed into leaderboards or speedrun tables undermine fair comparison; mark or separate them.
+twist_example: In a city-builder campaign, assists such as disasters off or double income keep the full story available while the default scenarios stay tuned.
 keywords:
 - non-judgmental assist options
-- nonjudgmental assist mode
-- opt in assist that scales with failure
-- hades
-- hades ii
+- assist mode
+- god mode
+- accessibility options
+- difficulty without shame
 - celeste
+- hades
 - 눈치 주지 않는 도움 옵션
+- 보조 모드
+- 접근성 옵션
 related:
-- route-choice-map
-- reactive-dialogue-priority-queue
-- death-advances-story
+- opt-in-challenge-layers
 - incremental-difficulty-ladder
+- forgiving-input
+- death-advances-story
+- instant-restart
 fits_categories:
 - roguelite
 - action-platformer

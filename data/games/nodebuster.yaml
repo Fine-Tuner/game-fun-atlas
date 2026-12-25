@@ -21,7 +21,7 @@ fun_factors:
   - kind: sensation
     mechanic: Active short runs - sweep the reticle over swarms of geometric enemies that pop into currency with chunky sound and particles.
     why_it_works: Hands-on cursor play makes earning feel physical and immediate instead of watching a number; short runs keep the rhythm tight between upgrade moments.
-    patterns: [ juicy-core-verb, meta-unlocks ]
+    patterns: [ juicy-core-verb ]
     confidence: medium
     evidence:
       - type: review_analysis
@@ -31,7 +31,7 @@ fun_factors:
   - kind: discovery
     mechanic: A large visual skill tree that unfolds outward as you buy nodes, introducing new currencies (nodes, processors, netcoin) and systems (milestones, crypto mine, lab).
     why_it_works: The tree itself is a map of the unknown - each purchase reveals neighbours, so curiosity about what is behind the next node drives "one more run". New currencies periodically reset what feels scarce.
-    patterns: [ one-more-run, interface-as-progression ]
+    patterns: [ interface-as-progression, meta-unlocks ]
     confidence: medium
     evidence:
       - type: review_analysis
@@ -41,7 +41,7 @@ fun_factors:
   - kind: challenge
     mechanic: Defeating the boss grants cores and raises a prestige level that both buffs enemies and boosts resource gains and unlocks a new boss.
     why_it_works: Opt-in difficulty with matching reward keeps runs meaningful as power grows; it compresses prestige into clear boss-by-boss steps.
-    patterns: [ incremental-difficulty-ladder, prestige-reset ]
+    patterns: [ opt-in-challenge-layers ]
     confidence: medium
     evidence:
       - type: review_analysis

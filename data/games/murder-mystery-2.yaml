@@ -28,7 +28,7 @@ fun_factors:
   - kind: fantasy
     mechanic: Being picked as the Murderer (random, with a visible chance boost via perks) gives a short power-trip round.
     why_it_works: Rare high-power role is a variable reward - every round is a lottery for the fun role, which drives "one more round".
-    patterns: [ one-more-run, tiny-hidden-role-round ]
+    patterns: [ tiny-hidden-role-round, asymmetric-1-vs-many ]
     confidence: low
     evidence:
       - type: observation
@@ -40,11 +40,11 @@ fun_factors:
     evidence:
       - type: observation
         title: Gun drop rule
-    patterns: [ rescue-is-a-mechanic ]
+    patterns: [ inherit-the-fallen-role ]
   - kind: expression
     mechanic: Knife and gun skins in tiers (Godly, Chroma, Ancient, Unique) from boxes and seasonal events; event items start abundant and appreciate as supply shrinks.
     why_it_works: Your weapon is visible only when you use it, so pulling a rare knife as Murderer is a status reveal; scarcity and seasonality create collector psychology.
-    patterns: [ collection-checklist, player-trading-economy, visible-status-in-shared-spaces ]
+    patterns: [ player-trading-economy, visible-status-in-shared-spaces ]
     confidence: medium
     evidence:
       - type: article

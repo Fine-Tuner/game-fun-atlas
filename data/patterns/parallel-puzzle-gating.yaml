@@ -4,25 +4,35 @@ ko: 여러 퍼즐 동시 개방
 kinds:
 - challenge
 tier: situational
-description: 'Offer several unsolved puzzles at once and mark the hardest as optional extras, so stuck players can switch problems. For example, in Baba Is You: world map organised by the word each area introduces.'
+description: Open several unsolved puzzles at once, require only a subset to progress and mark the hardest as optional extras, so a stuck player switches problems instead of quitting. Being stuck is the main reason puzzle players leave; parallel options turn it into a pause.
 why_transferable: Being stuck is the main churn point in puzzle content; parallel options keep momentum.
 how_to_apply:
-- Open a hub of 5-10 puzzles where only a subset is needed to progress.
-- Label the hardest as "Extra" and avoid numbering that implies linear order.
-- Provide unlimited undo/restart.
+- Group puzzles into hubs of 5-10 around one new idea (Baba Is You groups areas by the word they introduce).
+- Require only a subset (e.g. 6 of 10) to open the next hub.
+- Label the hardest as 'Extra' and avoid numbering that implies a linear order.
+- Provide unlimited undo and instant restart so all frustration is about thinking, not execution.
+- Mark on the map which puzzles are solved, open and optional, so returning later is easy.
 pitfalls:
-- Numbered levels imply an order and trap players on hard ones.
-- Too many open puzzles can overwhelm and scatter focus.
+- Numbered levels imply an order and trap players on hard ones (Baba Is You's original numbering did this).
+- Too many open puzzles at once overwhelm and scatter focus.
+- If the required subset is too small, players skip a mechanic that a later puzzle depends on.
+twist_example: In an open-world RPG, offer three regional bosses at once, any two of which open the final area, with the third tagged as an optional challenge.
 keywords:
-- parallel puzzle gating with soft-gated extras
 - parallel puzzle gating
-- baba is you
+- puzzle hub
+- optional extra levels
+- non-linear puzzles
+- soft gating
+- unlimited undo
 - 여러 퍼즐 동시 개방
+- 퍼즐 허브
+- 선택 퍼즐
 related:
-- rules-as-objects
-- one-verb-deep-system
 - one-insight-per-puzzle
+- rules-as-objects
+- opt-in-challenge-layers
 - free-revision
+- visible-ladder-map
 fits_categories:
 - narrative-puzzle
 cost: low

@@ -55,7 +55,7 @@ fun_factors:
         title: Peak Landcrab friendslop interview with Nick Kaman (Inverse)
         url: https://www.inverse.com/gaming/peak-steam-landcrab-friendslop-update-interview-nick-kaman-pc
         needs_verification: false
-    patterns: [ clumsy-body-comedy ]
+    patterns: [ activity-as-social-excuse ]
   - kind: discovery
     mechanic: The mountain layout and biome variants rotate every 24 hours at 17:00 UTC for all players; later biomes alternate between pairs (Tropics/Roots, Alpine/Mesa, Caldera/Kiln).
     why_it_works: A shared daily map is a reason to come back and a talking point across the community ("today's mountain is brutal"), while keeping hand-made quality instead of pure randomness.
@@ -65,7 +65,7 @@ fun_factors:
         title: Peak (video game) - Wikipedia (daily rotation)
         url: https://en.wikipedia.org/wiki/Peak_(video_game)
         needs_verification: false
-    patterns: [ shared-daily-seed, daily-cycle-pacing ]
+    patterns: [ shared-daily-seed ]
   - kind: sensation
     mechanic: Floppy, physics-based bodies and limbs, proximity voice, and comedic items (e.g. the talking Bing Bong toy, mystery foods with random effects).
     why_it_works: Clumsy bodies make failure funny instead of frustrating, and mystery consumables invite dares ("you eat it first"), creating shared laughter and gamble moments.

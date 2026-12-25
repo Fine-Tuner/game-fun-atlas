@@ -48,7 +48,7 @@ fun_factors:
   - kind: submission
     mechanic: No combat, resources, trading or multiplayer; one decision at a time (where and how to rotate a tile), with a creative mode without limits.
     why_it_works: Minimal rules keep a low barrier to entry and a meditative flow state. The team rejects features that do not improve readability or relaxation.
-    patterns: [ no-timer-placement-puzzle ]
+    patterns: [ no-timer-placement-puzzle, free-revision ]
     confidence: high
     evidence:
       - type: article
@@ -72,7 +72,7 @@ fun_factors:
   - kind: discovery
     mechanic: Long-term challenges work like achievements and unlock new biomes, special tiles and skins; there are also monthly and custom modes.
     why_it_works: Meta unlocks give returning players novelty without complicating the core rule set.
-    patterns: [ meta-unlocks ]
+    patterns: [ achievement-gated-unlocks, rotating-setting-same-rules ]
     confidence: high
     evidence:
       - type: interview
@@ -88,7 +88,7 @@ fun_factors:
         title: "Game Developer: strategic elements serve puzzle players but are never punishing"
         url: https://www.gamedeveloper.com/disciplines/sparking-joy-through-tile-placement-in-idyllic-village-builder-i-dorfromantik-i-
         needs_verification: false
-    patterns: [ opt-in-challenge-layers ]
+    patterns: [ opt-in-challenge-layers, single-number-to-beat ]
 
 hooks: [ early_access_iteration, word_of_mouth, short_session, low_price ]
 

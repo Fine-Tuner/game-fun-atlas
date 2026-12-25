@@ -26,7 +26,7 @@ fun_factors:
   - kind: challenge
     mechanic: Every product requires a chain of intermediate products with fixed recipe ratios and crafting times; belts have hard throughput caps (15/30/45 items per second), so growth exposes bottlenecks that must be diagnosed and redesigned.
     why_it_works: The game is an endless series of self-revealing puzzles. Each fix creates a new visible bottleneck elsewhere, a perfect "one more fix" engine. Debugging your own system gives the engineer's satisfaction of understanding and control.
-    patterns: [ one-more-run, self-revealing-bottlenecks ]
+    patterns: [ self-revealing-bottlenecks ]
     confidence: medium
     evidence:
       - type: article
@@ -48,7 +48,7 @@ fun_factors:
   - kind: submission
     mechanic: Growth is exponential - better tech increases expansion speed, which increases growth rate - and the team optimises for "density of fun" (less searching, more designing) via quality-of-life tools like blueprints, copy-paste and robots.
     why_it_works: Increasing power compounds, so players feel constant acceleration; QoL tools remove drudgery so time is spent on the satisfying design decisions. This produces flow states measured in hours.
-    patterns: [ power-fantasy-escalation, geometric-cost-curve, earned-automation ]
+    patterns: [ earned-automation ]
     confidence: high
     evidence:
       - type: interview

@@ -4,26 +4,33 @@ ko: 목표물 분해해서 납품
 kinds:
 - challenge
 tier: situational
-description: 'Each milestone requests a specific composite item the player must decompose into a production pipeline. For example, in shapez 2: each milestone asks for a specific composite shape, so the player must design a pipeline of cutters, rotators, stackers and painters to produce it.'
+description: Each milestone asks for one specific composite item, and the player must break it down into simple operations and build a production line that makes it. The goal is fixed but the solution is open, so the feeling is the "aha" of decomposing the target followed by watching the line prove you right (shapez 2's shape orders).
 why_transferable: Clear target, open solution is a universal puzzle structure.
 how_to_apply:
-- Define items as compositions of simple operations.
-- Each goal introduces or combines one new operation.
-- Late-game, randomize targets to test flexible designs.
+- Define every item as a composition of a few simple operations (cut, rotate, stack, paint) that combine predictably.
+- Show the target as a clear preview that can be inspected layer by layer.
+- Make each milestone introduce one new operation or one new combination of known ones.
+- Ask for a quantity or rate (for example 200 per minute) so the line must actually run, not just exist once.
+- In the late game, randomise or rotate targets so players build flexible, reconfigurable lines instead of single-purpose ones.
 pitfalls:
-- Opaque targets frustrate; show a clear preview.
-- Late targets that need huge factories can stall casual players.
+- Opaque targets frustrate; if players cannot read the item they cannot decompose it.
+- Late targets that need huge factories stall casual players; scale quantity separately from complexity.
+- Randomised targets that obsolete every existing line feel like punishment rather than a test.
+twist_example: In a potion-shop game, each customer order is a layered potion the player must break into brewing steps and then set up a cauldron chain to produce.
 keywords:
-- deliver the target goal
-- deliver the shape goal
+- deliver the target
+- composite item order
 - decompose the target
+- production line puzzle
 - shapez 2
-- 목표물 분해해서 납품
+- 목표물 분해
+- 납품 목표
+- 생산 라인 퍼즐
 related:
-- free-revision
 - watch-the-machine-run
-- interface-as-progression
-- shareable-creations
+- self-revealing-bottlenecks
+- new-toy-every-level
+- free-revision
 fits_categories:
 - idle-incremental
 cost: medium

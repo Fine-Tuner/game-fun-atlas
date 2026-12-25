@@ -1,30 +1,38 @@
 id: shared-clock-race
 name: Shared clock race (winner accelerates timer)
-ko: 1등이 시간을 빠르게
+ko: 1등이 재촉하는 공용 타이머 경주
 kinds:
 - fellowship
 - challenge
 tier: signature
-description: 'Everyone plays the same course on one timer; when someone finishes, the timer speeds up for the rest. For example, in Tower of Hell: all players share one tower and one 8-minute timer.'
+description: "Everyone plays the same course on one shared timer, and when someone finishes, the timer speeds up for everyone still playing. A solo challenge becomes a live race: you see rivals above you, and the speed-up adds a late-round panic spike."
 why_transferable: Turns solo challenges into social races with built-in late-round panic.
 how_to_apply:
-- Start all players together.
-- Show other players' progress.
-- Accelerate the clock on first finish.
+- Put all players on the same course at the same time with one visible round timer (e.g. 8 minutes).
+- Show other players' progress live (their avatars on the course, a height or distance bar).
+- When someone finishes, speed the clock up for everyone else (e.g. 2x, doubling again for each finisher).
+- Reset the course and start a new round automatically, with no lobby in between.
+- Reward finishing at all, not only first place, so newcomers still have a goal.
 pitfalls:
-- Experts end rounds too fast for newcomers.
-- Losing because of someone else's speed can feel unfair.
+- Experts end rounds too fast for newcomers to see the upper sections.
+- Losing because of someone else's speed can feel unfair; keep the speed-up a pressure, not an instant end.
+- Paid speed or jump gear lets players buy their way past the challenge.
+twist_example: In a co-op cooking game, let the first kitchen on the server to finish its orders halve the remaining service time for every other team.
 keywords:
-- shared clock race (winner accelerates timer)
 - shared clock race
-- winner accelerates timer
-- tower of hell
-- 1등이 시간을 빠르게
+- shared timer
+- winner speeds up timer
+- obby race
+- tower race
+- 1등이 시간 단축
+- 공용 타이머
+- 공유 시계 경주
 related:
-- losable-physical-progress
 - random-section-assembly
-- instantly-readable-clip
+- single-number-to-beat
 - one-more-run
+- instantly-readable-clip
+- visible-status-in-shared-spaces
 fits_categories:
 - roblox
 cost: low

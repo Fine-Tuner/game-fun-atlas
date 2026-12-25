@@ -84,7 +84,7 @@ fun_factors:
         title: Why Hotline Miami is an important game - Game Developer
         url: https://gamedeveloper.com/design/why-hotline-miami-is-an-important-game
         needs_verification: false
-    patterns: [ mechanics-as-metaphor ]
+    patterns: [ mechanics-as-metaphor, fourth-wall-break ]
 
 hooks: [ low_price, word_of_mouth, short_session, streamer_friendly ]
 

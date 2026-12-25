@@ -34,7 +34,7 @@ fun_factors:
   - kind: discovery
     mechanic: Eggs grow on a timer in your pen and hatch into pets of random rarity; egg size affects pet weight; incubator mutations (e.g. 2.5% Spirit); eggs grow 30x faster at night; collected eggs vanish from the shared spawn across servers.
     why_it_works: Layered randomness (egg type, size, mutation) gives a jackpot chance on every steal, and night boosts create appointment windows.
-    patterns: [ collection-checklist, random-golden-window, variant-and-mutation-collection ]
+    patterns: [ variant-and-mutation-collection ]
     confidence: medium
     evidence:
       - type: article
@@ -55,7 +55,7 @@ fun_factors:
   - kind: submission
     mechanic: Pets in your pen generate a fixed amount of cash per second, so income accumulates between runs.
     why_it_works: Idle income backs up the active chase, so even failed runs do not feel wasted and every return shows growth.
-    patterns: [ low-input-high-output ]
+    patterns: [ collectibles-as-workforce ]
     confidence: medium
     evidence:
       - type: article

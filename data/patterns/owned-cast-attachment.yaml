@@ -1,0 +1,46 @@
+id: owned-cast-attachment
+name: Characters you collect and care about
+ko: 모으고 정드는 캐릭터
+kinds:
+- fantasy
+- narrative
+tier: signature
+description: 'Collectible characters are written and drawn as people (distinct art, voice, personal story, mechanics), and intimate content such as text chats, voiced quests or bond stories unlocks only for characters you own. Players pull for someone they like rather than for stats, and attachment becomes the reason to collect. Variants are a phone messenger for owned characters (Honkai: Star Rail), per-character voiced story quests (Genshin Impact) and trainees whose arcs echo a real career (Umamusume).'
+why_transferable: Collection games that give each unit a personality and a private story turn a roster into a cast, which lasts longer than any stat chase.
+how_to_apply:
+- Design each collectible character with one strong visual silhouette, a voice and a personal goal, plus a mechanic that matches their personality.
+- Gate a small, warm content layer (messages, a story episode, a hangout) behind owning the character.
+- Write that content to reference the player directly, so it feels like a relationship, not a lore page.
+- Let players show off favourites (home screen, co-op, profile) so attachment has an audience.
+- Keep strong characters attainable without payment, so attachment never feels held hostage.
+pitfalls:
+- If power is the only reason to own a character, the attachment layer is ignored.
+- Locking favourite characters behind harsh odds turns affection into resentment.
+- Generic writing across many characters makes them interchangeable.
+twist_example: In a city-builder, each recruited shopkeeper has a few text messages and a short street story that unlock once they move in, so players recruit the ones they like.
+keywords:
+- character attachment
+- gacha cast
+- owned characters
+- in-game messenger
+- waifu
+- bond story
+- 캐릭터 애착
+- 보유 캐릭터
+- 메신저
+related:
+- relationship-meter-events
+- care-builds-attachment
+- variant-and-mutation-collection
+- visible-status-in-shared-spaces
+fits_categories:
+- mobile-rpg-idle
+- cozy-sim
+- roblox
+cost: high
+scores:
+  producer: 4
+  psychology: 5
+  transfer: 3
+  market: 5
+debate_note: 'Added after retag review: Genshin, Honkai: Star Rail and Umamusume character attachment had no tag; relationship-meter-events lacks the ownership gate.'

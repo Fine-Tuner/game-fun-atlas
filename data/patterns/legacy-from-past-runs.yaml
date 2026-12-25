@@ -5,31 +5,36 @@ kinds:
 - expression
 - challenge
 tier: signature
-description: When the player loses, they author a persistent artifact (a card, a ghost, a note) built from their run that appears in future runs. Finished runs become parents that pass random traits into future runs, so every run contributes to the next.
+description: When a run ends, it leaves a persistent artifact built from that run (a card made from your deck, a ghost, inherited traits) that can appear in future runs. Loss becomes authorship, so failure is softened by curiosity about what you left behind. Variants are the death card (Inscryption) and parent inheritance, where finished runs pass random traits into the next one (Umamusume).
 why_transferable: Turns losses into authorship and softens the sting of failure in any run-based game.
 how_to_apply:
-- On death, let players combine traits from their current build into one item.
-- Feed it into the future loot pool.
-- Roll inheritable traits at run end.
-- Store a ghost or a named card with the player's run stats; show it in the next run's first room.
-- Let the legacy carry the player's name or face so it feels authored, and cap power so it stays sentimental.
-- Show the inherited artifact appearing in the next run early, so the loss pays off emotionally while it is still fresh.
+- At run end, take 2-3 elements of the player's build (cost, stats, abilities) and let the player combine or pick them into one artifact.
+- Let the player name it, or name it after the run, and record its origin (which run, how far it got).
+- Add it to the future loot pool, or let the player choose up to two past runs as parents whose traits roll into the next run.
+- Cap its power below the best normal rewards so it stays sentimental and does not trivialise difficulty.
+- Make it appear early in the next run (first room or first shop) so the loss pays off while it is still fresh.
 pitfalls:
-- Can trivialise difficulty if too strong.
-- Excessive grind to roll ideal traits.
-- 'Ethics: In gacha contexts, inheritance can deepen pay pressure; keep it skill-earned.'
+- A legacy that is too strong trivialises difficulty.
+- Grinding runs to roll ideal inherited traits feels like a chore.
+- "Ethics: in gacha contexts inheritance can deepen pay pressure; keep it earned through play."
+twist_example: In a sports career game, let each retired athlete become a coach card that trains one stat in your next player.
 keywords:
-- legacy from past runs
-- death leaves artifact
-- inherited legacy bonuses
-- inscryption
-- umamusume pretty derby
-- 지난 판이 다음 판에 남기는 유산
+- legacy
+- death card
+- inheritance
+- run legacy
+- persistent artifact
+- roguelike legacy
+- 유산
+- 계승
+- 데스 카드
+- 지난 판의 유산
 related:
-- tug-of-war-health
-- sacrifice-economy
+- meta-unlocks
+- failure-is-content
+- death-advances-story
+- shareable-creations
 - push-your-luck-training
-- escape-room-meta-progression
 fits_categories:
 - narrative-puzzle
 - mobile-rpg-idle

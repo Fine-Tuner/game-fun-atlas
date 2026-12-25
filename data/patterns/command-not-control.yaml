@@ -4,28 +4,34 @@ ko: 조종 말고 지휘
 kinds:
 - fantasy
 tier: situational
-description: 'Put the player in a leader role who allocates resources and gives orders to semi-autonomous units, with pause available, instead of directly piloting. For example, in FTL: Faster Than Light: cutaway ship view with rooms (shields, engines, weapons, oxygen, medbay, piloting).'
+description: The player is a leader who allocates resources and issues orders to semi-autonomous units instead of piloting them, usually with pause available, so success comes from judgment rather than reflexes. Variants range from pausable direct orders (FTL) to pure patronage, where you only fund jobs and units act on their own (Kingdom Two Crowns, RimWorld).
 why_transferable: Delivers captain/ruler fantasies to non-twitch players and scales from small to big games.
 how_to_apply:
-- Represent the vehicle/base as rooms or systems with a shared power budget.
-- Let crew/units execute orders automatically.
-- Allow pause at any time to issue commands.
+- "Choose the player's lever: orders (go here, repair that), priorities (job sliders) or money (pay for a role), never direct movement."
+- Give units autonomous behaviour that carries out orders competently and fills idle time on its own (repair, fight, eat).
+- Let the player pause or slow time at any moment to issue orders, so complexity never demands speed.
+- "Make each unit's current task and reason visible (an icon or a status line such as 'refusing: exhausted'), so ignored orders are explained."
+- Give units traits that bend how they carry out orders, so outcomes surprise and read as personality.
 pitfalls:
-- Players feel helpless if units ignore orders without explanation.
-- Pause-heavy play may feel slow to action-oriented players.
+- Players feel helpless when units ignore orders without explanation (a common RimWorld and Kingdom complaint).
+- Pause-heavy play feels slow to action-oriented players.
+- Too little control in a crisis frustrates players who can see the fix but cannot make anyone do it.
+twist_example: In a sports game, cast the player as a coach who calls plays from the sideline and pauses at timeouts while the athletes run the match themselves.
 keywords:
-- command, not control
 - command not control
-- indirect control autonomy
-- ftl faster than light
-- kingdom two crowns
-- rimworld
+- indirect control
+- autonomous units
+- real-time with pause
+- captain fantasy
+- patronage
 - 조종 말고 지휘
+- 간접 조작
+- 일시정지 명령
 related:
-- ai-storyteller-director
 - power-budget-allocation
-- build-gated-event-options
-- death-advances-story
+- mood-ledger-thoughts
+- ai-storyteller-director
+- watch-the-machine-run
 fits_categories:
 - survival-sandbox
 - strategy-tactics

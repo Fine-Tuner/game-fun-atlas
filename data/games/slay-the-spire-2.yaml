@@ -55,7 +55,7 @@ fun_factors:
         title: PCGamesN – Slay the Spire 2's Ancients can totally transform your run
         url: https://www.pcgamesn.com/slay-the-spire-2/ancients
         needs_verification: false
-    patterns: [ pick-one-of-few, power-with-a-drawback ]
+    patterns: [ power-with-a-drawback, pick-one-of-few ]
   - kind: expression
     mechanic: >-
       Enchantments are modifiers attached to individual cards (e.g. more damage at a cost of max HP), mainly granted by Ancients and rare events, layering a second axis of customization onto upgrades.
@@ -83,13 +83,13 @@ fun_factors:
         title: Steam store page – co-op with multiplayer-specific cards and team synergies
         url: https://store.steampowered.com/app/2868840/
         needs_verification: false
-    patterns: [ rescue-is-a-mechanic ]
+    patterns: [ interlocking-abilities ]
   - kind: discovery
     mechanic: >-
       Two new characters with new resources: the Necrobinder fights alongside Osty, a reanimated hand, and uses Doom to execute enemies once Doom equals their HP; the Regent banks Stars across turns and forges the Sovereign Blade. Alternate acts and Timeline unlocks pace content.
     why_it_works: >-
       New resource economies change what a 'good turn' is, so veterans get a fresh puzzle inside a familiar frame.
-    patterns: [ meta-unlocks, character-as-ruleset ]
+    patterns: [ character-as-ruleset, meta-unlocks ]
     confidence: medium
     evidence:
       - type: article

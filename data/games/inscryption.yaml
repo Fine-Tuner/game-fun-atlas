@@ -41,7 +41,7 @@ fun_factors:
   - kind: discovery
     mechanic: Escape-room puzzles in the cabin around the card table, solved between runs, grant permanent items and progress toward breaking out.
     why_it_works: Gives roguelike persistence a physical, mysterious form; each run is a step toward a bigger secret, and the shift from first-person card table to exploring the room reframes the game as a trap you can escape.
-    patterns: [ meta-unlocks, escape-room-meta-progression ]
+    patterns: [ escape-room-meta-progression ]
     confidence: high
     evidence:
       - type: interview

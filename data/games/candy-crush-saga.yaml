@@ -23,7 +23,7 @@ fun_factors:
   - kind: challenge
     mechanic: A "complexity staircase" introduces blockers in order of difficulty; new levels mix one recent blocker with long-established ones, and a hard level is usually followed by an easier one.
     why_it_works: Each new mechanic feels like discovery rather than overload, and the rhythm of hard/easy levels creates tension and release across a session, so players get relief right after a struggle.
-    patterns: [ incremental-difficulty-ladder, sawtooth-difficulty-pacing ]
+    patterns: [ sawtooth-difficulty-pacing, invisible-tutorial ]
     confidence: high
     evidence:
       - type: interview
@@ -44,7 +44,7 @@ fun_factors:
   - kind: sensation
     mechanic: Exaggerated feedback on cascades, a deep male voice calling out "Sweet!", "Tasty!", "Divine!", and screen-filling special-candy combinations.
     why_it_works: Large chain reactions caused by gravity feel like luck the player earned; vocal praise gives an instant, almost tactile reward for each good move.
-    patterns: [ juicy-core-verb ]
+    patterns: [ juicy-core-verb, reactive-dialogue-priority-queue ]
     confidence: medium
     evidence:
       - type: observation
@@ -52,7 +52,7 @@ fun_factors:
   - kind: discovery
     mechanic: A linear saga map with episodes and themed lands, showing the path ahead and friends' avatars at their current level.
     why_it_works: A visible journey turns abstract levels into territory; seeing friends ahead creates gentle social comparison and a concrete next goal.
-    patterns: [ collection-checklist, visible-ladder-map, single-number-to-beat ]
+    patterns: [ visible-ladder-map ]
     confidence: medium
     evidence:
       - type: observation

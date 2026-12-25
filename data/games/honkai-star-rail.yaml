@@ -39,7 +39,7 @@ fun_factors:
   - kind: challenge
     mechanic: Team-wide shared skill point pool (max 5) — basics generate points, skills spend them — and toughness bars with displayed weakness elements that, when broken, delay enemies and trigger break effects.
     why_it_works: Every turn becomes a small economy decision (who gets the skill), and visible weaknesses make the optimal target readable, so strategy is easy to see but hard to optimise.
-    patterns: [ telegraphed-intent ]
+    patterns: [ counter-property-enemies ]
     confidence: medium
     evidence:
       - type: observation
@@ -57,7 +57,7 @@ fun_factors:
   - kind: expression
     mechanic: Simulated Universe — a roguelite mode where you pick blessings from Paths (pick 1 of 3) to build a run with your team.
     why_it_works: Gives the collection a replayable sandbox; random blessings create builds that standard content never allows.
-    patterns: [ pick-one-of-few, one-more-run ]
+    patterns: [ pick-one-of-few, themed-power-sources ]
     confidence: medium
     evidence:
       - type: article
@@ -67,7 +67,7 @@ fun_factors:
   - kind: narrative
     mechanic: Character-driven story with humour, and an in-game phone messaging system where you text characters you own.
     why_it_works: Messaging creates intimacy between missions; because only owned characters can be messaged, attachment is tied to collection.
-    patterns: [ relationship-meter-events ]
+    patterns: [ owned-cast-attachment, relationship-meter-events ]
     confidence: medium
     evidence:
       - type: article

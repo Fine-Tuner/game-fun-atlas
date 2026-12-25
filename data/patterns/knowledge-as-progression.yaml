@@ -5,39 +5,37 @@ kinds:
 - discovery
 - challenge
 tier: core
-description: 'Progress is what the player knows: hidden shortcuts, scanned fragments, a journal of seen and only-heard-of places, or a loop where nothing but knowledge carries over. Getting better means understanding, not stats.'
+description: Gates are opened by what the player knows (a timing, a hidden path, a rule, a code) rather than by items or stats, so getting better means understanding. Variants are the loop where only knowledge carries over (Outer Wilds), scanned fragments that unlock blueprints, the deliberately slow obvious path that hides a shortcut, and a log that shows seen places as photos and only-heard-of places as question marks.
 why_transferable: Insight is the most personal reward a game can give, and it costs no content to grant; any game with secrets can shift some gates from items to understanding.
 how_to_apply:
-- List every gate in your game and replace item or stat gates with information gates (a timing, a hidden path, a code, a rule).
-- Make the world fully reachable from the start, but physically or temporally hard without knowing the trick.
-- Carry only a knowledge record across deaths or loops.
-- Scatter 2-4 fragments per blueprint in wrecks and points of interest.
-- Ensure a clear first path so nobody gets lost.
-- Audit each gate and ask whether a fact could replace the item.
+- List every gate in the game and ask of each whether a fact could replace the item (a sand tower's drain time instead of a key, a shortcut instead of a speed upgrade).
+- Make most of the world reachable from the start but physically or temporally hard without the trick, and keep one clear first path so nobody is lost on minute one.
+- Hide each fact where a curious player will look (logs written by characters in the player's situation, fragments in wrecks, 2-4 scans per blueprint).
+- Keep a knowledge record that persists across deaths or loops, showing known items as facts and rumours as question marks with links between them.
+- Add late, optional hints for stuck players (a hint ghost after a few attempts) that nudge without becoming quest markers.
 pitfalls:
 - Players without a clear question wander aimlessly; seed specific curiosities early.
-- One-time experience; zero replay value once known, and extremely spoiler-sensitive.
-- 'Ethics: Spoilers kill discovery; design so streams do not ruin it or lean into "watch first then play".'
+- One-time experience with near-zero replay value once known.
+- Spoilers destroy the experience; design so a stream does not reveal everything, or embrace "watch first, then play".
+- Very obscure starts push players to wikis or make them quit (a common criticism of Don't Starve Together).
+twist_example: In a fighting game's single-player tower, the final boss cannot be damaged until you notice, from earlier fighters' dialogue, that it flinches only after you block three times.
 keywords:
 - knowledge as progression
-- scan fragments to unlock
-- obvious path is a decoy
-- question-mark knowledge map
-- curiosity only motivation
-- guaranteed shortcut
-- question mark knowledge map
-- curiosity gap journal
-- dont starve together
-- the exit 8
+- knowledge gate
+- metroidbrainia
+- scan fragments
+- rumour map
+- hidden shortcut
+- outer wilds
 - 아는 것이 유일한 진행
-- 조각을 스캔해 해금
-- 다시 할 때 보이는 지름길
+- 지식 관문
 - 물음표 지식 지도
 related:
 - anomaly-as-hook
-- invisible-tutorial
-- streak-reset-tension
 - learn-the-baseline
+- invisible-tutorial
+- environmental-lore-fragments
+- one-insight-per-puzzle
 fits_categories:
 - survival-sandbox
 - narrative-puzzle

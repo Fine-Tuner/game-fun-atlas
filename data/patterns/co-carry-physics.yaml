@@ -6,33 +6,39 @@ kinds:
 - sensation
 - challenge
 tier: signature
-description: Objects too heavy for one player must be carried together, and fragile loot loses value on every bump, forcing spontaneous coordination and comedy.
+description: Valuable objects are physics props too heavy or awkward for one player, so teammates must lift and steer them together, and every bump visibly costs money. The shared lift forces shouted coordination ("left, LEFT!") and turns mistakes into slapstick; the variant is fragile loot whose floating price tag ticks down on each collision.
 why_transferable: Shared physical tasks are the simplest way to force talk and create slapstick in co-op.
 how_to_apply:
-- Give items weights that require 2+ players at full speed.
-- Let each player's grab point affect rotation so communication is needed.
-- Add awkward geometry (stairs.
-- Show a floating value tag that ticks down with an audio cue on each hit.
-- Doors) that forces coordination.
+- Give each object a weight class, light items one person can carry, heavy items (a piano, a statue) that need 2-3 players to move at walking speed.
+- Let each player's grab point add torque, so uneven lifting rotates the object and partners have to talk.
+- Show the item's value as a floating tag and drop it by a visible amount with a crunch sound on every hard hit, so damage is instant and shared.
+- Route the extraction path through awkward geometry (narrow doors, stairs, a tight turn) and add pressure such as a monster or timer that makes careful carrying a real trade-off.
+- Pay out on delivery so the final value is a group score everyone saw being earned or lost.
 pitfalls:
-- Frustrating if network desync makes the object jitter.
-- Solo players cannot progress without alternatives.
+- Network desync that makes the object jitter feels unfair; the host must own the physics and smooth the clients.
+- Items that break through no fault of the player (clipping, physics jank) were a top complaint about REPO.
+- Without matchmaking or a solo option, players without a friend group cannot play (REPO launched without public lobbies).
+- Variety runs out quickly if every level is the same carry; rotate item shapes and hazards.
+twist_example: In a cosy moving-day puzzle game, two roommates carry a wobbly glass aquarium down a spiral staircase while the fish's mood drops with every slosh.
 keywords:
 - co-carry physics
-- fragile loot with visible value decay
-- co carry physics
-- fragile loot value decay
-- peak
+- carry together
+- fragile loot
+- value decay on hit
+- physics co-op comedy
 - repo
 - 함께 들어 나르기
 - 부딪히면 값이 떨어지는 전리품
+- 물리 협동
 related:
 - proximity-voice-as-mechanic
-- shared-daily-seed
-- rescue-is-a-mechanic
+- clumsy-body-comedy
+- deliver-the-target
 - noise-attracts-threat
+- pooled-co-op-goal
 fits_categories:
 - coop-social
+- roblox
 cost: medium
 scores:
   producer: 3

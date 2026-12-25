@@ -5,33 +5,36 @@ kinds:
 - challenge
 - discovery
 tier: signature
-description: A journal lists possible culprits or answers; each piece of evidence crosses some off, and answers are confirmed only in batches so guessing does not work.
+description: A journal lists candidate answers and each clue crosses some off, so the player narrows the list by deduction rather than guessing, and the moment it narrows to one feels like detective work. Variants are a fixed evidence matrix (Phasmophobia's three of seven evidence types per ghost) and batch verification, where answers are confirmed only in groups so trial and error fails (Return of the Obra Dinn).
 why_transferable: A clean deduction grid gives exploration a purpose in any genre.
 how_to_apply:
-- Define N culprits each showing a fixed subset of K evidence types.
-- Provide a UI that auto-filters candidates as evidence is ticked.
-- On harder difficulties, reduce evidence count and add behavioural tells.
-- Let players enter tentative answers freely.
-- Use it for any identification task (suspects, ingredients, constellations).
+- Define N candidates that each show a fixed subset of K evidence types (e.g. each ghost shows 3 of 7).
+- Provide a journal that filters candidates automatically as evidence is ticked or ruled out.
+- Let players enter tentative answers freely, but confirm only in batches (e.g. three correct at once) with no per-entry feedback.
+- Build identification from cross-referencing several weak signals (accent, uniform, position) rather than one giveaway.
+- On harder difficulties show fewer clues and add behavioural tells, so experts read behaviour instead of a checklist.
 pitfalls:
-- Once memorised it becomes a checklist; add behavioural exceptions and forced evidence.
-- Ambiguous evidence leads to guessing rather than deduction.
+- Once memorised it becomes a checklist (Phasmophobia veterans); add behavioural exceptions.
+- Thin or ambiguous evidence forces guessing late (Obra Dinn accents and positions).
+- Scope grows with candidate count; scaling Obra Dinn's crew nearly cost an extra year.
+- Little replay value once solved unless candidates are randomised.
+twist_example: In a cooking sim, a mystery food critic's favourite recipes are deduced from tasting notes that eliminate dishes in a menu journal, confirmed only when three are right at once.
 keywords:
-- evidence elimination matrix
-- batch verification of answers
-- evidence elimination journal
-- difficulty removes information
+- evidence elimination
+- deduction journal
+- process of elimination
 - batch verification
-- anti brute force feedback
+- clue matrix
 - phasmophobia
-- return of the obra dinn
-- 증거로 후보 지우기
-- 묶어서만 정답 확인
+- obra dinn
+- 증거 소거
+- 추리 일지
+- 후보 지우기
 related:
 - frozen-moment-investigation
-- sanity-as-resource
-- noise-attracts-threat
-- mystery-consumable-gamble
+- one-insight-per-puzzle
+- learn-the-baseline
+- one-rule-per-monster
 fits_categories:
 - coop-social
 - narrative-puzzle

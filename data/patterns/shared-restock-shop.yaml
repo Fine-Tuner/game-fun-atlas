@@ -6,39 +6,35 @@ kinds:
 - discovery
 - expression
 tier: situational
-description: Random stock (a shop, a conveyor belt of items, other players' pulls) is the same for everyone in the server and refreshes on a short visible clock, so the server reacts together.
+description: Random stock (a shop, a conveyor of items, other players' pulls) is the same for everyone on a server and refreshes on a short visible clock, so the server reacts together, calling out rare stock and rushing for it. Variants are a timed shared shop (Grow a Garden), a shared loot conveyor (Steal a Brainrot) and picking from others' pack pulls (Pokemon TCG Pocket's Wonder Pick).
 why_transferable: A shared clock turns solo shopping into a group event and creates appointment play in short slices.
 how_to_apply:
-- Show the countdown on screen at all times.
-- Make rare stock appear rarely and sell out per player or per server.
-- Announce rare stock to the server so players call it out together.
-- Show recent pulls from friends and random players.
-- Show rarity and price clearly on each item.
+- Refresh stock on a short countdown (e.g. every 5 minutes) that stays on screen at all times.
+- Roll rarity per restock so rare items appear briefly and sell out per player or per server.
+- Announce rare stock server-wide so players call it out and rush together.
+- Show rarity and price clearly on each item, along with recent rare pulls by friends.
+- Keep restocks earned through play rather than sold as paid skips.
 pitfalls:
-- Too short a timer makes it noise; too long removes the heartbeat.
-- Paid restock skips can feel unfair if rare items are only practically reachable with money.
-- Paid rerolls read as paywall (player petitions).
-- 'Ethics: Paid restock skips risk pay pressure; keep restock earned.'
+- Too short a timer turns it into noise; too long removes the heartbeat.
+- Paid restock skips or rerolls read as a paywall (99 Nights class-stock petition).
+- Scarce shared stock invites scripts and duplication exploits that wreck the economy.
+twist_example: In a fantasy RPG, a travelling merchant visits each town every 10 real minutes with one rare spell that everyone in town can see and race to buy.
 keywords:
-- shared server stock
-- shared rotating restock shop
-- pick from others' luck
-- shared loot conveyor
-- shared restock timer
-- rotating shop stock
-- pick from others luck
-- 99 nights in the forest
+- shared shop
+- server stock
+- restock timer
+- rare stock
+- loot conveyor
+- wonder pick
 - grow a garden
-- pokemon tcg pocket
 - 서버 공용 상점
-- 다 같이 보는 재입고 상점
-- 남의 뽑기에서 고르기
-- 모두 앞을 지나는 전리품 벨트
+- 재입고
+- 희귀 재고
 related:
 - world-jackpot-event
 - player-trading-economy
 - visible-status-in-shared-spaces
-- stealable-income-engine
+- random-golden-window
 fits_categories:
 - roblox
 - mobile-rpg-idle

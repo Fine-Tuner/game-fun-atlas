@@ -5,26 +5,35 @@ kinds:
 - fellowship
 - discovery
 tier: signature
-description: The level layout or map rotates once per real day at a fixed time, identical for every player. Everyone talks about the same mountain or dungeon today, and tomorrow brings a new one.
+description: The level or map rotates once per real day at a fixed global time and is identical for every player, so the whole community talks about the same mountain or dungeon today and gets a new one tomorrow. It gives a reason to return and a fair basis for comparison, while hand-made chunks keep quality above pure randomness. Peak's daily mountain is the reference.
 why_transferable: A shared daily seed creates common conversation and fair comparison in any procedural game.
 how_to_apply:
-- Generate content from a date-based seed.
-- Rotate at a fixed global time and show a countdown.
-- Keep a few fixed anchor sections so the run stays learnable.
-- Seed from UTC date and show a share string at the end.
-- Add a daily leaderboard or shared talking point.
+- Seed generation from the UTC date (e.g. a hash of YYYY-MM-DD), so every client builds the same layout without a server.
+- Rotate at one fixed global time and show a countdown to the next map.
+- Assemble from hand-made chunks and keep a few fixed anchors (start, final section), so runs stay learnable within the day.
+- "Give players something to compare: a daily leaderboard, a share string or a one-line run summary."
+- Name the day's map or modifier so it is easy to talk about ("today's Kiln is brutal").
 pitfalls:
-- A bad seed spoils a whole day.
+- A bad seed spoils a whole day for everyone.
 - Players in different time zones get uneven windows.
+- Dataminers can reveal tomorrow's seed early if it is computable client-side.
+twist_example: In a cozy fishing game, lake spawns and weather follow a daily seed, so the community trades tips about where today's legendary fish is biting.
 keywords:
 - shared daily seed
+- daily challenge
+- daily map
+- date seed
+- same map for everyone
+- daily rotation
 - peak
 - 모두에게 같은 오늘의 맵
+- 일일 도전
+- 오늘의 맵
 related:
-- mystery-consumable-gamble
-- interlocking-survival-meters
-- co-carry-physics
-- proximity-voice-as-mechanic
+- random-section-assembly
+- rotating-setting-same-rules
+- single-number-to-beat
+- async-ghost-pvp
 fits_categories:
 - coop-social
 cost: low

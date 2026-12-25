@@ -6,35 +6,34 @@ kinds:
 - challenge
 - discovery
 tier: signature
-description: The whole team depends on one breakable or fuelled object (fire, generator, a train that is also the moving base), framed as keeping people alive against a hostile world.
+description: The whole team depends on one breakable or fuelled object (a campfire, a furnace, a train that is also the moving base) framed as the thing keeping everyone alive against a hostile world. Because it drains constantly and threats target it, every trip away is a greed-versus-safety argument; a moving-base variant turns the journey itself into the progress bar.
 why_transferable: Any co-op game benefits from one shared stake that forces communication.
 how_to_apply:
-- Make the base consume a resource over time.
-- Require someone to stay and maintain it.
-- Let threats target it.
-- Show distance remaining.
-- Give a central, visible life-support structure (furnace).
+- Put one central, visible life-support object at the heart of the base (fire, furnace, generator, train engine).
+- Make it consume a resource over time so someone must leave to gather fuel and someone may need to stay.
+- Let threats target it or exploit its weakness (darkness beyond the light, zombies boarding the train) so leaving it carries risk.
+- Show its state at a glance (light radius, temperature, fuel gauge) and, for a moving base, the distance left to the goal.
+- Reward feeding it with visible growth (a larger safe circle, a faster engine) so maintenance feels like progress, not upkeep.
 pitfalls:
-- One player stuck babysitting is bored - give the keeper something to do.
-- When the base dies everyone loses at once.
-- Which can feel unfair to players far away.
+- One player stuck babysitting gets bored; give the keeper decisions or defence duties.
+- When the base dies everyone loses at once, which feels unfair to players far away; warn early and allow recovery.
+- If threats are purely cosmetic, experienced players stop caring; keep at least some real stakes.
+twist_example: In a cosy island sim, a shared lighthouse needs nightly oil from all villagers, and when it dims, storms wash away the docks everyone built.
 keywords:
 - shared fragile base
 - moving base
-- warmth survival framing
-- journey as progress bar
-- cosmetic threat stakes
-- 99 nights in the forest
-- whiteout survival
-- dead rails
-- 함께 지키는 연약한 기지
+- campfire survival
+- keep the fire alive
+- life support structure
+- 함께 지키는 기지
 - 움직이는 기지
-- 온기를 지키는 생존 포장
+- 불씨 지키기
+- 온기 생존
 related:
 - friend-squad-roles
 - greed-vs-tempo
-- one-rule-per-monster
-- genre-shift-reveal
+- tension-calm-alternation
+- growth-generates-threat
 fits_categories:
 - roblox
 - mobile-casual-competitive

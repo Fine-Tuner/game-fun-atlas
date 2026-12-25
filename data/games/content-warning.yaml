@@ -74,7 +74,7 @@ fun_factors:
         title: Content Warning - Wikipedia (release)
         url: https://en.wikipedia.org/wiki/Content_Warning_(video_game)
         needs_verification: false
-    patterns: []
+    patterns: [ one-copy-group-play ]
 
 hooks: [ low_price, streamer_friendly, word_of_mouth, co_op, short_session ]
 

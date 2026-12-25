@@ -5,39 +5,38 @@ kinds:
 - expression
 - challenge
 tier: core
-description: Passive modifiers, cards or gear cost slots from a small, expandable budget, so a build is a set of trade-offs and the player's identity comes from what they equip. Tiny decks (8 cards) make every slot weighty; previewing the coming enemies before the loadout locks turns it into a planning puzzle.
+description: "Passive modifiers, cards or gear cost slots from a small, expandable budget, so a build is a set of trade-offs and the player's identity comes from what they equip. Variants: tiny decks where each card is weighty (Clash Royale's 8 cards), gear that defines the class (Terraria, Silksong's Crests), and previewing upcoming enemies before the loadout locks (Plants vs. Zombies)."
 why_transferable: A budget makes small content pieces strategic in any build system.
 how_to_apply:
-- Give 3 slots early, expand slowly to ~10.
-- Price modifiers 1-5 slots by power.
-- Allow overcharging past the limit at a heavy cost.
-- Define 3-5 playstyle families and make gear the only switch between them.
-- Limit loadout to 4-8 slots.
-- Start with 3 slots and 8 perks; expand slots as a reward.
+- Start with about 3 slots (or a 10-point budget) and expand slowly to around 8-11 as a reward.
+- Price each modifier 1-5 slots by power, so cheap utilities compete with expensive game-changers.
+- Show the coming encounter's enemies on the loadout screen before it locks, so choosing is a planning puzzle.
+- Allow changes at checkpoints or between runs, so a stuck player can reattempt a boss with a different kit.
+- Optionally allow overcharging past the limit at a heavy cost (e.g. taking double damage).
+- Rotate encounter demands so no single build dominates.
 pitfalls:
 - One dominant build collapses the choice; rotate encounter demands.
-- Optimal loadouts get solved; keep enough variety.
+- Optimal loadouts get solved and copied; keep enough variety.
+- If slot items can be levelled with money in PvP, the budget stops being fair (Clash Royale's pay-to-win perception).
+- Too many small passives with tiny effects make the choice feel meaningless.
+twist_example: In a cooking competition game, the chef packs a six-slot knife roll after the judges announce the theme, and the kit locks when the round starts.
 keywords:
-- slot-budget loadout
-- gear-defined class and moveset
-- tiny deck, big identity
-- preview enemy roster before loadout
-- notch budget loadout
-- budgeted meta loadout
-- gear defined class
-- moveset swapping loadout
-- tiny deck big identity
-- limited loadout slots
-- 슬롯 예산 로드아웃
-- 슬롯 예산 장착
-- 장비가 정하는 직업
-- 작은 덱, 큰 개성
-- 적 목록 보고 장비 고르기
+- loadout
+- slot budget
+- charm notches
+- build limit
+- deck size
+- equipment slots
+- overcharm
+- 로드아웃
+- 슬롯 예산
+- 장착 제한
 related:
-- offense-funds-healing
-- the-game-keeps-getting-bigger
-- single-fixed-defender
-- shared-resource-clock
+- power-budget-allocation
+- pick-one-of-few
+- telegraphed-intent
+- power-with-a-drawback
+- spatial-inventory-as-build
 fits_categories:
 - roguelite
 - action-platformer

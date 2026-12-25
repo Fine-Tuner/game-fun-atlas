@@ -54,7 +54,7 @@ fun_factors:
         url: https://gamedeveloper.com/design/designer-interview-the-aesthetics-of-frustration-in-i-getting-over-it-i-
         needs_verification: false
         note: Narration rewritten from sarcastic to encouraging because players already felt the frustration.
-    patterns: [ reactive-dialogue-priority-queue ]
+    patterns: [ reactive-dialogue-priority-queue, fourth-wall-break ]
   - kind: fellowship
     mechanic: Falls are spectacular and legible to viewers; the summit grants access to a chat room of other finishers (offered only if not recording).
     why_it_works: Watching someone lose an hour in two seconds is shared drama for audiences; the finishers' chat room is an exclusive social reward that confers real status.
@@ -65,7 +65,7 @@ fun_factors:
         url: https://en.wikipedia.org/wiki/Getting_Over_It_with_Bennett_Foddy
         needs_verification: false
         note: Chat room for finishers; Polygon coverage of streamers' frustration.
-    patterns: [ instantly-readable-clip, opt-in-challenge-layers ]
+    patterns: [ instantly-readable-clip ]
 
 hooks: [ streamer_friendly, low_price, word_of_mouth ]
 

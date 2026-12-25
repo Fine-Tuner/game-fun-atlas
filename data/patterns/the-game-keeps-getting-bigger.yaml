@@ -5,37 +5,37 @@ kinds:
 - discovery
 - fellowship
 tier: signature
-description: 'After the apparent ending (or a milestone), reveal more: new chapters, a transformed world with new enemies, a hidden second layer in the same map, or remixed modes built from existing assets, repeatedly resetting the player''s sense of scale.'
+description: "After the apparent ending or a major milestone, the game reveals that it is bigger than the player thought, resetting their sense of scale and turning finishing into a midpoint. Variants: a world transformation with new enemies (Terraria's Hardmode), hidden layers in the same map (Animal Well, Doors' subfloors), and remix modes built from existing assets (Plants vs. Zombies)."
 why_transferable: Repeated curiosity gaps extend lifetime in any content-driven game.
 how_to_apply:
-- Hide a post-credits layer behind the first win.
-- Gate further layers behind wins with each character or on harder modes.
-- Tease locked content visibly.
-- Design the base game to be complete and satisfying.
-- Pick a dramatic milestone (big boss) as the trigger.
+- Design the base game to be complete and satisfying on its own.
+- Pick a dramatic milestone (the final boss, the credits) as the trigger for the first reveal.
+- "Build the reveal from existing assets: transform the world, open a hidden layer in the same map, or remix pieces into new modes."
+- Tease what is still locked (a sealed door, a gap in the map, an achievement count) so finishers know there is more.
+- Chain further layers behind wins with each character or on harder modes, getting more secret as they go deeper.
 pitfalls:
 - Repetitive gating can feel like padding.
 - Players who stop at the first ending never see the best content.
+- The deepest secrets may require community or ARG effort that solo players cannot reach (Animal Well).
+- Long gaps before the next layer ships (Doors waited about two years for Floor 2) drain the hype.
+twist_example: In a match-3 game, beating the final level flips the board upside down and opens a second campaign where candies fall upward.
 keywords:
-- the game keeps getting bigger
-- nested secret layers
-- world-state flip at midgame
-- remix modes from the same assets
-- credits are not the end
-- secret subfloors
-- world state flip midgame
-- remix modes from same assets
-- hades
-- plants vs zombies
-- 엔딩 뒤에도 커지는 게임
-- 겹겹이 숨은 비밀
-- 중반에 뒤집히는 세계
-- 같은 에셋으로 만든 변형 모드
+- game keeps getting bigger
+- post-game
+- secret layers
+- hardmode
+- true ending
+- hidden subfloor
+- remix modes
+- 엔딩 뒤 콘텐츠
+- 숨겨진 레이어
+- 하드모드
 related:
 - incremental-difficulty-ladder
 - hidden-combo-discovery
-- slot-budget-loadout
 - small-dense-world
+- knowledge-as-progression
+- escalating-scale-reveal
 fits_categories:
 - roguelite
 - action-platformer

@@ -56,7 +56,7 @@ fun_factors:
         url: https://mobilegamer.biz/supercell-explains-clash-royales-big-comeback/
         needs_verification: false
         note: Evolutions added novelty to already owned cards.
-    patterns: [ slot-budget-loadout, rotating-setting-same-rules ]
+    patterns: [ slot-budget-loadout ]
   - kind: fellowship
     mechanic: Clans where members request cards on a timer and donate duplicates for gold and XP; friendly battles with no cost; spectating of top matches (TV Royale).
     why_it_works: Donations make generosity personally rewarding, creating daily reciprocal ties. Friendly battles and spectating turn the duel into a shared hobby and a way to learn.
@@ -66,11 +66,11 @@ fun_factors:
         title: "Clash Royale - Deconstructing Supercell's Next Billion Dollar Game (Deconstructor of Fun)"
         url: https://www.deconstructoroffun.com/blog//2016/02/clash-royale-next-billion-dollar-game.html
         needs_verification: false
-    patterns: [ pooled-co-op-goal, compressed-match-arc ]
+    patterns: [ pooled-co-op-goal ]
   - kind: discovery
     mechanic: Trophy road with arenas as league tiers, each unlocking new cards and better rewards; wins give chests rather than currency.
     why_it_works: Climbing gives visible status and steady novelty; giving chests (not cash) for wins removes the incentive to deliberately lose and keeps matches honest.
-    patterns: [ meta-unlocks, visible-ladder-map ]
+    patterns: [ visible-ladder-map ]
     confidence: medium
     evidence:
       - type: article

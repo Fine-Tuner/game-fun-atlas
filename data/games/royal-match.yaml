@@ -23,7 +23,7 @@ fun_factors:
   - kind: sensation
     mechanic: Very short power-up, obstacle and drop animations, zero loading between level retries, and concurrent matching so the player can swap again while a cascade is still falling.
     why_it_works: The hand never waits for the board. Constant responsiveness produces a flow-like rhythm and makes the game feel fast compared with rivals where the board must settle first; restarts cost no time, so failure stings less.
-    patterns: [ juicy-core-verb, instant-restart, forgiving-input ]
+    patterns: [ instant-restart, forgiving-input ]
     confidence: medium
     evidence:
       - type: article
@@ -34,7 +34,7 @@ fun_factors:
   - kind: sensation
     mechanic: Generous power-ups. Bombs have larger blast radii than genre norm, propellers retarget if their target is already cleared, power-ups combine, and when no moves remain the board shuffles rather than consuming a power-up.
     why_it_works: The player feels clever and powerful more often than the board strictly requires. Smart retargeting removes the "wasted booster" frustration, so big moments almost always pay off visibly.
-    patterns: [ power-fantasy-escalation, easy-surface-deep-optimisation ]
+    patterns: [ easy-surface-deep-optimisation ]
     confidence: medium
     evidence:
       - type: article
@@ -81,7 +81,7 @@ fun_factors:
         url: https://naavik.co/deep-dives/royal-match/
         needs_verification: false
         note: Narrative is non-verbal; King Robert's expression reacts to moves left; no decoration customization.
-    patterns: [ reactive-dialogue-priority-queue ]
+    patterns: [ reactive-dialogue-priority-queue, story-as-currency-sink ]
   - kind: fellowship
     mechanic: Layered competitive events on top of the solo core, such as King's Cup leaderboard, Sky Race (top 3 by levels won), Team Treasure and a one-hour Lightning Rush, run in overlapping cadences so something is always active.
     why_it_works: The same level wins count toward several races at once, so a solo puzzle session feels social and time-bound. Overlap means there is always a near-complete goal to return for.

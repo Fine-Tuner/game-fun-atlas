@@ -5,28 +5,37 @@ kinds:
 - challenge
 - submission
 tier: situational
-description: 'Take a known real-time puzzle and remove the clock so the only skill is spatial planning with a small lookahead. For example, in Block Blast!: three shapes per turn, placed in any order, with no rotation and no timer.'
+description: Take a familiar real-time puzzle and remove the clock, so the only skill is spatial planning with a small lookahead and Tetris-style anxiety becomes calm. In Block Blast!, three shapes per turn are placed in any order with no rotation, and the run ends only when none fits.
 why_transferable: Removing the main stressor of a familiar format opens it to a much broader audience.
 how_to_apply:
-- Give a small set of pieces (e.g. 3) to place in any order.
-- End the run only when nothing fits.
-- Keep the board small enough that every placement matters.
+- Start from a familiar real-time format (falling blocks, tile laying) and remove the timer entirely.
+- Offer a small hand of pieces (e.g. 3) placed in any order, so placement order and lookahead become the skill.
+- Keep the board small (e.g. 8x8) so every placement matters, and clear lines to free space.
+- End the run only when no remaining piece fits, so each loss is readable and self-inflicted.
+- "Escalate without a clock: adaptive piece generation or score multipliers for consecutive clears."
 pitfalls:
-- Without escalation, long runs can drag; use adaptive piece generation.
-- Without a clock.
-- Sessions can run long and lose tension.
+- Without escalation, long runs drag and lose tension.
+- Piece generation that seems to dump unplaceable shapes feels rigged (a frequent Block Blast complaint).
+- Large late-game boards become hard to read (Dorfromantik).
+- Frequent ads destroy the calm the format promises.
+twist_example: In a cooking game, the player plates three orders' ingredients onto a small counter grid in any order with no rush, and the shift ends only when nothing fits.
 keywords:
-- no-timer placement puzzle
-- no timer placement puzzle
-- three piece lookahead
+- no timer puzzle
+- placement puzzle
+- block puzzle
+- relaxing puzzle
+- tile placement
+- lookahead
 - block blast
-- dorfromantik
-- 시간 제한 없는 배치 퍼즐
+- 시간 제한 없는 퍼즐
+- 블록 배치
+- 힐링 퍼즐
 related:
-- timer-as-reward-currency
-- sawtooth-difficulty-pacing
-- opt-in-challenge-layers
+- familiar-ruleset-as-onboarding
 - juicy-core-verb
+- single-number-to-beat
+- satisfying-visible-cleanup
+- spatial-inventory-as-build
 fits_categories:
 - cozy-sim
 - mobile-casual-competitive

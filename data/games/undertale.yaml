@@ -83,7 +83,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Recurring character themes appear in battle remixes
-    patterns: [ juicy-core-verb ]
+    patterns: [ leitmotif-callback ]
   - kind: narrative
     mechanic: Dense, frequent jokes and odd characters (skeleton brothers, a dating sim with a skeleton, a cooking show robot) delivered in small rooms.
     why_it_works: Humour builds attachment cheaply and makes the later emotional and dark turns hit harder by contrast.

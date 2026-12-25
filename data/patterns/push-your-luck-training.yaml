@@ -1,29 +1,38 @@
 id: push-your-luck-training
 name: Push-your-luck training
-ko: 확률을 건 훈련 턴
+ko: 실패 확률을 건 훈련
 kinds:
 - challenge
 tier: signature
-description: 'Each turn choose a training with a visible failure percentage that rises as energy drops; rest costs a turn. For example, in Umamusume: Pretty Derby: turn-limited training with energy, mood and failure-rate risk (failure starts climbing below 50% energy.'
+description: Each turn the player picks an action with a visible failure chance that climbs as a resource such as energy drops, or spends the turn resting to recover. With a fixed turn budget, every choice weighs a big gain against a wasted turn, and a final test judges them all.
 why_transferable: Transparent risk turns routine choices into tense decisions.
 how_to_apply:
-- Show exact failure % per action.
-- Limit turns so rest has a real cost.
-- Give a rest action that restores energy at the cost of a turn.
+- Give the run a fixed number of turns (e.g. 72) and a resource such as energy that most actions drain.
+- Show the exact failure % on each action, near 0 at high energy and climbing sharply below a threshold (e.g. under 50%).
+- Make failure cost the gain plus something extra (lost energy, a stat drop, a bad status) so it stings.
+- Offer a rest action that restores energy at the cost of a turn, so safety has a real price.
+- Place checkpoint goals (objective races) that end the run if missed, so the gamble has deadlines.
 pitfalls:
-- Heavy RNG late in a long run feels unfair.
-- Low displayed odds that fail often feel rigged to players.
+- Heavy RNG late in a long (30-60 minute) run feels unfair; reduce variance near the end or keep runs short.
+- Low displayed odds that fail often feel rigged; the displayed odds must be the real odds.
+- Repetitive events make many runs feel the same.
+twist_example: In a heist strategy game, show a rising alarm chance for each extra minute in the vault, with lying low costing a day of the crew's schedule.
 keywords:
-- push-your-luck training
-- push your luck training
-- turn budget run
-- umamusume pretty derby
-- 확률을 건 훈련 턴
+- push your luck
+- failure rate
+- training turns
+- energy management
+- turn budget
+- risk percentage
+- 확률을 건 훈련
+- 실패율
+- 턴 제한 육성
+- 푸시 유어 럭
 related:
+- show-the-odds
+- greed-vs-tempo
 - legacy-from-past-runs
-- collectibles-as-workforce
-- watch-the-machine-run
-- hidden-combo-discovery
+- extract-or-lose-it
 fits_categories:
 - mobile-rpg-idle
 cost: low

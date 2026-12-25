@@ -32,7 +32,7 @@ fun_factors:
         url: https://www.unrealengine.com/developer-interviews/how-satisfactory-is-combining-crafting-gunplay-and-vehicles-into-one-ambitious-building-simulator
         needs_verification: true
         note: Search summary - team members obsessed with Factorio prototyped a 3D first-person version.
-    patterns: []
+    patterns: [ build-as-spectacle ]
   - kind: submission
     mechanic: Calm atmosphere with light, avoidable combat; no pollution-driven attacks on the factory; building can be dismantled with full refunds.
     why_it_works: Removing base threats and making rebuilds free lets players plan and rework without frustration, inviting long, relaxed flow sessions of tinkering.
@@ -58,7 +58,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Production rates and HUB milestones
-    patterns: [ self-revealing-bottlenecks, material-tier-ladder ]
+    patterns: [ self-revealing-bottlenecks ]
   - kind: fellowship
     mechanic: Co-op for up to 4 in a shared world, plus a culture of sharing factory screenshots and blueprints.
     why_it_works: Friends split roles (logistics, production, decoration) and visual factories are naturally shareable on social media.
@@ -66,7 +66,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Co-op and community sharing
-    patterns: [ shareable-creations ]
+    patterns: [ friend-squad-roles, shareable-creations ]
   - kind: narrative
     mechanic: The FICSIT corporate framing - a cheerful AI assistant, absurd corporate safety messaging, and a mystery around the planet revealed in 1.0.
     why_it_works: Comic tone gives personality to a systems game and gently satirises the player's own exploitative growth.

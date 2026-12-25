@@ -60,7 +60,7 @@ fun_factors:
         title: How Against the Storm managed to mix city-building and roguelite play (Game Developer, Road to IGF)
         url: https://www.gamedeveloper.com/road-to-igf-2023/how-against-the-storm-managed-to-mix-city-building-and-roguelite-play
         needs_verification: false
-    patterns: [ finite-idle-with-ending, pick-one-of-few ]
+    patterns: [ finite-idle-with-ending, tension-calm-alternation ]
   - kind: discovery
     mechanic: Glades in the forest hide resources, ruins and events; dangerous and forbidden glades give bigger rewards but raise Hostility and spawn threats.
     why_it_works: Opening a glade is a push-your-luck reveal - a curiosity gap with a priced risk - which keeps exploration exciting inside a builder.
@@ -79,11 +79,11 @@ fun_factors:
         url: https://www.gamedeveloper.com/road-to-igf-2023/how-against-the-storm-managed-to-mix-city-building-and-roguelite-play
         needs_verification: false
         note: Each run uses a different set of species with their own needs and quirks.
-    patterns: [ mood-ledger-thoughts ]
+    patterns: [ needs-as-buffs ]
   - kind: challenge
     mechanic: Meta layer - a world map campaign (Blightstorm cycle) with biome modifiers, permanent upgrades bought between runs, and Prestige difficulty levels.
     why_it_works: Each settlement feeds a longer goal, and permanent boosts framed as a returning hero's purchases make losses still productive.
-    patterns: [ meta-unlocks, incremental-difficulty-ladder, route-choice-map ]
+    patterns: [ meta-unlocks, incremental-difficulty-ladder ]
     confidence: high
     evidence:
       - type: interview

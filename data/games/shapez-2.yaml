@@ -48,7 +48,7 @@ fun_factors:
       - type: observation
         title: Common praise in Steam reviews for the satisfying flow of factories
         needs_verification: true
-    patterns: [ watch-the-machine-run ]
+    patterns: [ build-as-spectacle ]
   - kind: expression
     mechanic: Blueprints - cut, copy, paste and share factory sections; designs can be imported from others.
     why_it_works: Players develop personal design styles and share elegant solutions; reuse lets them scale up without repetition, keeping the focus on new problems.
@@ -68,7 +68,7 @@ fun_factors:
         title: Steam store page - research unlocks new buildings and upgrades
         url: https://store.steampowered.com/app/2162800/shapez_2/
         needs_verification: false
-    patterns: [ interface-as-progression ]
+    patterns: [ new-toy-every-level ]
 hooks: [ early_access_iteration, word_of_mouth, streamer_friendly ]
 success_signals:
   - signal: 150,000 copies in the launch weekend; 260,000 in about three weeks; 330,000 wishlists at launch; median playtime over 7 hours and 7.7% refund rate

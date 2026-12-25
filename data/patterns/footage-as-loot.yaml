@@ -5,24 +5,32 @@ kinds:
 - expression
 - fellowship
 tier: signature
-description: 'The collectible is a recording; scoring rewards dangerous, well-framed shots, so players move towards risk for the content. For example, in Content Warning: one shared camera records footage; SpookTube views depend on monster danger, screen prominence and player interactions.'
+description: "The collectible is a recording: footage is scored on danger, framing and funny interactions, so players move towards threats to get the shot. Fear turns into directing, and the group's replay after the run becomes the payoff."
 why_transferable: Inverting the goal (seek danger instead of avoiding it) refreshes any threat-based game.
 how_to_apply:
-- Give one shared camera with limited film.
-- Score clips on proximity, danger and interactions.
-- Replay the clip to the group after the session.
-- Score shots on proximity and framing so players invent risky plans.
+- Give the group one shared camera with limited film (e.g. 3 minutes) so who films, and when, is a decision.
+- Score clips on proximity to danger, how prominent the subject is on screen and player interactions (emotes, rescues).
+- Make each new monster or event worth more the first time it is filmed so discovery and scoring align.
+- Replay the footage to the whole group after the session with its score, then let earnings buy props and emotes for better shots.
 pitfalls:
 - Recording and replaying cost memory and bandwidth; keep resolution low.
-- Rewarding danger too strongly encourages reckless play that ends runs.
+- Rewarding danger too strongly encourages reckless play that ends runs early.
+- Once the monster list is known, footage becomes samey and groups move on (Content Warning).
+twist_example: In a wildlife-survey adventure, the player photographs animal behaviour in a dangerous jungle and a magazine pays most for rare, close, mid-action shots.
 keywords:
 - footage as loot
-- reward the risky shot
+- camera scoring
+- film the monster
+- group replay
 - content warning
-- 촬영 영상이 전리품
+- 촬영 영상
+- 영상 점수
+- 카메라 공포
+- 다시보기
 related:
 - post-clear-highlight-replay
 - rising-quota-pressure
+- instantly-readable-clip
 - clumsy-body-comedy
 fits_categories:
 - coop-social

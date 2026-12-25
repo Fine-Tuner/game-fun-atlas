@@ -6,31 +6,35 @@ kinds:
 - sensation
 - fantasy
 tier: signature
-description: 'Monsters react to the players'' real voices: loudness draws them, and speech recognition lets spoken words (a ghost''s name, a question) trigger responses, so panic and talking are part of play.'
+description: "Monsters react to the players' real voices through the microphone: loudness and in-game noise draw them, and in a speech-recognition variant spoken words (a ghost's name, a question) trigger responses. Panic and chatter become part of play, so players whisper, hush each other and scream at the worst moment."
 why_transferable: Coupling real behaviour to game danger makes any horror or stealth game more embodied.
 how_to_apply:
-- Feed mic volume and in-game sounds (doors, drops) into enemy perception.
-- Visualise loudness (mouth flapping, sound rings) so players learn the rule.
-- Make the creature's reaction to sound immediate and visible.
-- Support a small set of keywords and phrases with offline recognition.
+- Feed microphone volume and in-game sounds (doors, dropped items, running) into one noise value that enemies perceive by distance.
+- Show loudness on the avatar (a flapping jaw, sound rings) so players learn the rule within the first minute.
+- "Make the creature's reaction immediate and visible: it turns, then hunts toward the loudest source."
+- Optionally recognise a small set of keywords offline (asking the ghost 'where are you?') and have the threat answer.
+- Offer push-to-talk, sensitivity sliders and a text or button fallback.
 pitfalls:
-- Players with noisy environments get punished unfairly; offer push-to-talk or sensitivity settings.
-- Silence-optimal play can kill the social chatter that makes the game fun.
+- Players in noisy homes are punished unfairly without sensitivity settings.
+- Speech recognition is unreliable for some accents and languages (a Phasmophobia criticism); keep the keyword set small.
+- If silence is always optimal it kills the social chatter that makes the game fun; make talking risky, not banned.
+twist_example: In a cosy pet-care game, let a shy animal approach only when the room is quiet and flee when the player's microphone picks up loud voices.
 keywords:
-- the game hears your voice
 - noise attracts threat
-- voice as input
-- voice drives avatar
-- phasmophobia
-- repo
+- voice input
+- microphone mechanic
+- speech recognition
+- voice chat horror
 - 목소리를 듣는 게임
 - 소리가 위협을 부른다
-- 목소리로 조작
+- 마이크 조작
+- 음성 인식
 related:
 - proximity-voice-as-mechanic
 - sanity-as-resource
-- mystery-consumable-gamble
-- evidence-elimination
+- extract-or-lose-it
+- clumsy-body-comedy
+- one-rule-per-monster
 fits_categories:
 - coop-social
 cost: medium

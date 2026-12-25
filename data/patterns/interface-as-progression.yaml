@@ -5,37 +5,34 @@ kinds:
 - discovery
 - expression
 tier: core
-description: The game starts with one button and new panels, resources, verbs and skill-tree nodes appear only when earned, so the interface itself is a map of discoveries. Branching upgrade paths that lock each other out make each reveal a choice.
+description: The game starts with one button, and new panels, resources and verbs appear only as they are earned, so the interface itself becomes a map of what the player has discovered. Every reveal reopens the question of what the game even is; a common variant is a skill tree that unfolds outward, showing each node's neighbours only once it is bought.
 why_transferable: A curiosity gap about what the game even is keeps players across many genres.
 how_to_apply:
-- Ship a near-empty screen with one verb.
-- Reveal a new panel every few minutes early, then every phase.
-- Never pre-announce what comes next.
-- Hide nodes until adjacent ones are purchased.
-- Make each path change behaviour, not just stats.
-- Start with one button; reveal the second panel within 60 seconds.
+- Ship a near-empty screen with one verb and one number, and reveal the second element within the first 60 seconds.
+- Reveal a new panel every few minutes early, then one per phase, each adding a new lever and usually a new resource.
+- Keep future systems hidden or shown only as locked silhouettes (a visible but locked World button) rather than announcing them.
+- Time each reveal for when the current system starts to plateau, so fresh cheap upgrades reset the power curve.
+- Make later reveals reframe the game (from business to computing to space) rather than only adding another currency.
 pitfalls:
 - Players may think the game is shallow before the first reveal; the first one must come fast.
-- Late reveals must reframe the game, not just add a currency.
-- UI overload and pop-up clutter.
+- Late reveals that only add a currency feel like padding.
+- Stacking a launch event and pass on every new system leads to UI overload and pop-up clutter (Legend of Mushroom).
+- Ads or store pages that show features hidden deep in the reveal order mislead players (a Whiteout Survival complaint).
+twist_example: In a horror adventure, the HUD starts blank and the map, inventory and heartbeat monitor appear only as you find the in-world devices that provide them.
 keywords:
 - interface as progression
-- unfolding skill tree map
-- three-path upgrade tree with crosspath cap
-- progressive system reveal
-- three path upgrade tree
-- crosspath limit
-- bloons td 6
-- legend of mushroom
-- honkai star rail
+- progressive reveal
+- unfolding skill tree
+- one button start
+- staged system unlock
 - 화면이 곧 해금
-- 펼쳐지는 스킬 트리 지도
-- 세 갈래 업그레이드와 교차 제한
+- 점진적 공개
+- 펼쳐지는 스킬 트리
 related:
+- the-game-keeps-getting-bigger
 - finite-idle-with-ending
-- counter-property-enemies
-- out-of-turn-ultimate
-- deliver-the-target
+- invisible-tutorial
+- low-input-high-output
 fits_categories:
 - mobile-rpg-idle
 - mobile-casual-competitive
@@ -47,4 +44,4 @@ scores:
   psychology: 4
   transfer: 4
   market: 4
-debate_note: Merged unfolding skill tree map, three-path upgrade tree with crosspath cap here because they deliver the same mechanic and feeling.
+debate_note: Merged unfolding skill tree map here because it delivers the same mechanic and feeling. The three-path upgrade tree with crosspath cap (Bloons TD 6) was also merged but is a different mechanic (a build-choice limit, not a reveal) and should probably become its own pattern.

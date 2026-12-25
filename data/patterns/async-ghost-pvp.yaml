@@ -4,29 +4,37 @@ ko: 비동기 대전과 습격
 kinds:
 - fellowship
 tier: signature
-description: 'Players fight recorded snapshots of other players'' builds at the same progress point. For example, in Backpack Battles: asynchronous PvP - you fight recorded builds of real players at the same round, so you plan at your own pace and never interact directly.'
+description: Players fight recorded snapshots of other real players' builds taken at the same progress point, so PvP stays human and surprising without live matchmaking, time pressure or toxic contact. A lighter variant is the asynchronous raid (Monopoly Go), where you hit a friend's base while they are offline and they can take revenge later.
 why_transferable: PvP freshness without matchmaking cost, toxicity or time pressure; cheap for small teams.
 how_to_apply:
-- Save builds per round/stage; match against stored snapshots.
-- Show opponent name and build after the fight.
-- Match snapshots by progress point (round.
-- Upload builds to a simple key-value store keyed by round; fall back to bots when empty.
-- Trophies) so fights are fair.
+- At each checkpoint (round, stage or trophy band), upload the player's build snapshot to a simple store keyed by that checkpoint.
+- Match each fight against a stored snapshot from the same checkpoint and a similar record (same round and win count) so power levels are fair.
+- Resolve the fight automatically from both builds; the defending player never needs to be online.
+- Show the opponent's name and full build after the fight so losses teach and players can borrow ideas.
+- Seed the pool with designer-made builds for launch and empty brackets, and replace them with real snapshots as they arrive.
+- For the raid variant, cap what one attack can take and give the victim a shield and a revenge button.
 pitfalls:
-- No live adaptation; meta can stagnate without updates.
-- Players may suspect bots if opponents feel artificial.
+- "No live adaptation: the meta can calcify around a few builds unless items are rebalanced regularly."
+- Bot-filled brackets or artificial-looking opponents make players suspect they are not facing real people.
+- Snapshots from before a balance patch create unfair fights; version or wipe the pool on each patch.
+- Raids without caps or protection feel like theft and drive away younger and casual players.
+twist_example: In a tower-defense game, let players attack recorded copies of other players' mazes at the same level, so every map is human-designed without anyone waiting online.
 keywords:
-- asynchronous pvp and raids
-- async ghost pvp
-- playful asynchronous raid
-- backpack battles
-- monopoly go
-- 비동기 대전과 습격
+- asynchronous pvp
+- async pvp
+- ghost opponents
+- build snapshot
+- async raid
+- revenge attack
+- 비동기 대전
+- 비동기 습격
+- 고스트 대전
+- 스냅샷 매칭
 related:
-- spatial-inventory-as-build
-- tactile-desk-ui
 - shop-between-waves
+- spatial-inventory-as-build
 - watch-the-machine-run
+- stealable-income-engine
 fits_categories:
 - strategy-tactics
 - mobile-casual-competitive

@@ -4,31 +4,35 @@ ko: 제약에서 나온 독특한 화풍
 kinds:
 - sensation
 tier: core
-description: Pick one strong visual constraint or period style (1-bit dither, 1930s rubber hose, metro-map flat design, neon VHS) and apply it to every screen, so the game is recognisable from one frame. The constraint also limits art scope.
+description: "Pick one strong visual constraint or period style (1-bit dither, 1930s rubber hose, metro-map flat design, neon VHS) and apply it to every screen, UI included, so the game is recognisable from a single frame. The constraint also caps art scope, and at its best it serves play: low detail directs attention to silhouettes, or a calm surface makes a stressful system feel like doodling."
 why_transferable: A distinctive look is the cheapest way to stand out in a crowded store, in any genre.
 how_to_apply:
-- Choose a style that a small team can produce consistently.
-- Write 3-5 hard rules (palette.
-- Line.
-- Pick the constraint before the first sprite and write it as a one-page rule sheet.
-- Texture) and apply them to UI too.
-- Make readability the first test of every asset.
+- Pick the constraint before the first sprite, choosing one a small team can produce consistently at the planned content volume.
+- "Write a one-page rule sheet with 3-5 hard rules: palette size (e.g. 2 or 4 colours), line treatment, resolution or texture, and motion style."
+- Tie the style to the fantasy or mechanic by asking what the constraint makes the player feel or notice (1-bit monochrome selling a frozen moment, silhouettes becoming clues).
+- Apply the rules to UI, fonts, menus and sound as well, so nothing breaks the frame.
+- Test every asset for gameplay readability at real screen size first, and reject assets that look good but hide threats or interactables.
+- Capture one screenshot or 5-second clip early and check whether strangers remember it; that frame is your store page.
 pitfalls:
-- Labour-intensive styles (hand-drawn animation) can explode the schedule.
+- Labour-intensive styles (hand-drawn animation, many detailed characters) can explode the schedule; scaling Obra Dinn from 4 to about 60 crew nearly cost an extra year.
 - Style over clarity hurts gameplay readability.
+- Dither, flicker and glitch effects can cause eye strain or headaches for some players; offer a toggle.
+twist_example: In a mobile idle game, draw the whole world as a two-ink 1950s instruction manual with halftone dots and numbered diagrams, so every upgrade arrives as a new manual page.
 keywords:
 - distinctive constrained art style
 - constraint as art style
-- distinctive period art style
-- cuphead
-- mini metro
-- katana zero
+- period art style
+- 1-bit
+- limited palette
+- recognisable from one frame
 - 제약에서 나온 독특한 화풍
+- 제한 팔레트
+- 한 장면으로 알아보는 화풍
 related:
-- scarce-connectors
+- instantly-readable-clip
+- diegetic-minimal-ui
+- soft-presentation-of-dark-themes
 - frozen-moment-investigation
-- free-revision
-- instant-restart
 fits_categories:
 - action-platformer
 - narrative-puzzle

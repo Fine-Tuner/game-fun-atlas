@@ -5,27 +5,36 @@ kinds:
 - discovery
 - narrative
 tier: situational
-description: 'Narrative events show special choices only if the player carries a specific unit, item or system. For example, in FTL: Faster Than Light: text events with conditional blue options that only appear if you carry a specific crew species, system or weapon.'
+description: Narrative or random events show an extra, specially marked choice only when the player carries a particular unit, item or system (FTL's blue options for a Rock crew or a cloaking device). Build decisions made for combat suddenly pay off in the story layer, and players start wondering what other builds would have unlocked.
 why_transferable: Rewards past build choices outside combat and seeds curiosity about other builds.
 how_to_apply:
-- Tag event options with requirements; highlight them in a distinct colour.
-- Make the special option clearly better or more interesting.
-- Show locked options greyed out with their requirement so players learn what to seek.
+- List the build pieces that matter (species, systems, weapons, classes) and write events where at least one of them plausibly changes the outcome.
+- Tag each special option with its requirement and show it in a distinct colour with the enabling piece named ("[Engi crew] Repair the drone").
+- Make the special option safer or more interesting than the generic ones, a guaranteed reward or a unique scene, not a strictly dominant shortcut every time.
+- Spread requirements across many build pieces so most builds see a few special options per run (aim for roughly one gated option every 3-5 events).
+- Optionally show missing options greyed out with their requirement so players learn what to hunt for next run.
 pitfalls:
-- Content cost grows quickly with many conditions.
-- Players feel punished for builds that lack special options.
+- Content cost grows quickly with every condition; keep events reusable across several tags.
+- Builds that never see special options feel punished; check coverage per build.
+- If gated options decide whole quests or unlocks, randomness makes progress feel unfair (FTL developers acknowledged this about ship unlock quests).
+twist_example: In a dating sim, carrying the fishing rod you bought on day two opens a special conversation option with the quiet lighthouse keeper.
 keywords:
 - build-gated event options
-- build gated event options
-- ftl faster than light
+- blue options
+- conditional choices
+- event text payoff
+- ftl
 - 빌드가 여는 이벤트 선택지
+- 조건부 선택지
+- 파란 선택지
 related:
-- power-budget-allocation
-- command-not-control
-- ai-storyteller-director
-- advancing-doom-front
+- character-as-ruleset
+- slot-budget-loadout
+- pick-one-of-few
+- route-choice-map
 fits_categories:
 - strategy-tactics
+- roguelite
 cost: medium
 scores:
   producer: 4

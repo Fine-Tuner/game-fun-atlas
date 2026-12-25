@@ -6,37 +6,35 @@ kinds:
 - sensation
 - narrative
 tier: situational
-description: Pair a transgressive premise with cartoony, light-hearted visuals, or let dense jokes lower the player's guard before a sudden serious beat, so the contrast makes both tones land harder.
+description: A dark or transgressive premise (cults, drug empires, zombies, creature labour) is presented through cute, cartoony art and humour, so the contrast makes the game approachable, funny and instantly shareable. A narrative variant runs it in time instead of space, with hours of dense jokes building attachment before a sudden serious arc lands harder (Undertale, Blue Archive's Eden Treaty).
 why_transferable: Contrast creates curiosity and talkability.
 how_to_apply:
-- Choose a widely recognised taboo fantasy.
-- Use goofy art and humour to defuse grimness.
-- Start from a cute, readable art style.
-- Establish a light comic baseline for hours.
-- Add dark themes through actions and words, with restrained gore.
+- Choose a premise with a widely recognised dark or taboo hook that will make people talk.
+- Fix a cute, rounded, readable art style first, then layer the dark theme on top (Cult of the Lamb's art director worked in that order).
+- Carry the darkness through actions, words and situations rather than graphic detail, and use gore sparingly so it keeps its impact.
+- If the game has a story, establish a comic baseline long enough for players to care about the cast before the serious turn.
+- Test the tone with your target age group and adjust the rating plan before marketing.
 pitfalls:
-- Platform, rating and PR risks.
-- Overdoing gore makes it either cartoonish or genuinely disturbing.
-- 'Ethics: Watch age ratings: cute art attracts minors to drug or violence themes.'
+- Platform, rating and PR risks are real for drug, cult or violence themes.
+- Overdone gore becomes either cartoonish or genuinely disturbing and breaks the contrast.
+- A serious turn without enough setup reads as tonal whiplash rather than payoff.
+- 'Ethics: Watch age ratings; cute art attracts minors to drug or violence themes.'
+twist_example: In a match-3 puzzle game, adorable bunnies run a funeral parlour, and each level's "match" lays a different ghost to rest with a short bittersweet note.
 keywords:
 - tonal contrast
-- soft presentation of dark themes
-- comedy-to-pathos contrast
-- taboo fantasy soft presentation
-- cute dark contrast
-- comedy then drama whiplash
-- comedy to pathos contrast
-- plants vs zombies
-- dont starve together
-- palworld
+- cute but dark
+- creepy cute
+- taboo fantasy cartoon
+- comedy to pathos
 - 귀여움과 어둠의 대비
-- 귀여운 그림으로 어두운 주제
-- 웃기다가 울리는 낙차
+- 귀여운 그림 어두운 주제
+- 웃기다가 울리는
+- 다크 코미디
 related:
-- invisible-tutorial
-- counter-property-enemies
-- non-violent-resolution
+- distinctive-constrained-art-style
+- mechanics-as-metaphor
 - attack-as-characterisation
+- instantly-readable-clip
 fits_categories:
 - survival-sandbox
 - cozy-sim

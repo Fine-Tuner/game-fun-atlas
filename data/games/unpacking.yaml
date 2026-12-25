@@ -58,7 +58,7 @@ fun_factors:
   - kind: submission
     mechanic: No score, no timer, no fail state; the only constraint is that misplaced items are highlighted at the end until moved.
     why_it_works: Removing evaluation turns organising into a calm, meditative activity. The single soft check gives closure without anxiety, much like the pleasure of tidying a real room.
-    patterns: [ collection-checklist ]
+    patterns: [ satisfying-visible-cleanup ]
     confidence: high
     evidence:
       - type: article
@@ -75,7 +75,7 @@ fun_factors:
         title: "Game Developer: Unpacking avoided branching to prevent FOMO"
         url: https://www.gamedeveloper.com/marketing/unpacking-a-narrative-through-1-000-household-items
         needs_verification: false
-    patterns: [ environmental-lore-fragments ]
+    patterns: [ free-revision ]
   - kind: discovery
     mechanic: Hidden achievements for small actions (for example flushing toilets) and items that rhyme across levels.
     why_it_works: Rewarding curiosity about ordinary things encourages players to poke at everything; 14% of players flushed every toilet.

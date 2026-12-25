@@ -6,32 +6,38 @@ kinds:
 - fantasy
 - narrative
 tier: situational
-description: Each new tier carries a funny escalating name and look, and flavor text (news tickers, item descriptions) comments on the player's growing output, making curiosity about the next tier a reward in itself.
+description: "Each new tier of output arrives with an escalating, increasingly absurd name and look, and flavour text (news tickers, item descriptions, a corporate narrator) comments on how big the player has become, so curiosity about the next tier is a reward in itself. Variants: a named tier ladder (Egg Inc's eggs), ticker commentary that drifts into a storyline (Cookie Clicker's Grandmapocalypse), and raw exponential number names (Universal Paperclips)."
 why_transferable: Cheap content that makes number tiers feel like new places.
 how_to_apply:
-- Write a ladder of 10-20 tier names that escalate in scale and absurdity.
-- Show the next tier as a silhouette or teaser.
-- Change the visuals or a mechanic at each tier so the joke has substance.
-- Write ticker lines keyed to milestones and building counts.
+- Write a ladder of 10-20 tier names that climb in scale and absurdity (edible egg, rocket-fuel egg, universe egg); fix the final punchline first, then fill backwards.
+- Show the next tier as a silhouette or "???" with its unlock goal, so the joke is anticipated.
+- Give each tier a real change in visuals or one mechanic, so the gag has substance.
+- Write ticker or description lines keyed to milestones and building counts, drifting from mundane to unsettling to cosmic.
+- Let the flavour hint at a hidden storyline or optional dark turn that players can opt into for a mechanical trade-off.
+- Pace reveals so something new appears every few minutes early on and at every prestige reset later.
 pitfalls:
 - Running out of ideas mid-ladder.
 - Jokes wear thin if mechanics do not change.
+- When names are the only novelty, critics call it an illusion of progress.
+- Long waiting walls between tiers break the comic rhythm (Egg Inc's late cost cliffs).
+twist_example: In a city-builder, each population threshold renames your settlement with escalating titles (hamlet, borough, megacity, continental hive) while newspaper headlines grow more alarmed about the sprawl.
 keywords:
 - absurd escalating scale
 - flavor text escalation
-- absurd escalating tiers
+- escalating tier names
+- news ticker
 - exponential scale reveal
-- ticker storytelling
 - cookie clicker
 - egg inc
-- satisfactory
 - 점점 황당해지는 규모
 - 점점 변하는 설명 문구
+- 뉴스 티커
 related:
-- random-golden-window
-- geometric-cost-curve
 - prestige-reset
-- self-revealing-bottlenecks
+- geometric-cost-curve
+- interface-as-progression
+- the-game-keeps-getting-bigger
+- finite-idle-with-ending
 fits_categories:
 - idle-incremental
 - survival-sandbox

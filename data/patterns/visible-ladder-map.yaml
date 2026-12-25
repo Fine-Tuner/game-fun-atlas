@@ -1,37 +1,39 @@
 id: visible-ladder-map
 name: Visible progression ladder map
-ko: 보이는 진행 사다리 지도
+ko: 눈에 보이는 진행 사다리 지도
 kinds:
 - challenge
 - submission
 - fantasy
 tier: core
-description: Progress is a visible path (saga map, arena ladder, follower count on an in-game social feed) where each step is a small goal and the next one is always in view.
+description: Progress is laid out as a visible path (a saga map of levels, a trophy road of arenas) where each step is a small goal, the player's position is marked, and the next reward or themed land is always in view. Abstract levels become territory you travel through; a variant maps progress onto an in-fiction meter such as Dave the Diver's Cooksta followers and star rank.
 why_transferable: A spatial progress map makes long-term goals legible in any level or rank-based game.
 how_to_apply:
-- Lay out levels or ranks along one visible path.
-- Put a reward or unlock at regular steps.
-- Show upcoming themed lands or arenas ahead.
-- Map progress to followers or stars.
-- Mark the player's position prominently.
+- Lay out levels or ranks along one visible path and mark the player's position prominently.
+- Group steps into themed lands or arenas of 10-20 steps so the road has chapters and visual breaks.
+- Put a reward or unlock at regular steps and show the next one ahead of the player.
+- Show friends' avatars at their current step for gentle social comparison.
+- On a rank ladder, add floors at each arena so a losing streak never takes away unlocks.
 pitfalls:
-- A linear road can feel endless without themed breaks.
+- A long linear road feels endless without themed breaks.
 - Losing rank on a ladder can feel like losing unlocks.
+- A map that shows only levels and no rewards becomes a plain counter.
+twist_example: In a fitness tracking app, each week's workouts move an avatar along a visible mountain trail with camps that unlock new routes.
 keywords:
-- visible progression ladder map
-- social feed as progress meter
-- saga map progress
-- arena ladder unlocks
-- dave the diver
-- candy crush saga
-- clash royale
-- 보이는 진행 사다리 지도
-- SNS 팔로워가 진행 게이지
+- visible progression map
+- saga map
+- trophy road
+- arena ladder
+- progress path
+- 진행 사다리 지도
+- 사가 맵
+- 트로피 로드
+- 팔로워가 진행 게이지
 related:
-- shared-resource-clock
-- known-odds-hidden-order
+- route-choice-map
 - new-toy-every-level
-- small-dense-world
+- single-number-to-beat
+- sawtooth-difficulty-pacing
 fits_categories:
 - mobile-casual-competitive
 - cozy-sim

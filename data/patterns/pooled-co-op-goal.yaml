@@ -4,37 +4,35 @@ ko: 함께 채우는 공동 목표
 kinds:
 - fellowship
 tier: situational
-description: A time-limited goal where every member's output is pooled, so any contribution helps and nobody competes. Requests and donations between group members, or large team factions, are variants.
+description: A time-limited group goal pools every member's output, so any contribution helps and nobody competes with their friends. Variants are request-and-donate exchanges in clans, one-tap help buttons in alliances and large team factions working towards shared goals.
 why_transferable: Adds social obligation to solitary loops without PvP stress.
 how_to_apply:
-- Set a deadline and tiered reward thresholds.
-- Show each member's share and total progress.
-- Offer public and private groups.
-- Let players post a request on a cooldown.
-- Offer 3 factions with distinct colour and mascot.
+- Set a deadline and 3-5 tiered reward thresholds for the group.
+- Show total progress and each member's share without shaming low contributors.
+- Add small reciprocal acts (request a card on a cooldown, tap to shorten a teammate's timer) that also reward the giver.
+- Offer public and private groups, and let groups replace inactive members.
+- Scale goals to group size so a small friend group can still finish.
 pitfalls:
-- Free riders frustrate active players.
-- Coordination overhead for casual players.
-- Free-riders and inactive partners cause frustration; allow replacements.
+- Free-riders frustrate active players.
+- Coordination overhead burdens casual players (Egg, Inc. contracts).
+- Obligation can tip into guilt or pay pressure when spending is framed as helping a partner (Monopoly Go partner events).
+twist_example: In a detective game, players worldwide submit clues to a weekly citywide case, and the solved percentage unlocks a shared epilogue for everyone.
 keywords:
-- pooled co-op goal
-- group help and donation
-- pick a team identity
-- pooled co op goal
-- timed contract events
-- reciprocal donation
-- tap to help timers
+- co-op goal
+- pooled contribution
+- guild event
+- clan donation
+- alliance help
 - egg inc
-- brawl stars
-- maplestory idle
-- 함께 채우는 공동 목표
-- 길드 도움과 기부
-- 팀 고르기 소속감
+- 공동 목표
+- 길드 이벤트
+- 클랜 기부
+- 협동 계약
 related:
-- rotating-setting-same-rules
-- compressed-match-arc
-- shared-resource-clock
-- offline-progress-return-gift
+- world-jackpot-event
+- friend-squad-roles
+- visible-status-in-shared-spaces
+- shared-daily-seed
 fits_categories:
 - mobile-casual-competitive
 - idle-incremental

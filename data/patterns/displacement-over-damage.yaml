@@ -6,29 +6,36 @@ kinds:
 - discovery
 - expression
 tier: signature
-description: Give players push, pull and swap tools that redirect enemies into each other or hazards; ranked positions where skills only work from certain spots make displacement matter more.
+description: "Tools mostly push, pull, swap or block instead of dealing damage, so the core skill is moving enemies into hazards, into each other's attacks or out of position, like judo. A formation variant (Darkest Dungeon) makes position itself a resource: skills only work from certain ranks, and being shoved scrambles your plan."
 why_transferable: Using the enemy's power against itself feels clever in any genre with positioning.
 how_to_apply:
-- Keep weapon damage low and enemy HP small so position matters more.
-- Add hazards (water, chasms, fire) and friendly-fire for enemy attacks.
-- Preview resulting positions and damage on hover.
-- Use 4 positions per side.
+- Keep direct damage low and enemy HP small so position decides fights more than numbers.
+- Fill a small board (about 8x8) with lethal or useful terrain (water, chasms, fire, mines) and let enemy attacks hit their own allies.
+- "Give most actions a displacement effect: push one tile, pull, swap places or block a tile."
+- Preview final positions, collisions and damage on hover before the player commits.
+- For the formation variant, give each side a short line (e.g. 4 ranks) where skills require certain ranks, and let some enemy attacks shuffle the order.
 pitfalls:
-- Chain interactions become hard to read without previews.
-- Players who expect damage-based combat may find it unintuitive.
+- Chain interactions become hard to read without full previews; misread attack order feels unfair (an Into the Breach criticism).
+- Players who expect damage-based combat may find it unintuitive at first.
+- Formation shuffles that remove every usable skill feel like lost agency rather than a puzzle.
+twist_example: In a party brawler, remove damage entirely so players score only by shoving rivals' carts into ring-out hazards.
 keywords:
-- displacement over damage
-- positional skill requirements
-- redirect enemy attacks
-- into the breach
-- darkest dungeon
-- 피해보다 밀어내기
-- 위치에 따라 쓰는 스킬
+- displacement
+- push and pull
+- knockback
+- positional combat
+- environmental kills
+- formation ranks
+- 밀어내기
+- 넉백
+- 위치 싸움
+- 지형 이용
 related:
-- expendable-roster
-- death-advances-story
+- telegraphed-intent
 - single-undo-per-encounter
 - protect-the-bystanders
+- counter-property-enemies
+- one-insight-per-puzzle
 fits_categories:
 - strategy-tactics
 cost: medium

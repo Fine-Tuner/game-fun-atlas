@@ -48,7 +48,7 @@ fun_factors:
         title: Lethal Company - Wikipedia (quota and moons)
         url: https://en.wikipedia.org/wiki/Lethal_Company
         needs_verification: false
-    patterns: [ rising-quota-pressure, extract-or-lose-it ]
+    patterns: [ rising-quota-pressure, greed-vs-tempo ]
   - kind: challenge
     mechanic: Ship autopilot leaves at midnight; heavy two-handed scrap blocks ladders and slows you; scrap is lost if the whole crew dies.
     why_it_works: Hauling loot is a physical commitment that makes you vulnerable, so every big item is a tense escort mission. The midnight timer forces a "leave now or risk it all" decision every day.
@@ -90,7 +90,7 @@ fun_factors:
         title: What's behind the interface of Lethal Company (Indieklem)
         url: https://indieklem.substack.com/p/11-whats-behind-the-interface-of
         needs_verification: false
-    patterns: [ clumsy-body-comedy, diegetic-minimal-ui ]
+    patterns: [ clumsy-body-comedy, diegetic-minimal-ui, distinctive-constrained-art-style ]
 
 hooks: [ low_price, streamer_friendly, word_of_mouth, early_access_iteration, co_op, free_updates ]
 

@@ -26,7 +26,7 @@ fun_factors:
   - kind: submission
     mechanic: Crops grow in real time even while the player is logged out; returning shows bigger plants and new fruit waiting to be harvested. There is no combat, no fail state and no time pressure to play.
     why_it_works: Offline growth turns absence into progress, so the game rewards coming back rather than punishing leaving. The developer called offline growth novel for Roblox, and the calm, fail-free tone lets young players hang out without stress.
-    patterns: [ low-input-high-output, offline-progress-return-gift ]
+    patterns: [ offline-progress-return-gift ]
     confidence: high
     evidence:
       - type: article
@@ -89,7 +89,7 @@ fun_factors:
   - kind: challenge
     mechanic: Pets hatched from eggs give passive boosts (growth speed, mutation chance), and players optimise plant mix, sprinklers and pet loadouts to maximise income per hour.
     why_it_works: Zero-skill entry hides a long optimisation tail. Casual players never need it, while engaged players get a numbers game that justifies months of play and gives them knowledge to share.
-    patterns: [ collection-checklist, easy-surface-deep-optimisation ]
+    patterns: [ easy-surface-deep-optimisation, collectibles-as-workforce ]
     confidence: medium
     evidence:
       - type: article

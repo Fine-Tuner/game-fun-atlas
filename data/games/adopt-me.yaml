@@ -53,7 +53,7 @@ fun_factors:
   - kind: fellowship
     mechanic: Two-player trade window with item slots; trade licences required for rare pets, slots expanded from 4 to 9 to 18 after 2020; pets from retired eggs and past events never return.
     why_it_works: Permanent scarcity makes the economy, not the content, the long-term game. Negotiation, value lists and 'blue-chip' legacy pets give players a social, status-driven reason to log in years later. Uplift describes it as a full trading economy.
-    patterns: [ collection-checklist, player-trading-economy ]
+    patterns: [ player-trading-economy ]
     confidence: high
     evidence:
       - type: article
@@ -73,7 +73,7 @@ fun_factors:
         title: Adopt Me! still rules Roblox (Power Up Gaming)
         url: https://powerupgaming.co.uk/2026/11/05/adopt-me-still-rules-roblox-and-its-pet-economy-is-wilder-than-ever/
         needs_verification: false
-    patterns: [ player-trading-economy ]
+    patterns: [ rotating-setting-same-rules ]
   - kind: expression
     mechanic: Players own and decorate houses and role-play as parents or babies; family role-play was the original core before pets were added in summer 2019.
     why_it_works: A home and family roles give a reason to hang out with friends without goals. Pets added a collectible layer on top of an existing social space, which is why the 2019 pet update rapidly grew the game.

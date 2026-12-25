@@ -25,7 +25,7 @@ fun_factors:
   - kind: submission
     mechanic: Days run 6:00 to 2:00 with a passing-out penalty; sleeping saves and shows an itemised shipping summary with per-skill level-ups. Crops grow overnight, so every morning shows visible change.
     why_it_works: Each day is a small complete unit with a payoff screen, giving a natural stopping point that paradoxically extends play. Overnight growth creates an anticipation gap that the next morning closes instantly, which is why players say "one more day".
-    patterns: [ daily-cycle-pacing, one-more-run ]
+    patterns: [ daily-cycle-pacing ]
     confidence: medium
     evidence:
       - type: article
@@ -46,7 +46,7 @@ fun_factors:
         needs_verification: false
       - type: observation
         title: Energy and season mechanics
-    patterns: [ daily-cycle-pacing ]
+    patterns: [ daily-cycle-pacing, easy-surface-deep-optimisation ]
   - kind: discovery
     mechanic: The Community Center holds 30 bundles across 6 rooms, each asking for items from a different activity (seasonal forage, crops, fish, artisan goods, minerals, gold). Completing a room unlocks a world change (minecart, bridge, greenhouse).
     why_it_works: The bundles act as a park map, quietly sending the player to every attraction without forcing an order. Each completed room changes the world, so collecting feels like restoring a town rather than ticking boxes.
@@ -86,7 +86,7 @@ fun_factors:
   - kind: challenge
     mechanic: The mines have 120 floors with an elevator checkpoint every 5 floors, plus a skull cavern, combat and ore; skills level 1-10 with a profession choice at levels 5 and 10.
     why_it_works: A second, riskier loop gives variety when farming becomes routine, and the 5-floor checkpoints turn each trip into a short goal. Profession picks give lasting identity to how you farm.
-    patterns: [ pick-one-of-few, tension-calm-alternation ]
+    patterns: [ tension-calm-alternation, depth-as-progression ]
     confidence: medium
     evidence:
       - type: observation
@@ -100,7 +100,7 @@ fun_factors:
         title: Wikipedia - Stardew Valley multiplayer section
         url: https://en.wikipedia.org/wiki/Stardew_Valley
         needs_verification: false
-    patterns: [ activity-as-social-excuse ]
+    patterns: [ activity-as-social-excuse, friend-squad-roles ]
 
 hooks: [ genre_revival, word_of_mouth, free_updates, co_op ]
 

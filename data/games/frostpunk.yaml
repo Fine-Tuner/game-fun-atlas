@@ -61,7 +61,7 @@ fun_factors:
         url: https://en.wikipedia.org/wiki/Frostpunk
         needs_verification: false
         note: Coal-fired generator heats within a radius; overload can explode and end the game.
-    patterns: [ tension-calm-alternation, finite-idle-with-ending ]
+    patterns: [ tension-calm-alternation ]
   - kind: challenge
     mechanic: Citizen demands arrive as promises with deadlines (e.g. build shelters in 2 days); keeping them raises hope, breaking them costs discontent.
     why_it_works: Promises turn abstract morale into concrete short-term goals, creating mini tension-release arcs inside the long scenario and letting the player choose which fires to fight.
@@ -69,7 +69,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Promise prompts appear from citizens during crises
-    patterns: [ irreversible-moral-tradeoffs ]
+    patterns: [ deadline-promises ]
   - kind: narrative
     mechanic: Finite scenario (about 40+ in-game days in A New Home) climaxing in the Great Storm; the team chose not to allow building after the storm.
     why_it_works: A known climax gives the whole city a purpose and a story arc; ending at the peak preserves the catharsis instead of diluting it with an endless sandbox.

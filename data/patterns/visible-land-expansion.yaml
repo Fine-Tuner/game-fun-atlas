@@ -1,0 +1,46 @@
+id: visible-land-expansion
+name: Progress you can see as space
+ko: 넓어지는 땅으로 보는 성장
+kinds:
+- discovery
+- expression
+tier: situational
+description: 'Long-term progress is shown as the play space literally growing: new plots, biomes or deck space open next to the old ones, each with its own rules or modifiers, and the larger home becomes a record of everything achieved. Variants are a farm that widens across the screen into new biomes (Rusty''s Retirement), a boat that grows as a scrapbook of passengers (Spiritfarer), and a safe circle that expands as the campfire is fed (99 Nights in the Forest).'
+why_transferable: Any game with long progression can make it felt as territory, which is easier to read and prouder to show than a number.
+how_to_apply:
+- Start the player in a small, cramped space with obvious unopened edges.
+- Open new areas at milestones, each with something different (biome modifiers, new placeables, new hazards).
+- Keep old areas useful so the whole space stays a single home, not a trail of abandoned zones.
+- Let players arrange or decorate the space so growth doubles as self-expression and memory.
+- Show the next unopened area and its cost at all times.
+pitfalls:
+- Expansion that only adds more of the same feels like padding.
+- A huge space with nothing to do wastes the growth.
+- On small screens, expansion can make the view cluttered; support zoom or scrolling.
+twist_example: In a deckbuilding roguelite, the camp between runs grows a new tent for each hero unlocked, and walking past the tents reminds the player of every run that earned them.
+keywords:
+- land expansion
+- growing base
+- biomes
+- territory
+- boat upgrade
+- 땅 넓히기
+- 확장
+- 영역 성장
+related:
+- the-game-keeps-getting-bigger
+- depth-as-progression
+- shareable-creations
+- desktop-strip-ui
+fits_categories:
+- idle-incremental
+- cozy-sim
+- survival-sandbox
+- roblox
+cost: medium
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: 'Added after retag review: Rusty''s land expansion and Spiritfarer''s growing boat were untagged; depth-as-progression assumes rising danger.'

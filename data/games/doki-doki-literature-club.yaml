@@ -74,7 +74,7 @@ fun_factors:
         url: https://kotaku.com/doki-doki-literature-clubs-horror-was-born-from-a-love-1819724999
         needs_verification: false
         note: Grew into a cult hit through Twitch and YouTube; developed in secret over two years.
-    patterns: [ genre-shift-reveal ]
+    patterns: [ instantly-readable-clip ]
 
 hooks: [ low_price, streamer_friendly, word_of_mouth ]
 

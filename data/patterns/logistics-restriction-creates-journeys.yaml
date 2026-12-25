@@ -5,24 +5,33 @@ kinds:
 - narrative
 - challenge
 tier: signature
-description: 'Block one convenience (e.g. no teleporting metal ore) so that moving key resources requires planned, risky journeys that become stories. For example, in Valheim: procedurally generated seeds with biomes of clearly tiered danger.'
+description: Remove one convenience for one class of cargo (Valheim's metal ore cannot pass through portals) so that moving the most valuable resources requires planned, risky trips by boat or cart. Everything else stays convenient, so the restriction turns a handful of hauls into the adventures players retell (a boat full of iron, a storm, a sea serpent).
 why_transferable: A single constraint on travel turns logistics into adventure in any open-world game.
 how_to_apply:
-- Allow fast travel generally but forbid the most valuable cargo.
-- Provide vehicles (boats, carts) with capacity and risk.
-- Put dangers on the routes to create memorable incidents.
+- Keep fast travel for people and ordinary goods, and forbid it for the one resource that gates the next tier.
+- Justify the rule in the fiction (metal disrupts magic, cargo is too fragile) so it does not read as artificial.
+- Provide vehicles with limited capacity, speed and real vulnerability (boats that can sink, carts that tip on slopes).
+- Place threats and weather along likely routes so each haul has a chance of an incident.
+- Let players invest in infrastructure (roads, docks, forward bases) that makes later hauls shorter but never trivial.
 pitfalls:
-- Becomes tedious if journeys are long and uneventful; keep routes interesting.
-- Players may resent the rule as artificial if the fiction does not justify it.
+- Long, uneventful hauls become tedious; keep routes short or eventful.
+- Players resent the rule as artificial if the fiction does not justify it.
+- Losing a whole cargo with no recovery (no floating crates, no corpse run) can end sessions.
+twist_example: In a space trading game, warp gates refuse to carry live alien eggs, so the most lucrative contracts become slow, escorted convoys through pirate space.
 keywords:
-- logistics restriction creates journeys
-- valheim
-- 운반 제약이 여정을 만든다
+- logistics restriction
+- no teleport cargo
+- planned journeys
+- haul risk
+- valheim portal ore
+- 운반 제약
+- 순간이동 금지 화물
+- 여정 만들기
 related:
-- player-summoned-boss
-- needs-as-buffs
 - material-tier-ladder
-- clumsy-body-comedy
+- co-carry-physics
+- losable-physical-progress
+- extract-or-lose-it
 fits_categories:
 - survival-sandbox
 cost: low

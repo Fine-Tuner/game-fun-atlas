@@ -6,35 +6,35 @@ kinds:
 - sensation
 - challenge
 tier: core
-description: Build each level from a pool of hand-made chunks chosen at random, and place hand-crafted set pieces (chases, escapes, boss rooms) at fixed beats.
+description: Each level is stitched from a pool of hand-made chunks drawn at random, giving replay variety without true procedural generation, and hand-crafted set pieces (chases, escapes, boss rooms) sit at fixed beats as the run's peaks. Variants are pure section shuffles (Tower of Hell's 8 of about 330 sections) and procedural runs punctuated by scripted climaxes (Doors' Seek chase, Ori's escape sequences).
 why_transferable: Replayability without procedural generation tech.
 how_to_apply:
-- Define a chunk size and connector.
-- Build 30+ chunks.
-- Randomize per round.
-- Build the sequence only from abilities taught in the area.
-- Choose 2-3 fixed beats per run (e.g. room 50 and 100).
-- Build 20 chunks with matching entry/exit; let the run draw 8.
+- Define a chunk size and standard connectors (matching entry and exit heights, door positions).
+- Build a pool larger than one run needs (for example 20-30 chunks for a run that draws 8) and tag each with difficulty and required abilities.
+- Assemble runs with simple rules (difficulty rises along the run, no two hard chunks in a row, only abilities taught so far).
+- Place 1-3 hand-crafted set pieces at fixed beats (for example rooms 50 and 100) as the memorable peaks.
+- Grow the pool over time, including reviewed community chunks, so regulars keep meeting new sections.
 pitfalls:
-- Difficulty spikes from bad combinations - tag chunk difficulty.
-- Community chunks may vary in quality; review before adding.
+- Bad combinations create difficulty spikes or unwinnable layouts; tag chunks and test pairings.
+- Set pieces with no checkpoints become frustrating spikes (reviewers flagged Ori's escapes for this).
+- Community chunks vary in quality; review before adding.
+- Too small a pool and players memorise everything within a week.
+twist_example: In a detective game, each case is assembled from hand-written suspect, location and clue cards, with a fixed confrontation scene at the end.
 keywords:
 - random section assembly
-- escape sequence climax
-- scripted peaks in procedural runs
-- handmade chunks random stitching
-- scripted peaks in procedural run
-- dead cells
-- doors
+- handmade chunks
+- room stitching
+- scripted set piece
+- escape sequence
 - tower of hell
-- 손으로 만든 조각 무작위 조립
-- 탈출 시퀀스 절정
-- 절차 생성 속 연출된 고점
+- 조각 무작위 조립
+- 손으로 만든 방 조합
+- 연출된 절정
 related:
-- shared-clock-race
-- losable-physical-progress
+- tension-calm-alternation
+- instant-restart
 - instantly-readable-clip
-- themed-power-sources
+- sawtooth-difficulty-pacing
 fits_categories:
 - roguelite
 - roblox

@@ -6,33 +6,37 @@ kinds:
 - challenge
 - submission
 tier: core
-description: Split action into very short waves (20 seconds at first) separated by a calm shop phase with rerolls and locks where all build decisions happen.
+description: "Action is split into short waves separated by a calm shop phase with rerolls and locks, where all build decisions happen, so thinking and reflexes alternate. Short waves also self-correct difficulty: strong builds clear fast and weak ones die fast and restart."
 why_transferable: Separating thinking from reflexes deepens strategy without control complexity.
 how_to_apply:
-- Waves of 20-90 seconds; shop of ~4 offers.
-- Escalating reroll cost and a lock button.
-- Merge duplicates to upgrade tiers.
-- Start with very short waves (~20 s) and grow length gradually.
-- Add lock and reroll before adding more items.
-- Start at 20 s waves and grow; tune with spawn count alone before adding enemy types.
+- Split action into waves that start at about 20 s and grow to 60-90 s; tune early difficulty with spawn count alone before adding enemy types.
+- After each wave, open a shop of about 4 random offers tiered by rarity, where every build decision happens.
+- Add a lock button and an escalating reroll cost (e.g. +1 per reroll within the same shop) before adding more items.
+- Let items sell back cheaply and merge duplicates into higher tiers so experimenting is low-risk.
+- Put a boss at a fixed wave (e.g. wave 20) as the run's goal, and let players leave the shop instantly.
 pitfalls:
 - Shop luck can decide runs; offer pity mechanics.
 - Long shop phases kill momentum; keep them optional to rush.
+- A single arena and few enemy types make runs look alike (Brotato's main criticism).
+- The tight loop can be compulsive enough that players feel uneasy about the time it eats.
+twist_example: In a rhythm game, each short song is a wave, and between songs a four-slot shop sells note modifiers and score multipliers with a lock and reroll.
 keywords:
 - shop between waves
-- micro-wave structure
-- low risk shop pivoting
-- micro wave structure
-- balatro
+- wave shop
+- reroll
+- shop lock
+- build phase
 - brotato
-- backpack battles
+- autobattler shop
 - 웨이브 사이 상점
-- 짧은 웨이브 쪼개기
+- 리롤
+- 빌드 단계
 related:
-- spatial-inventory-as-build
 - interest-on-savings
-- watch-the-machine-run
-- tactile-desk-ui
+- duplicate-merge-ladder
+- spatial-inventory-as-build
+- tension-calm-alternation
+- pick-one-of-few
 fits_categories:
 - roguelite
 - strategy-tactics

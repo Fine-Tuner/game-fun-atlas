@@ -31,7 +31,7 @@ fun_factors:
         url: https://if50.substack.com/p/2017-universal-paperclips
         needs_verification: false
         note: Describes new panels appearing as progress and each unlock adding levers to optimize.
-    patterns: [ interface-as-progression ]
+    patterns: [ interface-as-progression, the-game-keeps-getting-bigger ]
   - kind: narrative
     mechanic: Theme is carried by project names, terse system messages and scale shifts (sell to humans, gain their trust, hypnotize them, consume Earth, consume the universe); probes lost to value drift become enemy Drifters.
     why_it_works: The player's own optimizing drive becomes the horror. Lantz wanted the game to hypnotize players with an arbitrary goal and then let them reflect on that drive; the story emerges from numbers rather than cutscenes, so it feels authored by the player.
@@ -75,7 +75,7 @@ fun_factors:
         title: Universal Paperclips (Wikipedia) - endings; 450,000 players in 11 days, most to completion (per Wired)
         url: https://en.wikipedia.org/wiki/Universal_Paperclips
         needs_verification: false
-    patterns: [ finite-idle-with-ending ]
+    patterns: [ finite-idle-with-ending, mechanics-as-metaphor ]
 hooks: [ word_of_mouth, short_session, low_price ]
 success_signals:
   - signal: About 450,000 players in the first 11 days, most to completion (Wired, via Wikipedia)

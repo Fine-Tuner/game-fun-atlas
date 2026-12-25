@@ -5,28 +5,38 @@ kinds:
 - expression
 - discovery
 tier: signature
-description: 'Items with shapes placed on a grid where adjacency triggers synergies and merges; arrangement is the build. For example, in Backpack Battles: items have physical shapes on a grid backpack.'
+description: Items have physical shapes that must fit on a grid, and many of them buff specific neighbours, so how you arrange the bag is the build (Backpack Battles). Placement taps the "everything fits" pleasure of packing and the combo pleasure of a deckbuilder at the same time.
 why_transferable: Adds a spatial puzzle to any build system and taps packing satisfaction.
 how_to_apply:
-- Give items shapes and star markers showing which neighbours buff them.
-- Merge adjacent recipe items between rounds.
-- Let containers expand and modify space.
-- Use adjacency rules a player can read at a glance (stars/arrows).
+- Give each item a simple shape (1x1 to about 2x3) and keep the starting grid small (for example 4x4) so space is the first constraint.
+- Mark adjacency effects on the item itself with stars or arrows showing which cells or item types it buffs, readable at a glance.
+- Sell items between rounds in a small shop and let the player rearrange freely before each fight.
+- Let recipe items placed next to each other merge into a stronger single item, freeing space as a reward.
+- Make containers part of the build, bags that add slots and grant effects to whatever sits inside them.
 pitfalls:
-- Item text overload; hard to read many interactions.
-- Rearranging items is slow on mobile.
+- Item text overload; with many interactions new players cannot read the board (a Backpack Battles complaint).
+- Dragging and rotating many items is slow on mobile; add snap and auto-arrange.
+- A few dominant layouts and shop luck can decide runs; rotate shop pools and balance often.
+twist_example: In a cooking sim, ingredients have shapes that must fit in a lunchbox, and placing rice next to pickles or fish next to lemon raises the bento's score.
 keywords:
-- spatial inventory as build
-- adjacency synergy grid
+- spatial inventory
+- grid inventory build
+- adjacency synergy
+- backpack puzzle
+- tetris inventory
 - backpack battles
 - 가방 배치가 곧 빌드
+- 인접 시너지
+- 격자 인벤토리
 related:
-- tactile-desk-ui
-- async-ghost-pvp
 - shop-between-waves
-- watch-the-machine-run
+- hidden-combo-discovery
+- async-ghost-pvp
+- slot-budget-loadout
+- tactile-desk-ui
 fits_categories:
 - strategy-tactics
+- roguelite
 cost: medium
 scores:
   producer: 4

@@ -30,7 +30,7 @@ fun_factors:
       On every death the player returns to the hub, where characters deliver new lines selected by priority and conditions (cause of death, boss reached, weapon used, story flags). About ten hours of voiced dialogue across many event chains; Nectar and Ambrosia gifts unlock relationship scenes.
     why_it_works: >-
       It reframes loss: the player's time is never wasted because each failure pays out story. Feeling 'seen' by the game (specific, reactive lines) creates attachment and curiosity about the next conversation, a narrative variable reward.
-    patterns: [ relationship-meter-events, one-more-run, death-advances-story, reactive-dialogue-priority-queue ]
+    patterns: [ death-advances-story, reactive-dialogue-priority-queue, relationship-meter-events ]
     confidence: high
     evidence:
       - type: interview
@@ -48,7 +48,7 @@ fun_factors:
       Each Olympian god has a themed Boon set (Zeus chain lightning, Poseidon knockback, Aphrodite Weak) that slots into attack, special, cast, dash or call; Duo Boons require prerequisites from two gods; the door shows which god is next so builds can be steered.
     why_it_works: >-
       Gods are characters, so a build is also a cast of personalities; prerequisite Duo Boons create goals mid-run ('I need one more Ares pick'), and visible door rewards give agency over randomness.
-    patterns: [ pick-one-of-few, hidden-combo-discovery, route-choice-map, themed-power-sources ]
+    patterns: [ themed-power-sources, pick-one-of-few, route-choice-map ]
     confidence: medium
     evidence:
       - type: wiki
@@ -72,7 +72,7 @@ fun_factors:
       Accessibility and expert tracks run in parallel. God Mode gives stacking damage resistance on each death (starting around 20%, rising toward a cap); the Pact of Punishment lets players add Heat modifiers one by one for weapon-specific bounties.
     why_it_works: >-
       Story-curious players can always reach the ending, so the narrative hook is never gated by skill, while experts self-select their difficulty à la carte, which keeps the same content fresh for hundreds of hours.
-    patterns: [ incremental-difficulty-ladder, visible-assist-options ]
+    patterns: [ visible-assist-options, incremental-difficulty-ladder, opt-in-challenge-layers ]
     confidence: high
     evidence:
       - type: article
@@ -89,7 +89,7 @@ fun_factors:
       Persistent progression with several currencies: Darkness for Mirror of Night talents (each swappable with an alternate), Chthonic Keys for weapons, Gems for house renovations, Nectar for keepsakes that also guarantee a god's Boon.
     why_it_works: >-
       Every run yields something to spend, so losing still moves several meters; keepsakes double as build tools and as tokens of relationships.
-    patterns: [ meta-unlocks, relationship-meter-events ]
+    patterns: [ meta-unlocks ]
     confidence: medium
     evidence:
       - type: observation

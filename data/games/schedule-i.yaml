@@ -51,7 +51,7 @@ fun_factors:
   - kind: fantasy
     mechanic: Rise from motel-room grower to kingpin with multiple properties, a fleet of dealers and employees, in a goofy cartoon town with police patrols and curfews.
     why_it_works: A taboo, widely recognised fantasy (Breaking Bad) sold with cartoony, non-gritty presentation is both transgressive and approachable; the rags-to-riches arc gives clear aspirational progression.
-    patterns: [ power-fantasy-escalation, soft-presentation-of-dark-themes ]
+    patterns: [ soft-presentation-of-dark-themes ]
     confidence: medium
     evidence:
       - type: article

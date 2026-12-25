@@ -5,26 +5,34 @@ kinds:
 - fellowship
 - challenge
 tier: signature
-description: Each player gets a different ability that only solves problems in combination with the partner's, changing every chapter. Co-op puzzles that cannot be solved by one player, with precise non-verbal communication tools (pings, countdowns, gestures).
+description: Each co-op player gets a different ability that only solves problems in combination with the partner's, so every success is shared and communication becomes the core skill. Non-verbal tools (pings, countdowns, gestures) make that communication precise, and the ability pair can change every chapter.
 why_transferable: Enforced interdependence guarantees communication in any co-op design.
 how_to_apply:
-- Design abilities as pairs (anchor and swing, magnet poles, rewind and clone).
-- Build each puzzle so both are required.
-- Retire the pair after one chapter.
+- Design abilities as complementary pairs (anchor and swing, magnet poles, rewind and clone).
+- Build each puzzle so neither player can finish it alone, and alternate who leads.
+- "Give non-verbal communication tools: a location ping, a 3-2-1 countdown, a gesture."
+- Retire the pair after one chapter or level set and introduce a new one to keep discovery fresh.
 pitfalls:
-- High content cost; one player can feel like the helper if abilities are unbalanced.
-- One player dominating; awkward with strangers.
+- "High content cost: every pair needs its own puzzle set."
+- One player can feel like the helper if abilities are unbalanced or one player dominates.
+- Pairing with strangers is awkward without communication tools (Portal 2 co-op).
+twist_example: In a cooperative cooking sim, one chef can only read the recipes and the other can only handle ingredients, so every dish is a spoken handoff.
 keywords:
 - interlocking abilities
-- mandatory two player
-- portal 2
+- asymmetric co-op
+- complementary powers
+- co-op puzzle
+- ping
 - it takes two
-- 맞물리는 협동 능력
+- portal 2
+- 협동 능력
+- 비대칭 협동
+- 2인 퍼즐
 related:
-- one-verb-deep-system
-- one-insight-per-puzzle
-- skills-as-inner-voices
 - new-toy-every-level
+- one-insight-per-puzzle
+- friend-squad-roles
+- co-carry-physics
 fits_categories:
 - coop-social
 - narrative-puzzle

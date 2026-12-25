@@ -5,31 +5,35 @@ kinds:
 - fellowship
 - narrative
 tier: signature
-description: Eliminated players stay as spectators who can talk among themselves and watch the living act without knowing the truth, turning dramatic irony into comedy.
+description: Eliminated players stay in the match as spectators who can talk to each other and watch the living, but cannot be heard by them. Because the dead often know the truth (who the impostor is, where the monster waits), elimination turns into dramatic irony and comedy instead of boredom.
 why_transferable: Elimination is the main source of boredom in multiplayer; making it a spectator show retains players and generates retellable stories.
 how_to_apply:
-- Route dead players to a separate voice channel and a free or follow camera.
-- Let them see things the living cannot (the monster, the impostor) to create dramatic irony.
-- Give small interactions (taunts, ghost tasks, whistles) so they still feel involved.
-- Reveal hidden information to eliminated players or a designated observer role.
+- On death, move the player to a separate voice and text channel that the dead share and the living cannot hear.
+- Give them a free or follow camera that shows what the living cannot see (the monster, the impostor, the hider behind the crate).
+- "Give them small actions that carry no information: finishing ghost tasks, whistles, taunts or cheering emotes."
+- Keep rounds short (under about 10 minutes) so the dead are back in play before watching gets old.
+- Optionally let the dead broadcast their view to stream viewers, since their commentary is the most clip-worthy part.
 pitfalls:
-- Letting the dead talk to the living breaks tension and deduction.
-- Long rounds with nothing for the dead to do cause quitting.
+- Letting the dead talk to the living breaks tension and deduction; outside voice chat such as Discord can do this anyway.
+- Long rounds with nothing for the dead to do cause rage-quitting (Among Us had no penalty for leaving).
+- Ghost actions that leak information, such as a taunt near the impostor, turn the dead into referees.
+twist_example: In a battle royale, put eliminated players in a shared jury channel that watches the final circle and votes on where the last supply drop lands.
 keywords:
-- dead chat commentary
-- dramatic irony for spectators
-- role rotation
-- dramatic irony spectators
-- lethal company
-- phasmophobia
-- meccha chameleon
-- 죽은 사람들의 관전 수다
-- 아는 사람만 보는 극적 아이러니
+- dead chat
+- ghost spectators
+- spectator commentary
+- dramatic irony
+- eliminated players
+- afterlife chat
+- 죽은 사람 관전
+- 유령 관전 수다
+- 관전자 극적 아이러니
 related:
-- host-tunable-ruleset
 - proximity-voice-as-mechanic
-- camouflage-and-perceptual-hunt
+- tiny-hidden-role-round
+- asymmetric-1-vs-many
 - instantly-readable-clip
+- camouflage-and-perceptual-hunt
 fits_categories:
 - coop-social
 cost: low

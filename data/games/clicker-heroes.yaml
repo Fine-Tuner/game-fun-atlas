@@ -24,7 +24,7 @@ fun_factors:
   - kind: challenge
     mechanic: Every fifth zone is a boss with a countdown timer; failing sends you back to farm.
     why_it_works: A soft, clear wall that turns passive accumulation into a goal - "can I beat this boss yet?" - with a satisfying breakthrough when the numbers finally beat the clock.
-    patterns: [ incremental-difficulty-ladder, arena-lock-boss-beat ]
+    patterns: [ arena-lock-boss-beat ]
     confidence: medium
     evidence:
       - type: wiki
@@ -43,11 +43,11 @@ fun_factors:
       - type: observation
         title: Community idle vs active build guides
         needs_verification: true
-    patterns: [ prestige-reset ]
+    patterns: []
   - kind: discovery
     mechanic: Ascension resets progress for hero souls from primal bosses; Transcension is a second-layer reset into Outsiders.
     why_it_works: Two nested prestige layers keep long-term goals open for hundreds of hours and make each reset faster, the core long-tail retention engine of the genre.
-    patterns: [ meta-unlocks, prestige-reset ]
+    patterns: [ prestige-reset ]
     confidence: high
     evidence:
       - type: wiki
@@ -62,7 +62,7 @@ fun_factors:
       - type: observation
         title: Presentation observed in play
         needs_verification: true
-    patterns: [ familiar-ruleset-as-onboarding ]
+    patterns: []
 hooks: [ word_of_mouth, free_updates ]
 success_signals:
   - signal: Game of the Year on Armor Games; its Steam popularity helped spur other incremental games on Steam

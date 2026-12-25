@@ -5,35 +5,35 @@ kinds:
 - discovery
 - narrative
 tier: signature
-description: 'Extend the game beyond its window: files to edit, characters who remember previous saves and resets and comment on them.'
+description: "The game reaches outside its own window: characters address the player directly, remember reloads and resets, or require the player to touch real files on their computer. Breaking the safe contract players assume feels uncanny and makes them complicit. Variants are persistent memory across saves (Undertale) and file-system intrusion (Doki Doki Literature Club)."
 why_transferable: Transgressing the screen boundary makes the player complicit and is memorable in any meta-narrative.
 how_to_apply:
-- Use a virtual desktop on consoles and platforms that forbid file access.
-- Make the file action a single, unforgettable story beat.
-- Address the player directly at key moments (characters noticing them.
-- Store a small persistent flag file separate from save slots.
-- DDLC's content warnings show the need for clear disclaimers on mental-health themes.
-- Corrupting text).
+- Choose one contract players take for granted (reloading undoes things, the game stays in its window, characters do not know you) and plan to break it only once or twice.
+- Store a small persistent flag file separate from save slots so the game can remember resets and earlier routes.
+- "Play it straight first, then break the contract at one key story beat: a character comments on a reload, uses the player's username or corrupts its own text."
+- If the beat needs a real-world action (deleting a character file), use an in-game virtual desktop on consoles and platforms that forbid file access.
+- Add clear content warnings when the break carries mental-health or distressing themes.
 pitfalls:
-- Platform restrictions and player distrust; never actually harm the system.
-- Fourth-wall tricks lose impact on replays or when spoiled.
+- Platform restrictions and player distrust; never actually harm or modify anything outside the game's own folder.
+- Fourth-wall tricks lose impact on replay or when spoiled, so they cannot carry the whole game.
+- Long ordinary stretches that exist only to set up the twist feel tedious (a DDLC criticism).
+- "Ethics: using real mental-health crises as a shock device needs care and disclaimers."
+twist_example: In a racing game, let the rival driver remember how many times you restarted the race and taunt you for retrying the same corner.
 keywords:
-- fourth-wall break into the player's machine
-- the game remembers reloads
-- game files as play space
 - fourth wall break
+- meta game
 - game remembers reloads
-- fourth wall memory
-- inscryption
-- undertale
-- doki doki literature club
-- 게임 밖으로 넘어오는 게임
-- 다시 불러와도 기억하는 게임
+- persistent memory
+- file deletion
+- 제4의 벽
+- 메타 게임
+- 리셋을 기억하는 게임
+- 게임 밖으로
 related:
+- slow-burn-unease
 - genre-shift-reveal
-- tug-of-war-health
-- sacrifice-economy
-- non-violent-resolution
+- mechanics-as-metaphor
+- soft-presentation-of-dark-themes
 fits_categories:
 - narrative-puzzle
 cost: low

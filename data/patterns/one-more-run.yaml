@@ -5,37 +5,38 @@ kinds:
 - submission
 - challenge
 tier: core
-description: 'Keep sessions short and make the game-over screen itself the hook: show how close the player got (an honest progress line toward the goal or boss), what just unlocked or is about to, and a restart that puts them back in play within two seconds. The pull to try again comes from a visible, nearly-reached next step, not from a vague promise.'
+description: "Keep sessions short and make the game-over screen itself the hook: show how close the player got (an honest progress line toward the goal or boss), what just unlocked or is about to, and a restart that puts them back in play within two seconds. The pull to try again comes from a visible, nearly-reached next step, not from a vague promise."
 why_transferable: Short sessions that end on a hook fit any genre with repeatable runs or matches, especially mobile.
 how_to_apply:
-- 'Keep a full run or match short (under 30 minutes, ideally under 10) and make restart instant: one button, under two seconds, no menus.'
-- 'Put one concrete pull on the game-over screen: the next unlock, a progress line showing how far toward the boss or goal the player got, or a new personal best.'
-- Rotate what the hook shows (unlock, near-best, new challenge) so it is not always just a bigger number.
+- Keep a full run or match short (under 30 minutes, ideally under 10) so another attempt always fits.
+- "Make restart instant: one button on the game-over screen, back in play within two seconds, no menus."
+- "Put one concrete pull on the game-over screen: an honest progress line toward the boss or goal, the next unlock and how close it is, or a new personal best."
+- Make every failed run pay something (currency, unlock progress, a new story line) so no run feels wasted.
+- Rotate what the hook shows (unlock, near-best, new challenge, a build idea) so it is not always just a bigger number.
 - Resume cleanly after interruptions so a phone session can end at any moment without loss.
-- Put the next unlock or near-miss stat on the game-over screen with a restart button that takes under 2 seconds.
-- End sessions on a player-specific near goal (a build idea, a nearly unlocked item), not a generic bigger number.
 pitfalls:
-- Long load/restart times break the loop.
+- Long load or restart times break the loop.
 - A hook that is always the same (just a bigger number) stops pulling after a few sessions.
-- 'Ethics: Near-miss tuning to sell boosters is a dark pattern under EU consumer guidance.'
+- Long runs (an hour or more) make late losses feel like a wasted evening (a Slay the Spire criticism).
+- "Ethics: near-miss tuning and continue offers timed at peak frustration to sell boosters are a dark pattern under EU consumer guidance."
+twist_example: In a detective game, end each failed accusation with a board showing how many clues were linked correctly and an instant retry from the interrogation.
 keywords:
-- one more run (game-over hook)
 - one more run
-- near-miss tuning and progress display
-- chill turn based pacing
-- near miss tuning
-- death progress meter
-- hades
-- balatro
-- hades ii
-- 한 판 더 (게임 오버 훅)
+- one more turn
+- game over screen
+- retry hook
+- near miss
+- progress on death
+- short sessions
 - 한 판만 더
-- 아깝게 진 것을 보여 주기
+- 게임 오버 훅
+- 아깝게 진 표시
 related:
-- pick-one-of-few
+- instant-restart
 - meta-unlocks
-- juicy-core-verb
-- power-fantasy-escalation
+- failure-is-content
+- single-number-to-beat
+- pick-one-of-few
 fits_categories:
 - roguelite
 - survival-sandbox

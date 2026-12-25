@@ -26,7 +26,7 @@ fun_factors:
   - kind: challenge
     mechanic: Each building costs about 1.15x the previous copy while upgrades multiply output, so the next purchase is always a small ROI puzzle (cheap Cursor now vs. save for a Factory).
     why_it_works: There is always a visible, reachable next goal a few seconds to minutes away. The geometric cost curve guarantees diminishing returns per building, which pushes players to diversify and rediscover the decision every few minutes; the feeling is of steady, earned competence with almost no failure.
-    patterns: [ low-input-high-output, geometric-cost-curve ]
+    patterns: [ geometric-cost-curve ]
     confidence: high
     evidence:
       - type: wiki
@@ -68,7 +68,7 @@ fun_factors:
   - kind: discovery
     mechanic: Ascension resets cookies and buildings for heavenly chips; each prestige level gives +1% production and chips buy a branching heavenly-upgrade tree that changes how the next run plays.
     why_it_works: Prestige reframes stagnation as a choice. The player gives up a big number for a faster restart, and the second run blazes through what took hours, which is a strong felt proof of growth. Commentators credit Cookie Clicker with popularizing this reset structure across the genre.
-    patterns: [ meta-unlocks, prestige-reset ]
+    patterns: [ prestige-reset ]
     confidence: high
     evidence:
       - type: wiki
@@ -78,7 +78,7 @@ fun_factors:
   - kind: discovery
     mechanic: 500+ achievements (including hidden "shadow" ones) and 600+ upgrades; achievements raise "milk", which kitten upgrades turn into a production multiplier.
     why_it_works: Collecting is folded back into power, so completionism is never wasted effort. Hidden achievements reward poking at odd behaviour (e.g. clicking the news ticker), creating curiosity and wiki sharing.
-    patterns: [ collection-checklist, hidden-combo-discovery, achievement-gated-unlocks ]
+    patterns: [ collection-checklist ]
     confidence: medium
     evidence:
       - type: store_page
@@ -88,7 +88,7 @@ fun_factors:
   - kind: submission
     mechanic: Production continues while the tab is open (and partially offline after a heavenly upgrade); sugar lumps ripen on a real-time 24-hour clock.
     why_it_works: Lets the game live in a background tab during work or study. Players dip in for a minute, feel instant progress, and leave; real-time sugar lumps add a gentle daily return reason without punishing absence.
-    patterns: [ daily-cycle-pacing, offline-progress-return-gift ]
+    patterns: [ offline-progress-return-gift ]
     confidence: medium
     evidence:
       - type: article

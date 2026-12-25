@@ -72,7 +72,7 @@ fun_factors:
         title: The importance of playtesting; what Portal 2 could have been (Engadget)
         url: https://www.engadget.com/2012-03-08-the-importance-of-playtesting-what-portal-2-could-have-been.html
         needs_verification: true
-    patterns: [ reactive-dialogue-priority-queue ]
+    patterns: [ environmental-lore-fragments ]
   - kind: challenge
     mechanic: Heavy playtesting; chambers solved in unintended ways were reworked or removed, and elements are introduced alone before combinations.
     why_it_works: A smooth, almost invisible tutorial curve keeps players in flow; failure always feels like a missing idea rather than an unfair design.
@@ -82,7 +82,7 @@ fun_factors:
         title: Portal 2 (Wikipedia)
         url: https://en.wikipedia.org/wiki/Portal_2
         needs_verification: false
-    patterns: [ incremental-difficulty-ladder ]
+    patterns: [ invisible-tutorial ]
   - kind: expression
     mechanic: Perpetual Testing Initiative; free level editor with Steam Workshop sharing (May 2012), including co-op levels.
     why_it_works: Turns players into designers, extending the game's life; over 150,000 maps within a month.

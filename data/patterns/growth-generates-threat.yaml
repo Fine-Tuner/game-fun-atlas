@@ -4,31 +4,34 @@ ko: 성장이 위협을 부른다
 kinds:
 - challenge
 tier: signature
-description: The player's expansion produces the pressure (pollution, wealth, noise) that attracts enemies, and those enemies target what the player built, so growth and defence are one decision.
+description: The player's own expansion produces the pressure (pollution, wealth, light, noise) that attracts enemies, and those enemies target what the player built. Growth and defence become one decision, and because the player controls the pace, the rising difficulty feels earned rather than imposed (Factorio's pollution and biters, Minecraft's creepers).
 why_transferable: Self-scaling difficulty that the player controls feels fair in any growth game.
 how_to_apply:
-- Tie enemy spawn rates or event strength to a player growth metric.
-- Offer mitigation (clean tech, defences) as research choices.
-- Show the threat metric (pollution cloud.
-- Give at least one enemy type that destroys player structures (e.g. an exploding creeper).
-- Expose the coupling as a visible meter so players feel responsible for the next attack.
-- Make the threat metric visible on the map so players connect cause and effect.
+- Pick one growth metric the player directly drives (pollution output, wealth, building count) and tie enemy spawn rate or strength to it.
+- Show the metric on the map or HUD (a pollution cloud, a wealth meter) so players connect cause and effect.
+- Make at least one enemy type attack structures rather than the avatar (a creeper, a biter that eats pipes) so loss aversion fuels fortifying.
+- Offer mitigation as research or build choices (clean tech, walls, turrets) that compete with pure expansion for resources.
+- Keep a floor of time-based pressure (night, evolution over time) so slow builders still face some threat.
 pitfalls:
-- Players who only want to build may switch it off; provide peaceful mode.
-- Runaway threat can punish experimentation with expansion.
+- Players who only want to build may switch it off; provide a peaceful mode.
+- Runaway threat punishes experimentation with expansion; cap or smooth the curve.
+- Destroyed builds without a cheap rebuild path cause quitting rather than fortifying.
+twist_example: In a social-media management sim, every follower milestone attracts trolls and fake-news storms that attack your best posts, so growth means investing in moderation.
 keywords:
 - growth generates threat
-- threat targets what you made
-- minecraft
+- pollution attracts enemies
+- threat targets builds
+- self-scaling difficulty
 - factorio
-- rimworld
+- minecraft
 - 성장이 위협을 부른다
+- 오염과 습격
 - 내가 만든 것을 노리는 위협
 related:
-- self-revealing-bottlenecks
-- depth-as-progression
-- shareable-creations
-- satisfying-visible-cleanup
+- noise-attracts-threat
+- shared-fragile-base
+- ai-storyteller-director
+- tension-calm-alternation
 fits_categories:
 - survival-sandbox
 cost: low

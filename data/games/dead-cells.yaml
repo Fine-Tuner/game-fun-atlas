@@ -69,7 +69,7 @@ fun_factors:
       About 50+ weapons with distinct animations; scrolls raise one of three color-coded stats (Brutality red, Tactics purple, Survival green) and gear scales with its colors, pushing each run toward a build identity.
     why_it_works: >-
       Fewer but more impactful items make each run feel different while three colors keep decisions readable mid-action.
-    patterns: [ pick-one-of-few, themed-power-sources ]
+    patterns: [ themed-power-sources ]
     confidence: medium
     evidence:
       - type: wiki
@@ -81,7 +81,7 @@ fun_factors:
       Level generation is about 50/50 random and hand-curated, stitching hand-designed room chunks; enemy placement was reworked to avoid unwinnable combinations. Boss Cells (0-5) add stacking difficulty and new content.
     why_it_works: >-
       Variety without unfairness keeps runs fresh while preserving trust; Boss Cells provide a long, clear mastery ladder.
-    patterns: [ incremental-difficulty-ladder, random-section-assembly ]
+    patterns: [ random-section-assembly, incremental-difficulty-ladder ]
     confidence: high
     evidence:
       - type: interview

@@ -28,7 +28,7 @@ fun_factors:
       Each ball bounces off walls and enemies many times per throw, so one shot produces a cascade of hits; area-of-effect ball types (burn, poison, explosion) chain across the horde.
     why_it_works: >-
       Physics-driven chains create a 'one input, many hits' cascade with satisfying, unpredictable rhythm, a fresh feel for the auto-attack genre.
-    patterns: [ low-input-high-output, juicy-core-verb ]
+    patterns: [ low-input-high-output ]
     confidence: medium
     evidence:
       - type: store_page
@@ -40,7 +40,7 @@ fun_factors:
       60+ randomized balls can be equipped and combined via Ball Fusion into hundreds of outcomes.
     why_it_works: >-
       Fusion is a recipe hunt like Vampire Survivors evolutions; uncovering a new combination is a curiosity reward and drives experimentation.
-    patterns: [ hidden-combo-discovery, pick-one-of-few ]
+    patterns: [ hidden-combo-discovery ]
     confidence: high
     evidence:
       - type: store_page
@@ -80,7 +80,7 @@ fun_factors:
       Positioning and aim still matter (angle shots, dodge attacks), but the skill curve plateaus early by design; progress is driven by unlocks and stats across regions with unique hazards and bosses.
     why_it_works: >-
       Low skill ceiling keeps it relaxing and accessible while meta-progress maintains a clear sense of advancing.
-    patterns: [ meta-unlocks, one-more-run ]
+    patterns: [ meta-unlocks ]
     confidence: medium
     evidence:
       - type: interview

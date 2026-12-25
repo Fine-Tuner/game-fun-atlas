@@ -6,38 +6,36 @@ kinds:
 - submission
 - challenge
 tier: core
-description: Pair a warm, safe home loop with an outside threat so players oscillate between preparing and venturing. The threat can come on a visible schedule (night, storm, season) or press in as a fed light radius shrinks.
+description: A warm, safe home loop alternates with a dangerous outside, so players swing between preparing and venturing and each feeling sharpens the other. Variants put the threat on a visible schedule (night, storm, season) or tie safety to a radius the player feeds (campfire light, generator heat).
 why_transferable: Contrast amplifies both emotions; widens a horror game's audience to players who dislike pure horror.
 how_to_apply:
-- Design a cozy base with soft audio and lighting.
-- Make leaving the base necessary for resources.
-- Keep threats scary but non-gory.
-- Show the timer diegetically (sun position, sky tint, dusk sound).
-- Make the safe zone radius a direct function of an upgradable resource.
-- Make the transition visible (light, music) so the rhythm reads without UI.
+- Build a cozy base with soft audio and lighting, and make leaving it necessary for resources.
+- "Show the coming danger diegetically: sun position, sky tint, dusk sound, an announced wave."
+- Tie the safe zone to an upgradable resource (feed the fire to widen the light).
+- Make the transition audible and visible so the rhythm reads without UI.
+- Keep threats scary but non-gory if the audience is young.
 pitfalls:
 - Too cozy kills tension.
 - Too scary loses young players.
+- Once the base is maxed, nights become repetitive (99 Nights in the Forest late runs, Kingdom rebuilds).
+twist_example: In a strategy board game, each round ends with a night card that raids unlit districts, so players spend the day spreading lanterns.
 keywords:
-- safe home, dangerous outside
-- tension-calm alternation
-- scheduled danger cycle
-- light radius as safety and progress
-- cozy horror hybrid
-- tension calm alternation
+- safe home dangerous outside
+- tension and calm
+- day night cycle
 - night as deadline
-- day build night defend
-- light radius as safety
-- central life support radius
+- light radius
+- cozy horror
 - 안전한 집과 위험한 바깥
-- 긴장과 휴식의 교대
-- 예고된 위험 주기
-- 빛 반경이 곧 안전
+- 낮밤 주기
+- 빛 반경
+- 긴장과 휴식
 related:
-- invisible-tutorial
-- depth-as-progression
-- material-tier-ladder
-- new-toy-every-level
+- daily-cycle-pacing
+- no-combat-keeps-fear
+- shared-fragile-base
+- gather-then-convert
+- noise-attracts-threat
 fits_categories:
 - survival-sandbox
 - cozy-sim

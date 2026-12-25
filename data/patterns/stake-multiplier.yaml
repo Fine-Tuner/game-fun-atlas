@@ -1,0 +1,45 @@
+id: stake-multiplier
+name: Choose your stake
+ko: 판돈 배수 고르기
+kinds:
+  - sensation
+  - challenge
+tier: situational
+description: 'Before a random action the player chooses how much to stake (x1, x5, x20 rolls), and the payout of whatever happens scales by the same factor. A passive tap becomes a bet the player times: low stakes while far from good spaces, high stakes when a jackpot is close (Monopoly Go''s dice multipliers).'
+why_transferable: Any loop with a repeated random outcome and a consumable resource can gain anticipation and player-owned risk by letting the player size the bet.
+how_to_apply:
+  - Pick a repeated random action that spends a resource (a dice roll, a spin, a cast).
+  - Offer a few stake levels that multiply both cost and payout.
+  - Show the board state that makes a high stake worth it (the next reward space, an event about to trigger).
+  - Make big wins at high stakes loud and visible so the timing feels clever.
+pitfalls:
+  - If the highest stake is always correct, the choice disappears.
+  - Losing a large stake quickly can feel predatory, especially when the resource is sold.
+  - Without visible board information, staking is pure gambling.
+  - Keep the staked resource earnable through play and never sell it directly to minors; real-money staking loops are treated as gambling-like by regulators and app stores. Prefer stakes on a free, regenerating resource.
+twist_example: In a mining game, the player chooses how much dynamite to pack before each blast; more dynamite costs more but multiplies the ore when the blast hits a rich vein marked on the scan.
+keywords:
+  - bet sizing
+  - dice multiplier
+  - stake
+  - wager
+  - risk timing
+  - 판돈
+  - 배수
+  - 주사위 배수
+related:
+  - greed-vs-tempo
+  - push-your-luck-training
+  - known-odds-hidden-order
+  - random-golden-window
+fits_categories:
+  - mobile-casual-competitive
+  - roblox
+  - idle-incremental
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 3
+  market: 4
+debate_note: 'Added after retag review: Monopoly Go''s dice multiplier is a player-sized bet, not covered by greed-vs-tempo''s risk-over-time framing.'

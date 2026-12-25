@@ -60,11 +60,11 @@ fun_factors:
         title: Predicting the Next Big Hits on Roblox (Naavik)
         url: https://naavik.co/digest/predicting-the-next-big-hits-on-roblox/
         needs_verification: false
-    patterns: [ clumsy-body-comedy ]
+    patterns: []
   - kind: discovery
     mechanic: Personal ranks unlock items; limited-time story quests (starting Halloween 2024, centred on the nail technician Lana) and codes add exclusive items; brand events with Charli XCX, Lady Gaga and Wicked For Good.
     why_it_works: Collection depth gives a reason to keep playing between rounds, and narrative events and celebrity collaborations turn a party game into a live service with news hooks.
-    patterns: [ collection-checklist ]
+    patterns: [ rotating-setting-same-rules ]
     confidence: high
     evidence:
       - type: article

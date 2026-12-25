@@ -71,7 +71,7 @@ fun_factors:
         title: Player agency, politics, and narrative design in Disco Elysium (Game Developer, Justin Keenan GDC Podcast)
         url: https://gamedeveloper.com/design/player-agency-politics-and-narrative-design-in-disco-elysium-
         needs_verification: false
-    patterns: [ beliefs-as-equipment ]
+    patterns: []
   - kind: discovery
     mechanic: A small but deep map (Martinaise) with many reasons to revisit characters and locations as skills, time of day and case progress open new lines.
     why_it_works: Density over size means every corner hides writing; returning to a known person with a new clue or a higher skill feels like unlocking a hidden door made of words.

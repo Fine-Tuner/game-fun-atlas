@@ -5,27 +5,37 @@ kinds:
 - challenge
 - sensation
 tier: signature
-description: 'A mental-state meter that, when low, visibly distorts the world and spawns creatures that can hurt you. For example, in Don''t Starve Together: three always-visible meters (health, hunger, sanity) that drain at different rates and interact - eating raw monster meat feeds you but hurts sanity.'
+description: A mental-state meter drains from darkness, monsters and bad choices, and when low it visibly distorts the world and unlocks threats that can hurt you (shadow creatures, ghost hunts). Low sanity is both a warning and a risk/reward zone, turning dread into a resource players must budget.
 why_transferable: Turns an abstract stat into felt atmosphere and a new risk axis.
 how_to_apply:
-- Drain sanity via darkness, monsters, bad food; restore via rest, flowers, cooking.
-- Escalate visual/audio distortion at thresholds before real danger appears.
-- Make some rewards only reachable at low sanity for risk/reward.
+- Define sanity drains (darkness, monster sightings, bad food, time inside) and restores (rest, light, cooking, flowers).
+- Show the meter, or give one role the job of monitoring it, so players can plan around it.
+- Escalate visual and audio distortion at thresholds (e.g. 75%, 50%, 25%) before real danger appears.
+- "Below the last threshold, enable a real threat: creatures that attack, or hunts where doors lock and lights fail."
+- Put some rewards within reach only at low sanity so players choose to go there.
 pitfalls:
-- Visual effects can annoy or cause discomfort; add accessibility options.
-- Low-sanity mechanics that are too punishing make players avoid the content entirely.
+- Visual distortion can annoy or cause discomfort; add accessibility options to reduce effects.
+- Too-punishing low-sanity mechanics make players avoid the content entirely.
+- Once veterans learn the thresholds the dread becomes a checklist (a Phasmophobia criticism).
+- "Ethics: avoid presenting mental illness as monstrous; frame it as fear or exhaustion within the fiction."
+twist_example: In a deep-sea exploration sim, let a pressure-stress meter make the sonar show phantom contacts at low values, some of which turn out to be real predators.
 keywords:
-- sanity as a resource with its own monsters
-- sanity as resource
-- dread meter
-- dont starve together
-- phasmophobia
-- 정신력 자원
+- sanity meter
+- insanity
+- fear meter
+- mental state
+- horror resource
+- hallucination
+- 정신력
+- 광기 게이지
+- 공포 수치
+- 환각
 related:
-- friend-squad-roles
-- noise-attracts-threat
-- mystery-consumable-gamble
 - interlocking-survival-meters
+- noise-attracts-threat
+- slow-burn-unease
+- tension-calm-alternation
+- one-rule-per-monster
 fits_categories:
 - coop-social
 - survival-sandbox

@@ -6,39 +6,36 @@ kinds:
 - submission
 - discovery
 tier: situational
-description: 'Build a space where friends enjoy simply hanging out: a low-attention shared activity (fishing), open toys (chalk, instruments, emotes), or a roleplay stage where every prop is free from the start. A collection layer can come later.'
+description: Give friends a slow, low-attention shared activity (fishing, washing, decorating) or a free stage of props and roles, so the real game is the conversation and the scenes they improvise around it. Variants are the lounge activity (Webfishing), the instant free roleplay toolbox (Brookhaven) and the hangout that later gains a collection layer (Adopt Me).
 why_transferable: Third places need something to do; any multiplayer game can include a lounge activity.
 how_to_apply:
-- Make the core activity simple, slow and penalty-free.
-- Keep the map small so players are near each other.
-- Show chat as speech bubbles above avatars.
-- Start with a place and roles that make hanging out easy.
-- Spawnable props and roles in a menu from second one.
+- Pick one core activity that needs little attention and has no fail state (cast, wait, reel; wash a wall), so hands are busy while mouths are free.
+- Keep the shared space small (everyone within a few seconds' walk) and show chat as speech bubbles over avatars so talk feels located.
+- "Give everything needed to hang out from the first second: props, emotes, roles and outfits in a menu, with nothing gated behind progression."
+- Add open-ended toys (chalk, instruments, harmless slapstick) that let groups make their own screenshot moments.
+- Only once the space is populated, add a light collection or decoration goal (pets, a fish journal) that gives solo players a reason to return without breaking the hangout.
 pitfalls:
-- Public lobbies need moderation tools.
-- Shallow activity leads to drop-off once novelty fades.
-- 'Ethics: Hangouts for minors need strong moderation and chat safety.'
+- "Shallow activity: once the novelty fades, groups leave (Webfishing lost over 99% of its peak players)."
+- Public lobbies degrade into spam and toxicity without host or platform moderation tools.
+- A collection or economy layer that grows too heavy turns the hangout into a grind and pushes out the social part.
+- "Ethics: hangouts for minors need strong moderation, chat filtering and safe defaults."
+twist_example: In a co-op space strategy game, let the crew fish off the airlock between jumps, turning downtime into a social lobby.
 keywords:
-- hangout first
+- hangout
+- social space
 - activity as social excuse
-- social space first, then collect
-- props, not progression
-- social sandbox toys
-- idle hands hangout
-- social space first then collect
-- default hangout network effect
+- roleplay sandbox
 - props not progression
-- instant free toolbox
-- 먼저 어울리는 공간
-- 수다 떨 핑계가 되는 활동
-- 먼저 놀이터, 그다음 수집
-- 성장 말고 소품
+- third place
+- 어울리기
+- 수다 떨 핑계
+- 롤플레이 놀이터
 - 함께 노는 장난감
 related:
-- care-builds-attachment
+- visible-status-in-shared-spaces
+- proximity-voice-as-mechanic
+- shareable-creations
 - collection-checklist
-- show-the-odds
-- three-word-rules
 fits_categories:
 - cozy-sim
 - roblox

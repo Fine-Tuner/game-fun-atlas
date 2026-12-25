@@ -4,24 +4,36 @@ ko: 고정된 단 하나의 방어탑
 kinds:
 - challenge
 tier: signature
-description: Remove placement from tower defence - a single tower sits at the centre - and move all strategy into the upgrade economy, cards and modules. The visible result is how many waves the lone tower survives, which becomes the score.
+description: "Remove placement from tower defence: one tower sits fixed at the centre and fires automatically, and all strategy moves into the upgrade economy, perks, cards and modules. The visible result - how many waves the lone tower survives - becomes the single score to beat. The Tower - Idle Tower Defense is the reference."
 why_transferable: Subtracting a genre's spatial layer can reveal a simpler, more readable core.
 how_to_apply:
-- Fix the hero/tower position.
-- Express all choices as upgrades, perks and loadouts.
-- Make the wave count the single score.
+- Fix the defender's position and automate its attacks, so the field reads at a glance.
+- "Express every choice as an upgrade, perk, card or module, split across time scales: in-run cash (seconds), permanent workshop coins (sessions), real-time labs (days)."
+- Make the wave reached the single score on every game-over screen, next to the previous best.
+- Make upgrades visibly change the field (more projectiles, ultimate-weapon effects, the tower lasting longer), so menu choices have on-screen consequences.
+- Let runs continue unattended for long farming sessions, and add scheduled tournaments for social stakes.
 pitfalls:
-- Feels like watching if upgrades lack visible impact.
+- Feels like watching rather than playing if upgrades lack visible impact.
 - Strategy hidden in menus can feel abstract without visible change on the field.
+- Exponential late costs and long lab timers read as pay-to-progress when gems speed them up.
+twist_example: In a survival-horror game, the player defends one lighthouse from a fixed spot all night and spends the day's scavenged parts on its lamp, so every choice is about what the light can do.
 keywords:
 - single fixed defender
+- one tower defence
+- idle tower defense
+- fixed turret
+- wave count score
 - the tower
 - 고정된 단 하나의 방어탑
+- 방치형 타워 디펜스
+- 타워 하나
+- 웨이브 기록
 related:
-- prestige-reset
-- slot-budget-loadout
 - single-number-to-beat
+- slot-budget-loadout
+- prestige-reset
 - offline-progress-return-gift
+- low-input-high-output
 fits_categories:
 - idle-incremental
 cost: low

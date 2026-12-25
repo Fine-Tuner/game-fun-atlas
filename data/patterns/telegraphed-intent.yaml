@@ -4,35 +4,36 @@ ko: 적 의도 공개
 kinds:
 - challenge
 tier: core
-description: Show what enemies (or the system) will do next, including targets and resolution order, so each turn is a solvable puzzle; a short fixed turn count with bonus objectives keeps it tight.
+description: The game shows what each enemy (or the system) will do next, including targets, damage and the order things resolve, so every turn becomes a solvable puzzle instead of a gamble. Losses read as the player's own mistake, which drives retries rather than rage-quits; real-time versions use a clear wind-up animation or an audio cue with one known counter.
 why_transferable: Showing the next threat turns luck into planning in any combat system.
 how_to_apply:
-- Display the next action and its magnitude in a compact icon.
-- Use the information to create dilemmas (block now vs. attack now).
-- Let some intents be hidden or uncertain at higher difficulties for tension.
-- Display each enemy's next attack as a tile or arrow overlay with damage numbers.
-- Set a fixed turn count per battle.
+- Decide what to reveal, next action, magnitude and target at minimum, and in tactical games the resolution order too.
+- Show it in a compact icon or overlay right on the enemy or target tile (a sword with "12x2", an arrow onto a building), and preview the result when the player hovers a move.
+- Build dilemmas from the information, block now or kill the attacker, protect the objective or the unit, so knowing does not make the answer obvious.
+- In real time, give each threat one distinct wind-up or sound and one counter, so the first death is a scare and the third is mastery.
+- Keep some uncertainty elsewhere (card draws, rewards, a few unknown intents at higher difficulty) so full information does not become dry.
 pitfalls:
-- Full information can make puzzles solvable and dry; keep some randomness in draws or rewards.
-- Icons must be learnable; too many symbols become noise.
+- Full information can make fights feel solved rather than played for players who like improvising under uncertainty (an Into the Breach criticism).
+- Too many icons become noise; cut abilities testers cannot read, as Into the Breach's team did.
+- Edge cases in resolution order and environmental effects still cause frustrating misreads; preview the full outcome, not just the attack.
+twist_example: In a dating sim, each character's next mood is shown as a small icon above their head before you speak, so conversations become a puzzle of choosing the right topic in the right order.
 keywords:
 - telegraphed intent
-- perfect-information puzzle combat
-- fixed-turn survival clock
-- perfect information puzzle combat
-- clarity over cool
-- fixed turn survival clock
-- plants vs zombies
-- bloons td 6
+- enemy intent icons
+- perfect information combat
+- attack preview
+- readable wind-up
 - slay the spire
+- into the breach
 - 적 의도 공개
 - 모든 정보 공개 퍼즐 전투
-- 정해진 턴만 버티기
+- 공격 예고
 related:
 - counter-property-enemies
+- one-rule-per-monster
 - single-undo-per-encounter
 - protect-the-bystanders
-- incremental-difficulty-ladder
+- displacement-over-damage
 fits_categories:
 - roguelite
 - coop-social
@@ -46,4 +47,4 @@ scores:
   psychology: 5
   transfer: 4
   market: 3
-debate_note: Merged perfect-information puzzle combat, fixed-turn survival clock here because they deliver the same mechanic and feeling.
+debate_note: Merged perfect-information puzzle combat, fixed-turn survival clock here because they deliver the same mechanic and feeling. The fixed-turn survival clock (Into the Breach's 4-5 turn battles) is really a separate pacing mechanic and was dropped from the steps.

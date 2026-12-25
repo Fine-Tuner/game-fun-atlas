@@ -1,0 +1,47 @@
+id: banked-power-meter
+name: Banked power meter
+ko: 모아 쓰는 강화 게이지
+kinds:
+- challenge
+- sensation
+tier: core
+description: 'A meter fills from normal play and is spent on empowered versions of the moves the player already knows (charged attacks, EX moves, a super), so combat gains a second rhythm: spend now for a strong answer, or bank it for a bigger moment. Variants are a mana-style bar that turns every input into an optional Omega version (Hades II''s Magick) and a card meter filled by parries and spent on EX shots or a full Super (Cuphead).'
+why_transferable: Any game with a small set of repeated actions can add a spend-or-save layer on top without new buttons, and the decision stays readable in fast play.
+how_to_apply:
+- Pick two or three existing moves and design a stronger, visibly different empowered version of each, triggered by holding or a modifier rather than a new button.
+- Fill the meter from actions you want to encourage (hits, parries, risky positioning), not from passive time, so aggression and skill feed it.
+- Show the meter in chunks (cards, segments) so players can plan 'one EX now or wait for the full super'.
+- Make a full-meter spend clearly better than several small spends in some situations and worse in others, so banking is a real choice.
+- Let upgrades or build choices modify the empowered versions, so the meter becomes part of the build instead of a fixed bonus.
+pitfalls:
+- If the meter is always spent the moment it fills, there is no decision; give a reason to bank.
+- Empowered moves that are simply bigger numbers feel flat; change their shape or effect.
+- A meter that also gates healing competes in a confusing way unless that trade is the point (see offense-funds-healing).
+- Too many meters on screen split attention in fast action.
+twist_example: In a cooking rush game, flawless orders fill a 'chef focus' bar that can be spent on a single instant dish or saved for a full-kitchen slow-motion when the dinner rush peaks.
+keywords:
+- super meter
+- EX move
+- charged attack
+- magick bar
+- spend or save
+- resource-gated power
+- 모아 쓰는 기술
+- 강화 게이지
+- 필살기 게이지
+related:
+- offense-funds-healing
+- out-of-turn-ultimate
+- juicy-core-verb
+- slot-budget-loadout
+fits_categories:
+- roguelite
+- action-platformer
+- mobile-casual-competitive
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 5
+  market: 3
+debate_note: 'Added after retag review: Hades II''s Magick and Cuphead''s super meter had no home; offense-funds-healing only covers meters that compete with healing.'

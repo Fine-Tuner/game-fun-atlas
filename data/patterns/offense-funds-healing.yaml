@@ -6,37 +6,35 @@ kinds:
 - sensation
 - expression
 tier: situational
-description: The resource used to survive is earned by aggression or competes with another use (heal or cast, burn as a weapon or as movement fuel), so every spend is a decision and passivity is punished.
+description: The resource you need to survive is earned by aggression and competes with another use (heal or cast a spell, shoot the gun or discard it for a jump), so every spend is a decision and passivity starves you. Variants are meter-on-hit healing (Hollow Knight's Soul), a lumpy full-meter burst heal (Silksong's Bind), parry-into-meter (Cuphead) and dual-use pickups (Neon White's Soul Cards).
 why_transferable: Coupling defense to offense removes turtling and makes every encounter a rhythm of earning and cashing in.
 how_to_apply:
-- Fill a meter on successful hits.
-- Spend the meter on a heal that takes time and leaves the player vulnerable.
-- Optionally share the meter with offensive spells to create a spend dilemma.
-- Require a full gauge, heal e.g. 3 HP at once.
-- Pair each offensive item with a single-use mobility effect consumed on use.
+- Pick one resource and fill it only through risky play (landing hits, parrying, picking up items in danger).
+- Give it two uses that compete, typically survival (heal, movement) versus offence (spell, super, ammo).
+- Make the survival use costly in time or position (a 1-second stationary heal, a full meter for 3 HP at once) so it must fit a gap in the enemy's pattern.
+- Show the meter and both prices at a glance so the spend dilemma is legible mid-fight.
+- Tune enemy recovery windows so a skilled player can always find one safe moment to cash in.
 pitfalls:
-- If heals are too slow, cautious players are locked out; tune the channel time to boss gaps.
-- Defensive players are punished even when cautious play is appropriate.
+- If heals are too slow, cautious players are locked out; tune channel time to boss gaps.
+- Defensive play is punished even where caution is the right call.
+- If one use is clearly better, the dilemma collapses into a single habit.
+twist_example: In a tactics game, morale earned by successful attacks can either rally wounded units or power a special charge, so a squad that holds back slowly loses both.
 keywords:
-- resources that pull two ways
 - offense funds healing
-- burst heal on full meter
-- dual-use resource (shoot or discard)
-- parry into meter
-- risky heal window
 - dual use resource
-- sacrifice for mobility
-- hades ii
-- cuphead
-- 두 방향으로 당기는 자원
-- 공격해야 회복 자원이 찬다
-- 가득 차야 한 번에 회복
-- 쏠지 이동에 쓸지
+- meter on hit
+- burst heal
+- parry meter
+- hollow knight soul
+- 공격해야 회복
+- 두 방향 자원
+- 가득 차야 회복
+- 쏠지 이동할지
 related:
-- slot-budget-loadout
-- opt-in-challenge-layers
-- extract-or-lose-it
-- single-number-to-beat
+- greed-vs-tempo
+- telegraphed-intent
+- sacrifice-economy
+- move-or-shoot-tension
 fits_categories:
 - roguelite
 - action-platformer

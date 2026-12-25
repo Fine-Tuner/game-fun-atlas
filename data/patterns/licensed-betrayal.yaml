@@ -5,35 +5,37 @@ kinds:
 - fellowship
 - challenge
 tier: signature
-description: A secret role or bluffing rule gives players permission to lie to friends' faces. Structure it as an action phase that silently produces alibis and a short talk phase, with players identified by sayable colours or shapes.
+description: "A hidden role or bluffing rule gives players permission to lie to friends' faces, and a reveal (an ejection screen, a card flip) pays off every lie. The strongest structure pairs an action phase whose busywork silently generates alibis with a short, timed talk phase, and identifies players by sayable colours or shapes. Variants: hidden-role deduction (Among Us) and open bluffing over face-down claims (Liar's Bar)."
 why_transferable: Breaking a social norm in a protected space is a universal pleasure; any group game can add a hidden-claim layer.
 how_to_apply:
-- Assign a hidden role or require hidden claims (face-down cards, alibis).
-- Make the lie verifiable later (ejection reveal, card flip) so there is a payoff moment.
-- Keep rounds short so grudges stay playful.
-- Give players spatial busywork that spreads them out and makes their positions observable.
-- Give each player one distinct colour or symbol shown everywhere.
-- Make tasks spatial so positions become alibis.
+- Give a secret role to a minority (about 1 in 5 players) or make every claim face-down and challengeable.
+- Build an action phase in which players spread out on mundane tasks; the tasks exist to create alibis and observable positions, and a few visible tasks act as hard proof.
+- Give the liars a toolkit to manufacture doubt and opportunity (sabotage, secret movement, a cooldown-limited kill, a bluff call) so their role feels like planning, not just hiding.
+- Restrict talk to short timed meetings (about 60-120 seconds) so observations become private knowledge traded under pressure.
+- Reveal the truth after each vote or challenge with a clear screen or card flip.
+- Keep rounds short (5-15 minutes) and identities sayable ("Red", "the fox") so grudges stay playful.
 pitfalls:
-- Public lobbies with strangers lack the social stakes; it works best among people who know each other.
-- Lies with no reveal leave players unsatisfied.
+- Long rounds turn playful grudges into real resentment.
+- Needs a social group or voice chat; with strangers it degrades into silence, griefing or cheating.
+- Loud or experienced players can dominate meetings, and a solved meta (hard clears, fixed callouts) kills bluffing.
+twist_example: In a co-op farming game, one player secretly works for a rival corporation and must quietly sink the harvest quota while appearing to help, revealed at the season's end audit.
 keywords:
 - licensed betrayal
-- alibi-generating phase plus argument phase
+- hidden role
+- social deduction
+- bluffing
+- alibi phase
 - sayable identities
-- hidden role asymmetry
-- evidence generating phase
-- busywork as alibi
 - among us
-- liars bar
 - 허락된 배신
-- 알리바이 만들기와 토론 단계
-- 부르기 쉬운 정체성
+- 마피아식 정체 숨기기
+- 거짓말 허락
 related:
 - host-tunable-ruleset
-- escalating-consequence-roulette
-- instantly-readable-clip
 - dead-chat-commentary
+- instantly-readable-clip
+- tiny-hidden-role-round
+- proximity-voice-as-mechanic
 fits_categories:
 - coop-social
 cost: low

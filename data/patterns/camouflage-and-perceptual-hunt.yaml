@@ -5,24 +5,34 @@ kinds:
 - expression
 - challenge
 tier: signature
-description: 'Hiders paint their own blank bodies with an eyedropper and brush to blend into the environment, making hiding a craft skill. For example, in MECCHA CHAMELEON: hiders start as white characters and use a brush, eyedropper and metallic/roughness sliders to paint themselves to match the stage, then choose a pose to complete the illusion.'
+description: Hiders start as blank figures and paint themselves with an eyedropper and brush to blend into the stage, while seekers scan for pattern breaks, mismatched shading and odd silhouettes before a timer runs out. Hiding becomes a craft with pride of authorship, and seeking becomes a timed spot-the-difference puzzle with screams on both sides.
 why_transferable: Turning a defence into a creative act raises investment; applicable to disguise, stealth or drawing games.
 how_to_apply:
-- Start avatars as blank white bodies; provide an eyedropper, brush and material sliders.
-- Use varied textures and lighting so shading matters.
-- Add a pose menu to break the human silhouette.
+- Start hiders as plain white bodies with an eyedropper, a brush and 1-2 material sliders (roughness, metallic); a one-colour fill must work, but light-aware shading should beat it.
+- Build stages with varied textures and a clear light source so shading and shadows matter.
+- Give a short paint phase (about 60-90 s), then a pose menu to break the human silhouette.
+- Give seekers a timed hunt (e.g. 3-4 minutes) with a cost for wrong guesses so careful scanning beats spam-clicking.
+- End the round with a reveal of each hider's paint job so good work gets an audience.
 pitfalls:
-- Shader or client-side tricks enable cheating (invisible players); validate on server.
-- Seekers may get frustrated if hiding becomes too strong; balance with tools or time.
+- Client-side shader tricks let cheaters turn nearly invisible; validate appearance on the server.
+- If hiding becomes too strong, seekers give up; tune with time, scanning tools or a late-round hint.
+- Depth beyond the core loop is thin and copycats appear fast; plan map rotation or workshop support.
+- Unstable public servers that close mid-round wipe out the players' paint investment.
+twist_example: In a stealth heist game, the infiltrator recolours a borrowed uniform to match a gala's lighting and dress code, and guards must spot the one guest who does not quite fit.
 keywords:
-- paint-yourself camouflage and perceptual hunt
-- paint yourself camouflage
-- craft as defense
+- camouflage
+- paint yourself
+- hide and seek
+- perceptual hunt
+- spot the difference
 - meccha chameleon
-- 직접 칠하는 위장과 찾기
+- 위장
+- 숨바꼭질
+- 직접 칠하기
+- 틀린 그림 찾기
 related:
 - host-tunable-ruleset
-- dead-chat-commentary
+- asymmetric-1-vs-many
 - shareable-creations
 - instantly-readable-clip
 fits_categories:

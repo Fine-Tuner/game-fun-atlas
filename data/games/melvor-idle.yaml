@@ -72,7 +72,7 @@ fun_factors:
         title: PC Gamer (2021) - Melvor uses zero prestige mechanics
         url: https://www.pcgamer.com/jagex-to-publish-runescape-inspired-idle-game-melvor-idle
         needs_verification: false
-    patterns: [ incremental-difficulty-ladder ]
+    patterns: [ opt-in-challenge-layers ]
 hooks: [ low_price, word_of_mouth, early_access_iteration, free_updates ]
 success_signals:
   - signal: 600,000+ downloads and over 1 million unique players across platforms by October 2021; later reported 1M+ units sold

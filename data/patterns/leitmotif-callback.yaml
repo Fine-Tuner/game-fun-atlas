@@ -1,0 +1,45 @@
+id: leitmotif-callback
+name: Leitmotif callbacks
+ko: 주제 선율 되부르기
+kinds:
+- sensation
+- narrative
+tier: situational
+description: Each important character or place has a short musical theme that recurs in quiet moments, then returns rearranged at the climax of that relationship, usually their battle or farewell. Hearing a familiar tune transformed makes the encounter feel like the culmination of everything before it (Undertale).
+why_transferable: Any game with recurring characters can deepen emotional payoff cheaply by planning music as callbacks rather than as separate tracks.
+how_to_apply:
+- Write a short, hummable theme for each major character or place.
+- Play it in low-key versions whenever they appear, so players learn it without noticing.
+- Rearrange it for the climax (battle, betrayal, goodbye) with a new tempo or instrumentation.
+- Hold back the most dramatic version for the single moment it matters most.
+pitfalls:
+- Too many themes blur together; limit them to the most important characters.
+- Overusing the theme wears it out before the payoff.
+- A climax without the callback feels flat once players expect it.
+twist_example: In a farming sim, each villager's walking theme plays faintly near their house, and the wedding or funeral scene uses a full orchestral version of it.
+keywords:
+- leitmotif
+- musical theme
+- remix
+- soundtrack callback
+- emotional music
+- 라이트모티프
+- 주제 선율
+- 음악 변주
+related:
+- juicy-core-verb
+- relationship-meter-events
+- reactive-dialogue-priority-queue
+- soft-presentation-of-dark-themes
+fits_categories:
+- narrative-puzzle
+- action-platformer
+- cozy-sim
+- mobile-rpg-idle
+cost: medium
+scores:
+  producer: 3
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: 'Added after retag review: Undertale''s soundtrack factor lost juicy-core-verb and had no audio-narrative pattern to replace it.'

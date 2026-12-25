@@ -6,38 +6,37 @@ kinds:
 - expression
 - fellowship
 tier: core
-description: Specific combinations of items, cards or tools produce special results that are not fully explained up front (fusions of maxed items, a tool's undocumented second use), so finding one feels like personal discovery.
+description: Specific combinations of items, cards, ingredients or tools produce special results that the game hints at but does not list, so finding one feels like a personal invention and becomes something to share. Variants include fusion recipes (a maxed weapon plus a specific passive evolves), and multi-use tools whose second, unexplained use is the combo.
 why_transferable: Undocumented combinations create discovery and community sharing in any game with items, ingredients or cards.
 how_to_apply:
-- Hint that combos exist (silhouettes, blanks in a collection) without listing recipes.
-- Make the payoff of a discovered combo dramatic and visible.
-- Record discovered combos so the player can re-aim for them.
-- Define pairs that fuse into evolved forms.
-- Build tools as physical objects with general behaviours, not single key functions.
-- Hide 5-10 combos among 30 items and make each visually distinctive when triggered.
+- Build items with general, readable behaviours (fire burns grass, a frisbee can be ridden) so combinations are guessable rather than arbitrary.
+- Hide a small set of special combos among the pool (for example 5-10 among 30-60 items) and signal that they exist with blanks in a collection grid or silhouettes, without listing recipes.
+- Make each discovery dramatic and visible, a new sprite, a sound sting, a big jump in power or price.
+- Save discovered combos to a recipe book or codex so the player can aim for them in later runs.
+- Leave a gentle in-game hint path (an NPC rumour, a vague item description) for players who will not open a wiki.
 pitfalls:
-- Recipes so obscure that only wikis reveal them frustrate players who don't use wikis.
-- One dominant combo makes every run the same.
-- Most players go to wikis; can frustrate those who want clarity.
+- Recipes so obscure that only wikis reveal them push most players to external sites, which even The Binding of Isaac's designer disliked.
+- One dominant combo makes every run the same; rotate offers or balance often.
+- Once recipes are solved by guides, discovery fun drops (Schedule I mixing); keep some randomness in what is offered.
+- Too many interacting effects become unreadable visual noise in late runs.
+twist_example: In a cosy gardening game, planting two specific flowers side by side occasionally grows a hybrid bloom that fills an empty slot in your seed album.
 keywords:
 - hidden combo discovery
-- capstone fusion
-- multi-use tools, unexplained
-- undocumented effects to share
-- fusion recipes
-- fusion capstone upgrade
-- multi use tools unexplained
-- tool not key
-- hades
-- balatro
+- secret recipes
+- fusion evolution
+- synergy discovery
+- multi-use tools
+- recipe book
 - 숨은 조합 발견
-- 최종 강화 융합
+- 진화 조합
+- 시너지 발견
 - 설명 없는 다용도 도구
 related:
-- meta-unlocks
-- power-fantasy-escalation
+- collection-checklist
+- multiplicative-scoring-engine
 - pick-one-of-few
-- shop-between-waves
+- rules-as-objects
+- interlocking-abilities
 fits_categories:
 - roguelite
 - survival-sandbox

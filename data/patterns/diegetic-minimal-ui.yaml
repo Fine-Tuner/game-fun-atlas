@@ -5,32 +5,36 @@ kinds:
 - sensation
 - challenge
 tier: situational
-description: Show critical state on the character or world (hair colour for dash, no boss health bar) instead of HUD numbers, so players watch the game rather than meters.
+description: "Show critical state on the character or in the world (Celeste's hair colour for the dash, a handheld EMF needle, frost creeping over the screen) instead of HUD numbers, so players keep their eyes on the action and the interface itself carries mood. Variant: hiding the boss health bar so players watch tells, then showing progress only after death (Cuphead)."
 why_transferable: Keeps eyes on the action in any fast game.
 how_to_apply:
-- Pick one critical binary or small-count resource.
-- Map it to a highly visible part of the character.
-- Show interface elements only when needed (contextual prompts) and keep the rest in the world.
-- Communicate damage through boss visuals (cracks, phase transitions).
+- List the HUD elements and pick the 1-3 the player must read mid-action (dash charge, boss health, temperature).
+- "Map each to a highly visible part of the character or world: a colour change for a binary resource, cracks or phase changes for boss health, creeping frost for cold, a held device for detection."
+- Give every diegetic cue a second channel (sound, shape or particles) so it survives colour blindness and busy scenes.
+- Show the remaining interface only in context (a climb prompt at the ladder) and fade it after use.
+- If you hide a number during play, return it at a calm moment, such as a post-death progress line with phase markers.
 pitfalls:
-- Colorblind players need a second cue (shape, particles).
-- Important information can be missed if it is only diegetic.
+- Colour-only cues fail colour-blind players.
+- Important information can be missed if it is only diegetic; GameSpot felt Cuphead failed to show progress.
+- Low-fidelity or dark visuals can make world cues hard to read.
+- In number-heavy genres, hiding values frustrates optimisers who then rely on wikis or mods.
+twist_example: In a city-builder, show unhappiness through graffiti, shuttered shops and emptier streets instead of a happiness percentage.
 keywords:
-- diegetic and minimal ui
-- hide boss hp to keep eyes on tells
-- character as resource ui
-- diegetic environmental hud
-- hide hp to focus on tells
-- cuphead
-- lethal company
-- phasmophobia
-- 세계 안에 녹인 최소 UI
+- diegetic ui
+- minimal hud
+- no health bar
+- hidden boss hp
+- character as ui
+- in-world interface
+- contextual prompts
+- 디에제틱 UI
+- 최소 HUD
 - 보스 체력 숨기기
 related:
-- proximity-voice-as-mechanic
-- dead-chat-commentary
-- opt-in-challenge-layers
-- friend-squad-roles
+- telegraphed-intent
+- juicy-core-verb
+- slow-burn-unease
+- invisible-tutorial
 fits_categories:
 - coop-social
 - action-platformer

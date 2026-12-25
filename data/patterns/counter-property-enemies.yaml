@@ -4,31 +4,35 @@ ko: 특정 대응이 필요한 적 속성
 kinds:
 - challenge
 tier: situational
-description: Enemies carry properties (camo, armour, immunity) that need specific counters, signalled by colour and silhouette so even casual players pick the right tool at a glance.
+description: Enemies carry properties (camo, armour, magic immunity) that only specific tools counter, and each property is signalled by colour and silhouette so even casual players pick the right answer at a glance. It turns loadout and placement into a readable planning puzzle; a variant reads affinities straight from character colour, so casuals match colours while experts optimise teams.
 why_transferable: Composition decisions are interesting in any squad/loadout game.
 how_to_apply:
-- Define 4-6 properties with clear visual tells.
-- Introduce each gradually and preview them before waves.
-- Give at least two counters per property so builds stay flexible.
-- Use few types with strong color coding.
+- Define 4-6 properties, each with one strong visual tell (colour, shape, silhouette) that reads at thumbnail size.
+- Give every property at least two counters from different tool families so builds stay flexible.
+- Introduce one property at a time with a safe first encounter, then mix them.
+- Preview upcoming properties before each wave or stage so a loss teaches a lesson rather than feels random.
+- Late-game, combine properties on single enemies (armoured and camo) to test full builds.
 pitfalls:
-- Hard counters can feel unfair without preview.
-- Too many properties make compositions mandatory.
+- Hard counters without preview feel unfair; a surprise camo wave ends runs for reasons the player could not see.
+- Too many properties make one composition mandatory and kill experimentation.
+- Muddy art or similar colours break the at-a-glance promise.
+twist_example: In a farming sim, pests have visible traits (burrowing, flying, nocturnal) that each need a different defence, so planning the field becomes the strategy.
 keywords:
-- counter-property enemies
-- readable affinity colors
 - counter property enemies
-- form follows function units
-- plants vs zombies
+- rock paper scissors threats
+- readable affinity colors
+- enemy immunity
 - bloons td 6
-- honkai star rail
-- 특정 대응이 필요한 적 속성
+- plants vs zombies
+- 적 속성 상성
 - 한눈에 읽히는 상성 색
+- 대응 유닛
 related:
-- out-of-turn-ultimate
 - telegraphed-intent
-- soft-presentation-of-dark-themes
-- interface-as-progression
+- one-rule-per-monster
+- slot-budget-loadout
+- shop-between-waves
+- incremental-difficulty-ladder
 fits_categories:
 - strategy-tactics
 - mobile-rpg-idle

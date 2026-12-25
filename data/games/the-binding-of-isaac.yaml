@@ -47,7 +47,7 @@ fun_factors:
       A layered unlock tree. Beating Mom reveals a new chapter; beating chapters with each character unlocks items, characters, challenges and endings; Rebirth and its expansions push the total past 700 items and dozens of endings.
     why_it_works: >-
       Each victory reveals that the game is bigger than you thought, a repeated curiosity gap that sustains hundreds of hours.
-    patterns: [ meta-unlocks, collection-checklist, one-more-run, the-game-keeps-getting-bigger ]
+    patterns: [ the-game-keeps-getting-bigger, meta-unlocks, achievement-gated-unlocks ]
     confidence: high
     evidence:
       - type: postmortem
@@ -93,7 +93,7 @@ fun_factors:
         title: Game Developer – Postmortem (theme helped it stand out)
         url: https://www.gamedeveloper.com/business/postmortem-mcmillen-and-himsl-s-i-the-binding-of-isaac-i-
         needs_verification: false
-    patterns: [ the-game-keeps-getting-bigger ]
+    patterns: [ soft-presentation-of-dark-themes ]
   - kind: fellowship
     mechanic: >-
       Shareable seeds, Afterbirth+ mod support, a fan expansion (Antibirth) absorbed into the official Repentance, and Repentance+ online co-op.

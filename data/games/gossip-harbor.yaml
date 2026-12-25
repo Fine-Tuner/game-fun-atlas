@@ -44,7 +44,7 @@ fun_factors:
         title: "Finding Genre Success: the Case of Gossip Harbor (Deconstructor of Fun)"
         url: https://www.deconstructoroffun.com/blog/2024/8/19/finding-genre-success-the-case-of-gossip-harbor
         needs_verification: false
-    patterns: [ duplicate-merge-ladder, offline-progress-return-gift ]
+    patterns: [ duplicate-merge-ladder, satisfying-visible-cleanup ]
   - kind: challenge
     mechanic: Limited board slots and energy force planning of what to keep, sell or merge; orders refresh on a cooldown so a session can end with hard orders and the next starts with easy ones.
     why_it_works: Light spatial planning gives an optimisation itch without failure states. Ending on unfinished hard orders creates a Zeigarnik-style pull to return, while opening with easy wins makes re-entry pleasant.
@@ -54,11 +54,11 @@ fun_factors:
         title: "Finding Genre Success: the Case of Gossip Harbor (Deconstructor of Fun)"
         url: https://www.deconstructoroffun.com/blog/2024/8/19/finding-genre-success-the-case-of-gossip-harbor
         needs_verification: false
-    patterns: [ duplicate-merge-ladder, offline-progress-return-gift ]
+    patterns: [ daily-cycle-pacing ]
   - kind: expression
     mechanic: Each restaurant decoration offers three designs with free switching at any time.
     why_it_works: Low-stakes personal choice gives ownership of the space without punishing taste experiments, which suits an audience that enjoys home-makeover fantasy.
-    patterns: [ pick-one-of-few, free-revision ]
+    patterns: [ free-revision ]
     confidence: medium
     evidence:
       - type: article
@@ -75,7 +75,7 @@ fun_factors:
         url: https://naavik.co/digest/gossip-harbors-meteoric-rise-in-merge/
         needs_verification: false
         note: 41 vs 32 sessions and 186 vs 128 minutes per week compared with Travel Town.
-    patterns: [ rotating-setting-same-rules, familiar-ruleset-as-onboarding ]
+    patterns: [ rotating-setting-same-rules ]
 
 hooks: [ short_session, free_updates ]
 

@@ -40,7 +40,7 @@ fun_factors:
   - kind: expression
     mechanic: Support deck of 6 cards whose characters appear on training tiles; bonded supports give friendship training; the inheritance system pulls blue, pink and green sparks from two parent horses.
     why_it_works: The collection is the build — deck choice changes every run's possibilities. Korean critics single out the relationship web between supports as what maximises the fun of training.
-    patterns: [ meta-unlocks, collectibles-as-workforce, legacy-from-past-runs ]
+    patterns: [ collectibles-as-workforce, legacy-from-past-runs ]
     confidence: medium
     evidence:
       - type: article
@@ -60,7 +60,7 @@ fun_factors:
         title: PocketGamer.biz interview — concerts as victory lap
         url: https://www.pocketgamer.biz/umamusume-to-be-honest-we-werent-sure-how-a-game-inspired-by-japanese-horse-racing-culture-would-be-received-overseas/
         needs_verification: true
-    patterns: [ watch-the-machine-run ]
+    patterns: [ watch-the-machine-run, post-clear-highlight-replay ]
   - kind: narrative
     mechanic: Each trainee is based on a real racehorse; her personality, rivalries and scenario goals echo the real horse's career, including injuries and comebacks.
     why_it_works: Real history adds stakes and in-jokes; players can rewrite famous defeats, which creates strong emotional investment and fan culture (e.g., Haru Urara).
@@ -70,7 +70,7 @@ fun_factors:
         title: Punished Backlog — the appeal of Umamusume
         url: https://punishedbacklog.com/appeal-of-umamusume/
         needs_verification: false
-    patterns: [ familiar-ruleset-as-onboarding ]
+    patterns: [ familiar-ruleset-as-onboarding, owned-cast-attachment ]
   - kind: discovery
     mechanic: Random events and hidden conditions per trainee, with hundreds of skills and event branches.
     why_it_works: Each run surfaces new scenes and choices; variety keeps the roguelite fresh until repetition sets in.

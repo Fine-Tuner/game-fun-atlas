@@ -5,34 +5,35 @@ kinds:
 - challenge
 - fantasy
 tier: core
-description: Split play into a gathering phase and a converting phase linked by the same resource, with skills that feed each other so every catch matters later.
+description: "Play splits into a gathering phase and a converting phase linked by the same resource: what you bring back limits what you can make or serve, and what you make strengthens the next trip. Variants are a day/night split (Dave the Diver's dive and restaurant), a dungeon-and-base pair (Cult of the Lamb) and interlocking skill chains where one skill's output is another's input (Melvor Idle)."
 why_transferable: Purpose-tagged gathering and alternating rhythm work in many genres, from shooters with base phases to farming games.
 how_to_apply:
-- Make phase A risky or exploratory (dive, dungeon) and phase B a service or crafting rush.
-- Let phase B's options be limited by what phase A produced.
-- Add requests (VIPs, orders) that send players back to A for specific items.
-- Design 6+ skills with input/output chains.
-- Make each phase's failure still produce something for the other, so neither feels like a tax.
+- Make phase A risky or exploratory (a dive, a dungeon, a gathering skill) and phase B a service or crafting rush.
+- Separate the phases in time; Dave the Diver's prototype that mixed them lost focus.
+- Limit phase B's options to what phase A produced (tonight's menu is this morning's catch).
+- Add requests (VIP orders, contracts) that send players back to A for specific items.
+- Make a failed phase still yield something for the other, and let B's upgrades make A stronger.
 pitfalls:
-- If one phase is much weaker, players resent having to play it.
-- Trying to run both phases at once loses focus (Dave the Diver's failed prototype).
-- Hard to balance; the weaker loop becomes a chore.
+- If one phase is much weaker, players resent it as a tax.
+- Running both phases at once loses focus.
+- Once phase B is automated it can turn passive and repetitive (Dave the Diver's late restaurant, Cult of the Lamb base chores).
+twist_example: In a space-trading strategy game, pilots salvage wrecks in risky asteroid fields by day and run a station bazaar by night whose stalls depend on what they salvaged.
 keywords:
 - gather then convert
-- interlocking skill economy
-- gather then convert day night
-- purpose tagged gathering
-- one action at a time
+- two-phase loop
+- dive and restaurant
+- dungeon and base
+- production chain
 - dave the diver
-- cult of the lamb
-- spiritfarer
-- 모으고 바꾸는 두 단계
-- 서로 맞물린 스킬 경제
+- 채집과 가공
+- 두 단계 루프
+- 낮밤 분리
+- 생산 사슬
 related:
 - tension-calm-alternation
-- visible-ladder-map
-- new-toy-every-level
-- small-dense-world
+- daily-cycle-pacing
+- earned-automation
+- extract-or-lose-it
 fits_categories:
 - cozy-sim
 - idle-incremental

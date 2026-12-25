@@ -43,7 +43,7 @@ fun_factors:
         title: Neon White and designing for player creativity - Game Developer
         url: https://www.gamedeveloper.com/road-to-igf-2023/-neon-white-and-designing-for-player-creativity
         needs_verification: false
-    patterns: [ knowledge-as-progression ]
+    patterns: [ easy-surface-deep-optimisation, knowledge-as-progression ]
   - kind: fellowship
     mechanic: Medal tiers (Bronze to Ace) with explicit target times, a secret red medal for beating the director's time, and friends/global leaderboards revealed after hitting medal goals.
     why_it_works: Close-but-not-quite targets and a friend's time just above yours exploit near-miss motivation; asynchronous competition was the original spark for the design when score-trading with a friend.

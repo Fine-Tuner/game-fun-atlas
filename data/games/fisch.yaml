@@ -57,7 +57,7 @@ fun_factors:
         title: Fisch update titles on RoWatcher game tracker
         url: https://rowatcher.com/games/5750914919
         needs_verification: true
-    patterns: [ rotating-setting-same-rules ]
+    patterns: [ environmental-lore-fragments ]
   - kind: fellowship
     mechanic: Shared servers where players fish side by side and limited event bosses or rare spawns appear for everyone.
     why_it_works: Fishing is a low-attention activity, so players chat while they play; shared rare spawns create crowd moments.
@@ -68,7 +68,7 @@ fun_factors:
         url: https://rowatcher.com/news/the-simulation-takeover-why-casual-sims-rule-roblox-in-2026
         needs_verification: false
         note: Notes players can chat while fishing or gardening as a key sim factor.
-    patterns: [ world-jackpot-event ]
+    patterns: [ activity-as-social-excuse, world-jackpot-event ]
 
 hooks: [ free_updates, word_of_mouth, streamer_friendly ]
 

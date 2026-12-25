@@ -5,35 +5,36 @@ kinds:
 - expression
 - discovery
 tier: situational
-description: Upgrades come from a few characterful sources (gods, factions, elements), each with a clear identity, and pairs of sources combine (duo boons, elemental reactions when one character follows another's status).
+description: Upgrades come from a few characterful sources (gods, factions, elements, colour-coded stats), each with a clear mechanical identity, and pairs of sources combine into special effects. A build becomes a cast of personalities and players chase specific pairings mid-run. Variants are duo boons that need picks from two gods (Hades) and elemental reactions when one character's element meets another's status (Genshin Impact).
 why_transferable: Personifying upgrade pools makes builds memorable and gives a natural target to chase in any build-based game.
 how_to_apply:
-- Group upgrades into 3-8 sources with one visual and mechanical theme each.
-- Let each source modify the same few slots (attack.
-- Dash.
-- Define a small set of elements and pairwise reactions.
-- Start with 3 elements and 3 reactions; readability beats breadth.
-- Special).
+- Group upgrades into 3-8 sources, each with one visual theme and one mechanical verb (lightning chains, water knocks back, love weakens).
+- Let every source modify the same few slots (attack, special, dash, cast) so builds mix sources instead of stacking one.
+- "Define pairwise combinations: a duo upgrade that needs one pick from each of two sources, or a reaction when two elements meet (start with 3 elements and 3 reactions)."
+- Show which source an upcoming reward comes from (door icons, a preview) so players can steer toward a pairing.
+- List each combination's requirements on the upgrade screen so the goal is visible mid-run.
 pitfalls:
 - Too many sources dilute identity.
-- Duo requirements that are too strict are rarely seen.
-- 'Ethics: In gacha, synergy can push pull pressure; ensure free units cover core reactions.'
+- Duo requirements that are too strict mean players rarely see them.
+- "Ethics: in gacha, cross-character synergy can push pull pressure; ensure free units cover the core reactions."
+twist_example: In a card-based city builder, assign districts to rival guilds whose buildings unlock joint projects only when two guilds sit side by side.
 keywords:
-- themed power sources with cross-synergies
-- cross-character reactions
-- characterful power sources
-- duo synergy goals
-- cross character reactions
-- hades
-- dead cells
-- genshin impact
-- 테마가 있는 힘의 출처
-- 캐릭터 간 원소 반응
+- themed power sources
+- boons
+- duo synergy
+- elemental reactions
+- faction upgrades
+- build synergy
+- 테마 강화
+- 원소 반응
+- 시너지
+- 축복
 related:
-- route-choice-map
-- visible-assist-options
-- random-section-assembly
 - pick-one-of-few
+- route-choice-map
+- hidden-combo-discovery
+- interlocking-abilities
+- slot-budget-loadout
 fits_categories:
 - roguelite
 - mobile-rpg-idle

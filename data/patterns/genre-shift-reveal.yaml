@@ -5,40 +5,39 @@ kinds:
 - narrative
 - discovery
 tier: signature
-description: Present as a familiar, cosy genre or a friendly tutorial long enough to build attachment and trust, then reveal the real genre or break the rule it taught.
+description: "Present as a familiar, comfortable genre or a friendly tutorial long enough to build attachment and trust, then reveal the real genre or break the rule it taught. Variants: the tutorial betrayal (Undertale's Flowey) and repeated genre shifts per act (Inscryption)."
 why_transferable: Twists that subvert genre create shock and viral word of mouth.
 how_to_apply:
-- Commit fully to the surface genre's tropes and art.
-- Seed small wrong details before the turn.
-- Turn hard at the moment of highest attachment.
-- Teach one apparently standard rule in the opening.
-- Start with a simple, themed loop (survival builder).
-- Seed wrong details early so the turn feels earned, and make the post-reveal game hold up on its own.
+- Commit fully to the surface genre's art, tropes and music, with a core loop good enough to enjoy for 30-90 minutes.
+- Teach one apparently standard rule or relationship the player will trust (a tutorial helper, a dating route).
+- Seed 3-5 small wrong details before the turn (a glitched line, a file that should not exist) so it feels earned in hindsight.
+- Turn at the moment of highest attachment, breaking the taught rule or genre in one memorable beat.
+- Make the post-reveal game hold up on its own mechanics, and give replays new meaning.
 pitfalls:
-- Slow opening loses players who do not enjoy the surface genre; after the twist there may be little left.
-- Later acts are compared to the opening; quality must hold.
+- A slow opening loses players who do not enjoy the surface genre (Doki Doki Literature Club's long slice-of-life stretch).
+- Later acts are compared to the opening; many critics felt Inscryption's later acts lost Act 1's grip.
+- "Spoiler-fragile: once the twist is known there may be little left."
+- "Ethics: dark turns involving self-harm or mental illness need content warnings, and ads that show a genre the game does not contain erode trust."
+twist_example: A typing-tutor game plays like a cheerful office trainer until the emails the player is practising on reveal that the company is covering up a disaster.
 keywords:
-- genre disguise and shift reveal
+- genre shift
+- genre disguise
+- bait and switch
 - tutorial betrayal
-- bait-and-switch onboarding
-- genre disguise bait and switch
-- genre shift reveal
-- engineered first mistake
-- bait and switch onboarding
-- inscryption
-- whiteout survival
-- undertale
-- 장르가 바뀌는 반전
-- 튜토리얼의 배신
-- 미끼 미니게임으로 시작
+- twist reveal
+- subverted expectations
+- 장르 반전
+- 장르 위장
+- 튜토리얼 배신
+- 반전
 related:
 - fourth-wall-break
-- tug-of-war-health
-- sacrifice-economy
-- non-violent-resolution
+- familiar-ruleset-as-onboarding
+- soft-presentation-of-dark-themes
+- mechanics-as-metaphor
+- slow-burn-unease
 fits_categories:
 - narrative-puzzle
-- mobile-casual-competitive
 cost: low
 scores:
   producer: 2

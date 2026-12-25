@@ -32,11 +32,11 @@ fun_factors:
         url: https://gamedeveloper.com/design/learning-from-minecraft
         needs_verification: false
         note: Argues players define their own goals and progression; satisfaction comes from self-set goals.
-    patterns: []
+    patterns: [ shareable-creations ]
   - kind: challenge
     mechanic: A visible 20-minute day/night cycle; hostile mobs spawn in darkness (light level based), so torches and walls directly control danger. Creepers silently approach and explode, destroying blocks.
     why_it_works: Night is a predictable, recurring deadline that gives a goalless sandbox urgency and rhythm. Light as safety is legible (you can see the danger zone), and the creeper attacks the thing you care about most - your build - creating loss aversion that motivates fortifying, which is itself more building.
-    patterns: [ daily-cycle-pacing, tension-calm-alternation, growth-generates-threat ]
+    patterns: [ tension-calm-alternation ]
     confidence: medium
     evidence:
       - type: article
@@ -66,7 +66,7 @@ fun_factors:
     evidence:
       - type: observation
         title: World generation and depth-based ore distribution
-    patterns: [ anomaly-as-hook, depth-as-progression ]
+    patterns: [ depth-as-progression ]
   - kind: fellowship
     mechanic: Player-hosted servers and Realms, shared worlds, plus open modding and data/resource packs; the game is the most-watched building block of YouTube gaming culture.
     why_it_works: Shared persistent worlds turn individual builds into social display and collaboration; let's-play videos teach the undocumented game and create aspirational goals ("I want to build that").
@@ -78,7 +78,7 @@ fun_factors:
   - kind: submission
     mechanic: Mining and farming are rhythmic, low-stakes repetitive actions with constant small item pickups (pop sound, item flying into inventory).
     why_it_works: Once threat is managed, the loop becomes meditative - steady micro-rewards with no fail state, which many players use to unwind.
-    patterns: [ juicy-core-verb, satisfying-visible-cleanup ]
+    patterns: [ satisfying-visible-cleanup ]
     confidence: low
     evidence:
       - type: observation

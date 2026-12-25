@@ -53,7 +53,7 @@ fun_factors:
         title: Rusty's Retirement (Wikipedia) - terrain types with crop-production modifiers
         url: https://en.wikipedia.org/wiki/Rusty%27s_Retirement
         needs_verification: false
-    patterns: [ desktop-strip-ui ]
+    patterns: [ visible-land-expansion ]
   - kind: sensation
     mechanic: Stardew-like pixel art, small sound cues and decorations in a few pixels of height.
     why_it_works: A recognisable cozy aesthetic signals "safe and pleasant" immediately; decorations give light self-expression in a space players see all day.
@@ -62,7 +62,7 @@ fun_factors:
       - type: observation
         title: Visual style comparisons to Stardew Valley in press coverage
         needs_verification: true
-    patterns: [ familiar-ruleset-as-onboarding ]
+    patterns: []
 hooks: [ low_price, word_of_mouth, streamer_friendly ]
 success_signals:
   - signal: Over 100,000 copies in the first week; about 550,000 by July 2025 (developer figure)

@@ -5,39 +5,36 @@ kinds:
 - challenge
 - submission
 tier: core
-description: 'Difficulty rises in waves rather than a straight line: a hard level is usually followed by an easy one, hard levels are labelled in advance, and generators can read the player''s recent play to create waves of tension and relief.'
+description: Difficulty rises in waves rather than a straight line, so a hard level is usually followed by an easier one and spikes are labelled in advance, giving a steady rhythm of tension and relief. Variants schedule luck beats inside a run (Archero's angel and healing chest) and generators that silently read recent play to tighten or loosen pacing (Block Blast's piece rules, Cult of the Lamb's mercy hearts).
 why_transferable: Tension needs release; sawtooth pacing sustains long campaigns in any level-based game.
 how_to_apply:
-- Plan difficulty per level as a wave, not a line.
-- Place bonus or relaxed levels after spikes (e.g. every ~10 levels).
-- Use live data to keep the waves where intended.
-- Define target pacing curves (tight, relief) and bias generation toward them.
-- Mark spikes visually before the attempt.
+- Plot target difficulty per level or room as a wave whose average rises slowly (for example a spike every 5-10 levels, each followed by 1-2 relief levels).
+- Label spikes before the attempt (Hard, Super Hard) so failure feels expected and fair.
+- Schedule luck or recovery beats right after or right before spikes (a healing chest before the boss, a bonus level after it).
+- If the content is generated, bias the generator toward the target curve and toward rescue when the player is near failure.
+- Use live data (win rate and attempts per level) to move levels back onto the intended wave.
 pitfalls:
-- Predictable patterns can be gamed (save boosters for known hard levels), which is mostly fine.
-- Easy levels that are too easy feel like filler.
-- 'Ethics: Avoid tuning hard spikes purely to sell boosters; that reads as predatory.'
-- 'Ethics: Never correlate rescue with spending; disclose if asked.'
-- 'Ethics: Bias toward help, never toward engineered loss, and never tie it to monetised moments.'
+- Predictable patterns get gamed (saving boosters for known hard levels), which is mostly fine.
+- Relief levels that are too easy feel like filler.
+- 'Ethics: Avoid tuning hard spikes purely to sell boosters or continues; that reads as predatory.'
+- 'Ethics: Bias hidden adjustment toward help, never toward engineered loss, never correlate it with spending, and disclose it if asked.'
+twist_example: In a narrative visual novel, tense investigation chapters alternate with a light slice-of-life chapter, and the hardest deduction scenes are flagged in the chapter list.
 keywords:
-- sawtooth difficulty and scheduled luck
-- invisible dynamic difficulty
-- labelled difficulty spike
-- hard then easy rhythm
-- scheduled luck beats
-- adaptive piece generator
-- invisible mercy drops
-- royal match
-- candy crush saga
-- cult of the lamb
-- 톱니형 난이도와 행운 배치
+- sawtooth difficulty
+- difficulty curve waves
+- labelled hard level
+- scheduled luck
+- dynamic difficulty
+- mercy mechanic
+- 톱니형 난이도
+- 어려운 판 표시
 - 보이지 않는 난이도 조절
-- 어려운 판 미리 표시
+- 행운 배치
 related:
+- tension-calm-alternation
+- incremental-difficulty-ladder
 - streak-at-risk
-- move-or-shoot-tension
-- one-more-run
-- juicy-core-verb
+- random-section-assembly
 fits_categories:
 - mobile-rpg-idle
 - mobile-casual-competitive

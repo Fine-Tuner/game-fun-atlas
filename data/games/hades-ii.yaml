@@ -40,13 +40,13 @@ fun_factors:
         title: TechRadar – Hades 2 review
         url: https://www.techradar.com/au/gaming/hades-2-review
         needs_verification: false
-    patterns: [ juicy-core-verb, offense-funds-healing ]
+    patterns: [ banked-power-meter ]
   - kind: expression
     mechanic: >-
       Arcana cards on the Altar of Ashes are passive effects (restore Magick, start with gold, bonuses for unused cards) and each costs Grasp; Melinoë starts with 10 Grasp, so players compose a loadout under a budget before every run.
     why_it_works: >-
       A point-budget loadout replaces the first game's linear Mirror talents with a puzzle; players tailor the meta layer to a build, which makes pre-run preparation feel like expression rather than chores.
-    patterns: [ meta-unlocks, slot-budget-loadout ]
+    patterns: [ slot-budget-loadout ]
     confidence: medium
     evidence:
       - type: review_analysis
@@ -80,13 +80,13 @@ fun_factors:
         title: TechRadar – Hades 2 review (hub activities, gathering)
         url: https://www.techradar.com/au/gaming/hades-2-review
         needs_verification: false
-    patterns: [ meta-unlocks ]
+    patterns: [ gather-then-convert, tension-calm-alternation, meta-unlocks ]
   - kind: narrative
     mechanic: >-
       As in Hades, every return to the Crossroads triggers reactive voiced dialogue keyed to the last run; relationships with Hecate, Odysseus, gods and enemies progress through gifts and conversations.
     why_it_works: >-
       Retains the proven 'death pays story' reward, now framed by Kasavin as 'not finishing the run does not mean you failed'.
-    patterns: [ relationship-meter-events, one-more-run, death-advances-story ]
+    patterns: [ death-advances-story, reactive-dialogue-priority-queue, relationship-meter-events ]
     confidence: medium
     evidence:
       - type: review_analysis

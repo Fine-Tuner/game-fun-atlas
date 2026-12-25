@@ -1,0 +1,44 @@
+id: self-placed-checkpoint
+name: Checkpoints you place yourself
+ko: 직접 놓는 체크포인트
+kinds:
+- challenge
+- expression
+tier: situational
+description: 'Instead of fixed save points, the player can create a checkpoint almost anywhere by spending a resource that is also needed for something else, such as powerful attacks. Saving becomes a bet the player owns: skip it to bank the resource and feel the tension, or place it right before a hard section and feel clever (Ori''s Soul Links).'
+why_transferable: Any challenge game can turn checkpoints from a level-design chore into a player decision, which adds tension and agency at low cost.
+how_to_apply:
+- Let the player create a checkpoint on stable ground by spending one unit of a scarce resource.
+- Give that resource a competing use (attacks, healing, abilities), so every save has a cost.
+- Keep a few fixed save points for safety and to mark areas.
+- Show the last checkpoint position on screen so players remember what a death costs.
+pitfalls:
+- If the resource is plentiful, saving is automatic and the decision disappears.
+- Players who forget to save lose large chunks and quit; prompt gently before obvious hard sections.
+- Save spots on unstable ground can soft-lock; validate placement.
+twist_example: In a stealth game, the thief can chalk a 'safe mark' on any wall using one of their limited lockpicks, restarting there if caught.
+keywords:
+- soul link
+- manual save
+- player checkpoint
+- save cost
+- risk save
+- 직접 저장
+- 체크포인트 비용
+- 소울 링크
+related:
+- offense-funds-healing
+- greed-vs-tempo
+- instant-restart
+- losable-physical-progress
+fits_categories:
+- action-platformer
+- survival-sandbox
+- roguelite
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: 'Added after retag review: Ori''s Soul Links had no tag; resource-priced self-placed saves are a clear reusable risk mechanic.'

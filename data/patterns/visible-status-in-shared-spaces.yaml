@@ -6,34 +6,36 @@ kinds:
 - expression
 - challenge
 tier: situational
-description: Show players' gear, cosmetics and rankings in shared spaces, and sell items that change how you look to others but never your power.
+description: Players' gear, pets, gardens and ranks are visible to everyone in shared spaces (neighbouring plots, a hub, pets trailing behind you), so private progress becomes a public flex and numbers gain an audience. The monetisation variant sells items that change how you look to others but never your power, which keeps competition fair and free players welcome.
 why_transferable: An audience makes numbers meaningful in any progression game.
 how_to_apply:
-- Add a shared hub or inspect panel.
-- Award limited cosmetics to top rankers.
-- Place player bases or plots in one shared map.
-- Mark paid items visually (star, tag).
-- Render rare items with oversized or glowing visuals.
+- Put players' progress where others naturally walk, plots side by side on one map, a town square, an inspect panel on tap.
+- Make rare items read from a distance with oversized, glowing or animated visuals that trail or orbit the player.
+- Award a few limited cosmetics (a mount, a title) for leaderboard or event ranks so top players have something to show.
+- If selling items, keep them cosmetic or comfort-only and mark them visibly (a star, a tag) so status comes from appearance, not winning.
+- Give newcomers a quick early showpiece so they have something to display within the first session.
 pitfalls:
-- Without catch-up, late joiners churn.
-- Visible wealth gaps can discourage new players; give newcomers a quick early showpiece.
+- Leaderboard rewards that grant power with no catch-up lock in early spenders and drive later players away (a Legend of Mushroom criticism).
+- Visible wealth gaps can discourage new players.
+- Case-opening for status items is loot-box gambling aimed at young audiences; disclose odds and avoid random paid boxes for minors.
+- Public shared spaces need moderation and safety tools, especially in games for children.
+twist_example: In a single-player roguelite, cleared runs leave statues of your final build in the hub that friends' games can visit and inspect.
 keywords:
-- visible status in shared spaces
-- status, not power, monetisation
-- visible status cosmetics
-- walkable progress showcase
-- status not power monetisation
-- cosmetic only competitive
+- visible status
+- social flex
+- cosmetic monetisation
+- status not power
+- walkable showcase
+- leaderboard cosmetics
 - grow a garden
-- legend of mushroom
-- pet simulator 99
 - 모두가 보는 공간의 지위 표시
 - 힘이 아닌 지위를 파는 과금
+- 자랑하기
 related:
-- world-jackpot-event
+- shareable-creations
 - player-trading-economy
-- shared-restock-shop
-- every-roll-pays-something
+- variant-and-mutation-collection
+- world-jackpot-event
 fits_categories:
 - mobile-rpg-idle
 - roblox

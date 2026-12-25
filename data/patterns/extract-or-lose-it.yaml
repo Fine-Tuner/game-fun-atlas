@@ -4,35 +4,38 @@ ko: 들고 돌아와야 내 것
 kinds:
 - challenge
 tier: signature
-description: Players must physically bring loot back to safety; staying longer earns more but risks losing it all. The single-player form drops your currency where you died and lets you reclaim it once if you get back without dying again.
+description: Loot only becomes yours when you carry it back to safety; staying longer finds more but risks everything you hold. Variants include the co-op extraction run with a hard departure time (Lethal Company), banking at a level exit (Dead Cells), the corpse run where dropped currency can be reclaimed once (Hollow Knight) and cash-out-or-double (Buckshot Roulette).
 why_transferable: Push-your-luck with a physical cash-out works in any loot game and creates group debates.
 how_to_apply:
-- Make loot valuable only when extracted.
-- Add a hard leave time (ship departs at midnight) and a group-wipe penalty.
-- Make the trip back dangerous (heavy items, noise).
-- Drop soft currency, never permanent progress.
-- Make the bank-vs-continue choice happen at least twice per run.
-- Make the trip home the scariest part (weight, noise) and keep losses partial for casual audiences.
+- Separate carried value from banked value and show both on screen.
+- Make carried loot vulnerable (lost on death or group wipe) but never permanent progress such as map, abilities or unlocks.
+- "Make the trip back the scariest part: heavy items slow you, take both hands or make noise."
+- Add a hard push to leave (the ship departs at midnight, oxygen runs out) so the bank-or-continue choice comes up at least twice per run.
+- For single-player, drop the currency where the player died and let them reclaim it once; dying again on the way deletes it.
+- "Scale the loss to the audience: partial loss (e.g. 50%) for casual or young players, full loss for hardcore ones."
 pitfalls:
-- Without real loss on failure, players never feel the tension.
-- Too-large losses cause rage quits.
+- Without real loss on failure there is no tension.
+- Losses that are too large, or caused by physics bugs rather than player error, cause rage quits.
+- Long run-backs to recover dropped currency become tedious (a Hollow Knight criticism).
+- Extraction built on stealing from other players frustrates younger audiences.
+twist_example: In a city-builder, send caravans to distant markets whose profit counts only when they return, with raiders growing bolder the longer they stay.
 keywords:
+- extraction
 - extract or lose it
-- corpse-run recovery
-- greed vs extraction
-- bank at checkpoint or lose
-- corpse run recovery
-- sting not erase
-- lethal company
-- steal an egg
-- dead cells
-- 들고 돌아와야 내 것
-- 죽은 자리에서 되찾기
+- bank your loot
+- corpse run
+- cash out
+- risk vs reward
+- 들고 돌아오기
+- 탈출해야 내 것
+- 시체 회수
+- 한탕 더
 related:
 - rising-quota-pressure
-- proximity-voice-as-mechanic
-- clumsy-body-comedy
-- offense-funds-healing
+- greed-vs-tempo
+- noise-attracts-threat
+- co-carry-physics
+- losable-physical-progress
 fits_categories:
 - roguelite
 - coop-social

@@ -29,7 +29,7 @@ fun_factors:
       Enemy waves and your firepower both escalate over a 30-minute run until you are a walking screen-clearing storm; the run alternates easy dominance with spikes of dense swarms.
     why_it_works: >-
       The early run feels fragile, so the late-run power spike is felt as a personal earned transformation; alternating easy and hard phases maintains flow.
-    patterns: [ power-fantasy-escalation ]
+    patterns: [ power-fantasy-escalation, sawtooth-difficulty-pacing ]
     confidence: medium
     evidence:
       - type: article
@@ -42,7 +42,7 @@ fun_factors:
       Each level-up offers 3-4 random weapons/passives from a limit of six weapon slots and six passive slots; reroll, skip and banish tools are unlocked later.
     why_it_works: >-
       Dozens of tiny, quick decisions per run let players shape a build without stopping the action; slot limits make each pick a commitment.
-    patterns: [ pick-one-of-few ]
+    patterns: [ pick-one-of-few, slot-budget-loadout ]
     confidence: high
     evidence:
       - type: observation
@@ -65,7 +65,7 @@ fun_factors:
       Treasure chests open with a long, flashy slot-machine style animation, coin shower and jingle that reveals 1, 3 or 5 items; gems, coins and damage numbers pour across the screen.
     why_it_works: >-
       Variable-size reveals with anticipation-building animation make reward moments feel like jackpots. Galante, who previously built mobile slot games, says this background shaped the chest openings specifically.
-    patterns: [ juicy-core-verb, ritualized-reveal ]
+    patterns: [ ritualized-reveal ]
     confidence: high
     evidence:
       - type: article

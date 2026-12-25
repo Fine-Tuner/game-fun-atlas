@@ -20,7 +20,7 @@ fun_factors:
   - kind: challenge
     mechanic: Each entity has one audio/visual telegraph and one counter (e.g. flickering lights warn of Rush - hide in a closet; Screech - look at it; Eyes - look away; Figure is blind - move quietly).
     why_it_works: Makes horror fair and learnable; the first death is a scare, the second is a lesson, the third is mastery. Players become experts and teach friends, which is social currency.
-    patterns: [ telegraphed-intent, one-rule-per-monster ]
+    patterns: [ one-rule-per-monster, knowledge-as-progression ]
     confidence: medium
     evidence:
       - type: wiki
@@ -39,7 +39,7 @@ fun_factors:
         title: "Doors (Roblox game) - Wikipedia draft"
         url: https://en.wikipedia.org/wiki/Draft:Doors_(Roblox_game)
         needs_verification: false
-    patterns: [ random-section-assembly ]
+    patterns: [ random-section-assembly, arena-lock-boss-beat, scripted-escape-chase ]
   - kind: fellowship
     mechanic: Up to four players run together; dead players spectate; shared screams and "who opened that door" moments.
     why_it_works: Horror is better with friends - fear becomes laughter. Spectating keeps dead friends engaged and invested in the survivor.
@@ -48,7 +48,7 @@ fun_factors:
       - type: article
         title: PCGamesN coverage noting horror too much for YouTubers
         needs_verification: true
-    patterns: [ instantly-readable-clip ]
+    patterns: [ dead-chat-commentary ]
   - kind: discovery
     mechanic: Hidden subfloors (The Rooms, The Backdoor via lobby, Outdoors), secret achievements, and a second floor (The Mines, Aug 2024) with new entities.
     why_it_works: Secrets fuel theorycraft, wiki-reading and YouTube "secret" videos; new floors reset expert knowledge so veterans become learners again.
@@ -62,7 +62,7 @@ fun_factors:
   - kind: challenge
     mechanic: Modifiers (added Aug 2023) let players change run parameters after a clear, adjusting knob rewards up or down.
     why_it_works: Experts self-select difficulty for higher payout; a granular ladder extends life without new rooms.
-    patterns: [ incremental-difficulty-ladder ]
+    patterns: [ opt-in-challenge-layers ]
     confidence: medium
     evidence:
       - type: wiki

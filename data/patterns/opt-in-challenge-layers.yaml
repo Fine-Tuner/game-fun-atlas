@@ -6,37 +6,35 @@ kinds:
 - expression
 - submission
 tier: core
-description: Tune the main path for the median player and put harder content in optional collectibles, remixes, scores and bragging-only items, so relaxed players finish and experts find their own goals in the same ruleset.
+description: Tune the main path for the median player and put harder content in optional layers, so relaxed players finish and experts set their own goals in the same ruleset. Variants are bragging-only collectibles behind harder detours, remixed hard levels (B-sides), score and leaderboard layers that never punish, and assist options at the other end.
 why_transferable: Lets one game serve casual and expert players without a global difficulty menu.
 how_to_apply:
-- Place optional collectibles behind harder detours.
-- Unlock remixed hard versions of levels via hidden items.
-- Add a no-death meta collectible for the top tier.
-- Make the score visible but never punishing.
-- Put it behind harder optional routes.
-- Keep optional rewards non-power so experts feel pride and casuals do not feel excluded.
+- Tune the critical path so the median player can finish it.
+- Put optional collectibles behind harder detours, worth bragging rights rather than power.
+- Unlock remixed hard versions (B-sides, harder boss variants) through those collectibles or completion.
+- Add a top-tier goal (deathless run, boss rush, leaderboard) for the hardest players.
+- Offer assist options without shame (call it Assist, not Cheat) so the floor drops as the ceiling rises.
 pitfalls:
 - If optional rewards affect power, players feel forced to grind them.
-- Hiding most content in optional layers means many players never see it.
+- Many players never see content hidden in optional layers.
+- Locking progress or endings behind difficulty reads as judgmental (Cuphead's Simple mode).
+twist_example: In a cozy cooking game, the main recipes are forgiving, but secret critics' orders demand perfect timing and award only a gold napkin for the trophy shelf.
 keywords:
-- opt-in challenge layers
-- optional score and pressure layer
-- worthless bragging collectible
-- opt in challenge layers
-- optional boss gauntlet
-- optional score layer
-- pressure only in optional mode
-- exclusive finisher reward
-- cuphead
+- optional challenge
+- difficulty layers
+- b-sides
+- bragging rights
+- golden strawberry
 - celeste
-- 선택형 고난도 층
-- 원하는 사람만 점수와 압박
-- 자랑만 되는 수집품
+- 선택형 고난도
+- 고난도 수집품
+- 도전 과제
+- 숨은 난이도
 related:
-- timer-as-reward-currency
-- offense-funds-healing
-- diegetic-minimal-ui
-- slot-budget-loadout
+- visible-assist-options
+- collection-checklist
+- single-number-to-beat
+- instant-restart
 fits_categories:
 - action-platformer
 - cozy-sim

@@ -52,7 +52,7 @@ fun_factors:
   - kind: challenge
     mechanic: Prestige converts farm value into soul eggs (each a permanent % boost); prophecy eggs from contracts multiply the soul-egg bonus; epic research bought with golden eggs is never reset.
     why_it_works: Layered permanent multipliers give a near-endless long-term goal and make every reset noticeably faster. The arithmetic invites optimization without punishing casual players.
-    patterns: [ meta-unlocks, prestige-reset ]
+    patterns: [ prestige-reset, multiplicative-scoring-engine ]
     confidence: high
     evidence:
       - type: wiki

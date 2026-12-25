@@ -1,39 +1,41 @@
 id: arena-lock-boss-beat
 name: Arena-lock boss beats
-ko: 원형 결계 보스 구간
+ko: 갇혀 싸우는 보스 구간
 kinds:
 - challenge
 - sensation
 - discovery
 tier: situational
-description: In a long or open run, a warning appears, the arena closes or a timer starts, and a boss must be beaten to continue, giving the run act structure; each boss phase can reveal a new spectacle.
+description: In a long or flat run, a warning fires, the arena closes or a timer starts, and a boss must be beaten before play continues. This gives the run readable acts and a clear test of the build. Variants are confined survivor-style boss rooms, timed boss walls in idle games, and multi-phase bosses whose phases reveal new spectacle.
 why_transferable: Peaks and acts make any long timer-based session readable and anticipatory.
 how_to_apply:
-- Schedule bosses on a fixed cadence (e.g., every 5 minutes).
-- Clear trash before the boss and telegraph its arrival.
-- Give each boss a distinct pattern and reward.
-- Give each phase a dramatic visual transformation.
-- Place a boss every N stages with a clear timer.
+- Fix a cadence players can learn (e.g. a boss every 5 minutes of a 15-minute run, or every 5th stage) and show the countdown.
+- Telegraph the boss 5-10 seconds ahead with a banner and music change, then clear the small enemies so the boss has the stage.
+- Lock the space (closing doors, shrinking ring) so the fight tests the build rather than the ability to run away.
+- Give each boss a distinct pattern and 2-3 phases; escalate by shrinking space or transforming visuals rather than piling on attacks.
+- On failure, send the player back only a short step (replay the stage, farm briefly) and show the gap, so the wall reads as a goal.
 pitfalls:
-- Repetitive if every boss behaves the same.
-- Locking players in can feel bad if they were unprepared.
+- Bosses that all behave the same make the beats feel like a tax.
+- Locking unprepared players in without warning feels unfair.
+- Timed idle walls turn into waiting games where only the numbers matter (Clicker Heroes criticism).
+- A final boss far harder than the rest reads as a wall rather than a climax (Cuphead final bosses).
+twist_example: In a cozy farming game, a storm boss arrives at the end of each season and fences the farm in until the player's prepared windbreaks and shelters weather its three phases.
 keywords:
-- arena-lock boss beats
-- phase reveal as reward
+- arena-lock boss
+- boss checkpoint
 - timed boss wall
-- arena lock boss beat
-- shrink the arena escalation
-- cuphead
+- boss phase reveal
+- run act structure
 - survivor io
-- clicker heroes
-- 원형 결계 보스 구간
-- 보스 페이즈 자체가 보상
-- 제한 시간 보스 벽
+- cuphead
+- 보스 구간
+- 제한 시간 보스
+- 보스 페이즈
 related:
-- random-golden-window
-- distinctive-constrained-art-style
-- offense-funds-healing
-- diegetic-minimal-ui
+- telegraphed-intent
+- sawtooth-difficulty-pacing
+- instant-restart
+- shop-between-waves
 fits_categories:
 - mobile-rpg-idle
 - action-platformer

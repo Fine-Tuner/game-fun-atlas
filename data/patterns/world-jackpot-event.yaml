@@ -6,39 +6,38 @@ kinds:
 - fellowship
 - submission
 tier: situational
-description: A random or scheduled event (weather, rare spawn, boss, a developer appearing) hits the whole server at once with boosted rewards, bringing the community online together.
+description: "A random or scheduled event (weather, a rare spawn, a boss, a developer appearing) hits the whole server at once with boosted rewards, so the community shares one lucky moment and logs in together. Variants: random world events layered on a predictable loop (Grow a Garden's mutating weather) and scheduled appointments (Pokémon GO Community Day, admin-abuse events, weekly updates)."
 why_transferable: A shared lucky moment creates conversation and stories in any multiplayer space.
 how_to_apply:
-- Schedule or randomise a few weather or spawn events per hour.
-- Give them a distinct look and sound so everyone notices.
-- Tie them to a multiplier on things players already own (mutating crops, rare fish).
-- Pick a slot when your audience is free (weekend for kids).
-- Announce date and time days ahead on social channels and in-game.
+- Make the event multiply something players already own or do (weather mutating crops for 3-10x value, boosted shiny odds) rather than adding a separate minigame.
+- Give it a distinct look and sound so everyone on the server notices at once.
+- "Choose a cadence: small random events a few times per hour, plus one big scheduled event weekly or monthly when your audience is free (weekend afternoons for kids)."
+- Announce scheduled events days ahead with an in-game countdown and social posts.
+- Reward everyone present rather than only the fastest player, and cap per-player claims to blunt bots and campers.
 pitfalls:
 - If rewards only go to the fastest player, it feels like a race, not a party.
 - Overuse dulls the spectacle.
-- Campers and bots farming spawns.
+- Campers and bots farm spawns.
+- Big event launches overload servers.
+- "Ethics: permanently unobtainable exclusives create FOMO aimed at children; keep the event fun without them."
+twist_example: In an online chess app, a surprise golden hour doubles rating gains for every player for 15 minutes, announced by a server-wide banner.
 keywords:
-- server-wide event moment
-- world jackpot event
-- predictable update cadence
-- developer live presence
-- scheduled community ritual
-- shared world jackpot event
-- world spawned jackpot
-- fixed weekly update slot
-- appointment update countdown
-- scheduled live admin event
+- server-wide event
+- world event
+- admin abuse
+- community day
+- live event
+- scheduled event
+- weather event
 - 서버 전체 이벤트
-- 서버 전체 잭팟 이벤트
-- 예측 가능한 업데이트 주기
-- 개발자가 직접 등장하는 라이브 이벤트
-- 정기 커뮤니티 의식
+- 월드 이벤트
+- 어드민 어뷰즈
 related:
+- random-golden-window
 - shared-restock-shop
 - visible-status-in-shared-spaces
-- player-trading-economy
 - variant-and-mutation-collection
+- player-trading-economy
 fits_categories:
 - roblox
 - mobile-rpg-idle

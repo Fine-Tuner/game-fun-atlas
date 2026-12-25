@@ -5,26 +5,34 @@ kinds:
 - challenge
 - expression
 tier: signature
-description: Unspent currency earns interest each round (for example +1 per 5 held, capped), so players choose between spending now and saving for a bigger economy later. It turns the shop into a tempo decision.
+description: Unspent currency earns interest each round (for example +1 per 5 held, capped at +5), so players choose between spending now for power and saving for a bigger economy later. One rule turns the shop into a tempo decision with constant, legible temptation (Balatro, auto-battlers).
 why_transferable: Interest adds an economy layer to any round-based shop with one rule.
 how_to_apply:
-- Pay a small interest per fixed amount held at round end.
-- Cap the interest so hoarding has a limit.
-- Show the projected interest next to the wallet.
-- Show projected interest at the moment of a tempting purchase.
-- Add occasional items that reward or punish saving.
+- At round end, pay a small interest per fixed amount held (for example 1 per 5).
+- Cap the interest (for example at 25 held) so hoarding has a ceiling and spending stays necessary.
+- Show projected interest next to the wallet and update it live when the player hovers a purchase.
+- Tune round difficulty so skipping all purchases for 2-3 rounds is risky but survivable.
+- Add a few items or choices that bend the rule (raise the cap, pay for skipping a fight) to create saver builds.
 pitfalls:
 - Uncapped interest makes saving dominant.
-- Players new to the system may never notice it without a UI hint.
+- New players may never notice it without a UI hint.
+- If early rounds are too easy, saving becomes the only correct play and the shop loses tension.
+twist_example: In a farming sim, unspent seed stock grows in the barn each season, so players weigh planting now against a bigger harvest next year.
 keywords:
 - interest on savings
+- save vs spend
+- economy interest
+- tempo economy
 - balatro
+- auto battler economy
 - 저축 이자
+- 이자 경제
+- 모을까 쓸까
 related:
-- multiplicative-scoring-engine
 - shop-between-waves
-- watch-the-machine-run
-- power-fantasy-escalation
+- greed-vs-tempo
+- multiplicative-scoring-engine
+- incremental-difficulty-ladder
 fits_categories:
 - roguelite
 cost: low

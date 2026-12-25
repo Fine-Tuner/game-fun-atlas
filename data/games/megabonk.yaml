@@ -51,7 +51,7 @@ fun_factors:
       240 quests unlock 20 characters and new items over time, giving every run checklist goals.
     why_it_works: >-
       Concrete quest prompts direct experimentation and ensure even failed runs tick boxes, which sustains the 'one more run' loop.
-    patterns: [ meta-unlocks, collection-checklist, one-more-run ]
+    patterns: [ achievement-gated-unlocks, meta-unlocks ]
     confidence: medium
     evidence:
       - type: store_page
@@ -63,7 +63,7 @@ fun_factors:
       Deliberately crude low-poly, pixel-textured art and meme humour (bananas as weapons, absurd characters) that keeps hundreds of enemies on screen without slowdown.
     why_it_works: >-
       Performance preserves the juice of mass destruction; the silly tone makes it clip-friendly and lowers expectations so the polish of the loop surprises.
-    patterns: [ juicy-core-verb, clumsy-body-comedy ]
+    patterns: [ distinctive-constrained-art-style ]
     confidence: medium
     evidence:
       - type: review_analysis

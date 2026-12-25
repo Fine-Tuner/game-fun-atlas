@@ -4,26 +4,34 @@ ko: 한 번 실수에 0으로
 kinds:
 - challenge
 tier: signature
-description: 'Progress is a visible streak counter (0 to N) and any single mistake resets it to zero. For example, in The Exit 8: one binary decision per loop (go forward or turn back) with an exit counter from 0 to 8.'
+description: Progress is a single visible streak counter (0 to N) and any one mistake drops it back to zero, so tension rises with every correct step because there is more to lose. The rule is legible to players and viewers instantly. The Exit 8's exit-sign counter is the reference; unlike a bonus streak layered on other progress, here the counter is the only progress.
 why_transferable: Loss aversion grows with every correct step, producing rising tension with no extra content.
 how_to_apply:
-- Show the counter prominently in the world (an exit sign number).
-- Keep each step short so a reset costs minutes, not hours.
-- Keep N small (around 8).
+- Show the counter prominently inside the world (an exit sign, a scoreboard on the wall), not only in a HUD.
+- Make each step a short binary judgement (go forward or turn back, same or different) that takes under a minute.
+- Keep N small (around 8) so a full clear is reachable in 10-20 minutes.
+- On failure, make the reason clear (show what was missed) and put the player back at zero instantly.
+- Draw each step from a large pool of variations so memory helps but does not trivialise later steps.
 pitfalls:
 - Long steps or opaque failure reasons make resets rage-inducing.
-- Players may feel the reset is arbitrary if the mistake was unclear.
+- Players feel the reset is arbitrary if the mistake was unclear.
+- Once the pool of variations is exhausted, replay value drops sharply.
+twist_example: In a bartending sim, a VIP counts consecutive perfect cocktails toward a 10-drink tab, and one wrong garnish sends the count back to zero.
 keywords:
 - streak counter with full reset
 - streak reset tension
+- reset to zero
 - binary judgement loop
+- consecutive correct
 - the exit 8
 - 한 번 실수에 0으로
+- 연속 성공 카운터
+- 처음부터 다시
 related:
 - learn-the-baseline
-- slow-burn-unease
 - anomaly-as-hook
-- knowledge-as-progression
+- instant-restart
+- losable-physical-progress
 fits_categories:
 - narrative-puzzle
 cost: low

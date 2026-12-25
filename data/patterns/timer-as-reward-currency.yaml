@@ -4,26 +4,33 @@ ko: 잘하면 늘어나는 시간
 kinds:
 - challenge
 tier: signature
-description: 'The session''s remaining length (tiles, turns) is replenished by playing well, so skill buys more time in the calm activity. For example, in Dorfromantik: the tile count is the timer, and quests on certain tiles ask for features of a target size (the windmill wants to border 6 grain fields).'
+description: The session's remaining length is a visible finite count (tiles, turns, moves), and playing well refills it, so skill buys more of the activity you enjoy. A calm game gains gentle tension as the stack shrinks without ever needing a fail state (Dorfromantik's tile stack, refilled by quests and perfect placements).
 why_transferable: Elegant tension without punishment; works for any session-based game.
 how_to_apply:
-- Use a finite stack or count as the game timer.
-- Award extra stack for completing goals or perfect actions.
-- End when it runs out, with a score.
+- Use a finite stack or count as the game timer and show it at all times.
+- Scatter small, readable goals on the board (border 6 grain fields, close a 10-tile forest) that pay out extra stack when completed.
+- Reward perfect actions with a smaller refill (for example +1 for a placement where every edge matches).
+- Tune so an average player gains slightly less than they spend, giving runs a natural arc of 30-60 minutes.
+- End when the count runs out with a score, so the run closes calmly instead of with a defeat.
 pitfalls:
-- RNG droughts can end good runs early; add a small safety net.
-- Players who struggle get shorter sessions.
-- Which can feel punishing in a calm game.
+- Random droughts of unusable pieces end good runs early; add a small safety net.
+- Struggling players get shorter sessions, which feels punishing in a calm game; offer an untimed mode.
+- If refills are too generous, runs never end and the tension disappears.
+twist_example: In a stealth game, each silent takedown adds seconds to the alarm countdown, so clean play lets you linger in the level longer.
 keywords:
 - timer as reward currency
+- tile stack timer
+- earn more turns
 - quest flags on board
 - dorfromantik
 - 잘하면 늘어나는 시간
+- 타일 개수 타이머
+- 보너스 턴
 related:
 - no-timer-placement-puzzle
 - opt-in-challenge-layers
+- single-number-to-beat
 - shareable-creations
-- juicy-core-verb
 fits_categories:
 - cozy-sim
 cost: low

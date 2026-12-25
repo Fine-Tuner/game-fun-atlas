@@ -23,7 +23,7 @@ fun_factors:
   - kind: challenge
     mechanic: Non-targeted skill shots with a simple layout (attack plus two ultimates/gadgets); a tap auto-aims, but long-range hits need manual leading of moving targets.
     why_it_works: A low skill floor and high skill ceiling coexist in one control scheme; new players feel competent quickly while experts gain a visible edge from aiming, dodging and bush play.
-    patterns: [ low-input-high-output, easy-surface-deep-optimisation ]
+    patterns: [ easy-surface-deep-optimisation ]
     confidence: medium
     evidence:
       - type: article
@@ -34,7 +34,7 @@ fun_factors:
   - kind: sensation
     mechanic: Combat begins within about five seconds of spawn with no shop, farming or laning phase; average match length about two minutes.
     why_it_works: Removes MOBA dead time so every second is action; short matches keep losses cheap and "one more match" easy.
-    patterns: [ one-more-run, compressed-match-arc ]
+    patterns: [ compressed-match-arc ]
     confidence: medium
     evidence:
       - type: article
@@ -54,7 +54,7 @@ fun_factors:
   - kind: discovery
     mechanic: Starr Drops, random reward drops of varying rarity earned through wins (initially three per eight wins), reintroduced in June 2023 after loot boxes were removed.
     why_it_works: Supercell found that removing randomness made rewards predictable but less exciting; reintroducing a variable reward on wins restored anticipation and D30 retention began to recover.
-    patterns: [ juicy-core-verb, ritualized-reveal ]
+    patterns: [ ritualized-reveal ]
     confidence: high
     evidence:
       - type: talk

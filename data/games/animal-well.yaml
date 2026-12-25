@@ -58,7 +58,7 @@ fun_factors:
         title: Animal Well - Wikipedia
         url: https://en.wikipedia.org/wiki/Animal_Well
         needs_verification: false
-    patterns: []
+    patterns: [ community-pooled-secret ]
   - kind: sensation
     mechanic: A custom C++ engine renders tiny pixel art with dynamic lighting, fluid simulation, reflections and particles; animals are expressive and often unsettling (a giant chasing dog, a ghost cat).
     why_it_works: The atmosphere makes a small, combat-free world feel dangerous and mysterious, so avoidance and chase sequences create tension without combat systems.

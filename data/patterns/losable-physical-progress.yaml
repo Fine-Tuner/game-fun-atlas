@@ -6,29 +6,35 @@ kinds:
 - narrative
 - sensation
 tier: signature
-description: Progress is position in a single continuous world with no checkpoints, controlled with an unusual but fully deterministic input, so a mistake can cost minutes but is always the player's own.
+description: Progress is simply your position in one continuous course with no checkpoints, so a single mistake can drop you back minutes or to the very start. Because controls are fully deterministic (even when awkward, like Getting Over It's hammer), every loss is unambiguously the player's own and every climb back is proof of improvement.
 why_transferable: Extreme stakes create unforgettable moments and spectator drama in any game that can afford a small audience.
 how_to_apply:
-- Build one continuous vertical or horizontal course.
-- Use deterministic controls so all loss is attributable.
-- Make falls spectacular and legible to viewers.
-- Choose one physical control scheme with no randomness.
+- Build one continuous vertical or horizontal course where height or distance is the only progress measure, visible at all times.
+- Choose one control scheme with zero randomness (physics that always responds the same way), unusual enough to feel like a new skill but learnable.
+- Decide the fall rule, back to where you land (Getting Over It) or back to the start (Tower of Hell), and design obstacles so some falls lose a little and a few lose a lot.
+- Make falls spectacular and readable to viewers (long tumbles, a visible height counter) so streams turn losses into drama.
+- Give a reason to climb again fast after mastery, such as a timer or speedrun leaderboard, and a softer mode for casual players.
 pitfalls:
-- Without deterministic controls, it becomes rage bait and mass quitting.
-- Narrow audience; best for short, premium or streaming-focused games.
-- Frustration for casual players - keep a casual mode.
+- Any randomness or input lag turns it into rage bait and mass quitting.
+- The audience is narrow; many players quit after the first big fall, so it suits short premium or streaming-focused games.
+- Paid items that skip the challenge undermine the point (a complaint about Tower of Hell).
+- Imitators copy the punishment without hand-crafted obstacles and tone, producing cheap frustration.
+twist_example: In a cosy stacking game, you build one tall tower of furniture with no undo, and a wobble that topples it sends you back to whatever floor survives.
 keywords:
 - losable physical progress
-- awkward but deterministic controls
-- no checkpoint continuous world
-- tower of hell
+- no checkpoints
+- fall to the bottom
+- deterministic controls
+- rage climbing game
 - getting over it
+- tower of hell
 - 잃을 수 있는 위치 진행
+- 체크포인트 없음
 - 어색하지만 정직한 조작
 related:
-- shared-clock-race
 - instantly-readable-clip
-- random-section-assembly
+- instant-restart
+- streak-at-risk
 - opt-in-challenge-layers
 fits_categories:
 - action-platformer

@@ -5,28 +5,34 @@ kinds:
 - challenge
 - fellowship
 tier: signature
-description: The assets that generate a player's income are physically in their base and can be carried away by other players. A button that locks your base for a short time, then must be re-pressed, creating a rhythm of returning home.
+description: The assets that generate a player's income sit physically in their base and other players can carry them away, so owning income means defending it. Loss aversion and revenge drive a capture-the-flag loop, and a short timed base lock pulls owners home on a rhythm.
 why_transferable: Loss aversion plus revenge gives any idle game active tension and stories.
 how_to_apply:
-- Make each earner a visible object worth stealing, with its value displayed.
-- Let thieves carry it slowly back home so owners can chase.
-- Give owners a simple timed defence (lock, shield) and recovery.
-- Protect newcomers and cap losses so theft stays dramatic, not demoralising.
+- Make each earner a visible object worth stealing, with its income rate displayed.
+- Let thieves carry it slowly back to their own base so owners can chase and recover it.
+- Give owners a simple timed defence (a lock lasting e.g. 60 s) that must be re-pressed, creating a rhythm of returning home.
+- Protect newcomers and cap losses (offline protection, theft cooldowns) so theft stays dramatic rather than demoralising.
 pitfalls:
-- Young players can be upset by repeated losses; cap losses or add protection for newcomers.
+- Young players can be upset by repeated losses (Steal a Brainrot, Steal an Egg).
 - Paid defences make it pay-to-win quickly.
 - Scripts and exploits target theft first.
+twist_example: In a farming sim, neighbouring farmers can sneak off with prize livestock at night unless the player herds it into a barn that locks for a limited time.
 keywords:
-- stealable income engine
-- timed base shield
-- steal an egg
+- steal
+- base raid
+- stealable income
+- capture the flag
+- base lock
 - steal a brainrot
-- 훔쳐 갈 수 있는 수입원
+- 훔치기
+- 기지 털기
+- 수입 도둑
+- 잠금 버튼
 related:
-- three-word-rules
-- random-golden-window
-- movement-as-currency
-- variant-and-mutation-collection
+- shared-restock-shop
+- offline-progress-return-gift
+- extract-or-lose-it
+- licensed-betrayal
 fits_categories:
 - roblox
 cost: medium

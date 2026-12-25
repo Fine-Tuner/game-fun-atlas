@@ -6,32 +6,36 @@ kinds:
 - discovery
 - fantasy
 tier: situational
-description: Every threat has one clear telegraph and one counter-action (hide, look away, stay still, run) and one memorable, kid-safe silhouette.
+description: Every threat has one clear audio or visual tell and exactly one counter-action - hide, look at it, look away, stay quiet - so the first encounter is a scare, the second a lesson and the third mastery. Learning spreads socially as players teach friends the rules. A kid-safe variant gives the main monster one iconic, unsettling but gore-free silhouette that becomes the game's thumbnail.
 why_transferable: Fair, learnable danger is the core of mastery in any action game; knowledge becomes progression.
 how_to_apply:
-- Give each enemy a unique audio or visual tell.
-- Map each to exactly one counter.
-- Kill the player on first encounter but show a hint on death.
-- Pick one uncanny trait (stance.
-- Mix rules late to test recall.
+- "Write each monster as a one-line rule: tell, then counter (lights flicker, hide in a closet; it moves only when unobserved, keep eyes on it)."
+- Give each a unique tell in both sound and sight, so players on mobile without audio still get it.
+- Let the first encounter kill, but show a hint on the death screen ("Hide when the lights flicker").
+- Introduce one new monster at a time, then mix 2-3 rules late to test recall under pressure.
+- Design the silhouette around one uncanny trait (stance, mouth, eyes) that scares without gore, so younger players and their parents stay.
 pitfalls:
-- Tells too subtle on mobile audio.
-- Too many rules at once.
+- Tells that are too subtle on mobile audio.
+- Too many rules introduced at once.
+- Once every rule is learned, fear fades; add occasional surprise threats or combinations to keep it alive.
+twist_example: In a restaurant sim, each difficult customer follows one rule - the critic leaves if they see a dirty plate, the toddler throws food when ignored - learned by failing once.
 keywords:
 - one rule per monster
+- readable monster rules
+- horror telegraph
+- learn by dying
 - iconic kid-safe monster
-- one rule monsters
-- iconic kid safe monster
-- 99 nights in the forest
-- lethal company
 - doors
+- lethal company
 - 괴물마다 규칙 하나
 - 아이도 괜찮은 상징 괴물
+- 공포 신호와 대처
 related:
+- telegraphed-intent
+- counter-property-enemies
+- knowledge-as-progression
+- noise-attracts-threat
 - friend-squad-roles
-- tiny-hidden-role-round
-- asymmetric-1-vs-many
-- the-game-keeps-getting-bigger
 fits_categories:
 - coop-social
 - roblox

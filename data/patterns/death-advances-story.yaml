@@ -5,37 +5,38 @@ kinds:
 - narrative
 - challenge
 tier: signature
-description: Every failed run returns the player to a hub where characters deliver new, context-specific story beats, and death itself is framed in the fiction (time loop, heir, ancestor narrator), so losing moves the story forward instead of resetting it.
+description: "Every failed run sends the player back to a hub where characters react to how they died with new, specific story beats, and the fiction explains the restart, so losing moves the story forward instead of resetting it. Variants: reactive hub dialogue (Hades), death written into the fiction as a rejected vision, a new timeline or an heir (Katana Zero, Into the Breach, Kingdom), and difficulty declared as part of the game's identity (Darkest Dungeon, FTL)."
 why_transferable: Any game with repeated failure can convert frustration into anticipation by attaching a narrative reward to the retry moment.
 how_to_apply:
-- Build a hub the player always returns to after failure.
-- Write a priority queue of dialogue events with conditions (cause of death, furthest area, items used) and weights.
-- Guarantee at least one fresh line or scene per return for the first many hours.
-- Write a fictional reason for resetting.
-- State the difficulty promise in the first minutes (narration.
-- At MVP, one line per death type from a single character keeps a sliver of the effect.
+- Write the fictional reason the player keeps coming back (escaping home, rewinding time, a successor taking the crown) before designing the hub.
+- Build a hub the player always returns to, with 2-5 characters who can speak after each run.
+- Tag dialogue lines with conditions (cause of death, furthest area, boss reached, weapon used, story flags) and a priority, and play the most specific unseen line on each return.
+- Guarantee at least one fresh line or scene per return for the first 10-20 hours, and save big beats for milestones (first boss kill, tenth death).
+- State the difficulty promise in the first minutes ("you will die, and that is the story") so players read loss as theme rather than unfairness.
+- At MVP scale, one character with one line per death type and per area already carries the effect; grow the pool later.
 pitfalls:
-- Requires a very large volume of writing and voice; repeats break the illusion.
-- Story can run out long before the mechanical endgame.
+- Requires a very large volume of writing and voice; repeated lines break the illusion.
+- The story can run out long before the mechanical endgame, leaving late runs feeling like grind (Hades at high Heat).
+- A rushed ending undercuts dozens of hours of build-up (Hades II patched its true ending after 1.0).
+- Framing hardness as identity does not excuse swingy randomness that ends runs before the player could act.
+twist_example: In a football management game, each lost match sends you to the locker room where players and the press react to exactly how you lost, slowly revealing the club's history.
 keywords:
 - death advances the story
 - diegetic restart
 - hardness as identity
-- death advances story
-- diegetic death and retry
-- low win rate prestige
-- frame failure as theme
+- death pays story
+- reactive hub dialogue
+- roguelite narrative
 - hades
-- hades ii
-- ftl faster than light
 - 죽음이 이야기를 진행시킨다
 - 세계관 속 재시작
 - 어려움이 정체성
 related:
-- route-choice-map
-- displacement-over-damage
+- reactive-dialogue-priority-queue
+- meta-unlocks
 - visible-assist-options
-- command-not-control
+- relationship-meter-events
+- legacy-from-past-runs
 fits_categories:
 - roguelite
 - action-platformer

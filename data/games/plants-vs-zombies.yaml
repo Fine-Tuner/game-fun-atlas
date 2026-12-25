@@ -31,11 +31,11 @@ fun_factors:
         title: "GDC 2012 - 10 tutorial tips from Plants vs. Zombies creator George Fan (Game Developer)"
         url: https://gamedeveloper.com/design/gdc-2012-10-tutorial-tips-from-i-plants-vs-zombies-i-creator-george-fan
         needs_verification: false
-    patterns: [ invisible-tutorial, incremental-difficulty-ladder ]
+    patterns: [ invisible-tutorial, interface-as-progression ]
   - kind: discovery
     mechanic: A new plant (or tool) is unlocked after nearly every Adventure level, delivered as a seed packet the player clicks to collect.
     why_it_works: A guaranteed new toy every few minutes creates anticipation ("what's next?") and constantly refreshes the strategy space, a steady drip of novelty that sustains the whole 50-level campaign.
-    patterns: [ collection-checklist, new-toy-every-level ]
+    patterns: [ new-toy-every-level ]
     confidence: medium
     evidence:
       - type: observation
@@ -84,7 +84,7 @@ fun_factors:
         title: Plants vs. Zombies (Wikipedia)
         url: https://en.wikipedia.org/wiki/Plants_vs._Zombies_(video_game)
         needs_verification: false
-    patterns: [ single-undo-per-encounter, tension-calm-alternation ]
+    patterns: [ single-undo-per-encounter, sawtooth-difficulty-pacing ]
   - kind: expression
     mechanic: Post-campaign modes - Minigames (e.g. Wall-nut Bowling, Zombotany), Puzzle (Vasebreaker, I, Zombie), Survival and the Zen Garden.
     why_it_works: Remixing the same assets into new rule sets extends play cheaply and lets players see the system from new angles, including playing as the zombies.

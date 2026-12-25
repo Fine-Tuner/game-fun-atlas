@@ -5,28 +5,34 @@ kinds:
 - challenge
 - sensation
 tier: signature
-description: 'Deny the player lethal weapons against major threats so fear and wonder never get neutralised by a power fantasy. For example, in Subnautica: no lethal weapons (only a knife, a stasis rifle and repulsion tools).'
+description: Deny the player lethal weapons against major threats so fear and wonder are never neutralised by a power fantasy. Avoidance, stealth and route planning replace fighting, so dread lasts the whole game.
 why_transferable: Removing the obvious answer (kill it) forces creative problem-solving and preserves tension.
 how_to_apply:
-- Provide only avoidance tools (stasis, distraction, speed) against big creatures.
-- Design routes and safe zones that make avoidance a skill.
-- Signal threats with sound and silhouettes well before contact.
+- Give only avoidance tools (stasis, decoys, speed boosts, repulsion) against big creatures.
+- Make the big threats practically unkillable and signal them early with sound and silhouette.
+- Design routes, cover and safe zones so avoidance is a skill with clear counterplay.
+- Pair the danger with a safe home or base where the player can recover between ventures.
 pitfalls:
-- Some players feel helpless and quit; give enough escape tools.
-- Without any way to fight back.
-- Repeated chases can become tedious.
+- Some players feel helpless and quit; Subnautica's deep-sea fear is too intense for some.
+- Without enough escape tools, repeated chases become tedious.
+- Run-backs after death drag when there is no combat to vary the trip (Animal Well).
+twist_example: In a city-builder, an unkillable sandworm roams the desert and the player can only reroute caravans and build decoy thumpers.
 keywords:
-- no combat keeps fear alive
-- no combat keeps fear
-- avoidance over killing
+- no combat
+- no weapons
+- fear without combat
+- avoidance horror
+- unkillable monster
 - subnautica
-- animal well
-- 싸울 수 없어서 무섭다
+- 전투 없음
+- 무기 없는 공포
+- 회피
+- 못 이기는 괴물
 related:
-- depth-as-progression
-- small-dense-world
-- material-tier-ladder
-- anomaly-as-hook
+- tension-calm-alternation
+- noise-attracts-threat
+- non-violent-resolution
+- slow-burn-unease
 fits_categories:
 - survival-sandbox
 - action-platformer

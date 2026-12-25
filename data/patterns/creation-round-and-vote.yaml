@@ -6,28 +6,38 @@ kinds:
 - challenge
 - fellowship
 tier: signature
-description: Everyone creates something (outfit, build, drawing) under a random theme and short timer with a resource cap. Each creation is presented one by one (runway, gallery) and players rate each other, ending in a podium.
+description: Everyone builds something (an outfit, a drawing, a small build) under a random theme, a short timer and a piece cap, then each creation is shown one at a time and the other players rate it, ending on a podium. The constraints turn an open sandbox into a quick creative puzzle, and the showcase gives instant public recognition.
 why_transferable: Constraints turn an open sandbox into a game with a clear end and shareable output.
 how_to_apply:
-- Announce a theme; give 3-6 minutes.
-- Cap items or pieces to force choices.
-- End with a showcase.
+- Draw a theme from a pool that is open to interpretation but concrete ("rainy day", "villain's vacation"), not a single right answer.
+- Give a short timer (3-6 minutes; Dress to Impress uses 360 seconds) and a hard cap on pieces (for example 18 items) so players must choose.
+- Show each creation one by one with a short spotlight (runway walk, gallery turn) so everyone watches every entry.
+- Collect a quick rating per entry (1-5 stars), hide votes until the end, and drop each player's own vote on their own work.
+- Reveal a top-three podium and reset quickly into the next theme so a round takes under 10 minutes.
 pitfalls:
-- Themes too vague or too narrow stall creativity.
-- Spite and tactical voting; popularity over quality.
+- Themes that are too vague or too narrow stall creativity; playtest the theme pool.
+- Spite and tactical voting (one star for everyone) ruin fairness; discard outliers or weight votes by voter consistency.
+- Popularity and friend groups can beat quality; anonymise entries during voting where possible.
+- Body and fashion themes need care for very young audiences.
+twist_example: In a cooking-party game, each player has 4 minutes and 6 ingredients to plate a dish for "a dragon's birthday", then guests taste-rate each plate on a lazy Susan.
 keywords:
-- timed creation round and peer vote
-- timed themed creation round
-- peer vote showcase
+- creation round
+- peer vote
+- themed timer challenge
+- runway showcase
 - dress to impress
 - 제한 시간 창작과 투표
+- 테마 창작
+- 투표 쇼케이스
 related:
+- shareable-creations
 - visible-status-in-shared-spaces
-- clumsy-body-comedy
-- familiar-ruleset-as-onboarding
-- collection-checklist
+- ritualized-reveal
+- compressed-match-arc
+- host-tunable-ruleset
 fits_categories:
 - roblox
+- coop-social
 cost: low
 scores:
   producer: 3

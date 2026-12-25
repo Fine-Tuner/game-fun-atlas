@@ -43,7 +43,7 @@ fun_factors:
         url: https://www.gamedeveloper.com/design/video-inside-the-design-of-i-subnautica-i-
         needs_verification: false
         note: Talk covers embracing player phobias and capturing emotion in prototypes.
-    patterns: [ depth-as-progression ]
+    patterns: [ depth-as-progression, tension-calm-alternation ]
   - kind: discovery
     mechanic: Blueprints are unlocked by scanning scattered fragments of tools and vehicles; tooltips describe items mysteriously; no map or waypoints except beacons the player places.
     why_it_works: Progress is tied to exploring, not to grinding; every wreck could hold a fragment, which makes exploration itself the reward. Lack of a map builds genuine spatial knowledge and the pride of navigation.
@@ -65,7 +65,7 @@ fun_factors:
         url: https://www.gamedeveloper.com/design/video-inside-the-design-of-i-subnautica-i-
         needs_verification: false
         note: Radio signals used to add structure to an open sandbox.
-    patterns: [ anomaly-as-hook ]
+    patterns: [ environmental-lore-fragments ]
   - kind: expression
     mechanic: Modular habitat building (corridors, rooms, windows, aquariums, grow beds) anywhere on the seabed, with hull integrity considerations.
     why_it_works: A safe, personalised home in a hostile ocean is an emotional anchor; base windows looking out on creatures make the safe/danger contrast vivid.

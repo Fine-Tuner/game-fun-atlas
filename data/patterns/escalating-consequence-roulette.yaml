@@ -6,31 +6,36 @@ kinds:
 - sensation
 - fantasy
 tier: signature
-description: Losing a challenge triggers a chance-based elimination whose odds worsen each time, staged at a physical table with tactile props.
+description: Losing a challenge triggers a chance-based punishment (a revolver with one bullet, a shotgun with unknown shells) whose odds get worse each time you survive, staged as a tactile ritual at a table. Every bluff and every call becomes a bet with rising stakes, and each trigger pull is a held breath for the whole table.
 why_transferable: Escalating stakes turn small repeated decisions into dramatic peaks; easy to bolt onto old rule sets.
 how_to_apply:
-- Attach a visible, ritual punishment to failure in a familiar social game.
-- Increase its probability with each survival.
-- Make the accuser also risk it when wrong.
-- Replace menus with objects on a table that players pick up.
+- Wrap a familiar social game (liar's dice, cards, bluffing) so players need no new rules.
+- Attach a visible, chance-based punishment to losing a challenge, e.g. 1 bullet in 6 chambers.
+- Worsen each player's odds after every survival (5 chambers left, then 4) and keep that danger visible to the table.
+- Make the accuser face the punishment when wrong, so calling a lie is itself a bet.
+- "Stage it physically: a first-person seat, objects picked up from the table, slow animations and a pause before the result."
 pitfalls:
-- Elimination leaves players waiting; add spectator or second-chance activity.
-- Pure luck eliminations can feel unfair to skilled players.
-- 'Ethics: Gun/gambling iconography affects ratings and store visibility for younger audiences.'
+- Eliminated players wait with nothing to do; add spectating, dead chat or quick rounds (a Liar's Bar criticism).
+- Pure-luck eliminations feel unfair to skilled players; keep skill in the challenge that decides who has to roll.
+- "Thin content: the ritual is strong, but the surrounding rules run out quickly."
+- "Ethics: gun and gambling imagery affects age ratings and store visibility for younger audiences."
+twist_example: In a cooking party game, a failed dish forces a spin of a hot-sauce wheel that gains another ghost-pepper slice each time you survive it.
 keywords:
-- escalating consequence roulette
-- ritualized table presentation
-- accuser also risks
-- ritualized table ui
+- escalating roulette
+- russian roulette
+- punishment roulette
+- rising odds
+- liar's bar
 - buckshot roulette
-- liars bar
-- 점점 위험해지는 벌칙 룰렛
-- 의식 같은 테이블 연출
+- 러시안 룰렛
+- 벌칙 룰렛
+- 점점 위험해지는 벌칙
 related:
-- licensed-betrayal
 - known-odds-hidden-order
-- instantly-readable-clip
-- extract-or-lose-it
+- licensed-betrayal
+- ritualized-reveal
+- dead-chat-commentary
+- tactile-desk-ui
 fits_categories:
 - coop-social
 cost: low

@@ -1,37 +1,42 @@
 id: rescue-is-a-mechanic
 name: Rescue is a mechanic
-ko: 구조가 곧 메커니즘
+ko: 동료 구조가 핵심
 kinds:
 - fellowship
 - sensation
 tier: situational
-description: Core traversal or survival depends on teammates physically helping (grab a hand, boost, revive), and when the designated defender falls anyone can pick up their key item and become the hero.
+description: "Core traversal or survival depends on teammates physically helping each other (grab a falling hand, boost, revive), so altruism is mechanically necessary and last-second saves become the peak co-op moment. Variant: when a key role falls, anyone can pick up their dropped item and become the hero (Murder Mystery 2's sheriff gun)."
 why_transferable: Last-second saves are among the strongest co-op emotions and cost little to implement.
 how_to_apply:
-- Add hand-grab, boost and revive actions that work only with another player.
-- Create failure states (exhaustion, unconsciousness) that only a teammate can reverse within a short window.
-- Let fallen players come back through a teammate action (carrying.
-- Make the item visible on the map.
-- A parry.
-- A ghost revive).
+- Add 1-3 helping verbs that only work on another player (grab a hand, boost, share a consumable, revive).
+- Create failure states (exhausted, downed, ghost) that only a teammate can reverse within a short window (about 10-30 s) or at a checkpoint.
+- Reuse a core skill for the rescue (parry the partner's ghost, carry their head back) so saving feels like play, not a menu.
+- Make running ahead risky (a threat appears when one player strays far) so waiting and helping is optimal.
+- When a key role falls, drop its key item visibly so any survivor can grab it and take over.
+- Keep the fallen engaged (spectating, ghost actions, being carried) and bring them back after the fight at low health.
 pitfalls:
-- Solo play becomes miserable; scale or provide alternatives.
+- Solo play becomes miserable; scale requirements or provide alternatives.
 - Repeated rescues of the same player can create resentment.
+- Long downed or ghost time is boring for the person waiting.
+- Griefers can refuse to revive or grab the hero item and hide.
+twist_example: In a co-op cooking game, a cook who slips on a spill is stuck until a teammate helps them up, and whoever grabs the fallen head chef's knife takes over the signature dish.
 keywords:
-- rescue is a mechanic
-- hero hand-off
-- carry the fallen revive
+- rescue mechanic
+- revive
+- downed state
+- help up
+- co-op rescue
+- hand grab
 - hero handoff
-- cuphead
-- dont starve together
-- peak
-- 구조가 곧 메커니즘
-- 영웅 바통 터치
+- 동료 구조
+- 부활
+- 협동 구조
 related:
-- interlocking-survival-meters
 - co-carry-physics
 - proximity-voice-as-mechanic
-- shared-daily-seed
+- friend-squad-roles
+- shared-fragile-base
+- asymmetric-1-vs-many
 fits_categories:
 - roguelite
 - coop-social

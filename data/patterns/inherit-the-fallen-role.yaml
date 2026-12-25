@@ -1,0 +1,44 @@
+id: inherit-the-fallen-role
+name: Inherit the fallen hero's role
+ko: 쓰러진 영웅을 잇는다
+kinds:
+- sensation
+- fellowship
+tier: situational
+description: When the player holding a key role dies, their tool drops into the world and any other player can grab it and take over the role. Everyone still alive stays invested until the end, and comebacks create clutch moments for clips (Murder Mystery 2's dropped Sheriff gun).
+why_transferable: Asymmetric multiplayer games often go dull when the one important player falls; passing the role on keeps the round alive.
+how_to_apply:
+- Give one or a few players a decisive role tied to a physical item (gun, key, flag).
+- When that player dies, drop the item visibly where they fell and announce it.
+- Let any eligible player pick it up and inherit the role, with a short pickup action that is risky to perform.
+- Celebrate the new holder (name callout, highlight) when they win the round.
+pitfalls:
+- If the item is too easy to grab, the role loses meaning.
+- The villain camping the dropped item can stall rounds; add a pickup timer or despawn.
+- Unclear item location makes the comeback feel random.
+twist_example: In a co-op heist, the safecracker's stethoscope drops when they are caught, and any crew member who reaches it can finish the safe.
+keywords:
+- dropped gun
+- role transfer
+- comeback
+- sheriff
+- pick up the weapon
+- 역할 넘겨받기
+- 역전
+- 떨어진 총
+related:
+- asymmetric-1-vs-many
+- rescue-is-a-mechanic
+- instantly-readable-clip
+- licensed-betrayal
+fits_categories:
+- roblox
+- coop-social
+- mobile-casual-competitive
+cost: low
+scores:
+  producer: 4
+  psychology: 4
+  transfer: 4
+  market: 3
+debate_note: 'Added after retag review: Murder Mystery 2''s dropped gun had no tag; role inheritance is a clean, reusable comeback mechanic.'

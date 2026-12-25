@@ -1,36 +1,38 @@
 id: one-verb-interface
 name: One-verb interface
-ko: 동작 하나로 운영하는 경제
+ko: 동작 하나로 하는 게임
 kinds:
 - discovery
 - sensation
 tier: situational
-description: Run the whole game through a single physical action or one gesture per direction, on visible markers, with no menus.
+description: The whole game is played through one physical action, such as dropping a coin on a glowing marker (Kingdom Two Crowns) or one swipe per direction (Subway Surfers), with no menus between the player and the world. Anyone can start in seconds, and because every action shows its result directly, learning what things do feels like personal discovery.
 why_transferable: Lowers the entry barrier dramatically and makes learning feel like discovery.
 how_to_apply:
-- Show cost slots over interactable objects.
-- Make every purchase produce an immediately visible change.
-- Teach by a silent guide or first-island scripting.
-- Limit to 4 gestures mapped to clear verbs.
+- Choose the single verb (spend, swipe, tap) and map it to at most four clear directions or targets.
+- Put the verb's targets in the world, not in a menu, for example glowing cost slots above every object you can pay into.
+- Make every use produce an immediate, visible change (a wall rises, a villager picks up a tool, the runner changes lane).
+- Teach with a silent guide or a scripted first area instead of text, and let later layers come from what you spend on, not from new controls.
+- Give the verb weight, physical 1:1 coins that clink and can spill if you hoard, or rising speed that turns the same swipe into a test of reflexes.
 pitfalls:
-- Opaque mechanics push players to wikis.
-- Large numbers cannot be represented 1:1.
+- Unexplained results push players to wikis, undermining the wordless design (a Kingdom Two Crowns criticism).
+- Large numbers and complex economies cannot be shown 1:1, so the design caps how big the game can get.
+- Very shallow long-term goals; the verb needs a growing context (speed, threats, a bigger kingdom) to stay interesting.
+twist_example: In a narrative game about a lighthouse keeper, the only action is turning the lamp, and where you point it decides which ships, letters and visitors arrive.
 keywords:
 - one-verb interface
-- one gesture, one action
-- one verb interface
-- physical currency 1to1
+- single input
 - one gesture one action
-- escalating speed flow
+- no menus
+- physical currency
 - kingdom two crowns
-- subway surfers
-- 동작 하나로 운영하는 경제
+- 동작 하나로 하는 게임
 - 한 제스처 한 동작
+- 메뉴 없는 조작
 related:
-- command-not-control
+- one-verb-deep-system
+- diegetic-minimal-ui
 - invisible-tutorial
-- achievement-gated-unlocks
-- watch-the-machine-run
+- juicy-core-verb
 fits_categories:
 - strategy-tactics
 - mobile-casual-competitive
@@ -40,4 +42,4 @@ scores:
   psychology: 3
   transfer: 3
   market: 3
-debate_note: Merged one gesture, one action here because they deliver the same mechanic and feeling.
+debate_note: Merged one gesture, one action here because they deliver the same mechanic and feeling. Distinct from one-verb-deep-system, which is about deepening a verb through world responses; this one is about removing menus so a single action runs everything.

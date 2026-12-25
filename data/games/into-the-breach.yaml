@@ -74,11 +74,11 @@ fun_factors:
         url: https://en.wikipedia.org/wiki/Into_the_Breach
         needs_verification: false
         note: Subset aimed for shorter battles than XCOM using turn limits and telegraphed enemy moves.
-    patterns: [ telegraphed-intent, single-undo-per-encounter ]
+    patterns: [ single-undo-per-encounter ]
   - kind: narrative
     mechanic: Time-travel framing - when a timeline is lost, the player picks one surviving pilot (with XP) to jump to a new timeline; islands can be cleared in any order.
     why_it_works: Permadeath becomes a story beat instead of a punishment screen, and carrying a veteran pilot gives a thread of continuity that softens restarting.
-    patterns: [ one-more-run, death-advances-story ]
+    patterns: [ death-advances-story, legacy-from-past-runs ]
     confidence: high
     evidence:
       - type: wiki
@@ -89,7 +89,7 @@ fun_factors:
   - kind: expression
     mechanic: 8+ mech squads (more in Advanced Edition) with very different toolkits, unlocked by achievement coins; pilots have unique passive abilities.
     why_it_works: Each squad rewrites the puzzle grammar (e.g. a squad that relies on swapping vs one relying on fire), so replays feel like learning a new language, and achievement-locked squads give a clear next goal.
-    patterns: [ meta-unlocks, achievement-gated-unlocks ]
+    patterns: [ achievement-gated-unlocks, character-as-ruleset ]
     confidence: medium
     evidence:
       - type: observation

@@ -34,7 +34,7 @@ fun_factors:
   - kind: challenge
     mechanic: Instant restart after a crash, with a single-number high score and friend leaderboards.
     why_it_works: Failure costs only seconds, so the "one more go" urge almost never meets friction; beating a personal best is a simple, self-set goal.
-    patterns: [ one-more-run, instant-restart ]
+    patterns: [ instant-restart, single-number-to-beat ]
     confidence: medium
     evidence:
       - type: observation
@@ -65,7 +65,7 @@ fun_factors:
     evidence:
       - type: observation
         title: Character and board shop
-    patterns: [ character-as-ruleset ]
+    patterns: []
 
 hooks: [ short_session, word_of_mouth, free_updates ]
 

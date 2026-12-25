@@ -5,35 +5,34 @@ kinds:
 - discovery
 - sensation
 tier: core
-description: Award a new unit, tool or twist after nearly every level so the campaign never repeats itself. The bold version introduces a mechanic per chapter, uses it fully, and then discards it (It Takes Two).
+description: The player receives a new unit, tool or mechanic after nearly every level, so the campaign keeps refreshing its own strategy space and the question "what's next?" carries players through. The bold variant introduces a mechanic per chapter, uses it fully, and retires it before it gets stale (It Takes Two).
 why_transferable: Steady novelty sustains long campaigns.
 how_to_apply:
-- Plan the unlock order so each new tool answers a new threat.
-- Present the unlock with a ceremony (seed packet, almanac entry).
-- Plan a schedule of new verbs or minigames across the game's length.
-- Pick one core verb pair that stays constant.
-- Pick mechanics that riff on the chapter's setting so novelty also tells the story.
-- Gate each behind a time-limited mission that uses the existing loop.
+- Keep one core verb set constant so new toys have something to build on.
+- Plan the full unlock schedule against the campaign length (for example one new plant per level across 50 levels, or one new system per chapter).
+- Pair each new toy with a level whose threat it answers, so the player uses it immediately and understands why it exists.
+- Hand it over with a small ceremony (a seed packet to click, an almanac entry, a VIP mission ending) to build anticipation.
+- Tie mechanics to the chapter's setting so novelty also tells the story, and retire or fold in old ones before they are milked.
 pitfalls:
-- Content cost; later unlocks must stay meaningful.
-- Shallow one-off minigames feel like padding.
-- Unlocks arriving at the wrong time can overwhelm; playtest the order.
+- Content cost is high; later unlocks must stay as meaningful as the first.
+- Shallow one-off minigames read as padding (a Dave the Diver criticism).
+- Unlocks arriving too fast overwhelm; a sudden complexity jump late in the campaign (Plants vs. Zombies' roof and fog) can stall players.
+twist_example: In a puzzle-platformer, each world hands the player one new gadget, a grappling hook, a time bubble, a magnet, and then retires it in the next world's opening level.
 keywords:
 - new toy every level
-- chapter mechanic, then discard
-- mechanic drip feed
+- unlock drip feed
 - mechanic per chapter
 - retire before stale
+- constant novelty
 - plants vs zombies
-- dave the diver
 - it takes two
 - 매 판 새 장난감
-- 챕터마다 새 기믹, 쓰고 버리기
+- 챕터마다 새 기믹
 related:
-- single-undo-per-encounter
-- protect-the-bystanders
-- interlocking-abilities
-- tension-calm-alternation
+- invisible-tutorial
+- one-insight-per-puzzle
+- counter-property-enemies
+- sawtooth-difficulty-pacing
 fits_categories:
 - cozy-sim
 - strategy-tactics

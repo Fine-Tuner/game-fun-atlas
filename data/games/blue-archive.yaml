@@ -36,7 +36,7 @@ fun_factors:
   - kind: submission
     mechanic: Café — students wander a decorated room; you collect accumulated AP and credits, pat heads and give gifts for bond points; furniture raises comfort and income.
     why_it_works: A cozy daily check-in that doubles as resource collection, so the daily task feels like visiting friends rather than doing chores.
-    patterns: [ daily-cycle-pacing, care-builds-attachment ]
+    patterns: [ offline-progress-return-gift, care-builds-attachment ]
     confidence: medium
     evidence:
       - type: talk
@@ -66,7 +66,7 @@ fun_factors:
         title: Director's NDC post-mortem on affinity and Total Assault
         url: https://www.invenglobal.com/articles/22899/blue-archive-in-retrospect-a-directors-view
         needs_verification: false
-    patterns: [ counter-property-enemies ]
+    patterns: [ counter-property-enemies, easy-surface-deep-optimisation ]
   - kind: fantasy
     mechanic: Player is "Sensei", a faceless adult teacher trusted by everyone; students are written as distinct personalities with school factions.
     why_it_works: A protective, wholesome role lets players enjoy the cast safely (Inside Games' "safe moe" framing); the teacher role justifies every interaction.

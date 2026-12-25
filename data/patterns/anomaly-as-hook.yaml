@@ -5,37 +5,37 @@ kinds:
 - discovery
 - narrative
 tier: core
-description: Provoke curiosity with specific oddities against a known background (a distant visible landmark, a repeating signal, a radio call with coordinates), so there is always something pulling the player onward.
+description: Against a background the player already knows, plant one specific oddity (a pattern with one exception, a contradiction between two records, a signal that repeats) so the player forms a nameable question and goes looking for the answer. Variants are the visible distant landmark that promises a place before it is reachable, and the timed radio or distress signal that hands out coordinates instead of a quest log.
 why_transferable: A nameable question is a stronger motivator than a waypoint in any genre.
 how_to_apply:
-- First teach the normal (a home area the player knows well).
-- Place one exception in a series (three screens, only one has a disc).
-- Plant a contradiction between two sources and let the player resolve it.
-- Release signals at intervals or after milestones.
-- Use tall landmarks and glinting collectibles.
-- Make important places visible on the horizon before they are reachable.
+- Teach the normal first, a home area, a routine or a repeated room the player knows well enough to notice when something is off.
+- Break the pattern once, in a way that can be stated in one sentence (three wrecks, only one still has power; two logs disagree about the same launch).
+- Make the anomaly perceivable from a distance or in passing, a tall silhouette on the horizon, a looping radio call, a light that blinks in the wrong rhythm.
+- Put a real answer at the end of every anomaly, a story beat, a blueprint or a new route, so following one is never wasted.
+- Release new anomalies on a schedule or after milestones (for example a new signal every 1-2 hours of play) so one is always open when the last one closes.
 pitfalls:
-- Anomalies before the baseline is learned do not register; the crash-into-village test in Outer Wilds failed for this reason.
-- Red herrings that lead nowhere breed distrust.
+- Anomalies shown before the baseline is learned do not register as odd; Outer Wilds playtests found that early surprises read as noise.
+- Clues that lead nowhere breed distrust and aimless wandering, a common complaint about Outer Wilds' messier chains.
+- Players who want assigned objectives can feel lost with only curiosity to go on; offer a light log of open questions.
+- If the payoff is a minor item (as critics say of Genshin Impact's exploration), players stop following anomalies.
+twist_example: In a cosy farming sim, one scarecrow in the valley faces the wrong way every morning, and following its gaze leads to a buried shrine.
 keywords:
 - anomaly as hook
-- radio-signal soft quests
-- always a landmark in view
+- curiosity gap
 - contradiction clue
-- radio signal soft quests
-- environmental mystery pull
-- procedural horizon curiosity
-- minecraft
-- genshin impact
-- the exit 8
+- radio signal quest
+- landmark in view
+- environmental mystery
 - 이상한 점이 호기심을 끈다
-- 무전 신호로 이끄는 탐험
-- 언제나 보이는 다음 랜드마크
+- 호기심 유발
+- 무전 신호 탐험
+- 보이는 랜드마크
 related:
-- depth-as-progression
-- knowledge-as-progression
-- streak-reset-tension
 - learn-the-baseline
+- knowledge-as-progression
+- environmental-lore-fragments
+- depth-as-progression
+- small-dense-world
 fits_categories:
 - narrative-puzzle
 - survival-sandbox

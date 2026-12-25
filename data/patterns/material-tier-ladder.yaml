@@ -5,27 +5,37 @@ kinds:
 - challenge
 - discovery
 tier: situational
-description: Each material tier (wood, stone, iron, diamond) unlocks tools that reach the next tier, forming a clear, self-explaining progression spine. Bosses drop the key material or tool needed for the next zone, turning an open sandbox into a readable sequence of milestones.
+description: "Each material tier (wood, stone, iron, diamond) unlocks tools that can gather the next tier, forming a clear, self-explaining progression spine through an open world. Variant: bosses that drop the key material for the next tier, turning a sandbox into readable milestones (Terraria)."
 why_transferable: A gate-and-key ladder gives direction in open worlds without quests.
 how_to_apply:
-- Make each tier's tools required to gather the next tier's material.
-- Place higher tiers in more dangerous or deeper locations.
-- Give each upgrade an immediately felt benefit (speed, access).
+- Define 4-6 material tiers where each tier's tools are required to gather the next tier's material.
+- Place higher tiers in deeper or more dangerous zones so the tier ladder is also a map ladder.
+- Give each upgrade an immediately felt benefit (mining twice as fast, surviving the next biome), not just bigger numbers.
+- Optionally gate a tier behind a boss whose drop is the key material, and let the player summon it when ready.
+- Keep early steps short (minutes) and show the next tier's requirement in the crafting screen.
 pitfalls:
-- Too many tiers become a grind; keep each step short early.
+- Too many tiers become a grind; keep each early step short.
 - Hard bosses can become walls that stall casual players.
+- Without in-game guidance the ladder is opaque and players need a wiki (a long-standing criticism of Minecraft and Terraria).
+- Late tiers that only lengthen production chains feel laborious rather than new.
+twist_example: In a detective game, each tier of informant (street kids, bartenders, police) only talks once you bring evidence obtained from the tier below.
 keywords:
-- material tier ladder
-- boss gated material tiers
-- terraria
-- minecraft
-- satisfactory
-- 재료 등급 사다리
+- material tiers
+- tool tiers
+- wood stone iron diamond
+- gear progression
+- crafting ladder
+- boss drops
+- 재료 등급
+- 도구 등급
+- 장비 사다리
+- 제작 진행
 related:
 - player-summoned-boss
-- needs-as-buffs
 - depth-as-progression
 - logistics-restriction-creates-journeys
+- gather-then-convert
+- self-revealing-bottlenecks
 fits_categories:
 - survival-sandbox
 cost: low

@@ -6,31 +6,34 @@ kinds:
 - submission
 - expression
 tier: situational
-description: Survival needs and home comfort grant bonuses when satisfied instead of damaging the player when neglected, so care is rewarded rather than chores enforced.
+description: Survival needs and home comfort grant bonuses when satisfied instead of damaging the player when neglected, so care is rewarded rather than chores enforced. Upkeep becomes a pre-expedition ritual players want to perform; a variant gives decoration and building functional value (comfort level, NPC housing rules) so decorating feeds progression.
 why_transferable: Positive reinforcement turns upkeep into preparation and lowers churn in any game with maintenance systems.
 how_to_apply:
-- Make eating raise max health/stamina for a timed duration rather than preventing starvation.
-- Reward a comfortable home with a rest buff whose length scales with comfort.
-- Keep punishments for genuine danger, not for forgetting chores.
-- Assign comfort values to furniture categories (only the best of each counts).
+- Replace starvation-style penalties with timed bonuses (Valheim's three food slots each add max health or stamina that decays over minutes).
+- Add a rest or comfort buff whose duration scales with home quality (for example 8 minutes base plus 1 minute per comfort level).
+- Give furniture categories comfort values and count only the best item per category, so variety beats spam.
+- Tune challenge so buffed players feel strong and unbuffed players are merely ordinary, not crippled.
+- Keep real punishments for genuine danger (cold, poison, monsters), not for forgetting chores.
 pitfalls:
-- Too generous and the systems become irrelevant; timers still need to matter for challenge.
-- Buffs that are mandatory for combat turn back into hidden penalties.
+- Too generous and the systems become irrelevant; timers still need to matter.
+- Buffs that are effectively mandatory for combat turn back into hidden penalties.
+- Comfort rules that are not shown in the UI make decorating feel like guesswork.
+twist_example: In a racing career game, a well-rested driver with a good pre-race meal gets a short focus bonus, while skipping it costs nothing but that bonus.
 keywords:
-- needs as buffs, not debuffs
-- functional decor and building rules
-- buff not debuff survival needs
-- comfort scaled rest buff
+- needs as buffs
+- positive reinforcement survival
+- food buff
+- rested buff
+- comfort level
 - functional decor
-- terraria
-- valheim
-- 욕구는 벌이 아니라 버프
+- 욕구는 버프
+- 휴식 버프
 - 쓸모 있는 꾸미기
 related:
+- interlocking-survival-meters
+- tension-calm-alternation
 - player-summoned-boss
-- logistics-restriction-creates-journeys
-- material-tier-ladder
-- slot-budget-loadout
+- care-builds-attachment
 fits_categories:
 - survival-sandbox
 cost: low

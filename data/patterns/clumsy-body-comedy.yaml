@@ -5,37 +5,37 @@ kinds:
 - sensation
 - fellowship
 tier: signature
-description: Deliberately wobbly bodies and kept lo-fi glitches make failing funny and narrow skill gaps; the game supplies situations and friends supply the comedy.
+description: Bodies are deliberately wobbly (ragdolls, floppy limbs, momentum you cannot fully control), so failure turns into slapstick instead of humiliation and the skill gap between players narrows. Variants keep lo-fi jank such as clipping and odd poses as a feature, or design a "friendslop" hangout where the game supplies funny situations and the friend group supplies the comedy.
 why_transferable: Slapstick failure keeps group play light-hearted in any physical game.
 how_to_apply:
-- Use ragdoll on hits and falls; add dive and grab actions.
-- Keep restarts instant so failure stays light.
-- Make falling visually funny (flailing limbs.
-- Identify 'bugs' players love sharing and keep them as features.
-- Prototype by asking whether a situation would be funny with friends.
-- Silly sounds) rather than punishing.
+- Put core movement on physics (ragdoll on hits and falls, dive and grab actions) and accept some imprecision as the cost.
+- Make falling look and sound funny (flailing limbs, silly sounds, pile-ups) rather than punishing.
+- Keep the cost of a fall low with instant restarts or quick revives so laughter beats frustration.
+- Prototype by asking whether a situation would be funny with friends watching, and cut ones that are only hard.
+- Playtest with groups, note the glitches they love sharing (odd poses, launched bodies) and keep those as features.
 pitfalls:
-- Imprecise controls frustrate competitive players.
-- Comedy wears off when failure costs too much progress.
+- Imprecise controls frustrate competitive players; keep ranked or precision modes out of the wobbly core.
+- Comedy wears off when a fall costs real progress.
+- Jank that breaks objectives or saves is a bug, not charm.
+- Without friends the hangout design can feel empty; solo players need a reason to play too.
+twist_example: In a cooking game, chefs with floppy arms must carry wobbling plates through a crowded kitchen, so dropped dishes become the highlight reel.
 keywords:
 - clumsy body comedy
-- lo-fi and jank as a feature
-- friends are the content (friendslop)
-- failure is funny
+- ragdoll physics
+- wobbly controls
 - embrace the jank
-- lo fi for scale
-- friends are the content
-- funny first prototyping
-- lethal company
-- megabonk
+- friendslop
+- failure is funny
 - 허우적대는 몸 개그
+- 래그돌
 - 엉성함을 매력으로
 - 친구가 곧 콘텐츠
 related:
-- rising-quota-pressure
-- proximity-voice-as-mechanic
 - co-carry-physics
-- extract-or-lose-it
+- instant-restart
+- proximity-voice-as-mechanic
+- instantly-readable-clip
+- failure-is-content
 fits_categories:
 - coop-social
 - narrative-puzzle

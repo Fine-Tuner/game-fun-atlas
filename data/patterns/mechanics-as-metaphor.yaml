@@ -4,33 +4,34 @@ ko: 규칙으로 감정 전하기
 kinds:
 - narrative
 tier: signature
-description: Use a rule of the core mechanic to make the player feel what the story is about, up to making the compulsive loop itself the story's subject.
+description: "A rule of the core mechanic makes the player feel what the story is about instead of a cutscene telling them: friction in a puzzle mirrors a character's discomfort, and controls that require cooperation mirror a couple's relationship. The strongest form makes the player's own compulsive loop the subject, so they become complicit (Hotline Miami, Universal Paperclips)."
 why_transferable: Ludonarrative alignment works in any genre with clear rules.
 how_to_apply:
-- Identify the emotion of a story beat (discomfort, compromise).
-- Modify the mechanic in that level to create matching friction.
-- Do not explain; let the player notice.
-- Identify what the core loop asks of the player psychologically.
-- Pick one rule and break it once at the emotional peak; do not explain.
+- Name the emotion or theme of a story beat (discomfort, compromise, anxiety, obsession).
+- Identify which rule of the core mechanic the player relies on, or what the loop asks of them psychologically.
+- "Bend or break that one rule in that beat to create matching friction: an item with no valid place, a control that needs calm, a goal that keeps consuming more."
+- Do not explain; let the player notice the friction and draw the conclusion themselves.
+- Foreshadow the rule before it breaks and playtest until the friction reads as intended rather than as a bug.
 pitfalls:
-- Friction that feels like a bug reads as bad design, not story.
+- Friction that feels like a bug reads as bad design, not story (Unpacking's red 'misplaced' check is sometimes read this way).
 - Metaphors that are too heavy-handed feel preachy.
+- If the story does not earn the mechanic, critics read it as an excuse (a Hotline Miami criticism).
+twist_example: In a farming sim about grief, let crops planted by the lost character keep growing but never become harvestable, so the player feels the absence every morning.
 keywords:
 - mechanics as metaphor
-- mechanic as complicity
-- mechanic friction as emotion
+- ludonarrative
 - mechanic as theme
 - player complicity
-- celeste
-- hotline miami
-- universal paperclips
+- gameplay storytelling
 - 규칙으로 감정 전하기
-- 플레이어를 공범으로 만드는 기믹
+- 메커니즘 은유
+- 플레이어 공범
+- 기믹 서사
 related:
-- instant-restart
-- one-hit-choreography
-- interlocking-abilities
-- visible-assist-options
+- fourth-wall-break
+- genre-shift-reveal
+- soft-presentation-of-dark-themes
+- irreversible-moral-tradeoffs
 fits_categories:
 - coop-social
 - cozy-sim

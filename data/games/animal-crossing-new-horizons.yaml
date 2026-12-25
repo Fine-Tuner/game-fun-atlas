@@ -47,11 +47,11 @@ fun_factors:
         title: Wikipedia - design aims (crafting to keep players busy, landscaping to reduce restarts)
         url: https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons
         needs_verification: false
-    patterns: [ offline-progress-return-gift ]
+    patterns: [ shareable-creations, offline-progress-return-gift ]
   - kind: discovery
     mechanic: The museum and Critterpedia track about 80 fish, 80 bugs, 40 sea creatures, fossils and art; species appear only in certain months and hours by hemisphere, and Blathers comments on each donation.
     why_it_works: Time-gated species create a calendar-long collection where the empty slot is a curiosity gap. Each donation gets a personal reaction and a physical exhibit, turning collecting into building a place others can walk through.
-    patterns: [ collection-checklist, offline-progress-return-gift ]
+    patterns: [ collection-checklist, clockwork-world-schedule ]
     confidence: medium
     evidence:
       - type: observation
@@ -77,7 +77,7 @@ fun_factors:
         needs_verification: false
       - type: observation
         title: Turnip prices vary per island and twice per day
-    patterns: [ toy-economics ]
+    patterns: [ toy-economics, visible-status-in-shared-spaces ]
   - kind: narrative
     mechanic: Villagers with fixed personalities wander, visit your house, ask favours and give gifts; up to 10 live on the island; they can ask to move out.
     why_it_works: Characters that notice you create a light sense of being cared about. The chance that a favourite leaves adds gentle loss aversion that brings players back.

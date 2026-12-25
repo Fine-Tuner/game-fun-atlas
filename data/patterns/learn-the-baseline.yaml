@@ -5,26 +5,35 @@ kinds:
 - challenge
 - discovery
 tier: signature
-description: 'Repeat a single space until the player knows it intimately, then test them on whether anything has changed. For example, in The Exit 8: anomalies range from blatant (flooding, a smiling salaryman) to tiny (a poster detail, a door handle) in a hallway modelled on real Japanese passages with a wide-angle lens and camera shake.'
+description: Repeat a single space until the player knows it intimately, then ask on each loop whether anything has changed; the player's memory becomes the game and small wrongnesses turn uncanny. The Exit 8 mixes blatant anomalies (a flood) with tiny ones (a poster detail) in a realistic subway corridor.
 why_transferable: Cheap to build (one environment, many variants) and turns the player's memory into the main mechanic.
 how_to_apply:
-- Build one compact, detailed, realistic space with many small elements.
-- Repeat it with variations ranging from blatant to subtle.
-- Use a single binary judgement (changed or not) as input.
-- Build the corridor once; each anomaly is a small prop or shader swap.
+- Build one compact, realistic, detail-dense space that loops back on itself.
+- Show the clean baseline several times before the first anomaly so the player memorises it.
+- Author a pool of anomalies from blatant to subtle, each a small prop, material or animation swap.
+- Ask one binary judgement per loop (go on if normal, turn back if changed) and reset progress on a wrong call.
+- Order the first anomalies from obvious to subtle, then randomise, and keep ultra-subtle ones out of the early loops.
 pitfalls:
-- Ultra-subtle changes feel unfair when they reset progress.
-- Content runs out fast; short game length.
+- Ultra-subtle changes feel unfair when a miss resets progress to zero.
+- Content runs out fast; The Exit 8 lasts roughly 15-30 minutes with little replay.
+- Once players learn the anomaly pool, fear fades.
+twist_example: In a night-guard management sim, each shift shows the same store camera feeds and the player flags any feed where something has moved since closing.
 keywords:
-- learn the baseline, spot the anomaly
-- learn the baseline
-- anomaly spotting in familiar space
-- the exit 8
-- 익숙한 공간에서 이상 찾기
+- spot the anomaly
+- spot the difference
+- anomaly hunting
+- looping corridor
+- exit 8
+- baseline memory
+- 이상 현상 찾기
+- 틀린 그림 찾기
+- 반복되는 복도
+- 8번 출구
 related:
-- streak-reset-tension
-- slow-burn-unease
 - anomaly-as-hook
+- slow-burn-unease
+- streak-reset-tension
+- small-dense-world
 - knowledge-as-progression
 fits_categories:
 - narrative-puzzle

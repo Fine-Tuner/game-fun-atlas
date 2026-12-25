@@ -4,33 +4,37 @@ ko: 행동마다 다가오는 파멸
 kinds:
 - challenge
 tier: situational
-description: A visible threat advances one step per player action, or a doom bar or overload timer fills alongside the goal bar, pricing every move without a hidden clock.
+description: "A visible threat advances by a known amount per player action or per unit of time, so every move carries a readable price without a hidden clock. Players feel steady, gentle pressure and can always see their loss coming. Variants: a front that moves across the map per jump (FTL), a doom bar racing the goal bar (Against the Storm), and per-node overload timers (Mini Metro)."
 why_transferable: Converts free exploration into risk/reward decisions in any map-based game.
 how_to_apply:
-- Show the front on the map and its advance per move.
-- Put rewards off the main path so detours are tempting.
-- Let some actions slow or push back the front at a cost.
-- Put both bars side by side at the top of the screen.
-- Show capacity and a radial timer on each node.
+- 'Pick what advances the doom: each move, jump or turn in map games, or each real minute in real-time builders, and show the exact cost next to the action (e.g. "jump: fleet +1 beacon").'
+- "Draw the doom where the decision happens: as a front on the map, as a bar beside the goal bar, or as a radial timer on the node that is overloading."
+- Place optional rewards off the shortest path so each detour costs 1-3 steps of the front; the shortest route should be safe but poor.
+- Give a few costly ways to slow or push back the doom (spend resources, complete an order, upgrade capacity), so pressure becomes a decision rather than just a clock.
+- When the doom catches up, raise danger first (harder fights, an escalating penalty) before outright loss, so the end reads as a consequence you saw coming.
+- "Tune by logging how many optional nodes testers visit: under about 20% means the front is too fast, over about 80% means it is being ignored."
 pitfalls:
-- If too fast, players never explore; if too slow, it is ignored.
-- Players may feel rushed and skip content.
+- If it is too fast players never explore; if too slow it is ignored.
+- Players feel rushed and skip content they would have enjoyed.
+- Combined with swingy randomness, the front can doom a run early with no route to recovery (a common FTL complaint).
+- In endless modes the loss is inevitable, which some players find unsatisfying (Mini Metro).
+twist_example: In a cozy farming game, a frost line creeps one field closer to the farmhouse each in-game day, so players weigh harvesting distant plots against replanting near home.
 keywords:
 - advancing doom front
+- doom clock
 - race two bars
 - visible overload timer
-- personified timer
-- ftl faster than light
-- against the storm
-- mini metro
+- priced detour
+- rebel fleet
 - 행동마다 다가오는 파멸
+- 다가오는 위협
 - 두 막대 경주
-- 보이는 과부하 타이머
+- 과부하 타이머
 related:
-- scarce-connectors
-- power-budget-allocation
-- build-gated-event-options
+- greed-vs-tempo
 - route-choice-map
+- scarce-connectors
+- rising-quota-pressure
 fits_categories:
 - strategy-tactics
 cost: low
